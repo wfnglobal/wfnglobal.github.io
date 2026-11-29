@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Corner of the Robe: Word Puzzle · Nothing New Under the Sun · WFN</title>
+<meta name="description" content="A word puzzle from Chapter 2 of Nothing New Under the Sun. Solve the clues from the story and 1 Samuel 24, and your answers write the summary.">
+<link rel="canonical" href="https://wfnglobal.org/story/still-speaking-2-puzzle.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1017;--panel:#121A25;--line:#243044;--ink:#F3EEE4;--mute:#8FA0B8;--gold:#C9A968;--red:#E5372B;--ok:#7FB98A;--cs:34px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+body{padding:max(18px,env(safe-area-inset-top)) 16px 60px;background:radial-gradient(ellipse 90% 40% at 50% 0,#17233a 0,transparent 70%),var(--bg)}
+.wrap{max-width:760px;margin:0 auto}
+.eyebrow{font-size:11px;letter-spacing:.26em;font-weight:600;color:var(--gold);text-transform:uppercase}
+h1{font:600 clamp(32px,8vw,48px)/1.05 Fraunces,serif;margin:10px 0 8px}
+.sub{font:italic 400 17px/1.5 Fraunces,serif;color:#CFC5B3;margin:0 0 6px}
+.how{font-size:13.5px;line-height:1.55;color:var(--mute);margin:0 0 18px}
+.bar{display:flex;align-items:center;gap:12px;margin:0 0 14px}
+.track{flex:1;height:6px;border-radius:3px;background:var(--line);overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,#8E7440,var(--gold));transition:width .4s}
+.count{font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--gold);white-space:nowrap}
+.now{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:12px;min-height:84px}
+.now .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:3px 8px;border-radius:99px;margin-right:8px}
+.tag.story{background:#1E3B66;color:#BFD6FF}.tag.scripture{background:#4A1620;color:#F0C9CF}
+.now .ref{font-size:12px;color:var(--mute)}.now .txt{font:400 17px/1.45 Fraunces,serif;margin-top:7px}
+.gridbox{display:flex;justify-content:center;margin:6px 0 14px;overflow:hidden}
+#grid{display:grid;gap:2px;touch-action:manipulation}
+.c{width:var(--cs);height:var(--cs);position:relative;border-radius:5px;background:#0F1620;border:1px solid #1E2938;display:flex;align-items:center;justify-content:center;font:600 calc(var(--cs)*.52)/1 Inter;color:var(--ink);cursor:pointer;user-select:none}
+.c.x{background:transparent;border:0;cursor:default}
+.c .n{position:absolute;top:1px;left:3px;font-size:calc(var(--cs)*.28);font-weight:600;color:var(--gold);line-height:1}
+.c.w{background:#1A2536;border-color:#38506f}.c.cur{background:#3A3016;border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.c.bad{color:#FF8A80;background:#3a1516}.c.done{color:var(--gold)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+button{font:600 13px Inter;letter-spacing:.04em;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer}
+button:active{transform:scale(.97)}button.pri{background:var(--gold);color:#241a07;border-color:var(--gold)}
+h2{font:600 22px/1.2 Fraunces,serif;margin:26px 0 10px}
+.cols{display:grid;grid-template-columns:1fr;gap:18px}@media(min-width:640px){.cols{grid-template-columns:1fr 1fr}}
+.cl h3{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.cl ol{list-style:none;margin:0;padding:0}.cl li{display:flex;gap:10px;padding:9px 10px;border-radius:10px;cursor:pointer;font-size:14.5px;line-height:1.45;color:#D9D3C6}
+.cl li b{color:var(--gold);min-width:22px}.cl li.on{background:#1A2536}.cl li.ok{color:var(--mute);text-decoration:line-through;text-decoration-color:#4a5a73}
+.cl li small{display:block;color:var(--mute);font-size:11.5px;margin-top:2px}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 18px;margin-top:8px}
+.sum p{font:400 18px/1.75 Fraunces,serif;margin:0 0 14px;color:#E8E1D2}
+.sum p em{color:var(--gold)}
+.bl{display:inline-block;min-width:3.2em;border-bottom:2px solid #55688a;margin:0 2px;padding:0 3px;text-align:center;font:600 .86em Inter;letter-spacing:.14em;color:transparent;cursor:pointer;vertical-align:baseline;position:relative}
+.bl i{position:absolute;left:0;right:0;top:-.9em;font:600 9px Inter;letter-spacing:.08em;color:var(--mute);font-style:normal}
+.bl.f{color:var(--gold);border-color:var(--gold)}.bl.f i{display:none}
+.fin{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:16px}.fin.on{display:block}
+.fin q{display:block;font:italic 400 22px/1.4 Fraunces,serif;color:var(--gold);quotes:none;margin-bottom:14px}
+.fin a{display:inline-block;background:var(--gold);color:#241a07;text-decoration:none;font:600 14px Inter;padding:12px 18px;border-radius:12px}
+.foot{margin-top:30px;font-size:12px;color:var(--mute);text-align:center;letter-spacing:.06em}
+#kb{position:fixed;left:-200px;top:0;width:10px;height:10px;opacity:0;font-size:16px}
+</style></head><body><div class="wrap">
+<div class="eyebrow">Nothing New Under the Sun · Still Speaking</div>
+<h1>The Corner of the Robe: Word Puzzle</h1>
+<p class="sub">Solve it to understand the story. When the grid is full, so is the summary.</p>
+<p class="how">Tap a square, then type. Tap it again to switch between across and down. Clues come from Maya’s Chapter Two and from 1 Samuel 24, so they teach you the story and the verses as you solve. Every answer drops into the summary below.</p>
+<div class="bar"><div class="track"><div class="fill" id="fill"></div></div><div class="count" id="count">0 / 16</div></div>
+<div class="now" id="now"></div>
+<div class="gridbox"><div id="grid"></div></div>
+<div class="btns"><button id="chk" class="pri">Check</button><button id="hint">Reveal letter</button><button id="rev">Reveal word</button><button id="rst">Start over</button></div>
+<div class="cols"><div class="cl"><h3>Across</h3><ol id="ac"></ol></div><div class="cl"><h3>Down</h3><ol id="dn"></ol></div></div>
+<h2>The story, in your words</h2>
+<div class="sum" id="sum"><div id="sumtxt"></div>
+<div class="fin" id="fin"><q>Can you put down your knife and still keep the stronghold?</q><a href="https://wfnglobal.org/story/still-speaking-2.html" target="_blank" rel="noopener">Read Chapter Two: The Corner of the Robe</a></div></div>
+<div class="foot"><a href="/story/still-speaking-2.html" style="color:#C9A968">Read Chapter Two</a> · <a href="/story/" style="color:#C9A968">All chapters</a><br><br>WORD AND FAITH NETWORK · wfnglobal.org/story</div>
+<input id="kb" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false">
+</div>
+<script>
+const D={"rows": 15, "cols": 13, "ents": [{"a": "STRONGHOLD", "clue": "“And Saul went home; but David and his men gat them up unto the ______”", "tag": "scripture", "ref": "1 Samuel 24:22", "r": 5, "c": 3, "dir": "A", "n": 7}, {"a": "RIGHTEOUS", "clue": "“Thou art more ______ than I: for thou hast rewarded me good, whereas I have rewarded thee evil”", "tag": "scripture", "ref": "1 Samuel 24:17", "r": 2, "c": 9, "dir": "D", "n": 5}, {"a": "UMBRELLA", "clue": "What Graham looked like he had been handed by someone he had spent eighteen months splashing", "tag": "story", "ref": "Chapter 2", "r": 7, "c": 5, "dir": "A", "n": 9}, {"a": "HOSPITAL", "clue": "The restaurant was forty minutes from any client because it was across the road from this", "tag": "story", "ref": "Chapter 2", "r": 3, "c": 5, "dir": "A", "n": 6}, {"a": "STOOPED", "clue": "“David ______ with his face to the earth, and bowed himself”", "tag": "scripture", "ref": "1 Samuel 24:8", "r": 5, "c": 3, "dir": "D", "n": 7}, {"a": "LAPTOPS", "clue": "Seven of them sat shut along the table: the corporate version of a drawn sword", "tag": "story", "ref": "Chapter 2", "r": 9, "c": 1, "dir": "A", "n": 10}, {"a": "FATHER", "clue": "“Moreover, my ______, see, yea, see the skirt of thy robe in my hand”", "tag": "scripture", "ref": "1 Samuel 24:11", "r": 0, "c": 5, "dir": "D", "n": 1}, {"a": "FRIDAY", "clue": "The day the board will vote, and the day Maya told Tessa to ask her", "tag": "story", "ref": "Chapter 2", "r": 11, "c": 0, "dir": "A", "n": 12}, {"a": "STICKY", "clue": "Tessa never sent emails, only ______ notes. This time the note said, “I never needed you to send it.”", "tag": "story", "ref": "Chapter 2", "r": 9, "c": 7, "dir": "D", "n": 11}, {"a": "SWARE", "clue": "“And David ______ unto Saul” (KJV for “swore”)", "tag": "scripture", "ref": "1 Samuel 24:22", "r": 1, "c": 3, "dir": "A", "n": 4}, {"a": "KING", "clue": "“I know well that thou shalt surely be ______, and that the kingdom of Israel shall be established in thine hand”", "tag": "scripture", "ref": "1 Samuel 24:20", "r": 13, "c": 7, "dir": "A", "n": 14}, {"a": "WEPT", "clue": "“And Saul lifted up his voice, and ______”", "tag": "scripture", "ref": "1 Samuel 24:16", "r": 6, "c": 0, "dir": "A", "n": 8}, {"a": "RUTH", "clue": "The CEO who held a cup of tea like a rosary and asked, “Is there anything you’d like to say?”", "tag": "story", "ref": "Chapter 2", "r": 11, "c": 1, "dir": "D", "n": 13}, {"a": "NORA", "clue": "Graham’s nine-year-old daughter, the reason for those hotel nights", "tag": "story", "ref": "Chapter 2", "r": 0, "c": 11, "dir": "D", "n": 2}, {"a": "SIX", "clue": "The number on the page with the grey box and the word “consolidated”", "tag": "story", "ref": "Chapter 2", "r": 1, "c": 3, "dir": "D", "n": 4}, {"a": "HARLOW", "clue": "The shipping contract Maya fixed, the one the CEO remembered by name", "tag": "story", "ref": "Chapter 2", "r": 1, "c": 0, "dir": "D", "n": 3}], "summary": ["Maya walked into the boardroom as {RUTH}, the CEO, held her tea. Seven shut {LAPTOPS} lined the table, and on page {SIX} a grey box held her job and one word: “consolidated.” Ruth remembered the {HARLOW} contract Maya had fixed. Asked if she had anything to say, Maya thought of the sentence in her bag and said only that she wanted to be part of the conversation about her own role. The vote slid to {FRIDAY}, and Graham looked at her like a man handed an {UMBRELLA} by someone he had splashed.", "In the stairwell she showed him the screenshot: the corner of his coat. She had cut it and kept it, but she would not send it. Graham wept. The restaurant was forty minutes from the {HOSPITAL} where his daughter {NORA} was a patient, and he had put it all through the company. Maya told him to fix it himself, and swore not to send it, but not to forget. Back at her desk she started a document called “Stronghold,” and found a {STICKY} note she had not written.", "Three thousand years earlier, David {STOOPED} to the ground and called Saul his {FATHER}, holding up the corner of the robe he had cut and not the life he could have taken. Saul {WEPT}. “Thou art more {RIGHTEOUS} than I.” He admitted David would be {KING}, and made him swear. David {SWARE}, and Saul went home. But David and his men went up to the {STRONGHOLD}.", "Mercy is not a leash. You can put down your own knife. You cannot make everybody else put down theirs."]};
+const E=D.ents.map((e,i)=>({...e,i,cells:[...e.a].map((_,k)=>[e.r+(e.dir==='D'?k:0),e.c+(e.dir==='A'?k:0)])}));
+const cells={};E.forEach(e=>e.cells.forEach(([r,c],k)=>{const key=r+','+c;(cells[key]=cells[key]||{r,c,a:e.a[k],ents:[],num:0,v:''}).ents.push(e.i);if(k===0)cells[key].num=e.n}));
+let cur=null,dir='A',bad=new Set(),SK='cave-puzzle-v1';
+try{const s=JSON.parse(localStorage.getItem(SK)||'{}');for(const k in s)if(cells[k])cells[k].v=s[k]}catch(_){}
+const $=id=>document.getElementById(id);
+function save(){try{const o={};for(const k in cells)if(cells[k].v)o[k]=cells[k].v;localStorage.setItem(SK,JSON.stringify(o))}catch(_){}}
+const g=$('grid');
+function size(){const w=Math.min(innerWidth-32,720);const cs=Math.max(22,Math.min(46,Math.floor((w-(D.cols-1)*2)/D.cols)));document.documentElement.style.setProperty('--cs',cs+'px')}
+g.style.gridTemplateColumns=`repeat(${D.cols},var(--cs))`;
+for(let r=0;r<D.rows;r++)for(let c=0;c<D.cols;c++){const d=document.createElement('div');const x=cells[r+','+c];d.className='c'+(x?'':' x');d.id='c'+r+'_'+c;if(x){d.innerHTML=(x.num?`<span class="n">${x.num}</span>`:'')+'<span class="l"></span>';d.onclick=()=>pick(x)}g.appendChild(d)}
+const entOf=()=>cur?E.find(e=>e.cells.some(([r,c])=>r===cur.r&&c===cur.c)&&e.dir===dir)||E[cur.ents[0]]:null;
+function pick(x){if(cur===x&&x.ents.length>1)dir=dir==='A'?'D':'A';else if(!x.ents.some(i=>E[i].dir===dir))dir=E[x.ents[0]].dir;cur=x;render();$('kb').focus({preventScroll:true})}
+const solved=e=>e.cells.every(([r,c],k)=>cells[r+','+c].v===e.a[k]);
+function render(){
+ const act=cur?E[cur.ents.find(i=>E[i].dir===dir)??cur.ents[0]]:null;
+ for(const k in cells){const x=cells[k],d=$('c'+x.r+'_'+x.c);d.querySelector('.l').textContent=x.v;
+  const ee=x.ents.map(i=>E[i]);d.className='c'+(act&&act.cells.some(([r,c])=>r===x.r&&c===x.c)?' w':'')+(cur===x?' cur':'')+(bad.has(k)?' bad':'')+(ee.some(solved)&&!bad.has(k)?' done':'')}
+ let n=0;E.forEach(e=>{const ok=solved(e);if(ok)n++;const li=$('li'+e.i);li.className=(act&&act.i===e.i?'on ':'')+(ok?'ok':'')});
+ $('fill').style.width=(n/E.length*100)+'%';$('count').textContent=n+' / '+E.length;
+ const a=act;$('now').innerHTML=a?`<span class="tag ${a.tag}">${a.tag==='story'?'Story':'Scripture'}</span><span class="ref">${a.ref} · ${a.n} ${a.dir==='A'?'across':'down'} · ${a.a.length} letters</span><div class="txt">${a.clue}</div>`:`<div class="txt" style="color:var(--mute)">Tap any square to begin. Clues from the story and from 1 Samuel 24 will appear here.</div>`;
+ document.querySelectorAll('.bl').forEach(b=>{const e=E[b.dataset.i],ok=solved(e);b.classList.toggle('f',ok);b.textContent=ok?e.a:'_'.repeat(Math.min(e.a.length,8)).replace(/_/g,'  ');if(!ok){b.innerHTML=`<i>${e.n}${e.dir==='A'?'A':'D'}</i>${' '.repeat(Math.max(3,Math.round(e.a.length*1.1)))}`}});
+ $('fin').classList.toggle('on',n===E.length);save()}
+function lists(){['A','D'].forEach(d=>{const ol=$(d==='A'?'ac':'dn');E.filter(e=>e.dir===d).sort((a,b)=>a.n-b.n).forEach(e=>{const li=document.createElement('li');li.id='li'+e.i;li.innerHTML=`<b>${e.n}</b><span>${e.clue}<small>${e.tag==='story'?'Story':'Scripture'} · ${e.ref}</small></span>`;li.onclick=()=>{cur=cells[e.cells[0].join(',')];dir=e.dir;render();$('kb').focus({preventScroll:true});window.scrollTo({top:g.getBoundingClientRect().top+scrollY-120,behavior:'smooth'})};ol.appendChild(li)})})}
+function summary(){const t=$('sumtxt');t.innerHTML=D.summary.map(p=>'<p>'+p.replace(/\{([A-Z]+)\}/g,(m,w)=>{const e=E.find(x=>x.a===w);return `<span class="bl" data-i="${e.i}"></span>`})+'</p>').join('');t.querySelectorAll('.bl').forEach(b=>b.onclick=()=>{const e=E[b.dataset.i];cur=cells[e.cells[0].join(',')];dir=e.dir;render();window.scrollTo({top:g.getBoundingClientRect().top+scrollY-120,behavior:'smooth'});$('kb').focus({preventScroll:true})})}
+function move(step){const e=entOf();if(!e)return;const k=e.cells.findIndex(([r,c])=>r===cur.r&&c===cur.c)+step;if(k>=0&&k<e.cells.length)cur=cells[e.cells[k].join(',')]}
+function type(ch){if(!cur)return;const key=cur.r+','+cur.c;bad.delete(key);cur.v=ch;move(1);render()}
+function back(){if(!cur)return;const key=cur.r+','+cur.c;bad.delete(key);if(cur.v){cur.v=''}else{move(-1);cur.v='';}render()}
+const kb=$('kb');
+kb.addEventListener('input',()=>{const v=kb.value.toUpperCase().replace(/[^A-Z]/g,'');kb.value='';if(v)type(v.slice(-1))});
+kb.addEventListener('keydown',ev=>{const k=ev.key;if(k==='Backspace'){ev.preventDefault();back()}else if(k.startsWith('Arrow')){ev.preventDefault();const dd={ArrowRight:[0,1],ArrowLeft:[0,-1],ArrowDown:[1,0],ArrowUp:[-1,0]}[k];if(!cur)return;let r=cur.r+dd[0],c=cur.c+dd[1];while(r>=0&&c>=0&&r<D.rows&&c<D.cols){if(cells[r+','+c]){cur=cells[r+','+c];break}r+=dd[0];c+=dd[1]}render()}else if(k==='Tab'||k==='Enter'){ev.preventDefault();const o=[...E].sort((a,b)=>a.dir.localeCompare(b.dir)||a.n-b.n);const e=entOf();const j=(o.indexOf(e)+(ev.shiftKey?-1:1)+o.length)%o.length;dir=o[j].dir;cur=cells[o[j].cells[0].join(',')];render()}});
+$('chk').onclick=()=>{bad.clear();for(const k in cells){const x=cells[k];if(x.v&&x.v!==x.a)bad.add(k)}render()};
+$('hint').onclick=()=>{if(!cur)return;cur.v=cur.a;bad.delete(cur.r+','+cur.c);move(1);render()};
+$('rev').onclick=()=>{const e=entOf();if(!e)return;e.cells.forEach(([r,c],k)=>{cells[r+','+c].v=e.a[k];bad.delete(r+','+c)});render()};
+$('rst').onclick=()=>{for(const k in cells)cells[k].v='';bad.clear();cur=null;render()};
+addEventListener('resize',size);size();lists();summary();render();
+</script></body></html>

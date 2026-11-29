@@ -242,7 +242,7 @@
     if (kind === "story") {
       const c = (S.chapters || []).find((x) => x.slug === a);
       if (!c || !c.puzzle) return null;
-      return { id: "story-" + a, title: "The Cave: Word Puzzle", eyebrow: "Nothing New Under the Sun · Chapter " + c.number, premade: c.puzzle, summary: c.puzzle.summary, back: "#/story/" + a, read: { href: "#/story/" + a, label: "Read Chapter " + c.number + ": " + c.title }, finale: c.puzzle.finale || "Whose hand gets to do it?" };
+      return { id: "story-" + a, title: c.title + ": Word Puzzle", eyebrow: "Nothing New Under the Sun · Chapter " + c.number, premade: c.puzzle, summary: c.puzzle.summary, back: "#/story/" + a, read: { href: "#/story/" + a, label: "Read Chapter " + c.number + ": " + c.title }, finale: c.puzzle.finale || "Whose hand gets to do it?" };
     }
     if (kind === "bible") {
       const [idx, data] = await Promise.all([W.bookIndex(), W.book(a)]);
@@ -299,13 +299,13 @@
   W.view("puzzles", async function (main) {
     const t = await W.today().catch(() => ({}));
     const idx = await W.bookIndex().catch(() => []);
-    const ch1 = (S.chapters || []).find((c) => c.puzzle);
+    const pzch = (S.chapters || []).filter((c) => c.puzzle).slice().sort((x, y) => y.number - x.number);
     const row = (href, title, sub, ic) => `<a class="pz-card" href="${href}"><span class="pz-ic">${ic || "?"}</span><span><span class="t">${esc(title)}</span><span class="s">${esc(sub)}</span></span></a>`;
     const books = (C.LIBRARY_BOOKS || []).slice(0, 6);
     main.innerHTML = W.topbar("Puzzles", { back: "#/" }) + `<div class="page pz">
       <span class="pz-eye">Learn it by playing it</span><h1>Word puzzles</h1>
       <p class="lead">Every puzzle is built from the passage itself. Solve the clues, and the answers fill in a short summary, so you leave knowing what it said.</p>
-      ${ch1 ? row("#/puzzle/story/" + ch1.slug, "The Cave: Chapter One", "Maya, Graham, and David in the cave", "★") : ""}
+      ${pzch.map((c) => row("#/puzzle/story/" + c.slug, c.title + ": Chapter " + c.number, c.mirror ? "Maya and the Bible, mirrored to " + c.mirror : "Maya and the Bible", "★")).join("")}
       ${t.sermon ? row("#/puzzle/sermon/" + t.sermon.slug, "Today’s sermon", t.sermon.title, "S") : ""}
       ${t.study ? row("#/puzzle/study/" + t.study.slug, "Today’s Bible study", t.study.title, "B") : ""}
       <h2 class="h2" style="padding:0 4px;margin-top:8px">Any Bible chapter</h2>

@@ -38,6 +38,7 @@
 
   const vol = (slug) => D.volumes.find((v) => v.slug === slug) || {};
   const latest = () => D.chapters[0];
+  const first = () => D.chapters[D.chapters.length - 1];
 
   // Home-screen feature card, used by today.js
   W.storyFeature = function () {
@@ -57,7 +58,7 @@
         <p class="serif" style="font-style:italic">“${esc(s.verse)}”</p><cite>${esc(s.ref)} · KJV</cite></section>
       ${s.trailer ? `<section style="display:flex;flex-direction:column;gap:10px"><span class="eyebrow amber" style="padding:0 4px">The trailer · 60 seconds</span>
         <div class="nn-film"><video controls playsinline preload="none" poster="${esc(W.asset(s.trailerPoster))}"><source src="${esc(W.asset(s.trailer))}" type="video/mp4"></video></div></section>` : ""}
-      ${latest() ? `<a class="btn lg block" href="#/story/${esc(latest().slug)}">${icon("play", "sm")}Start Chapter ${latest().number}: ${esc(latest().title)}</a>` : ""}
+      ${first() ? `<a class="btn lg block" href="#/story/${esc(first().slug)}">${icon("play", "sm")}Start Chapter ${first().number}: ${esc(first().title)}</a>` : ""}
       ${D.volumes.map((v) => `
       <section style="display:flex;flex-direction:column;gap:12px">
         <div style="padding:0 4px;display:flex;flex-direction:column;gap:4px"><span class="eyebrow amber">${esc(v.number)} · mirrors ${esc(v.mirror)}</span>
@@ -81,7 +82,7 @@
         ${c.film ? `<button role="tab" data-m="film" aria-selected="false">${icon("play","xs")} Film</button>` : ""}
         ${c.book ? `<button role="tab" data-m="book" aria-selected="false">Book</button>` : ""}
       </div>
-      <div data-pane="film" hidden>${c.film ? `<div class="nn-film"><video controls playsinline preload="none" poster="${esc(W.asset(c.film.poster))}"><source src="${esc(W.asset(c.film.vertical))}" type="video/mp4"></video></div><p class="nn-hint">The chapter as a film, with an original piano score · ${c.film.minutes} min</p>` : ""}</div>
+      <div data-pane="film" hidden>${c.film ? `<div class="nn-film"><video controls playsinline preload="none" poster="${esc(W.asset(c.film.poster))}"><source src="${esc(W.asset(c.film.vertical))}" type="video/mp4"></video></div><p class="nn-hint">The chapter as a film, with an original cinematic score · ${c.film.minutes} min</p>` : ""}</div>
       <div data-pane="book" hidden>${c.book ? `<div class="nn-book">${c.book.map((b, i) => `<img src="${esc(W.asset(b))}" alt="Page ${i + 1}" loading="lazy">`).join("")}</div><p class="nn-hint">Swipe to turn the pages · ${c.book.length} pages</p>` : ""}</div>
       <div data-pane="cards">
       ${c.cards && c.cards.length ? `<div class="nn-cards" id="nnc">${c.cards.map((k) => `<img src="${esc(W.asset(k.src))}" alt="${esc(k.alt)}" loading="lazy">`).join("")}</div>
@@ -92,7 +93,7 @@
         <h1 data-tr style="margin:0;font:400 34px/40px var(--serif);letter-spacing:-0.01em">${esc(c.title)}</h1>
         <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><span class="small muted" style="flex-grow:1">${esc(v.title || "")} · mirrors ${esc(c.mirror)} · ${Math.max(4, Math.round(c.story.join(" ").split(/\s+/).length / 220))} min read</span>${W.translateBtn ? W.translateBtn("#nnch") : ""}</div>
       </div>
-      <div class="prose">${c.story.map((p) => time.test(p) ? `<p class="nn-time" data-tr>${esc(p)}</p>` : `<p data-tr>${esc(p)}</p>`).join("")}</div>
+      <div class="prose">${c.story.map((p) => time.test(p) ? `<p class="nn-time" data-tr>${esc(p)}</p>` : `<p data-tr>${esc(p).replace(/\*(.+?)\*/g, "<em>$1</em>")}</p>`).join("")}</div>
       <div style="display:flex;flex-direction:column;gap:14px"><span class="eyebrow amber">It has happened before</span>
         ${c.scripture.map((s) => `<blockquote class="scripture-box"><p data-tr>${esc(s.text)}</p><cite>${esc(s.ref)} · KJV</cite></blockquote>`).join("")}</div>
       <div class="prose">${c.parallel.map((p) => `<p data-tr>${esc(p)}</p>`).join("")}</div>

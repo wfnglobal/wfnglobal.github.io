@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.", ref: "Romans 15:13" },
     { text: "Bear ye one another's burdens, and so fulfil the law of Christ.", ref: "Galatians 6:2" },
     { text: "There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.", ref: "Romans 8:1" },
     { text: "O give thanks unto the LORD, for he is good: for his mercy endureth for ever.", ref: "Psalm 107:1" },
@@ -102,21 +103,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I will not leave the people I love at the door!",
-      "When the crowd is thick, my faith climbs!",
-      "I take my corner, and I will not let go!",
+      "Father, I declare today that I will not faint — because I believe!",
+      "When my strength runs out, my faith holds me up!",
+      "Every lie spoken against my name falls to the ground!",
       "",
-      "Every roof between my family and Jesus is coming open!",
-      "No door is too jammed and no ceiling too strong for faith that digs!",
-      "I bear their burdens, and I fulfil the law of Christ!",
+      "I shall see the goodness of the LORD in the land of the living!",
+      "Not someday, not somewhere else — here, with these eyes, at my address!",
+      "The God of hope fills me with joy and peace in believing!",
       "",
-      "Jesus sees our faith — and He speaks forgiveness over my house!",
-      "What was carried in on a mat shall walk out before them all!",
-      "They shall say of my family, We never saw it on this fashion!",
+      "I wait on the LORD, and I am of good courage!",
+      "He is strengthening my heart, strand by strand, prayer by prayer!",
+      "I am bound to Him, and what holds me will not let go!",
       "",
-      "Save this. Speak it over your house today. We are carried, we are carriers, and every one we bring to Jesus shall rise! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. Wait, I say, on the LORD — our waiting is not wasted, and His goodness is on the way! In Jesus' mighty name, amen!"
     ],
-    ref: "Mark 2:3-5, 12; Galatians 6:2"
+    ref: "Psalm 27:13-14; Romans 15:13"
   };
 
   // Night Prayer, shown on Home stacked behind the Verse of the Day card —
@@ -159,6 +160,7 @@
   };
 
   const SERMONS = [
+    { slug: "unless-i-had-believed", title: "Unless I Had Believed", ref: "Psalm 27:13-14", date: "November 29, 2026", excerpt: "His own family had walked away, liars were breathing out cruelty against his name, and David admits he nearly collapsed. One stubborn belief held him up — that he would see the goodness of the LORD in the land of the living — and one command he preached to his own heart: wait, I say, on the LORD." },
     { slug: "when-jesus-saw-their-faith", title: "When Jesus Saw Their Faith", ref: "Mark 2:3-5", date: "November 28, 2026", excerpt: "The house was packed and the door was jammed, so four friends climbed onto the roof, broke it open, and let a paralyzed man down at Jesus' feet. Mark records one line that should change how you pray for the people you love: when Jesus saw their faith." },
     { slug: "thou-shalt-eat-bread-at-my-table", title: "Thou Shalt Eat Bread at My Table", ref: "2 Samuel 9:7-8", date: "November 27, 2026", excerpt: "He was dropped at five, raised in hiding in Lo-debar, and expected the king's knock to be a sword. Instead David said, Fear not — thou shalt eat bread at my table continually. Mephibosheth called himself a dead dog. The king called him to the family table." },
     { slug: "where-are-the-nine", title: "Where Are the Nine?", ref: "Luke 17:15-17", date: "November 26, 2026", excerpt: "Ten lepers cried for mercy, and all ten were cleansed on the road. Only one turned back to fall at Jesus' feet — and Jesus asked a question that still stings: were there not ten cleansed? but where are the nine?" },

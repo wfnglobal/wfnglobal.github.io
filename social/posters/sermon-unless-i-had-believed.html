@@ -1,0 +1,160 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN sermon poster - Unless I Had Believed (Psalm 27:13-14), Nov 29, 2026 -->
+<style>
+  
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0C0B1E;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0C0B1E;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,170,0), rgba(240,200,170,0.85), rgba(240,200,170,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#F6ECF2;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(232,222,240,0.8);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F4EAF4; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(230,170,180,0.5); background:rgba(16,14,40,0.6); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFF4E6; box-shadow:0 0 12px 3px #F2A7A0;}
+  .copy{position:absolute; left:0; right:0; top:812px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#F2B3A4;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:100px; line-height:0.94; letter-spacing:-0.035em; color:#F7EEF4; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFFBF2 0%,#FFD9A8 32%,#F09A8E 66%,#B7A2F0 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(240,154,142,0.35)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:850px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(236,228,242,0.88); text-wrap:balance;}
+  .sub b{white-space:nowrap; color:#FFCFA6; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(210,200,255,0.06); border:1px solid rgba(190,175,240,0.2); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(244,236,244,0.94); max-width:640px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F2B3A4;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#1E0E14; background:linear-gradient(180deg,#FFF1E4,#F0A08E); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(240,160,142,0.55);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#F7EEF4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C0B22"/><stop offset="0.3" stop-color="#231D4E"/><stop offset="0.52" stop-color="#5A3F78"/><stop offset="0.66" stop-color="#C46E86"/><stop offset="0.76" stop-color="#F6B58A"/><stop offset="0.8" stop-color="#FFE2B0"/></linearGradient>
+    <radialGradient id="dawn" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF3D4"/><stop offset="0.3" stop-color="#FFCB94" stop-opacity="0.75"/><stop offset="1" stop-color="#F08A88" stop-opacity="0"/></radialGradient>
+    <radialGradient id="star" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.25" stop-color="#F4ECFF" stop-opacity="0.8"/><stop offset="1" stop-color="#B7A2F0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="hillA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A5A86"/><stop offset="1" stop-color="#4A3466"/></linearGradient>
+    <linearGradient id="hillB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E3A6E"/><stop offset="1" stop-color="#2A2250"/></linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3062"/><stop offset="1" stop-color="#1C1838"/></linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16122C"/><stop offset="1" stop-color="#0A0918"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C0B1E" stop-opacity="0"/><stop offset="1" stop-color="#0C0B1E"/></linearGradient>
+    <filter id="b4" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="b14" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="#0C0B1E"/>
+  <rect width="1080" height="700" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <circle cx="780" cy="560" r="300" fill="url(#dawn)" opacity="0.85"/>
+  <circle cx="790" cy="560" r="46" fill="#FFF1D2"/>
+  <circle cx="790" cy="560" r="90" fill="url(#dawn)"/>
+  <g id="land"></g>
+  <g id="village"></g>
+  <g id="ridgeG"></g>
+  <g id="pilgrim"></g>
+  <rect x="0" y="760" width="1080" height="590" fill="url(#fade)"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Today's Sermon</div>
+</div>
+<div class="copy">
+  <div class="kicker">Psalm 27:13-14 &middot; Waiting</div>
+  <h1>Almost gave up?<em>Not this close.</em></h1>
+  <p class="sub">David nearly fainted &mdash; until he believed he would see <b>the goodness of the LORD</b> in the land of the living.</p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;Wait on the LORD: be of good courage, and he shall strengthen thine heart.&rdquo;<span>Psalm 27:14</span></div>
+  <div class="btn"><span class="l1">Read the sermon &rarr;</span><span class="l2">wfnglobal.org</span></div>
+</div>
+</div>
+<script>
+  let s = 271314; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  // stars fading toward the dawn, and the morning star
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 120; i++) { const x = r() * 1080, y = r() * 420; const o = Math.max(0, 0.9 - y / 460) * (0.4 + r() * 0.6); el("circle", { cx: x.toFixed(1), cy: (y + 150).toFixed(1), r: (0.6 + r() * 1.5).toFixed(2), fill: "#F4ECFF", opacity: o.toFixed(2) }, st); }
+  el("circle", { cx: 300, cy: 300, r: 60, fill: "url(#star)" }, st);
+  el("path", { d: "M300 266 L304 296 L334 300 L304 304 L300 334 L296 304 L266 300 L296 296Z", fill: "#FFFFFF" }, st);
+  el("path", { d: "M300 282 L302 298 L318 300 L302 302 L300 318 L298 302 L282 300 L298 298Z", fill: "#FFFFFF", opacity: 0.9, transform: "rotate(45 300 300)" }, st);
+  // far hills catching the first light, then a nearer range, then the valley floor
+  const ld = document.getElementById("land");
+  function range(base, amp, step, fill, op, rim) {
+    let d = `M0 ${base}`; let x = 0, y = base;
+    while (x <= 1080) { const nx = x + step * (0.6 + r() * 0.8), ny = base - amp * (0.3 + r() * 0.7); d += ` Q${((x + nx) / 2).toFixed(0)} ${(ny - amp * 0.4).toFixed(0)} ${nx.toFixed(0)} ${ny.toFixed(0)}`; x = nx; y = ny; }
+    d += ` L1080 760 L0 760Z`; const p = el("path", { d, fill, opacity: op }, ld);
+    if (rim) el("path", { d: d.split(" L1080 760")[0], stroke: rim, "stroke-width": 2.5, fill: "none", opacity: 0.7 }, ld);
+  }
+  range(560, 50, 140, "url(#hillA)", 0.95, "#FFC99E");
+  range(600, 40, 110, "url(#hillB)", 1, "#E8909A");
+  // valley floor with field strips
+  el("path", { d: "M0 640 C260 620 520 628 1080 612 L1080 760 L0 760Z", fill: "url(#field)" }, ld);
+  for (let i = 0; i < 9; i++) { const y = 650 + i * 12; el("path", { d: `M${380 + i * 6} ${y} C${560} ${y - 6} ${760} ${y - 4} ${1080} ${y - 16 + i}`, stroke: i % 2 ? "#5E4C86" : "#7A5E8E", "stroke-width": 4, fill: "none", opacity: 0.55 }, ld); }
+  // river catching the dawn
+  el("path", { d: "M1080 628 C900 640 760 650 680 672 C600 694 640 720 560 760", stroke: "#FFD3A8", "stroke-width": 7, fill: "none", opacity: 0.75 }, ld);
+  el("path", { d: "M1080 628 C900 640 760 650 680 672 C600 694 640 720 560 760", stroke: "#FFF0D8", "stroke-width": 2, fill: "none", opacity: 0.9 }, ld);
+  // the village: the land of the living, first lamps lit
+  const vg = document.getElementById("village");
+  const homes = [[640,642,34,26],[676,636,26,30],[706,644,38,24],[748,634,28,32],[780,640,36,26],[820,632,30,30],[852,642,26,22],[700,662,30,22],[760,660,34,24]];
+  homes.forEach(([hx,hy,w,h]) => {
+    el("rect", { x: hx, y: hy - h, width: w, height: h, fill: "#2C2348" }, vg);
+    el("rect", { x: hx - 2, y: hy - h - 4, width: w + 4, height: 5, fill: "#3E3060" }, vg);
+    el("path", { d: `M${hx} ${hy - h} L${hx + w} ${hy - h}`, stroke: "#FFC79A", "stroke-width": 1.5, opacity: 0.8 }, vg);
+    if (r() > 0.25) { const wx = hx + 6 + r() * (w - 16); el("rect", { x: wx.toFixed(0), y: (hy - h * 0.6).toFixed(0), width: 6, height: 8, fill: "#FFD892" }, vg); el("circle", { cx: (wx + 3).toFixed(0), cy: (hy - h * 0.6 + 4).toFixed(0), r: 12, fill: "#FFC87A", opacity: 0.25, filter: "url(#b4)" }, vg); }
+  });
+  // smoke from a morning fire
+  el("path", { d: "M764 600 C756 580 774 566 764 546 C756 528 770 514 762 496", stroke: "#D8C4E0", "stroke-width": 6, fill: "none", opacity: 0.3, filter: "url(#b4)" }, vg);
+  // olive trees dotting the slope
+  [[560,650],[590,660],[900,640],[940,652],[980,636]].forEach(([tx,ty]) => { el("rect", { x: tx - 2, y: ty - 6, width: 4, height: 10, fill: "#1E1838" }, vg); el("ellipse", { cx: tx, cy: ty - 14, rx: 14, ry: 11, fill: "#2A2148" }, vg); });
+  // the rocky ridge he climbed in the dark
+  const rg = document.getElementById("ridgeG");
+  el("path", { d: "M0 690 C80 676 150 640 210 600 C250 574 290 566 330 574 C380 584 430 620 470 660 C520 706 600 730 700 744 C820 760 960 756 1080 748 L1080 1350 L0 1350Z", fill: "url(#ridge)" }, rg);
+  el("path", { d: "M0 690 C80 676 150 640 210 600 C250 574 290 566 330 574 C380 584 430 620 470 660 C520 706 600 730 700 744", stroke: "#F2A898", "stroke-width": 2.5, fill: "none", opacity: 0.55 }, rg);
+  [[120,690,34],[400,640,26],[520,716,30],[220,640,18],[620,744,22]].forEach(([bx,by,sz]) => el("path", { d: `M${bx} ${by} l${sz * 0.4} ${-sz * 0.7} l${sz * 0.8} ${-sz * 0.1} l${sz * 0.5} ${sz * 0.8}Z`, fill: "#1E1838" }, rg));
+  // grass tufts on the ridge line
+  for (let i = 0; i < 30; i++) { const gx = 40 + r() * 600; const gy = 600 + Math.abs(gx - 290) * 0.32 + 8; el("path", { d: `M${gx.toFixed(0)} ${gy.toFixed(0)} l${(-3 + r() * 6).toFixed(1)} ${(-8 - r() * 10).toFixed(1)}`, stroke: "#2E2650", "stroke-width": 2, opacity: 0.9 }, rg); }
+  // the pilgrim: cloaked, leaning on a staff, face to the sunrise
+  const pg = document.getElementById("pilgrim");
+  const X = 300, G = 568;
+  el("ellipse", { cx: X + 40, cy: G - 90, rx: 120, ry: 110, fill: "#F2A898", opacity: 0.12, filter: "url(#b14)" }, pg);
+  // staff
+  el("path", { d: `M${X + 58} ${G + 4} L${X + 46} ${G - 176}`, stroke: "#3A2A30", "stroke-width": 7, "stroke-linecap": "round" }, pg);
+  el("path", { d: `M${X + 46} ${G - 176} q6 -10 14 -6`, stroke: "#3A2A30", "stroke-width": 7, "stroke-linecap": "round", fill: "none" }, pg);
+  // cloak body: plum, leaning slightly toward the light
+  const C = "#22193A", RIM = "#F6B08E";
+  el("path", { d: `M${X - 30} ${G} C${X - 36} ${G - 60} ${X - 30} ${G - 112} ${X - 16} ${G - 136} C${X - 8} ${G - 148} ${X + 18} ${G - 150} ${X + 26} ${G - 138} C${X + 38} ${G - 112} ${X + 42} ${G - 60} ${X + 38} ${G}Z`, fill: C }, pg);
+  // inner robe fold and belt
+  el("path", { d: `M${X + 6} ${G - 132} C${X + 2} ${G - 90} ${X + 4} ${G - 40} ${X + 10} ${G}`, stroke: "#160F2A", "stroke-width": 4, fill: "none" }, pg);
+  el("path", { d: `M${X - 30} ${G - 84} C${X - 6} ${G - 80} ${X + 20} ${G - 80} ${X + 40} ${G - 86}`, stroke: "#7A4E5E", "stroke-width": 5, fill: "none" }, pg);
+  // dawn rim on the front edge
+  el("path", { d: `M${X + 26} ${G - 138} C${X + 38} ${G - 112} ${X + 42} ${G - 60} ${X + 38} ${G}`, stroke: RIM, "stroke-width": 3, fill: "none", opacity: 0.9 }, pg);
+  // arm reaching forward to the staff
+  el("path", { d: `M${X + 14} ${G - 128} C${X + 26} ${G - 112} ${X + 38} ${G - 104} ${X + 50} ${G - 108}`, stroke: C, "stroke-width": 15, "stroke-linecap": "round", fill: "none" }, pg);
+  el("path", { d: `M${X + 22} ${G - 120} C${X + 32} ${G - 110} ${X + 40} ${G - 108} ${X + 50} ${G - 112}`, stroke: RIM, "stroke-width": 2, fill: "none", opacity: 0.7 }, pg);
+  el("circle", { cx: X + 50, cy: G - 110, r: 6.5, fill: "#6E4632" }, pg);
+  // head in profile, facing the sunrise: headwrap, face, beard
+  el("path", { d: `M${X + 2} ${G - 150} C${X + 4} ${G - 168} ${X + 14} ${G - 176} ${X + 24} ${G - 172} L${X + 30} ${G - 160} L${X + 28} ${G - 152} L${X + 31} ${G - 150} L${X + 26} ${G - 144} C${X + 22} ${G - 136} ${X + 10} ${G - 136} ${X + 4} ${G - 142}Z`, fill: "#4A2E24" }, pg);
+  el("path", { d: `M${X + 24} ${G - 172} L${X + 30} ${G - 160} L${X + 28} ${G - 152} L${X + 31} ${G - 150} L${X + 26} ${G - 144}`, stroke: "#FFC7A0", "stroke-width": 2.2, fill: "none" }, pg);
+  el("path", { d: `M${X + 8} ${G - 148} C${X + 12} ${G - 136} ${X + 22} ${G - 132} ${X + 27} ${G - 142} L${X + 26} ${G - 144} C${X + 20} ${G - 140} ${X + 14} ${G - 142} ${X + 8} ${G - 148}Z`, fill: "#2A1C18" }, pg);
+  el("path", { d: `M${X - 4} ${G - 156} C${X - 6} ${G - 182} ${X + 10} ${G - 192} ${X + 24} ${G - 184} C${X + 30} ${G - 180} ${X + 30} ${G - 172} ${X + 26} ${G - 168} C${X + 16} ${G - 172} ${X + 6} ${G - 166} ${X + 2} ${G - 150} L${X - 10} ${G - 128}Z`, fill: "#5A3A5A" }, pg);
+  el("path", { d: `M${X + 6} ${G - 188} C${X + 18} ${G - 190} ${X + 28} ${G - 182} ${X + 26} ${G - 168}`, stroke: "#FFC7A0", "stroke-width": 2.4, fill: "none", opacity: 0.9 }, pg);
+  el("path", { d: `M${X - 2} ${G - 176} C${X + 8} ${G - 178} ${X + 18} ${G - 176} ${X + 25} ${G - 172}`, stroke: "#C08A6E", "stroke-width": 2.5, fill: "none", opacity: 0.7 }, pg);
+  // cloak hem blowing behind
+  el("path", { d: `M${X - 30} ${G} C${X - 48} ${G - 20} ${X - 58} ${G - 42} ${X - 54} ${G - 70} C${X - 42} ${G - 50} ${X - 34} ${G - 30} ${X - 26} ${G - 14}Z`, fill: C }, pg);
+  // footing
+  el("ellipse", { cx: X + 4, cy: G + 2, rx: 54, ry: 6, fill: "#08071A", opacity: 0.8 }, pg);
+</script>
+</body></html>

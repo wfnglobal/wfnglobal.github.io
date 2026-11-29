@@ -123,7 +123,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for calling me to Your table today, even on the days I still feel more like the one hiding in Lo-debar than the one seated as a son. Tonight I hand You the shame I haven't fully set down, the guilt from who I used to be that still follows me into the room, and the quiet fear that being truly known might cost me the welcome I've been given — You are gracious enough to settle all three before I sleep. Quiet the voice in me that keeps calling itself unworthy, and let me wake tomorrow believing the invitation more than I believe the reasons I once had to refuse it.",
+    text: "Father, thank You for every friend You sent to carry me closer to You today, even when I never saw the roof being opened over my own life. Tonight I lay down the burden I have been too proud to let anyone help carry, the request I kept swallowing instead of lifting to You, and the fear that the crowd around me would always stand between us — You are strong enough to answer all three before I sleep. Let my faith keep digging through whatever still gets in the way, and let me wake tomorrow already forgiven, already rising, already walking in what only You could do.",
     amen: "In Jesus' name, amen."
   };
 

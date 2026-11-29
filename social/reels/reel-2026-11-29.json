@@ -1,0 +1,15 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "David watched the people closest to him pull back — even his own father and mother drew away.", "visual": "forsaken" },
+    { "text": "False witnesses rose up against him, breathing out cruelty, piling lie on top of lie, until he felt like he might faint.", "visual": "falseword" },
+    { "text": "I had fainted, unless I had believed to see the goodness of the LORD in the land of the living.", "visual": "steadfast", "scripture": true },
+    { "text": "He didn't wait for the fear to leave. He preached courage to his own heart and chose to believe anyway. Wait, I say, on the LORD. In Jesus' name, amen.", "visual": "goodland" }
+  ],
+  "bold": "preached courage to his own heart",
+  "title": "Word and Faith Network",
+  "subtitle": "Unless I Had Believed",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A four-scene illustrated short film on Psalm 27:13-14: family and friends receding into cold dusk shadow, false witnesses closing in with their accusations under a tense maroon sky, one man preaching belief to his own fainting heart as darkness breaks into warm amber light, and finally standing with arms lifted in wide open gold daylight - the land of the living, reached by refusing to stop waiting on the Lord."
+}

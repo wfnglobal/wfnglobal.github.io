@@ -173,6 +173,10 @@
   body[data-shot="packedhouse"]{--accent:#E8935A;}
   body[data-shot="rooftop"]{--accent:#9FB4D9;}
   body[data-shot="lowered"]{--accent:#FFD27A;}
+  body[data-shot="forsaken"]{--accent:#8FA2C2;}
+  body[data-shot="falseword"]{--accent:#E8735A;}
+  body[data-shot="steadfast"]{--accent:#FFD27A;}
+  body[data-shot="goodland"]{--accent:#FFE9C0;}
 
   #stage{position:absolute; inset:0; overflow:hidden;}
   /* Only the live scene(s) exist in the render tree at all - keeping all
@@ -3684,6 +3688,147 @@
       </svg>
     </div>
     <div class="fx" data-type="ember" data-n="10"></div>
+  </section>
+
+  <!-- ============ FORSAKEN: cool dusk, family receding into the distance, one figure left alone ============ -->
+  <section class="scene" data-scene="forsaken" data-kb="pull" style="--ox:62%; --oy:62%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="fk-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#171E2C"/><stop offset="0.45" stop-color="#2C3A50"/>
+            <stop offset="0.75" stop-color="#4A5C78"/><stop offset="1" stop-color="#6E7F98"/>
+          </linearGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#fk-sky)"/>
+        <path d="M 0 1120 L 220 1060 L 420 1100 L 640 1040 L 860 1090 L 1080 1050 L 1080 1200 L 0 1200 Z" fill="#232E42" opacity="0.7"/>
+      </svg>
+      <div class="fx" data-type="motes" data-n="14" data-color="170,186,214"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="fk-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C3A50" stop-opacity="0.6"/><stop offset="1" stop-color="#0A0D14"/></linearGradient>
+        </defs>
+        <path d="M 0 1260 C 300 1232 760 1248 1080 1226 L 1080 1920 L 0 1920 Z" fill="url(#fk-floor)"/>
+        <g fill="#10151F" opacity="0.85">
+          <g transform="translate(760 1150) scale(0.18)"><use href="#fig-robe"/></g>
+          <g transform="translate(860 1170) scale(0.15)"><use href="#fig-robe"/></g>
+          <g transform="translate(950 1140) scale(0.13)"><use href="#fig-staff"/></g>
+        </g>
+        <g transform="translate(400 1480) scale(0.56)">
+          <ellipse cx="0" cy="56" rx="140" ry="22" fill="#060810" opacity="0.5"/>
+          <use href="#fig-david" fill="#2C3A50" filter="url(#glow8)" opacity="0.4"/>
+          <use href="#fig-david" fill="#0A0D14" style="--rim:#9FB4D9"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="dust" data-n="16" data-color="140,156,184"></div>
+  </section>
+
+  <!-- ============ FALSEWORD: tense maroon, accusers closing in, jagged cracks of pressure ============ -->
+  <section class="scene" data-scene="falseword" data-kb="push" style="--ox:50%; --oy:58%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="fw-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1A0A08"/><stop offset="0.5" stop-color="#3A1410"/>
+            <stop offset="1" stop-color="#5C1E16"/>
+          </linearGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#fw-sky)"/>
+        <g stroke="#C04A34" stroke-width="4" opacity="0.5" fill="none">
+          <path d="M 120 220 L 190 340 L 150 420 L 230 560"/>
+          <path d="M 940 260 L 870 380 L 920 460 L 840 600"/>
+        </g>
+      </svg>
+      <div class="fx" data-type="ember" data-n="12"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="fw-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A1410" stop-opacity="0.55"/><stop offset="1" stop-color="#0C0604"/></linearGradient>
+        </defs>
+        <path d="M 0 1300 C 300 1272 760 1288 1080 1264 L 1080 1920 L 0 1920 Z" fill="url(#fw-floor)"/>
+        <g fill="#1A0806" opacity="0.88">
+          <g transform="translate(190 1420) scale(0.3)"><use href="#fig-robe"/></g>
+          <g transform="translate(900 1400) scale(0.32)"><use href="#fig-robe"/></g>
+          <g transform="translate(260 1560) scale(0.26)"><use href="#fig-staff"/></g>
+          <g transform="translate(830 1570) scale(0.27)"><use href="#fig-staff"/></g>
+        </g>
+        <g transform="translate(540 1500) scale(0.48)">
+          <ellipse cx="0" cy="56" rx="130" ry="20" fill="#060302" opacity="0.6"/>
+          <use href="#fig-david" fill="#5C1E16" filter="url(#glow8)" opacity="0.45"/>
+          <use href="#fig-david" fill="#0C0604" style="--rim:#E8735A"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="ash" data-n="14"></div>
+  </section>
+
+  <!-- ============ STEADFAST: darkness breaking into warm amber, one man preaching to his own heart ============ -->
+  <section class="scene" data-scene="steadfast" data-kb="rise" style="--ox:50%; --oy:54%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="sf-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#120C06"/><stop offset="0.4" stop-color="#2E1E0A"/>
+            <stop offset="0.75" stop-color="#7A5420"/><stop offset="1" stop-color="#FFCF84"/>
+          </linearGradient>
+          <linearGradient id="sf-shaft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7B4" stop-opacity="0.9"/><stop offset="1" stop-color="#FFE7B4" stop-opacity="0.06"/></linearGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#sf-sky)"/>
+        <path d="M 400 0 L 680 0 L 800 1920 L 280 1920 Z" fill="url(#sf-shaft)" opacity="0.4"/>
+      </svg>
+      <div class="fx" data-type="motes" data-n="20" data-color="255,222,164"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="sf-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A5420" stop-opacity="0.5"/><stop offset="1" stop-color="#0A0602"/></linearGradient>
+        </defs>
+        <path d="M 0 1440 C 300 1414 760 1432 1080 1414 L 1080 1920 L 0 1920 Z" fill="url(#sf-floor)"/>
+        <g transform="translate(540 1460) scale(0.58)">
+          <ellipse cx="0" cy="56" rx="150" ry="24" fill="#0A0602" opacity="0.5"/>
+          <use href="#fig-david" fill="#FFE2A0" filter="url(#glow8)" opacity="0.55"/>
+          <use href="#fig-david" fill="#1A1004" style="--rim:#FFE9BC"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="bokeh" data-n="10" data-color="255,222,164"></div>
+  </section>
+
+  <!-- ============ GOODLAND: full gold daylight, open fields, arms lifted in the land of the living ============ -->
+  <section class="scene" data-scene="goodland" data-kb="pull" style="--ox:50%; --oy:62%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="gl-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#FFE9C0"/><stop offset="0.45" stop-color="#FFDCA0"/>
+            <stop offset="0.8" stop-color="#F2C06C"/><stop offset="1" stop-color="#E8A84E"/>
+          </linearGradient>
+          <radialGradient id="gl-sun" cx="0.5" cy="0.32" r="0.5"><stop offset="0" stop-color="#FFF8E6" stop-opacity="0.9"/><stop offset="1" stop-color="#FFF8E6" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#gl-sky)"/>
+        <rect width="1080" height="1920" fill="url(#gl-sun)"/>
+        <path d="M 0 1180 L 200 1120 L 420 1160 L 640 1100 L 860 1150 L 1080 1110 L 1080 1240 L 0 1240 Z" fill="#D89A52" opacity="0.5"/>
+      </svg>
+      <div class="fx" data-type="motes" data-n="16" data-color="255,246,220"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="gl-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D89A52"/><stop offset="1" stop-color="#5C3C14"/></linearGradient>
+        </defs>
+        <path d="M 0 1360 C 300 1330 760 1350 1080 1326 L 1080 1920 L 0 1920 Z" fill="url(#gl-floor)"/>
+        <g transform="translate(540 1470) scale(0.6)">
+          <ellipse cx="0" cy="56" rx="160" ry="24" fill="#2A1A08" opacity="0.45"/>
+          <use href="#fig-raise" fill="#FFF3D4" filter="url(#glow8)" opacity="0.5"/>
+          <use href="#fig-raise" fill="#3A2810" style="--rim:#FFF3D4"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="bokeh" data-n="14" data-color="255,246,220"></div>
   </section>
 
 </div>

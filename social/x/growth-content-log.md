@@ -363,4 +363,32 @@ to back, and nothing echoes the day's sermon (Mark 2:5) or study (2 Kings
 | 9 | Grief: Remembering the recipe now that they're not here to call | John 16:22 |
 | 10 | Engagement: Poll — one prayer answered instantly today | (none: X poll) |
 
+## November 29, 2026
+
+13 posts today (3 anchors + 10 more), a Sunday, continuing the daily volume
+standard ("I insisted on at least 10 content posts a day") with a deliberate
+mix of formats — a pure prayer, a pure comfort/shoulder post, an explicit
+prayer nudge, a humor post, and a spread across rest/worship, family, fear/
+work, health, money, career, marriage, singleness and living abroad — so
+nothing repeats the "Fear says / Faith says / God says" or hook-verse-Pray-
+save shape back to back, and nothing echoes today's sermon (Psalm 27:13-14,
+Unless I Had Believed) or tonight's Fire Prayer (Isaiah 49:16). Full post
+text also in `social/samples/x-growth-daily-2026-11.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Rest/Worship: Your body knew it was Sunday before the alarm did | Psalm 100:2 |
+| Midday | Family: Everybody else's testimony at the lunch table | Psalm 37:7 |
+| Evening | Fear/Work: Monday knocking before Sunday even ends | Deuteronomy 20:4 |
+| 1 | Prayer life: A prayer to pray along with before the week starts | (none: the post is the prayer itself) |
+| 2 | Comfort (pure shoulder, no verse): A flat Sunday in service, no goosebumps | (none: comfort only) |
+| 3 | Family (humor): The sermon's "one more point" that won't end | (none: humor, reply) |
+| 4 | Prayer life (explicit prayer nudge): Just say His name, right now | (none: prayer nudge) |
+| 5 | Health/Hope: The results that haven't changed since you prayed about them | Psalm 30:2 |
+| 6 | Money: Giving when your account can't really afford generous | Luke 6:38 |
+| 7 | Career: The testimony mic went to your friend, not you | James 4:10 |
+| 8 | Marriage: Two seats apart in the pew after an argument | 1 Corinthians 13:5 |
+| 9 | Singleness: Praying alone in a room full of couples holding hands | Lamentations 3:24 |
+| 10 | Living abroad: FaceTiming mum into service from across the ocean | Isaiah 43:5 |
+
 <!-- Next batch appends below this line. Keep the table format. -->

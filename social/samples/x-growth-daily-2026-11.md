@@ -1146,3 +1146,117 @@ Poll options (post as an X poll):
 2. A breakthrough at work
 3. Peace of mind
 4. Someone's salvation
+
+## November 29
+
+### Morning (6-8am): Rest/Worship: Your body knew it was Sunday before the alarm did
+
+Your body knew today was Sunday before your alarm even rang. Tired or not, something in you still gets up to meet Him.
+
+"Serve the LORD with gladness: come before his presence with singing." — Psalm 100:2
+
+Repost if you chose joy before you even left the house. 😊
+
+### Midday (12-1pm): Family: Everybody else's testimony at the lunch table
+
+Everybody at the table had a testimony after service — new job, new baby, new house. You just passed the rice and smiled. 🍚
+
+Your breakthrough isn't missing. It's just not on their schedule.
+
+"Rest in the LORD, and wait patiently for him." — Psalm 37:7
+
+Tag someone still waiting for their testimony.
+
+### Evening (8-9pm): Fear/Work: Monday knocking before Sunday even ends
+
+Sunday isn't even over and Monday is already knocking in your chest — the meeting, the deadline, the thing you've dodged since Friday.
+
+"For the LORD your God is he that goeth with you, to fight for you against your enemies, to save you." — Deuteronomy 20:4
+
+Reply "ready" if you're facing this week with Him, not alone.
+
+### 1. Prayer life: A prayer to pray along with before the week starts
+
+Before you close the app, pray this with me:
+
+Lord, thank You for today — for breath I didn't earn and a Sunday I didn't deserve to see. Forgive the moments my mouth worshipped You while my mind wandered. As this week comes, go ahead of me into the meetings, the bills, the diagnosis, the waiting. I'm not asking for help to carry it — I'm asking You to carry it. In Jesus' name, amen.
+
+Say amen if you prayed this with me. 🙏
+
+### 2. Comfort (pure shoulder, no verse): A flat Sunday in service, no goosebumps
+
+You sang every word in service today and still felt nothing — no goosebumps, no tears, just you going through the motions, hoping nobody noticed.
+
+That's not you losing your faith. That's just a human having a flat Sunday.
+
+You don't have to perform for Him. He already knows how tired you are — and He's still glad you came.
+
+### 3. Family (humor): The sermon's "one more point" that won't end
+
+Pastor said "one more point" forty minutes ago. Grandma is fanning herself with the bulletin like it owes her money. Somebody's stomach has started preaching its own message. 😂
+
+Reply with the longest "last point" you've ever survived.
+
+### 4. Prayer life (explicit prayer nudge): Just say His name, right now
+
+Before you scroll past this, close your eyes right where you're sitting and just say His name. Not a speech. Just "Jesus."
+
+That's a prayer. That counts. Do it now, then come back. 🙏
+
+### 5. Health/Hope: The results that haven't changed since you prayed about them
+
+You prayed about it during offering. You prayed at the altar call too. The results still haven't changed.
+
+That doesn't mean He didn't hear you. Some healing is a sentence. Some is a process.
+
+"O LORD my God, I cried unto thee, and thou hast healed me." — Psalm 30:2
+
+Save this for the next appointment.
+
+### 6. Money: Giving when your account can't really afford generous
+
+You dropped something in the offering basket today, knowing your account can't really afford generous. That wasn't foolish. That was faith with a receipt. 💸
+
+"Give, and it shall be given unto you; good measure, pressed down, and shaken together, and running over." — Luke 6:38
+
+Type "sowed in faith" if that was you.
+
+### 7. Career: The testimony mic went to your friend, not you
+
+Your friend from Bible study grabbed the mic for a new job testimony today. You clapped, meant it, then went home and refreshed your inbox again.
+
+Their harvest isn't proof yours got lost in the mail.
+
+"Humble yourselves in the sight of the Lord, and he shall lift you up." — James 4:10
+
+Reply "my turn's coming" if you're still waiting.
+
+### 8. Marriage: Two seats apart in the pew after an argument
+
+You and your spouse sat two seats apart this morning because of what happened before church. Nobody else noticed. You both did.
+
+Love doesn't need the fight fixed first. It just needs somebody to reach for a hand.
+
+"...is not easily provoked, thinketh no evil." — 1 Corinthians 13:5
+
+Reply "reaching first" if that's you tonight.
+
+### 9. Singleness: Praying alone in a room full of couples holding hands
+
+During the closing prayer, everyone around you reached for a hand to hold. You folded your own and kept praying anyway.
+
+Single in a room full of couples doesn't mean praying alone.
+
+"The LORD is my portion, saith my soul; therefore will I hope in him." — Lamentations 3:24
+
+Save this for next time the room feels paired-up.
+
+### 10. Living abroad: FaceTiming mum into service from across the ocean
+
+You propped your phone in the pew so your mum back home could watch service on FaceTime. Six thousand miles, same hymn, same "amen."
+
+Distance didn't cancel your family's faith. It just added Wi-Fi. 📶
+
+"Fear not: for I am with thee: I will bring thy seed from the east, and gather thee from the west." — Isaiah 43:5
+
+Tag who you'd bring into a moment like this.

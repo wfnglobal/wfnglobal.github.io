@@ -1,0 +1,15 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "Some of us are still standing at the Red Sea, replaying the day God came through, refusing to believe He could ever do it again.", "visual": "lookback" },
+    { "text": "God's answer isn't an insult to the old miracle — it's an invitation. Forget it, not because it didn't matter, but because what's coming matters more.", "visual": "lookback" },
+    { "text": "Behold, I will do a new thing; now it shall spring forth; I will even make a way in the wilderness, and rivers in the desert.", "visual": "wayout", "scripture": true },
+    { "text": "The wilderness you're walking through right now is exactly where He plants the road. Stop staring at yesterday's water. Walk toward today's river. In Jesus' name, amen.", "visual": "rivers" }
+  ],
+  "bold": "Stop staring at yesterday's water",
+  "title": "Word and Faith Network",
+  "subtitle": "Behold, I Will Do a New Thing",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A three-scene illustrated short film on Isaiah 43:18-19: dusk-grey stillness as a lone figure sits replaying an old miracle under a fading moon, dawn breaking rose and coral as a bare path reveals itself cutting through the dunes, and the wilderness itself giving way to a burst of turquoise river-light under open sky — the new thing arriving exactly where the old one is finally let go."
+}

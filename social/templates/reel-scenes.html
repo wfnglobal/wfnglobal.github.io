@@ -177,6 +177,9 @@
   body[data-shot="falseword"]{--accent:#E8735A;}
   body[data-shot="steadfast"]{--accent:#FFD27A;}
   body[data-shot="goodland"]{--accent:#FFE9C0;}
+  body[data-shot="lookback"]{--accent:#AEB4C8;}
+  body[data-shot="wayout"]{--accent:#FFD9B0;}
+  body[data-shot="rivers"]{--accent:#D4F2EC;}
 
   #stage{position:absolute; inset:0; overflow:hidden;}
   /* Only the live scene(s) exist in the render tree at all - keeping all
@@ -3829,6 +3832,108 @@
       </svg>
     </div>
     <div class="fx" data-type="bokeh" data-n="14" data-color="255,246,220"></div>
+  </section>
+
+  <!-- ============ LOOKBACK: muted slate-lavender dusk, a figure rehearsing an old memory ============ -->
+  <section class="scene" data-scene="lookback" data-kb="panl" style="--ox:58%; --oy:62%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="lb-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#191B28"/><stop offset="0.45" stop-color="#31354A"/>
+            <stop offset="0.75" stop-color="#565C74"/><stop offset="1" stop-color="#858AA0"/>
+          </linearGradient>
+          <radialGradient id="lb-glow" cx="0.3" cy="0.4" r="0.3"><stop offset="0" stop-color="#C7CADC" stop-opacity="0.5"/><stop offset="1" stop-color="#C7CADC" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#lb-sky)"/>
+        <circle cx="320" cy="760" r="260" fill="url(#lb-glow)"/>
+        <path d="M 0 1140 L 240 1080 L 460 1116 L 680 1056 L 900 1104 L 1080 1068 L 1080 1220 L 0 1220 Z" fill="#262A3C" opacity="0.65"/>
+      </svg>
+      <div class="fx" data-type="dust" data-n="14" data-color="178,182,200"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="lb-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#31354A" stop-opacity="0.55"/><stop offset="1" stop-color="#0A0A10"/></linearGradient>
+        </defs>
+        <path d="M 0 1280 C 300 1252 760 1270 1080 1246 L 1080 1920 L 0 1920 Z" fill="url(#lb-floor)"/>
+        <g transform="translate(640 1460) scale(0.5) scale(-1,1)">
+          <ellipse cx="0" cy="56" rx="140" ry="22" fill="#060610" opacity="0.5"/>
+          <use href="#fig-modern" fill="#4A4F68" filter="url(#glow8)" opacity="0.4"/>
+          <use href="#fig-modern" fill="#0A0A12" style="--rim:#AEB4C8"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="motes" data-n="12" data-color="180,182,200"></div>
+  </section>
+
+  <!-- ============ WAYOUT: rose-coral dawn, a path breaking open across the dunes ============ -->
+  <section class="scene" data-scene="wayout" data-kb="push" style="--ox:50%; --oy:60%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="wo-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2A1620"/><stop offset="0.4" stop-color="#6B2E3C"/>
+            <stop offset="0.75" stop-color="#C56650"/><stop offset="1" stop-color="#F2A06C"/>
+          </linearGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#wo-sky)"/>
+        <path d="M 0 1160 L 260 1096 L 480 1132 L 700 1076 L 920 1120 L 1080 1090 L 1080 1240 L 0 1240 Z" fill="#3A1E22" opacity="0.6"/>
+      </svg>
+      <div class="fx" data-type="dust" data-n="14" data-color="242,160,108"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="wo-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C56650" stop-opacity="0.5"/><stop offset="1" stop-color="#140A08"/></linearGradient>
+          <linearGradient id="wo-path" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2C9A0" stop-opacity="0.85"/><stop offset="1" stop-color="#F2C9A0" stop-opacity="0.08"/></linearGradient>
+        </defs>
+        <path d="M 0 1300 C 300 1272 760 1292 1080 1264 L 1080 1920 L 0 1920 Z" fill="url(#wo-floor)"/>
+        <path d="M 420 1920 C 470 1560 520 1280 560 1150 L 640 1150 C 640 1300 630 1580 660 1920 Z" fill="url(#wo-path)"/>
+        <g transform="translate(560 1480) scale(0.52)">
+          <ellipse cx="0" cy="56" rx="140" ry="22" fill="#100604" opacity="0.5"/>
+          <use href="#fig-staff" fill="#C56650" filter="url(#glow8)" opacity="0.45"/>
+          <use href="#fig-staff" fill="#160806" style="--rim:#FFD9B0"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="bokeh" data-n="12" data-color="255,201,150"></div>
+  </section>
+
+  <!-- ============ RIVERS: vivid gold-turquoise burst, rivers breaking open in the desert ============ -->
+  <section class="scene" data-scene="rivers" data-kb="rise" style="--ox:50%; --oy:56%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="rv-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1A3A3C"/><stop offset="0.4" stop-color="#1F7A78"/>
+            <stop offset="0.75" stop-color="#4FC2B4"/><stop offset="1" stop-color="#FFE9B0"/>
+          </linearGradient>
+          <radialGradient id="rv-sun" cx="0.5" cy="0.58" r="0.42"><stop offset="0" stop-color="#FFF3D4" stop-opacity="0.85"/><stop offset="1" stop-color="#FFF3D4" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#rv-sky)"/>
+        <circle cx="540" cy="1140" r="480" fill="url(#rv-sun)"/>
+      </svg>
+      <div class="fx" data-type="motes" data-n="16" data-color="255,243,212"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="rv-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E9C94" stop-opacity="0.6"/><stop offset="1" stop-color="#051412"/></linearGradient>
+        </defs>
+        <path d="M 0 1320 C 280 1292 740 1312 1080 1286 L 1080 1920 L 0 1920 Z" fill="url(#rv-floor)"/>
+        <g stroke="#D4F2EC" stroke-width="2.5" fill="none" opacity="0.4">
+          <path d="M 60 1360 C 300 1334 540 1360 780 1328"/>
+          <path d="M 140 1450 C 380 1420 620 1448 880 1412"/>
+        </g>
+        <g transform="translate(540 1480) scale(0.58)">
+          <ellipse cx="0" cy="56" rx="150" ry="24" fill="#02100C" opacity="0.5"/>
+          <use href="#fig-raise" fill="#FFE9B0" filter="url(#glow8)" opacity="0.55"/>
+          <use href="#fig-raise" fill="#0A2422" style="--rim:#FFF3D4"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="bokeh" data-n="14" data-color="255,233,176"></div>
   </section>
 
 </div>

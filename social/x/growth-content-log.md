@@ -391,4 +391,34 @@ text also in `social/samples/x-growth-daily-2026-11.md`.
 | 9 | Singleness: Praying alone in a room full of couples holding hands | Lamentations 3:24 |
 | 10 | Living abroad: FaceTiming mum into service from across the ocean | Isaiah 43:5 |
 
+## November 30, 2026
+
+14 posts today (3 anchors + 11 more), the last day of November, continuing the
+daily volume standard ("I insisted on at least 10 content posts a day") with
+a deliberate mix of formats — a pure prayer, a pure comfort/shoulder post, an
+explicit prayer nudge, two humor posts, a hope post, and a spread across
+trust, family/money, grief, fear, career, health, waiting, marriage,
+singleness, friendship, work/rest and living abroad — so nothing repeats the
+"Fear says / Faith says / God says" or hook-verse-Pray-save shape back to
+back, and nothing echoes today's sermon (Isaiah 43:18-19, Behold, I Will Do a
+New Thing) or yesterday's sermon/study (Psalm 27:13-14; Matthew 20:15). Full
+post text also in `social/samples/x-growth-daily-2026-11.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Trust: Turning the planner to December when November didn't go as written | Isaiah 55:9 |
+| Midday | Family/Money (humor): The "end of year contribution" message in the family group chat | Proverbs 11:25 |
+| Evening | Grief: Giving yourself a deadline to feel okay again | 2 Corinthians 4:17 |
+| 1 | Fear: The landlord's "can we talk when you get a chance" text | Proverbs 3:26 |
+| 2 | Career: The "following up" email, sent a third time | Hebrews 10:36 |
+| 3 | Health (humor + gentle nudge): "Book that check-up" still unchecked in Notes app | 3 John 1:2 |
+| 4 | Waiting: The visa portal finally gives a date — ten months away | Isaiah 60:22 |
+| 5 | Marriage: Date night cancelled by 8pm, both too tired | 1 Peter 3:8 |
+| 6 | Singleness (humor): Deleting the dating app for the fourth time this year | Isaiah 62:5 |
+| 7 | Friendship: The falling-out over something small, months of silence since | Matthew 5:24 |
+| 8 | Work/Rest: Drafting an out-of-office for days off you won't actually take | Jeremiah 6:16 |
+| 9 | Prayer life: A prayer to pray along with on the last night of November | (none: the post is the prayer itself) |
+| 10 | Prayer life (explicit prayer nudge): Say His name, right now | (none: prayer nudge) |
+| 11 | Living abroad: Checking flight prices home you can't afford this December | Haggai 2:8 |
+
 <!-- Next batch appends below this line. Keep the table format. -->

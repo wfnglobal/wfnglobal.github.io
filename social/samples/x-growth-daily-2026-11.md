@@ -1260,3 +1260,175 @@ Distance didn't cancel your family's faith. It just added Wi-Fi. 📶
 "Fear not: for I am with thee: I will bring thy seed from the east, and gather thee from the west." — Isaiah 43:5
 
 Tag who you'd bring into a moment like this.
+
+## November 30
+
+### Morning: Trust
+
+You flip the planner to December today.
+
+November's page still has things crossed out that never got done — some things not even crossed out, just quietly abandoned.
+
+You expected to feel different by now.
+
+"For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts." — Isaiah 55:9
+
+He was never running your November plan. He's running His. Turn the page anyway.
+
+### Midday: Family/Money (humor)
+
+The family WhatsApp group just dropped the "end of year contribution" message.
+
+Nobody has seen last year's report. Everybody must still pay sha. 😅
+
+"The liberal soul shall be made fat: and he that watereth shall be watered also himself." — Proverbs 11:25
+
+Lord, bless the hand that gives even when the group chat makes it funny.
+
+Tag the cousin who's about to ask "is it compulsory?"
+
+### Evening: Grief
+
+You gave yourself November to feel okay again.
+
+It's the 30th tonight, and you don't.
+
+Nobody told you grief doesn't check a calendar before it shows up.
+
+"For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory." — 2 Corinthians 4:17
+
+You're not behind. You're still healing. Both are allowed.
+
+If this is you tonight, just reply 🕊️.
+
+### 1. Fear: The landlord's text
+
+Your landlord texted "can we talk when you get a chance" and your whole evening is gone.
+
+Rent increase. Eviction. Something you forgot to pay. Your mind has written three disasters before he's even replied.
+
+"For the LORD shall be thy confidence, and shall keep thy foot from being taken." — Proverbs 3:26
+
+Breathe before you reply to him. Reply "breathing" if you needed this.
+
+### 2. Career: The third follow-up email
+
+Subject line: "Following up."
+
+Again.
+
+Third time this month you've sent that exact email into the quiet. You reread it after hitting send like you'll finally catch the typo that makes them reply.
+
+"For ye have need of patience, that, after ye have done the will of God, ye might receive the promise." — Hebrews 10:36
+
+Keep following up. Keep believing too. Save this for the next quiet inbox.
+
+### 3. Health (humor + gentle nudge): The unbooked check-up
+
+Scroll up in your Notes app.
+
+"2026 goals" is still there. "Book that check-up" is still there too. Unchecked. All year.
+
+"Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth." — 3 John 1:2
+
+December is still this year. Call and book it this week — don't wait to write the same note in January.
+
+Reply "booking it" if you're calling.
+
+### 4. Waiting: The visa date, ten months out
+
+The visa portal finally gave you a date.
+
+September. Next year.
+
+You wanted relief. You got a number on a calendar ten months away instead.
+
+"I the LORD will hasten it in his time." — Isaiah 60:22
+
+His calendar and the embassy's were never the same one. Reply if you're still waiting on a date too.
+
+### 5. Marriage: Date night, cancelled by 8pm
+
+You both said "let's actually do date night this week."
+
+8pm came. You were both still in your work clothes, too tired to even agree on a restaurant.
+
+It's not the romance that failed. It's the week that was too much.
+
+"Be ye all of one mind, having compassion one of another." — 1 Peter 3:8
+
+Reschedule it. Don't retire it. Tag the person you keep rescheduling on.
+
+### 6. Singleness (humor): Deleting the app, again
+
+You've deleted the dating app four times this year.
+
+You'll download it again by Thursday. We both know this. 😂
+
+"As the bridegroom rejoiceth over the bride, so shall thy God rejoice over thee." — Isaiah 62:5
+
+Before Him you're not "still single." You're already rejoiced over.
+
+Reply if this is your fourth delete too.
+
+### 7. Friendship: The falling-out over something small
+
+You two fell out over something so small you can't fully explain it anymore.
+
+It's been months. You've typed "hey, I miss you" and deleted it more times than you'll admit.
+
+"First be reconciled to thy brother, and then come and offer thy gift." — Matthew 5:24
+
+It's not too late. Send the text you keep deleting.
+
+### 8. Work/Rest: The out-of-office you won't honor
+
+You're drafting the out-of-office reply for the days off you booked.
+
+You already know you'll still be checking Slack on day two.
+
+"Ye shall find rest for your souls." — Jeremiah 6:16
+
+Rest isn't something you schedule and then skip.
+
+Reply "logging off" if you mean it this time.
+
+### 9. Prayer life: A prayer to pray along with
+
+A prayer for tonight, the last night of November:
+
+Lord, thank You for carrying me through this month — the parts I showed people, and the parts I didn't.
+
+Forgive me where I worried louder than I trusted.
+
+Heal whatever November bruised.
+
+Meet me in December before I even ask.
+
+In Jesus' name.
+
+Pray this with me — just reply "amen."
+
+### 10. Prayer life (explicit prayer nudge): Say His name, right now
+
+Stop scrolling for ten seconds.
+
+Say His name — just His name, out loud if you can.
+
+That's it. That's the whole prayer right now.
+
+You don't need perfect words to start talking to Him tonight.
+
+Go ahead. I'll wait. Reply when you're back.
+
+### 11. Living abroad: The flight home you can't afford
+
+You've checked flight prices home four times this week.
+
+They haven't dropped. Your leave hasn't been approved. And everyone back home is already asking "so when are you landing?"
+
+"The silver is mine, and the gold is mine, saith the LORD of hosts." — Haggai 2:8
+
+The ticket isn't bigger than His hand.
+
+Reply if home feels far tonight.

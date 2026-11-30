@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.", ref: "2 Corinthians 5:17" },
     { text: "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.", ref: "Romans 15:13" },
     { text: "Bear ye one another's burdens, and so fulfil the law of Christ.", ref: "Galatians 6:2" },
     { text: "There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.", ref: "Romans 8:1" },
@@ -103,21 +104,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I will not faint — because I believe!",
-      "When my strength runs out, my faith holds me up!",
-      "Every lie spoken against my name falls to the ground!",
+      "Father, I declare today that I will not live in yesterday!",
+      "My past is a testimony, not a prison!",
+      "The former things do not get the final word over my life!",
       "",
-      "I shall see the goodness of the LORD in the land of the living!",
-      "Not someday, not somewhere else — here, with these eyes, at my address!",
-      "The God of hope fills me with joy and peace in believing!",
+      "Behold — God is doing a new thing in me, and it springs forth now!",
+      "My eyes are open, and I shall know it when it comes!",
+      "I am in Christ, a new creature — old things are passed away!",
       "",
-      "I wait on the LORD, and I am of good courage!",
-      "He is strengthening my heart, strand by strand, prayer by prayer!",
-      "I am bound to Him, and what holds me will not let go!",
+      "Where I see wilderness, God is making a way!",
+      "Where I see desert, God is opening rivers!",
+      "I forget what is behind, and I press toward the mark!",
       "",
-      "Save this. Speak it over your house today. Wait, I say, on the LORD — our waiting is not wasted, and His goodness is on the way! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. Yesterday is closed, the new thing has begun, and the God of rivers is going before me! In Jesus' mighty name, amen!"
     ],
-    ref: "Psalm 27:13-14; Romans 15:13"
+    ref: "Isaiah 43:18-19; 2 Corinthians 5:17"
   };
 
   // Night Prayer, shown on Home stacked behind the Verse of the Day card —
@@ -160,6 +161,7 @@
   };
 
   const SERMONS = [
+    { slug: "behold-i-will-do-a-new-thing", title: "Behold, I Will Do a New Thing", ref: "Isaiah 43:18-19", date: "November 30, 2026", excerpt: "Israel sat in exile rehearsing the Red Sea like it was the last good thing God would ever do. Then God told them to stop staring at yesterday — even His own yesterday: Behold, I will do a new thing; now it shall spring forth — a way in the wilderness, and rivers in the desert." },
     { slug: "unless-i-had-believed", title: "Unless I Had Believed", ref: "Psalm 27:13-14", date: "November 29, 2026", excerpt: "His own family had walked away, liars were breathing out cruelty against his name, and David admits he nearly collapsed. One stubborn belief held him up — that he would see the goodness of the LORD in the land of the living — and one command he preached to his own heart: wait, I say, on the LORD." },
     { slug: "when-jesus-saw-their-faith", title: "When Jesus Saw Their Faith", ref: "Mark 2:3-5", date: "November 28, 2026", excerpt: "The house was packed and the door was jammed, so four friends climbed onto the roof, broke it open, and let a paralyzed man down at Jesus' feet. Mark records one line that should change how you pray for the people you love: when Jesus saw their faith." },
     { slug: "thou-shalt-eat-bread-at-my-table", title: "Thou Shalt Eat Bread at My Table", ref: "2 Samuel 9:7-8", date: "November 27, 2026", excerpt: "He was dropped at five, raised in hiding in Lo-debar, and expected the king's knock to be a sword. Instead David said, Fear not — thou shalt eat bread at my table continually. Mephibosheth called himself a dead dog. The king called him to the family table." },

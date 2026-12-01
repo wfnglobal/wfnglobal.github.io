@@ -1,0 +1,271 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  WFN X poster, 1080x1350 (4:5): "No Harvest for the Enemy" (Dec 1, 2026),
+  daily stop-to-scroll poster for the Fire Prayer Against Dream Attacks.
+  Scene: the parable of the tares (Matthew 13:25) — a night field where a
+  clump of dark, thorny tares catches fire and smokes away on the left,
+  while tall golden wheat stands glowing on the right, and the sleeper
+  rests safely under a dome of gold light between them, untouched by
+  either. Palette: cool slate-teal night (new) against warm harvest gold
+  — a different mood from the orange/purple/green used on recent nights.
+-->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#03040A;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden;
+    background:linear-gradient(180deg,#03040A 0%,#060B16 30%,#0A1620 52%,#0E1B1A 68%,#160F0A 84%,#0B0704 100%);}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.72);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FFD9A0; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(255,170,90,0.45); background:rgba(255,120,40,0.1); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FF8A3A; box-shadow:0 0 12px 3px rgba(255,120,40,0.8);}
+  .copy{position:absolute; left:0; right:0; top:760px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(180,224,210,0.85);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:112px; line-height:0.96; letter-spacing:-0.035em; color:#F7F1E0; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em;
+    background:linear-gradient(180deg,#FFF1C7 0%,#F2C564 35%,#D98B2E 70%,#A94E16 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(230,150,40,0.4)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:800px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(230,236,230,0.86);}
+  .sub b{color:#FFD49A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(246,236,214,0.9); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8C77E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#1A0C05; background:linear-gradient(180deg,#FFD488,#FF9A45); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(255,120,40,0.7);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <radialGradient id="moonHalo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#EAF6F0" stop-opacity="0.32"/><stop offset="0.4" stop-color="#9FD9CC" stop-opacity="0.10"/><stop offset="1" stop-color="#9FD9CC" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moon" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#FFF8E8"/><stop offset="1" stop-color="#D9E8DE"/></radialGradient>
+    <radialGradient id="dome" cx="0.5" cy="0.95" r="0.75"><stop offset="0" stop-color="#FFD58A" stop-opacity="0.22"/><stop offset="0.7" stop-color="#FF9A45" stop-opacity="0.07"/><stop offset="1" stop-color="#FF9A45" stop-opacity="0.0"/></radialGradient>
+    <linearGradient id="domeEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7B0" stop-opacity="0.9"/><stop offset="1" stop-color="#FF8A3A" stop-opacity="0.2"/></linearGradient>
+    <radialGradient id="fireGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FF7A3A" stop-opacity="0.45"/><stop offset="0.5" stop-color="#C73A16" stop-opacity="0.14"/><stop offset="1" stop-color="#C73A16" stop-opacity="0"/></radialGradient>
+    <radialGradient id="goldGlow" cx="0.5" cy="0.55" r="0.5"><stop offset="0" stop-color="#FFD98A" stop-opacity="0.45"/><stop offset="0.5" stop-color="#F0A93A" stop-opacity="0.14"/><stop offset="1" stop-color="#F0A93A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7A1A0A"/><stop offset="0.4" stop-color="#D2410F"/><stop offset="0.72" stop-color="#FF9640"/><stop offset="1" stop-color="#FFE2A0"/></linearGradient>
+    <linearGradient id="wheat" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7C5212"/><stop offset="0.45" stop-color="#D99A2E"/><stop offset="1" stop-color="#FCE49A"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101A16"/><stop offset="1" stop-color="#07090A"/></linearGradient>
+    <linearGradient id="blanket" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2E6C8"/><stop offset="1" stop-color="#C7A670"/></linearGradient>
+    <filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="blur3"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="smoke" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="40"/><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+
+  <g id="stars"></g>
+  <!-- moon, upper right, clear of everything below -->
+  <circle cx="824" cy="220" r="170" fill="url(#moonHalo)"/>
+  <g transform="translate(824 220)">
+    <mask id="cres"><rect x="-80" y="-80" width="160" height="160" fill="#fff"/><circle r="58" cx="26" cy="-15" fill="#000"/></mask>
+    <circle r="60" fill="url(#moon)" mask="url(#cres)"/>
+  </g>
+
+  <!-- far hills -->
+  <path d="M0 676 C140 652 280 664 420 644 C560 624 680 652 820 636 C920 624 1000 640 1080 630 L1080 745 L0 745Z" fill="#0A1412" opacity="0.9"/>
+  <path d="M0 706 C180 686 320 700 480 680 C640 660 780 688 920 674 C990 666 1040 672 1080 668 L1080 760 L0 760Z" fill="#0E1A16"/>
+
+  <!-- ground -->
+  <path d="M0 735 C300 716 780 716 1080 735 L1080 1000 L0 1000Z" fill="url(#ground)"/>
+
+  <!-- ===== LEFT: the burning tares, well clear of the bed ===== -->
+  <ellipse cx="220" cy="712" rx="220" ry="85" fill="url(#fireGlow)"/>
+  <g id="tareSmoke"></g>
+  <g id="tares"></g>
+
+  <!-- ===== RIGHT: the untouched wheat, well clear of the bed ===== -->
+  <ellipse cx="900" cy="630" rx="210" ry="260" fill="url(#goldGlow)"/>
+  <g id="wheatArt"></g>
+
+  <!-- dome of protection over the sleeper -->
+  <path d="M312 742 C312 460 768 460 768 742Z" fill="url(#dome)"/>
+  <path d="M312 742 C312 460 768 460 768 742" fill="none" stroke="url(#domeEdge)" stroke-width="2.2" opacity="0.75"/>
+  <path d="M338 742 C338 488 742 488 742 742" fill="none" stroke="#FFE2A6" stroke-width="0.8" opacity="0.3" stroke-dasharray="2 9"/>
+  <g transform="translate(540 472)" opacity="0.95">
+    <circle r="30" fill="url(#dome)"/>
+    <rect x="-2.4" y="-20" width="4.8" height="40" rx="2" fill="#FFF1C9"/>
+    <rect x="-12.5" y="-9" width="25" height="4.8" rx="2" fill="#FFF1C9"/>
+  </g>
+
+  <!-- the bed and the sleeper, at peace between the two fields -->
+  <g transform="translate(540 700)">
+    <ellipse cx="0" cy="34" rx="200" ry="20" fill="#000" opacity="0.35" filter="url(#blur8)"/>
+    <rect x="-186" y="-92" width="13" height="120" rx="5" fill="#1C2A22"/>
+    <rect x="-138" y="-92" width="13" height="120" rx="5" fill="#1C2A22"/>
+    <rect x="-176" y="-82" width="40" height="62" rx="4" fill="#28382F"/>
+    <path d="M-170 -74 L-140 -74 M-170 -62 L-140 -62 M-170 -50 L-140 -50 M-170 -38 L-140 -38" stroke="#1C2A22" stroke-width="2"/>
+    <circle cx="-180" cy="-96" r="6" fill="#33463B"/><circle cx="-132" cy="-96" r="6" fill="#33463B"/>
+    <rect x="-182" y="0" width="366" height="26" rx="8" fill="#223229"/>
+    <rect x="156" y="-30" width="22" height="56" rx="6" fill="#1C2A22"/>
+    <rect x="-130" y="-22" width="292" height="26" rx="9" fill="#E9DCC4"/>
+    <path d="M-128 -26 C-130 -49 -111 -56 -84 -54 C-61 -52 -54 -42 -56 -28 C-78 -21 -108 -21 -128 -26Z" fill="#FFF8EA"/>
+    <circle cx="-86" cy="-49" r="18" fill="#6B3F2A"/>
+    <path d="M-104 -52 C-103 -68 -84 -74 -72 -65 C-77 -63 -88 -59 -95 -52Z" fill="#2A1710"/>
+    <path d="M-80 -47 C-77 -44 -73 -44 -70 -47" stroke="#2A1710" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M-74 -35 C-53 -61 8 -68 60 -54 C102 -43 136 -40 160 -35 L162 2 L-76 2Z" fill="url(#blanket)"/>
+    <path d="M-52 -44 C0 -58 52 -52 104 -40" stroke="#B48E5C" stroke-width="2" fill="none" opacity="0.6"/>
+    <path d="M-74 -35 L-76 2" stroke="#B48E5C" stroke-width="3"/>
+    <g transform="translate(-232 -4)">
+      <rect x="-24" y="0" width="48" height="32" rx="3" fill="#20302A"/>
+      <rect x="-20" y="-10" width="40" height="10" rx="2" fill="#7A2E22"/>
+      <rect x="-20" y="-10" width="40" height="2.2" fill="#E8C77E"/>
+    </g>
+    <g font-family="Fraunces, serif" font-style="italic" fill="#FFE6B8" opacity="0.8">
+      <text x="-62" y="-86" font-size="19">z</text><text x="-44" y="-107" font-size="24">z</text><text x="-22" y="-134" font-size="29">z</text>
+    </g>
+  </g>
+</svg>
+
+<div class="top">
+  <div class="lock">
+    <svg viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#g)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#g)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#g)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#g)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg>
+    <div class="rule"></div>
+    <div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div>
+  </div>
+  <div class="chip"><i></i>Fire Prayer · Tonight</div>
+</div>
+
+<div class="copy">
+  <div class="kicker">Before any seed takes root tonight</div>
+  <h1>No harvest<em>for the enemy.</em></h1>
+  <p class="sub">Every tare sown into your sleep is named, bound, and burned before sunrise &mdash; <b>the sower reaps what he sowed, not you.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap.&rdquo;<span>Galatians 6:7</span></div>
+  <div class="btn"><span class="l1">Pray it before bed &rarr;</span><span class="l2">wfnglobal.org/dreams</span></div>
+</div>
+</div>
+<script>
+  let s = 29; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 150; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const y = r() * 560;
+    c.setAttribute("cx", r() * 1080); c.setAttribute("cy", y);
+    c.setAttribute("r", (r() * 1.4 + 0.35).toFixed(2));
+    c.setAttribute("fill", r() > 0.85 ? "#FFE4B5" : "#D7F2E8");
+    c.setAttribute("opacity", (0.22 + r() * 0.65 * (1 - y / 760)).toFixed(2));
+    stars.appendChild(c);
+  }
+
+  function flamePath(x, y, w, h, lean) {
+    const tx = x + lean * h, ty = y - h;
+    return `M${x - w / 2} ${y} C${x - w * 0.75} ${y - h * 0.45} ${tx - w * 0.25} ${y - h * 0.7} ${tx} ${ty} C${tx + w * 0.15} ${y - h * 0.62} ${x + w * 0.8} ${y - h * 0.45} ${x + w / 2} ${y} Z`;
+  }
+
+  // ---- left: a low clump of dark, thorny tares, several already aflame ----
+  const tares = document.getElementById("tares"), tareSmoke = document.getElementById("tareSmoke");
+  const clumpN = 9;
+  for (let i = 0; i < clumpN; i++) {
+    const cx = 72 + i * 26 + (r() - 0.5) * 10;
+    const cy = 706 + r() * 22 - Math.abs(i - clumpN / 2) * 2;
+    const scale = 0.75 + r() * 0.5;
+    const g = document.createElementNS(NS, "g");
+    g.setAttribute("transform", `translate(${cx} ${cy}) scale(${scale.toFixed(2)})`);
+    // dark thorny spikes radiating up from the base
+    for (let k = 0; k < 5; k++) {
+      const ang = -100 + k * 24 + (r() - 0.5) * 10;
+      const len = 30 + r() * 26;
+      const rad = (ang * Math.PI) / 180;
+      const tx = Math.cos(rad) * len, ty = Math.sin(rad) * len;
+      const spike = document.createElementNS(NS, "path");
+      spike.setAttribute("d", `M0 2 Q${tx * 0.4} ${ty * 0.5} ${tx} ${ty}`);
+      spike.setAttribute("stroke", "#241208"); spike.setAttribute("stroke-width", (3 + r() * 2).toFixed(1));
+      spike.setAttribute("fill", "none"); spike.setAttribute("stroke-linecap", "round");
+      g.appendChild(spike);
+      // little burr at the tip
+      const burr = document.createElementNS(NS, "circle");
+      burr.setAttribute("cx", tx); burr.setAttribute("cy", ty); burr.setAttribute("r", 4);
+      burr.setAttribute("fill", "#2E1A0E");
+      g.appendChild(burr);
+    }
+    // base clump mass
+    const base = document.createElementNS(NS, "ellipse");
+    base.setAttribute("cx", 0); base.setAttribute("cy", 4); base.setAttribute("rx", 16); base.setAttribute("ry", 9);
+    base.setAttribute("fill", "#1C0F08");
+    g.insertBefore(base, g.firstChild);
+    tares.appendChild(g);
+    // smoke wisp above every clump
+    const sm = document.createElementNS(NS, "path");
+    sm.setAttribute("d", `M${cx} ${cy - 30} C${cx - 10} ${cy - 70} ${cx + 14} ${cy - 90} ${cx} ${cy - 130}`);
+    sm.setAttribute("stroke", "#5A4A42"); sm.setAttribute("stroke-width", "7"); sm.setAttribute("fill", "none");
+    sm.setAttribute("opacity", (0.14 + r() * 0.1).toFixed(2)); sm.setAttribute("filter", "url(#smoke)");
+    tareSmoke.appendChild(sm);
+    // about half the clumps are already catching fire
+    if (i % 2 === 0 || r() > 0.45) {
+      const fl = document.createElementNS(NS, "path");
+      const fh = (26 + r() * 20) * scale, fw = (14 + r() * 8) * scale;
+      fl.setAttribute("d", flamePath(cx, cy - 6, fw, fh, (r() - 0.5) * 0.4));
+      fl.setAttribute("fill", "url(#flame)");
+      tares.appendChild(fl);
+    }
+  }
+  // embers drifting off the tares
+  for (let i = 0; i < 30; i++) {
+    const c = document.createElementNS(NS, "circle");
+    c.setAttribute("cx", 60 + r() * 300);
+    c.setAttribute("cy", 700 - r() * 220);
+    c.setAttribute("r", (r() * 1.8 + 0.4).toFixed(2));
+    c.setAttribute("fill", r() > 0.55 ? "#8A5A3A" : "#FF9A4A");
+    c.setAttribute("opacity", (0.25 + r() * 0.45).toFixed(2));
+    tareSmoke.appendChild(c);
+  }
+
+  // ---- right: tall, untouched wheat, glowing gold ----
+  const wheat = document.getElementById("wheatArt");
+  const wheatN = 11;
+  for (let i = 0; i < wheatN; i++) {
+    const bx = 800 + i * 20 + (r() - 0.5) * 8;
+    const by = 714 - Math.abs(i - wheatN / 2) * 3;
+    const mid = (wheatN - 1) / 2;
+    const h = 230 + (mid - Math.abs(i - mid)) * 16 + r() * 22;
+    const sway = (i - mid) * 3 + (r() - 0.5) * 10;
+    const tipx = bx + sway, tipy = by - h;
+    const g = document.createElementNS(NS, "g");
+    const stalk = document.createElementNS(NS, "path");
+    stalk.setAttribute("d", `M${bx} ${by} C${bx + sway * 0.2} ${by - h * 0.45} ${bx + sway * 0.6} ${by - h * 0.8} ${tipx} ${tipy}`);
+    stalk.setAttribute("stroke", "url(#wheat)"); stalk.setAttribute("stroke-width", (3.4 + r() * 2).toFixed(1)); stalk.setAttribute("fill", "none"); stalk.setAttribute("stroke-linecap", "round");
+    g.appendChild(stalk);
+    const head = document.createElementNS(NS, "ellipse");
+    head.setAttribute("cx", tipx); head.setAttribute("cy", tipy - 16); head.setAttribute("rx", "8"); head.setAttribute("ry", "24");
+    head.setAttribute("fill", "url(#wheat)"); head.setAttribute("transform", `rotate(${(sway * 1.3).toFixed(1)} ${tipx} ${tipy - 16})`);
+    g.appendChild(head);
+    for (let k = -3; k <= 3; k++) {
+      const awn = document.createElementNS(NS, "line");
+      const ay = tipy - 16 + k * 7;
+      awn.setAttribute("x1", tipx); awn.setAttribute("y1", ay); awn.setAttribute("x2", tipx + (k < 0 ? -12 : 12)); awn.setAttribute("y2", ay - 7);
+      awn.setAttribute("stroke", "#F6D98A"); awn.setAttribute("stroke-width", "1.4"); awn.setAttribute("opacity", "0.85");
+      g.appendChild(awn);
+    }
+    wheat.appendChild(g);
+  }
+  // soft gold motes drifting over the wheat
+  for (let i = 0; i < 34; i++) {
+    const c = document.createElementNS(NS, "circle");
+    c.setAttribute("cx", 780 + r() * 260);
+    c.setAttribute("cy", 420 + r() * 300);
+    c.setAttribute("r", (r() * 1.8 + 0.4).toFixed(2));
+    c.setAttribute("fill", "#FFE9AE");
+    c.setAttribute("opacity", (0.2 + r() * 0.5).toFixed(2));
+    wheat.appendChild(c);
+  }
+</script>
+</body></html>

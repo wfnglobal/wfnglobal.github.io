@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "Thou crownest the year with thy goodness; and thy paths drop fatness.", ref: "Psalm 65:11" },
     { text: "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.", ref: "2 Corinthians 5:17" },
     { text: "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.", ref: "Romans 15:13" },
     { text: "Bear ye one another's burdens, and so fulfil the law of Christ.", ref: "Galatians 6:2" },
@@ -104,21 +105,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I will not live in yesterday!",
-      "My past is a testimony, not a prison!",
-      "The former things do not get the final word over my life!",
+      "Father, I declare today that from this day You will bless me!",
+      "My labour will not be poured into a bag with holes!",
+      "I put You first — my morning, my money, my plans, my house!",
       "",
-      "Behold — God is doing a new thing in me, and it springs forth now!",
-      "My eyes are open, and I shall know it when it comes!",
-      "I am in Christ, a new creature — old things are passed away!",
+      "The barn may look empty, but my seed is in Your hands!",
+      "Before the vine buds, the blessing is already spoken!",
+      "I seek first the kingdom, and all these things shall be added!",
       "",
-      "Where I see wilderness, God is making a way!",
-      "Where I see desert, God is opening rivers!",
-      "I forget what is behind, and I press toward the mark!",
+      "This is the month God crowns my year with His goodness!",
+      "His paths drop fatness over my house!",
+      "What leaked this year, the Lord will restore — December will not leak!",
       "",
-      "Save this. Speak it over your house today. Yesterday is closed, the new thing has begun, and the God of rivers is going before me! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. The date is set, the seed is sown, and from this day the Lord will bless me! In Jesus' mighty name, amen!"
     ],
-    ref: "Isaiah 43:18-19; 2 Corinthians 5:17"
+    ref: "Haggai 2:18-19; Psalm 65:11"
   };
 
   // Night Prayer, shown on Home stacked behind the Verse of the Day card —
@@ -162,6 +163,7 @@
   };
 
   const SERMONS = [
+    { slug: "from-this-day-will-i-bless-you", title: "From This Day Will I Bless You", ref: "Haggai 2:18-19", date: "December 1, 2026", excerpt: "They worked harder than ever and kept pouring their wages into a bag with holes. Then they put God's house first again — and before one seed came up, God named the date: from this day will I bless you." },
     { slug: "behold-i-will-do-a-new-thing", title: "Behold, I Will Do a New Thing", ref: "Isaiah 43:18-19", date: "November 30, 2026", excerpt: "Israel sat in exile rehearsing the Red Sea like it was the last good thing God would ever do. Then God told them to stop staring at yesterday — even His own yesterday: Behold, I will do a new thing; now it shall spring forth — a way in the wilderness, and rivers in the desert." },
     { slug: "unless-i-had-believed", title: "Unless I Had Believed", ref: "Psalm 27:13-14", date: "November 29, 2026", excerpt: "His own family had walked away, liars were breathing out cruelty against his name, and David admits he nearly collapsed. One stubborn belief held him up — that he would see the goodness of the LORD in the land of the living — and one command he preached to his own heart: wait, I say, on the LORD." },
     { slug: "when-jesus-saw-their-faith", title: "When Jesus Saw Their Faith", ref: "Mark 2:3-5", date: "November 28, 2026", excerpt: "The house was packed and the door was jammed, so four friends climbed onto the roof, broke it open, and let a paralyzed man down at Jesus' feet. Mark records one line that should change how you pray for the people you love: when Jesus saw their faith." },

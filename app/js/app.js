@@ -125,7 +125,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for holding me steady today, in every moment I came close to fainting under the weight of it. Tonight I lay down the lie that has been speaking louder than Your promises, the long wait I am growing tired in, and the sting of standing alone when the people I expected beside me stepped back — You are faithful enough to answer all three before I sleep. Keep my heart believing I will see Your goodness in the land of the living, and let me wake tomorrow still waiting on You, still courageous, still Yours.",
+    text: "Father, thank You for the new thing You were already doing in me today, even on the moments I was still staring at what You had already closed behind me. Tonight I lay down the version of myself I keep mourning, the wilderness season I have been slow to call fruitful, and the doubt that whispers nothing good can rise from ground this dry — You are able enough to answer all three before I sleep. Open my eyes to perceive it the moment it springs forth, and let me wake tomorrow walking in the way You are making and drinking from the rivers You are opening.",
     amen: "In Jesus' name, amen."
   };
 

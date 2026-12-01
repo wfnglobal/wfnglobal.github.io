@@ -421,4 +421,33 @@ post text also in `social/samples/x-growth-daily-2026-11.md`.
 | 10 | Prayer life (explicit prayer nudge): Say His name, right now | (none: prayer nudge) |
 | 11 | Living abroad: Checking flight prices home you can't afford this December | Haggai 2:8 |
 
+## December 1, 2026
+
+13 posts today (3 anchors + 10 more), the first day of December and ember
+season, continuing the daily volume standard ("I insisted on at least 10
+content posts a day") with a deliberate mix of formats — a pure prayer, a
+pure comfort/shoulder post, an explicit prayer nudge, two humor posts, and
+a spread across fear, purpose/hope, grief, career, health, waiting,
+singleness, friendship, rest and living abroad — so nothing repeats the
+"Fear says / Faith says / God says" or hook-verse-Pray-save shape back to
+back, and nothing echoes today's sermon (Haggai 2:18-19) or yesterday's
+sermon/study (Isaiah 43:18-19; John 21:15-17). Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Fear: Ember months and the family group chat warning | Psalm 121:6 |
+| Midday | Purpose/Hope: The January goal still sitting in your Notes app | Proverbs 20:24 |
+| Evening | Grief: The ornament with their name still on it | 1 Thessalonians 4:13 |
+| 1 | Prayer life: A prayer to pray along with on the first day of December | (none: the post is the prayer itself) |
+| 2 | Comfort (pure shoulder, no verse): Putting up the lights and feeling nothing | (none: comfort only) |
+| 3 | Family (humor): "Detty December" planning with no budget checked | (none: humor, tag) |
+| 4 | Career: The "quick catch-up before year-end" calendar invite | Proverbs 22:29 |
+| 5 | Health: The ache you've been managing instead of booking | Psalm 6:2 |
+| 6 | Waiting: The December you thought you'd be married/promoted/home by | Romans 4:21 |
+| 7 | Singleness (humor): Drafting the no-plus-one text, year four | (none: humor, reply) |
+| 8 | Friendship: A friend's face pops into your head while decorating | Proverbs 27:9 |
+| 9 | Rest (explicit prayer nudge): Tired before the parties even start | Psalm 62:1 |
+| 10 | Living abroad: The office party form's "family nearby" dropdown | Matthew 28:20 |
+
 <!-- Next batch appends below this line. Keep the table format. -->

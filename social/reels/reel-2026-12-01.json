@@ -1,0 +1,15 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "You worked all year and still felt like your wages went into a bag with holes — earned, spent, and somehow never enough.", "visual": "leakypurse" },
+    { "text": "Haggai told Israel the problem wasn't the harvest. It was the order — they'd rebuilt everything except God's house. So they stopped, and laid the foundation first.", "visual": "cornerstone" },
+    { "text": "Is the seed yet in the barn? yea, as yet the vine, and the fig tree, and the pomegranate, and the olive tree, hath not brought forth: from this day will I bless you.", "visual": "barevine", "scripture": true },
+    { "text": "Nothing has sprouted yet. But heaven already named the date. Whatever you put first today, expect the blessing to be dated from right here. In Jesus' name, amen.", "visual": "crownedyear" }
+  ],
+  "bold": "dated from right here",
+  "title": "Word and Faith Network",
+  "subtitle": "From This Day Will I Bless You",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A four-scene illustrated short film on Haggai 2:18-19: a grey, close-up pour of coins slipping through a torn purse, warm dawn light breaking as a stone is set into a temple's foundation, hushed indigo dusk over a bare, unbudded vine, and a final burst of harvest gold flooding an orchard — the blessing dated before one seed has even broken ground."
+}

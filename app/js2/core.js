@@ -160,7 +160,9 @@
       if (t.bibleStudy && t.bibleStudy.slug && t.bibleStudy.slug !== study0.slug) Object.assign(study, t.bibleStudy);
       const declaration = t.declaration && t.declaration.lines ? t.declaration : C.DECLARATION;
       const dreamFire = t.dreamFire && t.dreamFire.points ? Object.assign({}, C.DREAM_FIRE_PRAYER, t.dreamFire) : C.DREAM_FIRE_PRAYER;
-      return { verse, sermon, study, declaration, dreamFire, night: C.NIGHT_PRAYER };
+      const mp = C.MORNING_PRAYER || {};
+      const morning = t.morning && t.morning.points ? Object.assign({}, mp, t.morning) : mp;
+      return { verse, sermon, study, declaration, dreamFire, morning, night: C.NIGHT_PRAYER };
     });
   }
   function sermonPoster(slug) { return BASE + "assets/posters/sermons/" + slug + ".jpg"; }
@@ -338,7 +340,7 @@
 
   // ---------- nav + router ----------
   const TABS = [["today", "Today", ""], ["bible", "Bible", "bible"], ["sermons", "Sermons", "sermons"], ["prayer", "Prayer", "prayer"], ["library", "Library", "library"], ["stories", "Stories", "stories"], ["you", "You", "you"]];
-  const TAB_OF = { "": "today", home: "today", bible: "bible", search: "bible", prayer: "prayer", dreams: "prayer", library: "library", puzzles: "library", puzzle: "library", sermons: "sermons", sermon: "sermons", studies: "bible", study: "bible", plan: "library", book: "library", you: "you", kept: "you", journal: "you", note: "you", invite: "you", scan: "you", give: "you", settings: "you", jesus: "today", climb: "today", stories: "stories", story: "stories" };
+  const TAB_OF = { "": "today", home: "today", bible: "bible", search: "bible", prayer: "prayer", dreams: "prayer", morning: "prayer", library: "library", puzzles: "library", puzzle: "library", sermons: "sermons", sermon: "sermons", studies: "bible", study: "bible", plan: "library", book: "library", you: "you", kept: "you", journal: "you", note: "you", invite: "you", scan: "you", give: "you", settings: "you", jesus: "today", climb: "today", stories: "stories", story: "stories" };
   const NO_NAV = { scan: 1, invite: 1, climb: 1 };
   function renderNav(active) {
     $("#nav").innerHTML = TABS.map(([k, label, h]) =>
@@ -445,7 +447,7 @@
   // The nightly tasks write sermons, studies and prayers into app/js/app.js.
   // content.js is a snapshot of those arrays for an instant first paint;
   // here we read the live file and, if anything moved on, swap it in.
-  const NAMES = ["VERSES", "DECLARATION", "NIGHT_PRAYER", "DREAM_FIRE_PRAYER", "SERMONS", "BIBLE_STUDY", "PRAYER_POINTS", "LIBRARY_BOOKS", "READING_PLANS"];
+  const NAMES = ["VERSES", "DECLARATION", "NIGHT_PRAYER", "DREAM_FIRE_PRAYER", "MORNING_PRAYER", "SERMONS", "BIBLE_STUDY", "PRAYER_POINTS", "LIBRARY_BOOKS", "READING_PLANS"];
   function grab(src, name) {
     const m = new RegExp("(?:const|var|let)\\s+" + name + "\\s*=\\s*").exec(src);
     if (!m) return null;
@@ -461,7 +463,7 @@
     }
     return null;
   }
-  function sig(c) { try { return [c.VERSES[0].ref, c.SERMONS[0].slug, c.BIBLE_STUDY[0].slug, c.DREAM_FIRE_PRAYER.title, (c.DECLARATION.lines || [])[0], c.SERMONS.length, c.BIBLE_STUDY.length].join("|"); } catch (e) { return ""; } }
+  function sig(c) { try { return [c.VERSES[0].ref, c.SERMONS[0].slug, c.BIBLE_STUDY[0].slug, c.DREAM_FIRE_PRAYER.title, (c.MORNING_PRAYER || {}).title, (c.DECLARATION.lines || [])[0], c.SERMONS.length, c.BIBLE_STUDY.length].join("|"); } catch (e) { return ""; } }
   function refreshContent() {
     fetch(BASE + "app/js/app.js", { cache: "no-cache" }).then((r) => (r.ok ? r.text() : "")).then((src) => {
       if (!src) return;

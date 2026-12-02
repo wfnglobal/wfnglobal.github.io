@@ -1,0 +1,111 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning (daily). Reference template: copy it to social/x/morning-poster-YYYY-MM-DD.html, draw a NEW scene and palette each day, keep the lockup, chip, CTA bar and size. -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#140A10;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#140A10;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(30,14,18,0.55); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:830px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#F2BE72;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:86px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFF6DF 0%,#FFE0A0 34%,#F6B65A 66%,#E5853A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,214,140,0.38)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFE09A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:24px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F2BE72;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A0E22"/><stop offset="0.22" stop-color="#3C1E3A"/><stop offset="0.4" stop-color="#8A3B3A"/><stop offset="0.5" stop-color="#E07A3A"/><stop offset="0.56" stop-color="#FFC371"/><stop offset="0.6" stop-color="#5A2A22"/><stop offset="1" stop-color="#140A10"/></linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFBEA"/><stop offset="0.2" stop-color="#FFE6A6"/><stop offset="0.45" stop-color="#FFB35C" stop-opacity="0.55"/><stop offset="1" stop-color="#E86A2E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A3A1E"/><stop offset="1" stop-color="#2A160E"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140A10" stop-opacity="0"/><stop offset="1" stop-color="#140A10"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <g id="rays"></g>
+  <circle cx="540" cy="752" r="430" fill="url(#sun)"/>
+  <circle cx="540" cy="752" r="120" fill="#FFF3CF"/>
+  <!-- hills on either side -->
+  <path d="M0 700 C120 660 230 680 330 720 C380 740 420 752 440 760 L440 1350 L0 1350Z" fill="#2B1418"/>
+  <path d="M1080 690 C960 650 850 676 750 716 C700 736 660 750 640 760 L640 1350 L1080 1350Z" fill="#2B1418"/>
+  <!-- the gates of brass, broken open: left leaf swung out, right leaf swung out, light pouring through -->
+  <g>
+    <rect x="380" y="560" width="22" height="210" fill="#1E0E0C"/><rect x="678" y="560" width="22" height="210" fill="#1E0E0C"/>
+    <path d="M402 572 L470 598 L470 770 L402 770Z" fill="url(#brass)" stroke="#E8B25E" stroke-width="2"/>
+    <path d="M678 572 L610 598 L610 770 L678 770Z" fill="url(#brass)" stroke="#E8B25E" stroke-width="2"/>
+    <g stroke="#E8B25E" stroke-width="1.6" opacity="0.8">
+      <line x1="414" y1="620" x2="460" y2="636"/><line x1="414" y1="680" x2="460" y2="690"/><line x1="414" y1="740" x2="460" y2="744"/>
+      <line x1="666" y1="620" x2="620" y2="636"/><line x1="666" y1="680" x2="620" y2="690"/><line x1="666" y1="740" x2="620" y2="744"/>
+    </g>
+    <path d="M372 560 L708 560" stroke="#E8B25E" stroke-width="4" stroke-linecap="round"/>
+    <!-- broken iron bar falling away -->
+    <g transform="translate(540 700) rotate(18)"><rect x="-70" y="-5" width="60" height="10" rx="3" fill="#1E0E0C" stroke="#E8B25E" stroke-width="1.2"/></g>
+    <g transform="translate(560 736) rotate(-24)"><rect x="8" y="-5" width="58" height="10" rx="3" fill="#1E0E0C" stroke="#E8B25E" stroke-width="1.2"/></g>
+  </g>
+  <!-- the road out through the gate -->
+  
+  <path d="M0 768 C200 760 360 772 540 770 C720 768 880 772 1080 764 L1080 1350 L0 1350Z" fill="#1C0D12"/>
+  <path d="M500 770 L580 770 L640 860 L440 860Z" fill="#FFD9A0" opacity="0.10"/>
+  <path d="M0 768 C200 760 360 772 540 770 C720 768 880 772 1080 764" fill="none" stroke="#FFC371" stroke-width="1.4" opacity="0.5"/>
+  <rect y="780" width="1080" height="570" fill="url(#fade)"/>
+</svg>
+
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">Job 38:12 &middot; Before You Step Out</div>
+  <h1>Hast thou commanded<em>the morning?</em></h1>
+  <p class="sub">Fifteen fiery prayer points for the day ahead: gates of brass broken, evil counsel scattered, favour around you like a shield. <b>Pray it out loud.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">"I will go before thee... I will break in pieces the gates of brass."<span>Isaiah 45:2</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1202; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 70; i++) el("circle", { cx: r() * 1080, cy: r() * 300, r: (r() * 1.2 + 0.3).toFixed(2), fill: "#F7E9D6", opacity: (0.1 + r() * 0.45).toFixed(2) }, st);
+  const ra = document.getElementById("rays");
+  for (let i = 0; i < 26; i++) { const a = Math.PI + (i + 0.5) / 26 * Math.PI;
+    el("path", { d: `M540 752 L${(540 + Math.cos(a) * 820).toFixed(0)} ${(752 + Math.sin(a) * 820).toFixed(0)}`, stroke: "#FFE3B0", "stroke-width": (1.2 + r() * 3.5).toFixed(1), opacity: (0.05 + r() * 0.12).toFixed(2), fill: "none" }, ra); }
+</script>
+</div></body></html>

@@ -3812,6 +3812,15 @@
 
   var LIBRARY_BOOKS = [
     {
+      badge: "Book Seven", slug: "but-if-not",
+      top: "BUT IF", bottom: "NOT",
+      bg0: "#3A1410", bg1: "#1C0A0B", bg2: "#08040A",
+      gold0: "#FFE7B8", gold1: "#EC9A3A",
+      cover: "assets/library/but-if-not-cover.jpg",
+      title: "But If Not",
+      desc: "For the believer who prayed right and still heard no — eight chapters from the furnace to Hebrews 11, with Grace's story, on faith that stands when the answer doesn't come."
+    },
+    {
       badge: "Book Six", slug: "detained-in-the-village",
       top: "DETAINED", bottom: "IN THE VILLAGE",
       bg0: "#0F1A44", bg1: "#1B2457", bg2: "#070A1F",

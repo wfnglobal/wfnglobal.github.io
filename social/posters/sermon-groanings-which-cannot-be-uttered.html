@@ -1,0 +1,127 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN sermon poster - Groanings Which Cannot Be Uttered (Romans 8:26-27), Dec 2, 2026 -->
+<style>
+  
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#06121A;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#06121A;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(250,214,160,0), rgba(250,214,160,0.85), rgba(250,214,160,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#FBF1E4;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(246,232,214,0.82);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FBF1E4; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(159,224,216,0.5); background:rgba(6,18,26,0.6); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFF4E6; box-shadow:0 0 12px 3px #9FE0D8;}
+  .copy{position:absolute; left:0; right:0; top:812px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#9FE0D8;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:100px; line-height:0.94; letter-spacing:-0.035em; color:#FBF2E6; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFFCF2 0%,#FFE9B0 35%,#F5C46A 68%,#E39A4A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,170,80,0.35)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:850px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(244,234,220,0.9); text-wrap:balance;}
+  .sub b{white-space:nowrap; color:#FFC983; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(159,224,216,0.06); border:1px solid rgba(159,224,216,0.26); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(250,240,228,0.95); max-width:640px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#9FE0D8;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#2A140A; background:linear-gradient(180deg,#FFF6E2,#F5C46A); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(255,180,100,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF2E6;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A2230"/><stop offset="0.6" stop-color="#0D2C38"/><stop offset="1" stop-color="#06121A"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071A33"/><stop offset="0.55" stop-color="#16406A"/><stop offset="1" stop-color="#3E7E92"/></linearGradient>
+    <radialGradient id="moon" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFBEA"/><stop offset="0.2" stop-color="#E8F4F0" stop-opacity="0.7"/><stop offset="1" stop-color="#9FE0D8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFEFE6" stop-opacity="0.32"/><stop offset="1" stop-color="#BFEFE6" stop-opacity="0"/></linearGradient>
+    <linearGradient id="rib" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFD98A" stop-opacity="0.95"/><stop offset="0.6" stop-color="#FFF3D0" stop-opacity="0.7"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE3A0" stop-opacity="0.75"/><stop offset="1" stop-color="#FFB45E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06121A" stop-opacity="0"/><stop offset="1" stop-color="#06121A"/></linearGradient>
+    <clipPath id="win"><path d="M380 600 L380 300 A160 160 0 0 1 700 300 L700 600Z"/></clipPath>
+    <filter id="b3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="b12" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#wall)"/>
+  <g clip-path="url(#win)">
+    <rect x="370" y="130" width="340" height="480" fill="url(#sky)"/>
+    <g id="stars"></g>
+    <circle cx="610" cy="250" r="90" fill="url(#moon)"/>
+    <circle cx="610" cy="250" r="30" fill="#F6FBF4"/>
+    <path d="M370 560 C440 530 500 548 560 536 C620 524 660 540 710 528 L710 610 L370 610Z" fill="#0B2A36"/>
+  </g>
+  <path d="M380 600 L380 300 A160 160 0 0 1 700 300 L700 600Z" fill="none" stroke="#2C5A66" stroke-width="14"/>
+  <path d="M540 140 L540 600 M380 420 L700 420" stroke="#1C4450" stroke-width="8"/>
+  <rect x="360" y="600" width="360" height="16" rx="3" fill="#2C5A66"/>
+  <path d="M380 616 L700 616 L930 940 L150 940Z" fill="url(#beam)"/>
+  <rect x="0" y="720" width="1080" height="630" fill="#071820"/>
+  <path d="M0 720 L1080 720" stroke="#1E4A56" stroke-width="2"/>
+  <g id="ribbons"></g>
+  <g id="bed"></g>
+  <g id="fig"></g>
+  <g id="dust"></g>
+  <rect x="0" y="760" width="1080" height="590" fill="url(#fade)"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Today's Sermon</div>
+</div>
+<div class="copy">
+  <div class="kicker">Romans 8:26-27 &middot; When You Can't Find the Words</div>
+  <h1>No words left?<em>He prays for you.</em></h1>
+  <p class="sub">Your sigh is not a failed prayer &mdash; <b>it's where the Spirit's prayer begins.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;The Spirit itself maketh intercession for us with groanings which cannot be uttered.&rdquo;<span>Romans 8:26</span></div>
+  <div class="btn"><span class="l1">Read the sermon &rarr;</span><span class="l2">wfnglobal.org</span></div>
+</div>
+</div>
+<script>
+  let s = 82627; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 60; i++) el("circle", { cx: (380 + r() * 320).toFixed(1), cy: (150 + r() * 380).toFixed(1), r: (0.6 + r() * 1.5).toFixed(2), fill: "#F2FBFF", opacity: (0.3 + r() * 0.7).toFixed(2) }, st);
+  // bed on the right
+  const bd = document.getElementById("bed");
+  el("rect", { x: 640, y: 610, width: 440, height: 112, rx: 10, fill: "#0E3442" }, bd);
+  el("path", { d: "M630 616 Q760 596 1080 604 L1080 650 Q860 640 640 660Z", fill: "#2A6A74" }, bd);
+  el("path", { d: "M630 616 Q760 596 1080 604", stroke: "#BFEFE6", "stroke-width": 2, fill: "none", opacity: 0.55 }, bd);
+  el("rect", { x: 640, y: 656, width: 440, height: 66, fill: "#0A2A36" }, bd);
+  // kneeling figure, arms folded on the bed, head bowed
+  const fg = document.getElementById("fig"); const C = "#04101A";
+  el("ellipse", { cx: 590, cy: 724, rx: 170, ry: 10, fill: "#000", opacity: 0.45 }, fg);
+  el("path", { d: "M440 722 L612 722 Q622 700 600 694 L462 698 Q436 704 440 722Z", fill: C }, fg);
+  el("path", { d: "M566 712 L616 706 L586 600 L530 606Z", fill: C }, fg);
+  el("path", { d: "M526 614 Q506 556 556 506 Q592 480 640 492 Q660 540 592 612Z", fill: C }, fg);
+  el("path", { d: "M588 504 Q662 516 722 600 Q730 616 712 620 L664 620 Q636 584 582 550Z", fill: C }, fg);
+  el("circle", { cx: 664, cy: 512, r: 30, fill: C }, fg);
+  // rim light
+  el("path", { d: "M526 614 Q506 556 556 506 Q592 480 640 492", stroke: "#9FE0D8", "stroke-width": 2.4, fill: "none", opacity: 0.6 }, fg);
+  el("path", { d: "M640 486 A30 30 0 0 1 690 500", stroke: "#FFE3A0", "stroke-width": 2.6, fill: "none", opacity: 0.9 }, fg);
+  // ribbons of light rising from the bowed head, through the window
+  const rb = document.getElementById("ribbons");
+  el("circle", { cx: 664, cy: 490, r: 120, fill: "url(#halo)", opacity: 0.55 }, rb);
+  for (let k = 0; k < 6; k++) {
+    const x0 = 650 + (k - 2.5) * 8, y0 = 480, amp = 26 + k * 9, ph = k * 1.1, end = 170 + k * 22;
+    let d = `M${x0} ${y0}`;
+    for (let y = y0; y >= end; y -= 8) { const t = (y0 - y) / (y0 - end); const x = x0 - t * (90 - k * 14) + Math.sin(t * 6.2 + ph) * amp * (0.3 + t); d += ` L${x.toFixed(1)} ${y}`; }
+    el("path", { d, stroke: "url(#rib)", "stroke-width": (5 - k * 0.5).toFixed(1), fill: "none", "stroke-linecap": "round", filter: "url(#b12)", opacity: 0.8 }, rb);
+    el("path", { d, stroke: "url(#rib)", "stroke-width": (2.2 - k * 0.2).toFixed(1), fill: "none", "stroke-linecap": "round", opacity: 0.95 }, rb);
+  }
+  const ds = document.getElementById("dust");
+  for (let i = 0; i < 70; i++) el("circle", { cx: (300 + r() * 480).toFixed(1), cy: (180 + r() * 520).toFixed(1), r: (0.6 + r() * 1.6).toFixed(2), fill: r() > 0.5 ? "#FFE9B8" : "#CFF4EE", opacity: (0.2 + r() * 0.6).toFixed(2) }, ds);
+</script>
+</body></html>

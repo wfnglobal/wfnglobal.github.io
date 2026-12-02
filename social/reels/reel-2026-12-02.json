@@ -1,0 +1,16 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "Some nights you kneel down and nothing comes out — no words, just a tired sigh you don't know how to turn into a prayer.", "visual": "sigh" },
+    { "text": "You start to apologize for that, like God was waiting on a better sentence.", "visual": "sigh" },
+    { "text": "He wasn't. Romans says the Spirit Himself takes hold of the other end of what you couldn't carry.", "visual": "intercede" },
+    { "text": "The Spirit itself maketh intercession for us with groanings which cannot be uttered.", "visual": "intercede", "scripture": true },
+    { "text": "Your sigh was never empty. It was already a prayer, and heaven has been listening the whole time. In Jesus' name, amen.", "visual": "heard" }
+  ],
+  "bold": "takes hold of the other end",
+  "title": "Word and Faith Network",
+  "subtitle": "Groanings Which Cannot Be Uttered",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A three-scene illustrated short film on Romans 8:26-27: a lone figure bowed at a small table in a near-black midnight room with nothing left to say, a soft gold breath of light descending unseen as the Spirit takes up the prayer no words could finish, and a full rose-gold dawn as the same figure rises, arms lifted, certain the sigh was already heard."
+}

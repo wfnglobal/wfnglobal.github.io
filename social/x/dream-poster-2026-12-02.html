@@ -1,0 +1,195 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  WFN X poster, 1080x1350 (4:5): "Nothing Left to Expose" (Dec 2, 2026),
+  tonight's Fire Prayer poster for "Covered, Not Exposed" — a shield
+  prayer against shame, nakedness, and exposure in the dream realm.
+  New scene from the reference template: instead of the fire-ring bed
+  scene, a hooded, robed figure kneels inside a dawn-gold mantle of
+  light as shadow hands and watching eyes reach from the dark edges and
+  dissolve to smoke right at the boundary of the light — covered, never
+  exposed. The illustration stays in the top band (as in the reference),
+  clear of the copy block below it.
+  Brand elements kept: WFN lockup (top-left), status chip (top-right),
+  kicker + 2-line headline (second line in accent gradient), one-sentence
+  sub, and the glass CTA bar (KJV verse + button + wfnglobal.org/dreams).
+-->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#070512;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden;
+    background:linear-gradient(180deg,#05040F 0%,#0A0A24 20%,#141331 38%,#241A2E 54%,#2E2015 70%,#180F08 86%,#0B0603 100%);}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.72);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FFE3B0; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(255,196,120,0.45); background:rgba(255,170,60,0.1); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFC266; box-shadow:0 0 12px 3px rgba(255,190,90,0.8);}
+  .copy{position:absolute; left:0; right:0; top:782px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(255,224,180,0.85);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:114px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em;
+    background:linear-gradient(180deg,#FFF6D8 0%,#FFD98A 32%,#F0A84E 64%,#C96A2A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,190,100,0.45)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:800px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.86);}
+  .sub b{color:#FFDFA0; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(246,236,214,0.9); max-width:520px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8C77E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#1A0C05; background:linear-gradient(180deg,#FFE2A0,#F0A84E); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(240,170,70,0.7);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <radialGradient id="dawn" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE9B0" stop-opacity="0.85"/><stop offset="0.45" stop-color="#FFC266" stop-opacity="0.3"/><stop offset="1" stop-color="#FFC266" stop-opacity="0"/></radialGradient>
+    <radialGradient id="mantleGlow" cx="0.5" cy="0.46" r="0.55"><stop offset="0" stop-color="#FFF4D6" stop-opacity="0.95"/><stop offset="0.55" stop-color="#FFCF84" stop-opacity="0.28"/><stop offset="1" stop-color="#FFCF84" stop-opacity="0"/></radialGradient>
+    <linearGradient id="robe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6DE"/><stop offset="0.5" stop-color="#F3CE8C"/><stop offset="1" stop-color="#A8763C"/></linearGradient>
+    <linearGradient id="robeShade" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#6E4420" stop-opacity="0.5"/><stop offset="1" stop-color="#6E4420" stop-opacity="0"/></linearGradient>
+    <linearGradient id="ground2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E1C0E"/><stop offset="1" stop-color="#0A0603"/></linearGradient>
+    <linearGradient id="shadowHand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1C0F28" stop-opacity="1"/><stop offset="0.72" stop-color="#3A1E3E" stop-opacity="0.65"/><stop offset="1" stop-color="#3A1E3E" stop-opacity="0"/></linearGradient>
+    <linearGradient id="shadowHandR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#1C0F28" stop-opacity="1"/><stop offset="0.72" stop-color="#3A1E3E" stop-opacity="0.65"/><stop offset="1" stop-color="#3A1E3E" stop-opacity="0"/></linearGradient>
+    <filter id="blur10"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="dissolve" x="-60%" y="-60%" width="220%" height="220%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.05" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="20"/><feGaussianBlur stdDeviation="1.5"/></filter>
+  </defs>
+
+  <g id="stars"></g>
+
+  <!-- distant skyline -->
+  <path d="M0 560 C160 544 260 554 400 538 C560 520 660 544 820 528 C930 516 1010 528 1080 520 L1080 700 L0 700Z" fill="#160F28" opacity="0.85"/>
+
+  <!-- dawn breaking behind the figure -->
+  <ellipse cx="540" cy="600" rx="470" ry="225" fill="url(#dawn)"/>
+
+  <!-- small radiant cross above the mantle -->
+  <g transform="translate(540 372)" opacity="0.92">
+    <circle r="26" fill="url(#dawn)"/>
+    <rect x="-2.2" y="-17" width="4.4" height="34" rx="2" fill="#FFF6DE"/>
+    <rect x="-11" y="-8" width="22" height="4.4" rx="2" fill="#FFF6DE"/>
+  </g>
+
+  <!-- the mantle of light: the boundary the dark cannot cross -->
+  <ellipse cx="540" cy="605" rx="300" ry="205" fill="url(#mantleGlow)" opacity="0.8"/>
+  <ellipse cx="540" cy="605" rx="300" ry="205" fill="none" stroke="#FFE7B0" stroke-width="1.6" opacity="0.5"/>
+  <ellipse cx="540" cy="605" rx="270" ry="184" fill="none" stroke="#FFE7B0" stroke-width="0.8" opacity="0.3" stroke-dasharray="2 10"/>
+
+  <!-- shadow hands reaching from the dark, dissolving at the boundary -->
+  <g filter="url(#dissolve)" opacity="1">
+    <path d="M-60 500 C130 486 280 514 365 572 C408 602 424 626 414 644 C386 630 358 626 336 636 C358 660 358 682 340 698 C314 674 284 668 260 678 C276 702 270 724 252 740 C220 706 170 694 108 698 C54 700 -4 696 -60 702Z" fill="url(#shadowHand)"/>
+  </g>
+  <g filter="url(#dissolve)" opacity="1">
+    <path d="M1140 520 C950 506 800 534 715 592 C672 622 656 646 666 664 C694 650 722 646 744 656 C722 680 722 702 740 718 C766 694 796 688 820 698 C804 722 810 744 828 760 C860 726 910 714 972 718 C1026 720 1084 716 1140 722Z" fill="url(#shadowHandR)"/>
+  </g>
+  <!-- watching eyes, far off and fading -->
+  <g opacity="0.75"><circle cx="128" cy="568" r="4.2" fill="#FF3B2F"/><circle cx="150" cy="562" r="4.2" fill="#FF3B2F"/><circle cx="946" cy="586" r="4" fill="#FF3B2F"/><circle cx="968" cy="580" r="4" fill="#FF3B2F"/></g>
+
+  <!-- the robed, hooded figure: covered, kneeling, at peace -->
+  <g transform="translate(540 605)">
+    <ellipse cx="0" cy="186" rx="130" ry="16" fill="#000" opacity="0.4" filter="url(#blur10)"/>
+    <!-- hood / cowl collar, behind the head -->
+    <ellipse cx="0" cy="-92" rx="52" ry="46" fill="#B9893F"/>
+    <!-- robe / cloak body -->
+    <path d="M-95 170 C-100 80 -70 -18 -30 -68 C-10 -92 10 -92 30 -68 C70 -18 100 80 95 170 C50 190 -50 190 -95 170Z" fill="url(#robe)"/>
+    <path d="M-95 170 C-100 80 -70 -18 -30 -68 C-56 -2 -74 86 -80 170Z" fill="url(#robeShade)"/>
+    <path d="M14 -60 C48 -10 68 76 86 168" stroke="#FFF8E6" stroke-width="2" opacity="0.45" fill="none"/>
+    <path d="M-6 -72 C-4 -18 0 70 4 168" stroke="#FFF8E6" stroke-width="1.6" opacity="0.4" fill="none"/>
+    <!-- head, bowed in peace -->
+    <circle cx="0" cy="-96" r="29" fill="#6B3F2A"/>
+    <path d="M-10 -96 C-7 -93 -3 -93 0 -96" stroke="#2A1710" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M4 -96 C7 -93 11 -93 14 -96" stroke="#2A1710" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <!-- inner glow at the heart of the mantle -->
+    <circle cx="0" cy="24" r="36" fill="url(#mantleGlow)" opacity="0.9"/>
+  </g>
+
+  <!-- warm glow pooling where the mantle meets the ground -->
+  <ellipse cx="540" cy="742" rx="380" ry="80" fill="url(#dawn)" opacity="0.5" filter="url(#blur6)"/>
+
+  <!-- ground -->
+  <path d="M0 760 C300 740 780 740 1080 760 L1080 1350 L0 1350Z" fill="url(#ground2)"/>
+
+  <g id="rays"></g>
+  <g id="motes"></g>
+</svg>
+
+<div class="top">
+  <div class="lock">
+    <svg viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#g)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#g)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#g)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#g)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg>
+    <div class="rule"></div>
+    <div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div>
+  </div>
+  <div class="chip"><i></i>Fire Prayer &middot; Tonight</div>
+</div>
+
+<div class="copy">
+  <div class="kicker">Before any eye can shame you tonight</div>
+  <h1>Nothing left<em>to expose.</em></h1>
+  <p class="sub">Every eye sent to gaze on your shame, every garment of disgrace cut for you in the dark &mdash; <b>met by a robe no darkness can strip off.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;They looked unto him, and were lightened: and their faces were not ashamed.&rdquo;<span>Psalm 34:5</span></div>
+  <div class="btn"><span class="l1">Pray it before bed &rarr;</span><span class="l2">wfnglobal.org/dreams</span></div>
+</div>
+</div>
+<script>
+  // deterministic RNG
+  let s = 23; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 150; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const y = r() * 540;
+    c.setAttribute("cx", r() * 1080); c.setAttribute("cy", y);
+    c.setAttribute("r", (r() * 1.3 + 0.3).toFixed(2));
+    c.setAttribute("fill", r() > 0.85 ? "#FFE4B5" : "#E9E6FF");
+    c.setAttribute("opacity", (0.2 + r() * 0.65 * (1 - y / 700)).toFixed(2));
+    stars.appendChild(c);
+  }
+  // soft golden rays fanning up from behind the figure, into the star field
+  const rays = document.getElementById("rays");
+  for (let i = 0; i < 16; i++) {
+    const a = (-0.5 + i / 15) * Math.PI * 0.6;
+    const len = 240 + r() * 150;
+    const x1 = 540 + Math.sin(a) * 40, y1 = 560 - Math.cos(a) * 40;
+    const x2 = 540 + Math.sin(a) * len, y2 = 560 - Math.cos(a) * len;
+    const w = 9 + r() * 14;
+    const line = document.createElementNS(NS, "line");
+    line.setAttribute("x1", x1); line.setAttribute("y1", y1);
+    line.setAttribute("x2", x2); line.setAttribute("y2", y2);
+    line.setAttribute("stroke", "#FFDFA0"); line.setAttribute("stroke-width", w.toFixed(1));
+    line.setAttribute("stroke-linecap", "round");
+    line.setAttribute("opacity", (0.05 + r() * 0.06).toFixed(2));
+    line.setAttribute("filter", "url(#blur10)");
+    rays.appendChild(line);
+  }
+  // rising motes of light, not embers of fire — kept above the copy block
+  const motes = document.getElementById("motes");
+  for (let i = 0; i < 70; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const spread = 240 + r() * 120;
+    c.setAttribute("cx", 540 + (r() - 0.5) * spread * 2);
+    c.setAttribute("cy", 300 + r() * 420);
+    c.setAttribute("r", (r() * 2 + 0.5).toFixed(2));
+    c.setAttribute("fill", r() > 0.5 ? "#FFE9B0" : "#FFF6DE");
+    c.setAttribute("opacity", (0.2 + r() * 0.5).toFixed(2));
+    motes.appendChild(c);
+  }
+</script>
+</body></html>

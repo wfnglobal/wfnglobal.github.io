@@ -148,3 +148,137 @@ No box for family that's a 13-hour flight and a time difference away.
 "Lo, I am with you alway, even unto the end of the world." — Matthew 28:20
 
 Reply if you're far from home this year.
+
+## December 2
+
+### Morning (6-8am): Fear: Racing thoughts before your eyes are even open
+
+Your eyes aren't even open all the way and your mind has already rehearsed three disasters that haven't happened yet.
+
+That's not discernment. That's fear getting a head start on your day.
+
+"In righteousness shalt thou be established: thou shalt be far from oppression; for thou shalt not fear: and from terror; for it shall not come near thee." — Isaiah 54:14
+
+Reply "established" and let's start the day there instead.
+
+### Midday (12-1pm): Work/Rest: Wednesday's to-do list wearing Friday's face
+
+It's only Wednesday and your to-do list is already wearing Friday's face.
+
+You didn't fall behind. You're just carrying a full week in a body that only gets one day at a time.
+
+"Establish thou the work of our hands upon us; yea, the work of our hands establish thou it." — Psalm 90:17
+
+What's one thing on that list that can actually wait until tomorrow? Reply below.
+
+### Evening (8-9pm): Grief: A photo from the same date, a different year
+
+A photo popped up in your memories tonight. Same date, different year. They were still here.
+
+You didn't ask for that. Your heart still had to carry it anyway.
+
+"Though he cause grief, yet will he have compassion according to the multitude of his mercies." — Lamentations 3:32
+
+You don't have to explain the quiet tonight. Just rest. He's near.
+
+### 1. Purpose/Hope: The plan you stopped saying out loud
+
+You stopped bringing up the plan out loud. Not because you gave up — because you got tired of explaining, again, why it still hasn't happened.
+
+It's still alive. It just learned to stay quiet around people who stopped believing it.
+
+"We look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things which are not seen are eternal." — 2 Corinthians 4:18
+
+Type the plan you stopped saying out loud. We're believing with you.
+
+### 2. Comfort (pure shoulder, no verse): Saying "I'm fine" and meaning none of it
+
+You've said "I'm fine" in four different conversations today and meant it in none of them.
+
+You don't have to perform okay here. Whatever today actually was for you — heavy, flat, barely holding — it's allowed to just be that. You're not behind. You're not too much. You're just tired, and that's enough of a reason.
+
+I see you. Reply with one word for how today really was.
+
+### 3. Prayer life: A midweek prayer to pray along with
+
+A prayer for the middle of your week, whatever it's carrying:
+
+Lord, I'm tired in ways I haven't said out loud. You already know the thing I keep circling back to at night. I'm not asking You to explain it — just to carry it with me, and give me enough strength for today, not the whole year. Steady my heart. Quiet my mind. Remind me You're not far.
+
+In Jesus' name, amen.
+
+Pray this with me — reply "amen."
+
+### 4. Family (humor): The December hosting debate in the family group chat
+
+The family group chat went silent for three weeks and then exploded today over who's hosting December and whether "small chops" counts as a real meal.
+
+"A merry heart doeth good like a medicine." — Proverbs 17:22
+
+Tag the relative who's already drafting the jollof schedule. 😂
+
+### 5. Money: Checking the exchange rate before sending home
+
+You checked the exchange rate before you sent anything home this month. Again. Did the maths twice hoping it would change.
+
+"Though he was rich, yet for your sakes he became poor, that ye through his poverty might be rich." — 2 Corinthians 8:9
+
+Whatever you're stretching this month, you're not stretching it alone. Reply "stretch" if December's already tight.
+
+### 6. Marriage: Correcting each other's tone before breakfast
+
+You corrected each other's tone twice before breakfast and it's not even properly morning yet.
+
+Marriage isn't two people who never misfire. It's two people who keep choosing to stay in the room after they do.
+
+"Be kindly affectioned one to another with brotherly love; in honour preferring one another." — Romans 12:10
+
+Tag the one you're choosing to stay in the room with.
+
+### 7. Singleness: "Still praying about it?"
+
+Your mum asked if you're "still praying about it," like being single is a fever that should've broken by now.
+
+You're not behind. You're not under-prayed. You're just not married yet — there's a difference.
+
+"Whom have I in heaven but thee? and there is none upon earth that I desire beside thee." — Psalm 73:25
+
+Reply with the question you're tired of answering this December.
+
+### 8. Living abroad: The spice that isn't in the international aisle
+
+You spent ten minutes in the international aisle hunting for one spice from home. It's not there. Again.
+
+Small thing. But today it felt like proof you're further away than you meant to be.
+
+"I will bring the blind by a way that they knew not; I will lead them in paths that they have not known: I will make darkness light before them, and crooked things straight." — Isaiah 42:16
+
+Reply with the one ingredient you still can't find where you are.
+
+### 9. Health: Rehearsed how you'll describe the pain, still not booked
+
+You've rehearsed exactly how you'll describe the pain to the doctor. The appointment is still not booked.
+
+Keep praying over it — and still make the call.
+
+"They are life unto those that find them, and health to all their flesh." — Proverbs 4:22
+
+Reply "booked" when you finally do.
+
+### 10. Prayer life (explicit prayer nudge): Flip five stress-scrolls into one real prayer
+
+You've scrolled past five things that stressed you out tonight and zero things you actually prayed about.
+
+Flip that right now, before you open the next tab. Sixty seconds. Tell Him the real thing, not the polished version. He's already listening before you finish the sentence.
+
+"Before they call, I will answer; and while they are yet speaking, I will hear." — Isaiah 65:24
+
+Go on, tell Him now.
+
+### 11. Friendship: "We need to catch up soon," never booked
+
+The friend who texts "we need to catch up soon" every few months. You both mean it. Neither of you ever books it.
+
+"Iron sharpeneth iron; so a man sharpeneth the countenance of his friend." — Proverbs 27:17
+
+Reply with their name and actually text them today.

@@ -450,4 +450,36 @@ sermon/study (Isaiah 43:18-19; John 21:15-17). Full post text also in
 | 9 | Rest (explicit prayer nudge): Tired before the parties even start | Psalm 62:1 |
 | 10 | Living abroad: The office party form's "family nearby" dropdown | Matthew 28:20 |
 
+## December 2, 2026
+
+14 posts today (3 anchors + 11 more), a Wednesday (and today's sermon is
+Romans 8:26-27, "Groanings Which Cannot Be Uttered," with tonight's study
+from Dec 1 on 1 Samuel 17 and tonight's Fire Prayer on Psalm 34:5),
+continuing the daily volume standard ("I insisted on at least 10 content
+posts a day") with a deliberate mix of formats — a pure prayer, a pure
+comfort/shoulder post, an explicit prayer nudge, a humor post, and a spread
+across fear, work/rest, grief, purpose/hope, family, money, marriage,
+singleness, living abroad, health and friendship — so nothing repeats the
+"Fear says / Faith says / God says" or hook-verse-Pray-save shape back to
+back, and nothing echoes today's sermon/study/Fire Prayer verses (Romans
+8:26-27, 1 Samuel 17:28-29, Psalm 34:5). Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Fear: Racing thoughts before your eyes are even open | Isaiah 54:14 |
+| Midday | Work/Rest: Wednesday's to-do list wearing Friday's face | Psalm 90:17 |
+| Evening | Grief: A photo from the same date, a different year | Lamentations 3:32 |
+| 1 | Purpose/Hope: The plan you stopped saying out loud | 2 Corinthians 4:18 |
+| 2 | Comfort (pure shoulder, no verse): Saying "I'm fine" and meaning none of it | (none: comfort only) |
+| 3 | Prayer life: A midweek prayer to pray along with | (none: the post is the prayer itself) |
+| 4 | Family (humor): The December hosting debate in the family group chat | Proverbs 17:22 |
+| 5 | Money: Checking the exchange rate before sending home | 2 Corinthians 8:9 |
+| 6 | Marriage: Correcting each other's tone before breakfast | Romans 12:10 |
+| 7 | Singleness: "Still praying about it?" | Psalm 73:25 |
+| 8 | Living abroad: The spice that isn't in the international aisle | Isaiah 42:16 |
+| 9 | Health: Rehearsed how you'll describe the pain, still not booked | Proverbs 4:22 |
+| 10 | Prayer life (explicit prayer nudge): Flip five stress-scrolls into one real prayer | Isaiah 65:24 |
+| 11 | Friendship: "We need to catch up soon," never booked | Proverbs 27:17 |
+
 <!-- Next batch appends below this line. Keep the table format. -->

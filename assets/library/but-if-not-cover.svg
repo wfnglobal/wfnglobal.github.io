@@ -1,0 +1,70 @@
+<svg viewBox="0 0 600 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="covTitle covDesc">
+        <title id="covTitle">But If Not — Word and Faith Network, by Oladapo Olaleye</title>
+        <desc id="covDesc">Book cover: deep ember-to-midnight gradient background with a glowing furnace arch inside a circle and four figures standing in the flames, the fourth shining gold; the bold title But If Not, the subtitle Faith That Stands When the Answer Is No, a tagline, and the author's name.</desc>
+        <defs>
+          <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3A1410"/>
+            <stop offset="55%" stop-color="#1C0A0B"/>
+            <stop offset="100%" stop-color="#08040A"/>
+          </linearGradient>
+          <radialGradient id="glow" cx="50%" cy="20%" r="62%">
+            <stop offset="0%" stop-color="#F08A2E" stop-opacity="0.42"/>
+            <stop offset="55%" stop-color="#F08A2E" stop-opacity="0.1"/>
+            <stop offset="100%" stop-color="#F08A2E" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="goldText" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#FFE7B8"/>
+            <stop offset="100%" stop-color="#EC9A3A"/>
+          </linearGradient>
+          <linearGradient id="flame" x1="0%" y1="100%" x2="0%" y2="0%">
+            <stop offset="0%" stop-color="#E8432A"/>
+            <stop offset="60%" stop-color="#F59A33"/>
+            <stop offset="100%" stop-color="#FFD98A" stop-opacity="0.2"/>
+          </linearGradient>
+          <radialGradient id="fourth" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#FFF6DC"/>
+            <stop offset="45%" stop-color="#FFE29A" stop-opacity="0.7"/>
+            <stop offset="100%" stop-color="#FFE29A" stop-opacity="0"/>
+          </radialGradient>
+          <clipPath id="arch"><path d="M-40 52 L-40 -14 A40 40 0 0 1 40 -14 L40 52 Z"/></clipPath>
+        </defs>
+        <rect width="600" height="900" fill="url(#bgGrad)"/>
+        <rect width="600" height="900" fill="url(#glow)"/>
+        <g fill="#F5A04A">
+          <circle cx="70" cy="104" r="2.6" opacity="0.45"/>
+          <circle cx="526" cy="90" r="3.2" opacity="0.38"/>
+          <circle cx="52" cy="232" r="2" opacity="0.3"/>
+          <circle cx="548" cy="214" r="2.4" opacity="0.3"/>
+          <circle cx="120" cy="60" r="1.6" opacity="0.3"/>
+          <circle cx="470" cy="270" r="1.8" opacity="0.25"/>
+        </g>
+        <rect x="28" y="28" width="544" height="844" fill="none" stroke="#EC9A3A" stroke-width="1" opacity="0.5"/>
+        <rect x="38" y="38" width="524" height="824" fill="none" stroke="#EC9A3A" stroke-width="0.5" opacity="0.25"/>
+        <g transform="translate(300,170)">
+          <circle cx="0" cy="0" r="62" fill="none" stroke="#EC9A3A" stroke-width="1.4" opacity="0.75"/>
+          <path d="M-40 52 L-40 -14 A40 40 0 0 1 40 -14 L40 52" fill="#2A0E0A" stroke="#F2B25C" stroke-width="2.2"/>
+          <g clip-path="url(#arch)">
+            <path d="M-40 52 C-36 30 -28 24 -30 4 C-20 18 -16 6 -14 -12 C-6 4 -2 -6 2 -30 C8 -8 14 -2 18 -16 C22 2 30 10 32 -4 C38 14 40 30 40 52 Z" fill="url(#flame)" opacity="0.95"/>
+            <g fill="#2A0E0A" opacity="0.9">
+              <circle cx="-26" cy="14" r="4"/><rect x="-29.5" y="19" width="7" height="30" rx="3.5"/>
+              <circle cx="-9" cy="12" r="4"/><rect x="-12.5" y="17" width="7" height="32" rx="3.5"/>
+              <circle cx="8" cy="14" r="4"/><rect x="4.5" y="19" width="7" height="30" rx="3.5"/>
+            </g>
+            <circle cx="26" cy="22" r="16" fill="url(#fourth)"/>
+            <g fill="#FFF3D1">
+              <circle cx="26" cy="11" r="4.2"/><rect x="22.3" y="16" width="7.4" height="33" rx="3.7"/>
+            </g>
+          </g>
+          <line x1="-50" y1="52" x2="50" y2="52" stroke="#F2B25C" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <text x="300" y="330" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="5" fill="#EC9A3A">WORD &amp; FAITH NETWORK</text>
+        <line x1="255" y1="352" x2="345" y2="352" stroke="#EC9A3A" stroke-width="1" opacity="0.6"/>
+        <text x="300" y="460" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="96" font-weight="900" fill="url(#goldText)" letter-spacing="2">BUT IF</text>
+        <text x="300" y="558" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="96" font-weight="900" fill="url(#goldText)" letter-spacing="2">NOT</text>
+        <line x1="200" y1="590" x2="400" y2="590" stroke="#EC9A3A" stroke-width="1" opacity="0.7"/>
+        <text x="300" y="622" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="22" fill="#F4D2B0">Faith That Stands</text>
+        <text x="300" y="652" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="22" fill="#FFE2B0">When the Answer Is No</text>
+        <text x="300" y="700" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2" fill="#C9957A" font-style="italic">Our God is able. But if not, we still will not bow.</text>
+        <text x="300" y="800" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#F7E4C8">OLADAPO OLALEYE</text>
+        <text x="300" y="822" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="10.5" letter-spacing="2" fill="#A9786A">BOOK SEVEN &#183; THE LIBRARY</text>
+      </svg>

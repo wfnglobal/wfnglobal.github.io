@@ -100,6 +100,12 @@
         </div>
       </section>
 
+      ${t.morning && t.morning.title && new Date().getHours() < 14 ? `<a class="card pad" href="#/morning" style="display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink)">
+        <span style="display:flex;align-items:center;gap:8px"><span class="tile-ic c-amber">${icon("sun")}</span><span class="eyebrow amber" style="flex-grow:1">Command the Morning</span>${icon("chev", "sm")}</span>
+        <span class="serif" style="font-size:20px;line-height:27px">${esc(t.morning.title)}</span>
+        <span class="small ink2">Pray it out loud before you step out. ${(t.morning.points || []).length} prayer points for the day ahead.</span>
+      </a>` : ""}
+
       <section class="card pad" id="decl" aria-labelledby="declH" style="display:flex;flex-direction:column;gap:12px">
         <div style="display:flex;align-items:center"><h2 id="declH" class="eyebrow spruce" style="flex-grow:1">Today’s Declaration</h2><span class="small muted">${esc(t.declaration.ref || "")}</span></div>
         <div class="serif decl-text" style="font-size:18px;line-height:29px;display:flex;flex-direction:column;gap:10px">${declPreview.map((l) => `<p data-tr>${esc(l)}</p>`).join("")}</div>

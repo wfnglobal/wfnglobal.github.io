@@ -208,7 +208,13 @@ body::before{
 .today-head{display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:28px;}
 .today-head h2{margin:0; font-size:1.7rem; color:var(--ink);}
 .today-date{font-size:13px; color:var(--ink-3);}
-.word-feature-grid{display:grid; grid-template-columns:1fr 1fr 1fr; gap:18px;}
+.word-feature-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px;}
+.wfn-card.morning-teaser-card{background:linear-gradient(160deg,#3A1E10 0%,#7A3A16 55%,#C8742A 100%); border-color:transparent;}
+.morning-teaser-card .decl-teaser-eyebrow{color:#FFD9A0;}
+.morning-teaser-card .decl-teaser-text{color:#FFF4E4;}
+.morning-teaser-card .decl-teaser-ref{color:#FFE3B8;}
+.morning-teaser-card .decl-teaser-link{color:#FFF4E4; border-color:rgba(255,244,228,0.4);}
+.morning-teaser-card .decl-teaser-link:hover{color:#FFD9A0; border-color:#FFD9A0;}
 @media (max-width:980px){ .word-feature-grid{grid-template-columns:1fr 1fr;} }
 @media (max-width:760px){ .word-feature-grid{grid-template-columns:1fr;} }
 .wfn-card{background:var(--surface); border:1px solid var(--border); border-radius:14px; box-shadow:0 1px 2px var(--shadow);}
@@ -780,6 +786,12 @@ body::before{
         <p class="decl-teaser-text" id="studyTeaserTitle">Which Soil Are You Today?</p>
         <span class="decl-teaser-ref" id="studyTeaserRef" style="color:#1F6E52;">LUKE 8:5-8, 11-15</span>
         <a href="/app/#/study" class="decl-teaser-link" id="studyTeaserLink">Read today's study &rarr;</a>
+      </div>
+      <div class="wfn-card decl-teaser-card morning-teaser-card">
+        <span class="decl-teaser-eyebrow">&#9728;&#65039; Command the Morning</span>
+        <p class="decl-teaser-text" id="morningTeaserTitle">Hast Thou Commanded the Morning?</p>
+        <span class="decl-teaser-ref" id="morningTeaserCount">15 PRAYER POINTS &middot; NEW EVERY MORNING</span>
+        <a href="/app/#/morning" class="decl-teaser-link">Pray it before you step out &rarr;</a>
       </div>
     </div>
   </div>
@@ -1946,6 +1958,13 @@ body::before{
         var firstLine = data.declaration.lines.filter(function (l) { return l !== ""; })[0];
         if (teaserText && firstLine) teaserText.textContent = '"' + firstLine + '"';
         if (teaserRef) teaserRef.textContent = data.declaration.ref;
+      }
+
+      if (data.morning && data.morning.title) {
+        var mTitleEl = document.getElementById("morningTeaserTitle");
+        var mCountEl = document.getElementById("morningTeaserCount");
+        if (mTitleEl) mTitleEl.textContent = data.morning.title;
+        if (mCountEl && Array.isArray(data.morning.points)) mCountEl.textContent = data.morning.points.length + " PRAYER POINTS \u00B7 NEW EVERY MORNING";
       }
 
       if (data.dreamFire) {

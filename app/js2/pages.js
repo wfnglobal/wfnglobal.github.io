@@ -33,6 +33,11 @@
         <span class="serif" style="font-size:21px;line-height:32px">${esc((ds[0] || [])[0] || "")}</span>
         <span style="display:flex;gap:8px;padding-top:4px"><span class="btn sm light">Declare it out loud</span></span>
       </a>
+      ${t.morning && t.morning.title ? `<a class="card pad" href="#/morning" style="display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink)">
+        <span style="display:flex;align-items:center;gap:8px"><span class="tile-ic c-amber">${icon("sun")}</span><span class="eyebrow amber" style="flex-grow:1">Command the Morning</span><span class="small muted">New every morning</span></span>
+        <span class="serif" style="font-size:20px;line-height:27px">${esc(t.morning.title)}</span>
+        <span class="small ink2">${(t.morning.points || []).length} prayer points to set your day before it sets you.</span>
+      </a>` : ""}
       <a class="card pad" href="#/prayer/request" style="display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)">
         <span class="tile-ic lg c-spruce">${icon("hand")}</span>
         <span style="display:flex;flex-direction:column;gap:3px;flex-grow:1"><span style="font:600 16px var(--sans)">Send a prayer request</span><span class="small ink2">Keep it private, or let the WFN prayer team stand with you</span></span>
@@ -239,6 +244,33 @@
     let arch = [];
     try { arch = (await W.getJSON("dream-archive.json")).prayers || []; } catch (e) {}
     main.innerHTML = W.topbar("Fire prayer archive", { back: "#/dreams" }) + `<div class="page tight"><div class="card list">${arch.map((a) => `<a class="row-link" href="#/dreams/fire/${a.id}"><span class="small muted" style="width:52px;flex-shrink:0">${esc(shortDate(a.id))}</span><span class="grow"><span class="label serif" style="font-size:16.5px">${esc(a.title)}</span><span class="hint">${(a.points || []).length} prayer points</span></span><span class="chev">${icon("chev", "xs")}</span></a>`).join("") || '<div class="empty">The archive is empty for now.</div>'}</div></div>`;
+  }
+
+  // ---------- Command the Morning ----------
+  // A fresh morning warfare prayer, written every night at 11:37pm Toronto
+  // time for the next morning (today.json "morning", archived newest first
+  // in morning-archive.json). #/morning, #/morning/<id>, #/morning/archive.
+  W.view("morning", async function (main, parts) {
+    if (parts[0] === "archive") return morningArchive(main);
+    const t = await W.today();
+    let p = t.morning || {};
+    let fromArchive = false;
+    if (parts[0]) { try { const a = ((await W.getJSON("morning-archive.json")).prayers || []).find((x) => x.id === parts[0]); if (a) { p = a; fromArchive = true; } } catch (e) {} }
+    if (!p.points || !p.points.length) { main.innerHTML = W.topbar("Command the Morning", { back: "#/prayer" }) + '<div class="page"><div class="empty">This morning’s prayer is on its way. Check back shortly.</div></div>'; return; }
+    main.innerHTML = W.topbar("Command the Morning", { back: fromArchive ? "#/morning/archive" : "#/prayer", right: `<button class="icon-btn" id="ml" aria-label="Listen" aria-pressed="false">${icon("listen")}</button>` }) + `
+    <div class="page" id="morn">
+      <div style="display:flex;flex-direction:column;gap:10px;padding:0 4px"><span class="eyebrow amber">${icon("sun", "xs")} ${esc(fromArchive ? "From the archive · " + (p.date || "") : (p.date || "This morning"))}</span><h2 class="serif" style="margin:0;font-weight:400;font-size:30px;line-height:37px">${esc(p.title)}</h2><p class="serif ink2" data-tr style="font-size:17px;line-height:28px">${esc(p.intro || "")}</p><div>${W.translateBtn("#morn")}</div></div>
+      <ol class="card points">${(p.points || []).map((x, i) => `<li><span class="n">${i + 1}</span><p data-tr>${esc(x)}</p></li>`).join("")}</ol>
+      <button class="btn lg block" id="mamen">Amen</button>
+      <a class="card pad-s" href="#/morning/archive" style="display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)"><span class="tile-ic c-amber">${icon("sun")}</span><span class="grow" style="flex-grow:1"><span style="font-weight:600">Command the Morning archive</span><br><span class="small muted">Every morning prayer so far</span></span>${icon("chev", "sm")}</a>
+    </div>`;
+    W.$("#ml").onclick = (e) => W.speak([p.title].concat(W.$$("#morn [data-tr]").map((x) => x.textContent)), e.currentTarget);
+    W.$("#mamen").onclick = () => W.toast("Amen. Go in His strength today.");
+  });
+  async function morningArchive(main) {
+    let arch = [];
+    try { arch = (await W.getJSON("morning-archive.json")).prayers || []; } catch (e) {}
+    main.innerHTML = W.topbar("Command the Morning archive", { back: "#/morning" }) + `<div class="page tight"><div class="card list">${arch.map((a) => `<a class="row-link" href="#/morning/${a.id}"><span class="small muted" style="width:52px;flex-shrink:0">${esc(shortDate(a.id))}</span><span class="grow"><span class="label serif" style="font-size:16.5px">${esc(a.title)}</span><span class="hint">${(a.points || []).length} prayer points</span></span><span class="chev">${icon("chev", "xs")}</span></a>`).join("") || '<div class="empty">The archive is empty for now.</div>'}</div></div>`;
   }
 
   // ---------- Library ----------

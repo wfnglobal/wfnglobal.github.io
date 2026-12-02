@@ -7,7 +7,7 @@
 // OneSignal.init() points serviceWorkerPath at this file for the same reason.
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 
-const CACHE_VERSION = "wfn-app-v109";
+const CACHE_VERSION = "wfn-app-v110";
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const BIBLE_CACHE = `${CACHE_VERSION}-bible`;
 
@@ -97,7 +97,7 @@ self.addEventListener("fetch", (event) => {
   // Today's content snapshot (verse/sermon/declaration): network-first,
   // so the website never shows yesterday's cached content — falls back to
   // cache only when offline.
-  if (url.pathname === "/app/data/today.json" || url.pathname === "/app/data/dream-archive.json") {
+  if (url.pathname === "/app/data/today.json" || url.pathname === "/app/data/dream-archive.json" || url.pathname === "/app/data/morning-archive.json") {
     event.respondWith(
       (async () => {
         const cache = await caches.open(BIBLE_CACHE);

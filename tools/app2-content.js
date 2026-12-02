@@ -4,7 +4,7 @@
 const fs = require("fs");
 const path = require("path");
 const src = fs.readFileSync(path.join(__dirname, "../app/js/app.js"), "utf8");
-const NAMES = ["VERSES", "DECLARATION", "NIGHT_PRAYER", "DREAM_FIRE_PRAYER", "SERMONS", "BIBLE_STUDY", "PRAYER_POINTS", "LIBRARY_BOOKS", "READING_PLANS"];
+const NAMES = ["VERSES", "DECLARATION", "NIGHT_PRAYER", "DREAM_FIRE_PRAYER", "MORNING_PRAYER", "SERMONS", "BIBLE_STUDY", "PRAYER_POINTS", "LIBRARY_BOOKS", "READING_PLANS"];
 function grab(name) {
   const m = new RegExp("(?:const|var|let)\\s+" + name + "\\s*=\\s*").exec(src);
   if (!m) throw new Error("missing " + name);

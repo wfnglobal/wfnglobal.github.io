@@ -400,6 +400,7 @@
     if (/\b(bible )?study\b/.test(body)) { const s = (C.BIBLE_STUDY || [])[0]; go("#/study/" + s.slug); readSoon(); return `Opening today’s Bible study, ${s.title}. Reading it now.`; }
     if (/\bdeclaration\b/.test(body) || (/\bprayer\b/.test(body) && /\btoday\b/.test(body))) { go("#/prayer/declaration"); readSoon(); return "Opening today’s declaration, and reading it now."; }
     if (/\bnight prayer\b/.test(body)) { go("#/prayer/night"); readSoon(); return "Opening the night prayer."; }
+    if (/\b(morning prayer|command the morning)\b/.test(body)) { go("#/morning"); readSoon(); return "Opening Command the Morning."; }
     if (/\b(fire prayer|dream)/.test(body)) { go("#/dreams/fire"); readSoon(); return "Opening tonight’s fire prayer."; }
     if (/\bprayer request\b/.test(body)) { go("#/prayer/request"); return "Opening a new prayer request."; }
     if (/\bprayer\b/.test(body) && !/\bbook of\b/.test(body)) { go("#/prayer"); return "Opening Prayer."; }

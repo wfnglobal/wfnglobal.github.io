@@ -282,3 +282,144 @@ The friend who texts "we need to catch up soon" every few months. You both mean 
 "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend." — Proverbs 27:17
 
 Reply with their name and actually text them today.
+
+## December 3
+
+### Morning (6-8am): Career/Hope: The old teammate's promotion post before your coffee's made
+
+6:47am. Coffee not even made yet, and someone from your old team just posted "thrilled to announce my promotion."
+
+Breathe. Their lifted hand isn't your lowered one.
+
+"The LORD maketh poor, and maketh rich: he bringeth low, and lifteth up." — 1 Samuel 2:7
+
+He's not done writing your story yet. Reply with what you're still believing Him for.
+
+### Midday (12-1pm): Work (humor): The "quick thing" that ate your lunch hour
+
+Your calendar said "free, 12–1pm."
+Someone said "quick thing" at 11:58.
+
+It's now 12:47. You've eaten four crackers and answered one question with your whole soul.
+
+Drop a 🙏 if lunch is theoretical at your job today — then actually say one real sentence to God before you open Slack again.
+
+### Evening (8-9pm): Grief/Family: Setting the table and reaching for one more plate
+
+Setting the table tonight and your hand still reaches for one more plate before your head catches up.
+
+Grief doesn't take December off just because everyone else is decorating.
+
+"Then we which are alive and remain shall be caught up together with them in the clouds, to meet the Lord in the air: and so shall we ever be with the Lord." — 1 Thessalonians 4:17
+
+This isn't goodbye forever. Save this for the night you need it again.
+
+### 1. Prayer life: A short prayer to pray along with right now
+
+A short prayer before you keep moving today:
+
+Lord, You see what I haven't said out loud — the thing I'm tired of carrying, the person I miss, the answer I'm still waiting on. I'm not asking You to explain it. I'm asking You to hold it with me.
+
+Give me enough grace for today. Not the whole year. Just today. Amen.
+
+Pray this with me — reply "amen."
+
+### 2. Comfort (pure shoulder, no verse): Smiling in every photo, meaning about half of them
+
+If you smiled in every photo today and meant about half of them — I see you.
+
+You don't have to explain why you're tired. You don't have to perform okay for one more person today.
+
+You're not falling behind. You're just carrying more than shows up in pictures.
+
+This one's just for you. Save it for the day you need the reminder.
+
+### 3. Prayer life (explicit prayer nudge): Say His name for ten seconds, right now
+
+Stop scrolling for ten seconds.
+
+Say His name. Just His name. Then tell Him the one thing you haven't said out loud today.
+
+"I have called upon thee, for thou wilt hear me, O God: incline thine ear unto me, and hear my speech." — Psalm 17:6
+
+He's not busy. Do it right now — then come back and tell me you did.
+
+### 4. Health: The doctor's-appointment sentence you've rehearsed but not booked
+
+You've rehearsed the sentence for the doctor three times in your head and still haven't booked the appointment.
+
+Booking it isn't weakness. It's wisdom. Please go.
+
+"Then shall thy light break forth as the morning, and thine health shall spring forth speedily." — Isaiah 58:8
+
+Tag someone who needs to hear "book the appointment" today.
+
+### 5. Money: Doing December's math before you open the banking app
+
+You did the math on December before you even opened the banking app this morning.
+
+School fees. Gifts. That one relative who "forgot" to pay you back since August.
+
+"Honour the LORD with thy substance, and with the firstfruits of all thine increase." — Proverbs 3:9
+
+Not about having extra — about trusting Him with what's actually there. Reply with just the first digit of what you're believing Him to stretch 😅
+
+### 6. Marriage: Typing "fine" three hours after the argument
+
+Three hours after the argument and you're still typing "fine" like it settles anything.
+
+Marriage was never meant to be carried solo, especially not through a cold shoulder.
+
+"For if they fall, the one will lift up his fellow." — Ecclesiastes 4:10
+
+Put the phone down and go say the real sentence instead of the short one.
+
+### 7. Singleness: The blank "+1" line on the Christmas card list, year four
+
+Christmas card list again, and the "+1" line sits blank for the fourth year running.
+
+Blank isn't the same as empty. You are fully seen, fully loved, right now — not "once you're paired."
+
+"I have loved thee with an everlasting love: therefore with lovingkindness have I drawn thee." — Jeremiah 31:3
+
+Repost if you needed the reminder that blank isn't empty.
+
+### 8. Waiting: Refreshing the portal you checked an hour ago
+
+Refreshing the portal you checked an hour ago, hoping something changed. Nothing did.
+
+Waiting isn't wasted time. It's the part of the story He's still writing while you can't see the page.
+
+"Neither hath the eye seen, O God, beside thee, what he hath prepared for him that waiteth for him." — Isaiah 64:4
+
+Tag someone who's been waiting since January.
+
+### 9. Trust: The plan you've rewritten for the fifth time this year
+
+The plan you rewrote for the fifth time this year, taped back together with hope and a prayer.
+
+You don't need a perfect plan. You need your eyes on the right Person.
+
+"Neither know we what to do: but our eyes are upon thee." — 2 Chronicles 20:12
+
+Save this prayer for the next decision you can't see the end of.
+
+### 10. Purpose/Hope: Wondering if "stuck" is just what life feels like now
+
+Quietly wondering if this is just what life is supposed to feel like right now — stuck between who you were and whoever you're becoming.
+
+It's not. You were called on purpose, not by accident.
+
+"Called us with an holy calling, not according to our works, but according to his own purpose and grace." — 2 Timothy 1:9
+
+Save this for the next time "stuck" starts to feel permanent.
+
+### 11. Living abroad: Explaining, again, why you can't "just pop home for the weekend"
+
+Explaining, again, why you can't "just pop home for the weekend" to someone who's never had to check flight prices before saying yes to anything.
+
+You're not rootless. You're just not fully home yet — not here, not there either.
+
+"But now they desire a better country, that is, an heavenly." — Hebrews 11:16
+
+Tag someone else building a life far from where they started.

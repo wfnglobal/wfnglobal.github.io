@@ -482,4 +482,36 @@ back, and nothing echoes today's sermon/study/Fire Prayer verses (Romans
 | 10 | Prayer life (explicit prayer nudge): Flip five stress-scrolls into one real prayer | Isaiah 65:24 |
 | 11 | Friendship: "We need to catch up soon," never booked | Proverbs 27:17 |
 
+## December 3, 2026
+
+14 posts today (3 anchors + 11 more), a Thursday (today's sermon is Joshua
+14:10-12, "Give Me This Mountain," tonight's Fire Prayer is on Psalm 124:7,
+and this morning's Command-the-Morning post used Deuteronomy 28:6), continuing
+the daily volume standard ("I insisted on at least 10 content posts a day")
+with a deliberate mix of formats — a pure prayer, a pure comfort/shoulder
+post, an explicit prayer nudge, a humor post, and a spread across career,
+grief, health, money, marriage, singleness, waiting, trust, purpose and
+living abroad — so nothing repeats the "Fear says / Faith says / God says"
+or hook-verse-Pray-save shape back to back, and nothing echoes today's
+sermon/fire-prayer/morning-prayer verses (Joshua 14:11, Psalm 124:7,
+Deuteronomy 28:6) or yesterday's sermon/study verses (Romans 8:26-27, John
+3:3). Full post text also in `social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Career/Hope: The old teammate's promotion post before your coffee's made | 1 Samuel 2:7 |
+| Midday | Work (humor): The "quick thing" that ate your lunch hour | (none: humor, prayer nudge) |
+| Evening | Grief/Family: Setting the table and reaching for one more plate | 1 Thessalonians 4:17 |
+| 1 | Prayer life: A short prayer to pray along with right now | (none: the post is the prayer itself) |
+| 2 | Comfort (pure shoulder, no verse): Smiling in every photo, meaning about half of them | (none: comfort only) |
+| 3 | Prayer life (explicit prayer nudge): Say His name for ten seconds, right now | Psalm 17:6 |
+| 4 | Health: The doctor's-appointment sentence you've rehearsed but not booked | Isaiah 58:8 |
+| 5 | Money: Doing December's math before you open the banking app | Proverbs 3:9 |
+| 6 | Marriage: Typing "fine" three hours after the argument | Ecclesiastes 4:10 |
+| 7 | Singleness: The blank "+1" line on the Christmas card list, year four | Jeremiah 31:3 |
+| 8 | Waiting: Refreshing the portal you checked an hour ago | Isaiah 64:4 |
+| 9 | Trust: The plan you've rewritten for the fifth time this year | 2 Chronicles 20:12 |
+| 10 | Purpose/Hope: Wondering if "stuck" is just what life feels like now | 2 Timothy 1:9 |
+| 11 | Living abroad: Explaining, again, why you can't "just pop home for the weekend" | Hebrews 11:16 |
+
 <!-- Next batch appends below this line. Keep the table format. -->

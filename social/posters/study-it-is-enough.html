@@ -1,0 +1,150 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN Bible study poster - It Is Enough (1 Kings 19:3-13), Dec 3, 2026 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0B0603;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0B0603;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FBE8C8; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(255,196,122,0.45); background:rgba(42,20,8,0.5); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFC56B; box-shadow:0 0 12px 3px #FFC56B;}
+  .copy{position:absolute; left:0; right:0; top:790px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(255,214,166,0.88);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:118px; line-height:0.94; letter-spacing:-0.035em; color:#FBF1E0; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFEFD9 0%,#FFB26B 40%,#E8713C 75%,#A83D1E 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(232,113,60,0.4)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:830px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(245,232,216,0.88);}
+  .sub b{color:#FFC56B; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(250,236,214,0.92); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8C77E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#1A1405; background:linear-gradient(180deg,#FFE7A6,#E9B24F); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,178,79,0.6);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#130B22"/><stop offset="0.24" stop-color="#3B2142"/><stop offset="0.42" stop-color="#8C4A4A"/><stop offset="0.58" stop-color="#D98A4B"/><stop offset="0.74" stop-color="#F7CE8C"/><stop offset="1" stop-color="#FCE1AE"/>
+    </linearGradient>
+    <linearGradient id="duneFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A3426"/><stop offset="1" stop-color="#231509"/></linearGradient>
+    <linearGradient id="duneMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#301E12"/><stop offset="1" stop-color="#160D06"/></linearGradient>
+    <linearGradient id="duneFore" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C110A"/><stop offset="1" stop-color="#0A0603"/></linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF6DC"/><stop offset="0.35" stop-color="#FFC977" stop-opacity="0.65"/><stop offset="1" stop-color="#FFC977" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ember" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE3A8"/><stop offset="0.3" stop-color="#FF9A42" stop-opacity="0.8"/><stop offset="1" stop-color="#FF6A2A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sunglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE9BC" stop-opacity="0.9"/><stop offset="1" stop-color="#FFE9BC" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B0603" stop-opacity="0"/><stop offset="1" stop-color="#0B0603"/></linearGradient>
+    <filter id="b8"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="b3"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="1080" height="800" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <ellipse cx="575" cy="560" rx="340" ry="230" fill="url(#sunglow)" opacity="0.6"/>
+  <!-- far wilderness ridge -->
+  <path d="M0 600 C160 578 300 592 460 574 C620 556 760 582 920 566 C1000 558 1040 568 1080 561 L1080 800 L0 800Z" fill="url(#duneFar)" opacity="0.9"/>
+  <!-- mid dune -->
+  <path d="M0 650 C180 622 340 640 520 622 C680 606 820 630 1080 608 L1080 800 L0 800Z" fill="url(#duneMid)"/>
+  <!-- foreground dune, where the tree stands -->
+  <path d="M0 800 C140 722 340 690 560 680 C760 671 920 690 1080 666 L1080 800Z" fill="url(#duneFore)"/>
+  <!-- the broom tree and the two figures -->
+  <g id="scene"></g>
+  <rect y="690" width="1080" height="112" fill="url(#fade)"/>
+  <rect y="800" width="1080" height="550" fill="#0B0603"/>
+
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Daily Bible Study</div>
+</div>
+<div class="copy">
+  <div class="kicker">1 Kings 19 &middot; Elijah under the tree</div>
+  <h1>It is<em>enough.</em></h1>
+  <p class="sub">The day after he called down fire, he begged God to let him die &mdash; <b>and heaven's first answer wasn't a sermon. It was breakfast.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;Why art thou cast down, O my soul? &hellip; hope thou in God.&rdquo;<span>Psalm 42:11</span></div>
+  <div class="btn"><span class="l1">Study it today &rarr;</span><span class="l2">wfnglobal.org/study</span></div>
+</div>
+</div>
+<script>
+  let s = 11; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || document.querySelector("svg.art")).appendChild(e); return e; }
+
+  // sparse pre-dawn stars, fading out toward the glowing horizon
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 70; i++) { const y = r() * 320; el("circle", { cx: r() * 1080, cy: y, r: (r() * 1.2 + 0.3).toFixed(2), fill: "#F3E6D8", opacity: (0.15 + r() * 0.5 * (1 - y / 360)).toFixed(2) }, stars); }
+
+  const scene = document.getElementById("scene");
+
+  // the broom tree: a tall, gnarled, sparse trunk forking into bare branches
+  const tx = 560, ty = 686;
+  el("path", { d: `M${tx} ${ty} C${tx - 7} ${ty - 58} ${tx + 14} ${ty - 104} ${tx - 2} ${ty - 158}`, stroke: "#140B06", "stroke-width": 15, "stroke-linecap": "round", fill: "none" }, scene);
+  const branches = [
+    [tx - 2, ty - 158, tx - 46, ty - 196, tx - 100, ty - 216],
+    [tx - 2, ty - 158, tx + 36, ty - 198, tx + 84, ty - 212],
+    [tx + 8, ty - 158, tx - 2, ty - 198, tx - 10, ty - 248],
+    [tx + 10, ty - 108, tx + 58, ty - 128, tx + 104, ty - 120],
+    [tx - 12, ty - 100, tx - 56, ty - 116, tx - 104, ty - 102],
+    [tx - 2, ty - 158, tx + 16, ty - 206, tx + 30, ty - 250],
+  ];
+  branches.forEach((b) => { el("path", { d: `M${b[0]} ${b[1]} Q${b[2]} ${b[3]} ${b[4]} ${b[5]}`, stroke: "#140B06", "stroke-width": 6, "stroke-linecap": "round", fill: "none" }, scene); });
+  // sparse tufts of foliage at the branch ends
+  [[-100, -216], [84, -212], [-10, -248], [104, -120], [-104, -102], [30, -250]].forEach((p) => {
+    for (let i = 0; i < 7; i++) el("circle", { cx: tx + p[0] + (r() - 0.5) * 34, cy: ty + p[1] + (r() - 0.5) * 26, r: r() * 5 + 2, fill: "#1A0F08" }, scene);
+  });
+
+  // Elijah, collapsed at the foot of the tree
+  const ex = 428, ey = 686;
+  el("ellipse", { cx: ex + 14, cy: ey + 14, rx: 128, ry: 24, fill: "#060302", opacity: 0.55, filter: "url(#b8)" }, scene); // ground shadow
+  el("path", {
+    d: `M${ex - 70} ${ey - 4}
+        C${ex - 50} ${ey - 28} ${ex - 10} ${ey - 34} ${ex + 22} ${ey - 22}
+        C${ex + 48} ${ey - 14} ${ex + 70} ${ey - 2} ${ex + 86} ${ey + 10}
+        C${ex + 66} ${ey + 22} ${ex + 32} ${ey + 26} ${ex - 2} ${ey + 20}
+        C${ex - 32} ${ey + 14} ${ex - 58} ${ey + 12} ${ex - 70} ${ey - 4} Z`,
+    fill: "#120A06",
+  }, scene); // curled, exhausted body
+  el("circle", { cx: ex - 82, cy: ey - 10, r: 20, fill: "#120A06" }, scene); // head, turned down
+  el("path", { d: `M${ex + 54} ${ey - 12} C${ex + 74} ${ey - 24} ${ex + 90} ${ey - 16} ${ex + 96} ${ey + 2}`, stroke: "#120A06", "stroke-width": 10, "stroke-linecap": "round", fill: "none" }, scene); // outstretched arm
+
+  // the cruse of water and the cake on the coals, by his head
+  el("circle", { cx: ex - 140, cy: ey + 16, r: 24, fill: "url(#ember)" }, scene);
+  el("ellipse", { cx: ex - 140, cy: ey + 18, rx: 11, ry: 6, fill: "#3A1A08" }, scene);
+  el("ellipse", { cx: ex - 110, cy: ey + 6, rx: 12, ry: 17, fill: "#1A100A" }, scene);
+
+  // the angel, kneeling beside him, haloed, reaching with bread
+  const ax = 648, ay = 606;
+  el("circle", { cx: ax - 8, cy: ay - 50, r: 118, fill: "url(#halo)" }, scene);
+  // wings, swept up and back
+  el("path", { d: `M${ax + 16} ${ay - 26} C${ax + 78} ${ay - 70} ${ax + 132} ${ay - 46} ${ax + 156} ${ay + 10} C${ax + 112} ${ay - 6} ${ax + 68} ${ay + 4} ${ax + 26} ${ay + 30} Z`, fill: "#241406", opacity: 0.94 }, scene);
+  el("path", { d: `M${ax - 14} ${ay - 20} C${ax - 64} ${ay - 50} ${ax - 108} ${ay - 24} ${ax - 126} ${ay + 26} C${ax - 88} ${ay + 6} ${ax - 48} ${ay + 12} ${ax - 14} ${ay + 32} Z`, fill: "#1C0F05", opacity: 0.92 }, scene);
+  // robed, kneeling body
+  el("path", { d: `M${ax - 30} ${ay + 104} C${ax - 38} ${ay + 30} ${ax - 22} ${ay - 26} ${ax} ${ay - 34} C${ax + 26} ${ay - 26} ${ax + 38} ${ay + 28} ${ax + 34} ${ay + 104} Z`, fill: "#17100A" }, scene);
+  el("circle", { cx: ax, cy: ay - 54, r: 22, fill: "#17100A" }, scene);
+  // extended arm offering bread toward Elijah
+  el("path", { d: `M${ax - 22} ${ay - 2} C${ax - 70} ${ay + 10} ${ax - 108} ${ay + 20} ${ax - 134} ${ay + 16}`, stroke: "#17100A", "stroke-width": 11, "stroke-linecap": "round", fill: "none" }, scene);
+  el("circle", { cx: ax - 142, cy: ay + 15, r: 13, fill: "#2A1A0C" }, scene);
+
+</script>
+</body></html>

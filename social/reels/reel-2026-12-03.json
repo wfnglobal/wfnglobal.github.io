@@ -1,0 +1,15 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "Maybe you buried a dream a long time ago because it took longer than you expected, and calling it unrealistic was easier than admitting it still hurt.", "visual": "shelved" },
+    { "text": "Caleb didn't do that. At eighty-five, he stood at the foot of the one hill everyone else was still afraid of, holding on to a promise God made him forty-five years earlier.", "visual": "calebstand" },
+    { "text": "Now therefore give me this mountain, whereof the LORD spake in that day.", "visual": "giantsridge", "scripture": true },
+    { "text": "The giants were never the problem. They were proof the land was worth having. Whatever mountain you handed back, it is not too late to ask for it again. In Jesus' name, amen.", "visual": "mountaintaken" }
+  ],
+  "bold": "it is not too late to ask for it again",
+  "title": "Word and Faith Network",
+  "subtitle": "Give Me This Mountain",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A four-scene illustrated short film on Joshua 14:10-12: a shadowed study where a rolled map is tied off and pushed to the back of a dusty shelf, a lone elderly figure standing at the foot of a mountain in bronze sunrise light, a plum-and-apricot dawn revealing a fortified hill city with three giant silhouettes looming on its ramparts, and a gold-flooded summit where the same figure stands with arms lifted, the climb finally made."
+}

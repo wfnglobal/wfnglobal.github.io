@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "Thy shoes shall be iron and brass; and as thy days, so shall thy strength be.", ref: "Deuteronomy 33:25" },
     { text: "Trust in him at all times; ye people, pour out your heart before him: God is a refuge for us. Selah.", ref: "Psalm 62:8" },
     { text: "Thou crownest the year with thy goodness; and thy paths drop fatness.", ref: "Psalm 65:11" },
     { text: "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.", ref: "2 Corinthians 5:17" },
@@ -106,21 +107,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I am not praying alone!",
-      "When my words run out, Your Spirit takes hold of the other end of my burden!",
-      "My sigh is a prayer, and heaven hears it!",
+      "Father, I declare today that my promise has not expired!",
+      "The LORD has kept me alive, as He said — and He kept me for a reason!",
+      "The wilderness I did not choose cannot cancel the word I was given!",
       "",
-      "The Spirit makes intercession for me according to the will of God!",
-      "Every tear I cried in secret is in Your bottle and written in Your book!",
-      "Christ ever lives to intercede for me — I will not be forgotten!",
+      "As my strength was then, even so is my strength now!",
+      "As my days, so shall my strength be!",
+      "I am planted in the house of the LORD, and I will still bring forth fruit!",
       "",
-      "I pour out my heart before You, for You are my refuge!",
-      "I will trust You at all times — in the silence and in the storm!",
-      "I may not know what to pray, but I know all things are working together for my good!",
+      "I will wholly follow the LORD, and I will not settle for the flat land!",
+      "Every giant on my mountain is proof the land is worth having!",
+      "If the LORD be with me, I shall drive them out, as the LORD said!",
       "",
-      "Save this. Speak it over your house today. My words may run out, but His never do — the Spirit is praying, the Father is listening, and my answer is on the way! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. It is not too late and I am not too old — give me this mountain, giants and all! In Jesus' mighty name, amen!"
     ],
-    ref: "Romans 8:26-27; Psalm 62:8"
+    ref: "Joshua 14:10-12; Deuteronomy 33:25"
   };
 
   // Night Prayer, shown on Home stacked behind the Verse of the Day card —
@@ -194,6 +195,7 @@
   };
 
   const SERMONS = [
+    { slug: "give-me-this-mountain", title: "Give Me This Mountain", ref: "Joshua 14:10-12", date: "December 3, 2026", excerpt: "Forty-five years after God promised him Hebron, an eighty-five-year-old Caleb stepped forward and asked for the hardest hill in the land — the one with the giants that had scared a whole generation. The promise hadn't expired. Neither had he." },
     { slug: "groanings-which-cannot-be-uttered", title: "Groanings Which Cannot Be Uttered", ref: "Romans 8:26-27", date: "December 2, 2026", excerpt: "Some nights you kneel down and nothing comes out — no words, just a sigh. Paul says that isn't failed prayer. The Spirit Himself takes hold of the other end of your burden and prays for you with groanings which cannot be uttered." },
     { slug: "from-this-day-will-i-bless-you", title: "From This Day Will I Bless You", ref: "Haggai 2:18-19", date: "December 1, 2026", excerpt: "They worked harder than ever and kept pouring their wages into a bag with holes. Then they put God's house first again — and before one seed came up, God named the date: from this day will I bless you." },
     { slug: "behold-i-will-do-a-new-thing", title: "Behold, I Will Do a New Thing", ref: "Isaiah 43:18-19", date: "November 30, 2026", excerpt: "Israel sat in exile rehearsing the Red Sea like it was the last good thing God would ever do. Then God told them to stop staring at yesterday — even His own yesterday: Behold, I will do a new thing; now it shall spring forth — a way in the wilderness, and rivers in the desert." },

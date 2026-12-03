@@ -1,0 +1,121 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning (daily). Reference template: copy it to social/x/morning-poster-YYYY-MM-DD.html, draw a NEW scene and palette each day, keep the lockup, chip, CTA bar and size. -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0B1822;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0B1822;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(30,14,18,0.55); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:830px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#F2BE72;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:86px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFF6DF 0%,#FFE0A0 34%,#F6B65A 66%,#E5853A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,214,140,0.38)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFE09A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:24px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F2BE72;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5A78"/><stop offset="0.35" stop-color="#6FA3B8"/><stop offset="0.62" stop-color="#F3C99A"/><stop offset="0.8" stop-color="#FFE3A8"/><stop offset="1" stop-color="#FFF4D6"/></linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFDF2"/><stop offset="0.25" stop-color="#FFF0C2"/><stop offset="0.55" stop-color="#FFD58A" stop-opacity="0.5"/><stop offset="1" stop-color="#FFC06A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9DB59A"/><stop offset="1" stop-color="#7E9C83"/></linearGradient>
+    <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E8F6E"/><stop offset="1" stop-color="#4E6F57"/></linearGradient>
+    <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3F6150"/><stop offset="1" stop-color="#27443A"/></linearGradient>
+    <linearGradient id="road" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFE7B0"/><stop offset="1" stop-color="#FFF8E6"/></linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B1822"/><stop offset="0.5" stop-color="#132634"/><stop offset="1" stop-color="#0B1822"/></linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9B66A"/><stop offset="0.12" stop-color="#5B3B22"/><stop offset="1" stop-color="#2A1A10"/></linearGradient>
+    <linearGradient id="spill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD48A" stop-opacity="0.5"/><stop offset="1" stop-color="#FFE2A0" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1822" stop-opacity="0"/><stop offset="1" stop-color="#0B1822"/></linearGradient>
+    <clipPath id="door"><path d="M330 800 L330 330 Q330 200 540 200 Q750 200 750 330 L750 800Z"/></clipPath>
+  </defs>
+  <rect width="1080" height="1350" fill="#0B1822"/>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#F7C980" stop-opacity="0.32"/><stop offset="1" stop-color="#F7C980" stop-opacity="0"/></radialGradient>
+  <ellipse cx="540" cy="520" rx="560" ry="460" fill="url(#glow)"/>
+  <!-- the view through the open door -->
+  <g clip-path="url(#door)">
+    <rect x="300" y="180" width="480" height="640" fill="url(#sky)"/>
+    <g id="rays"></g>
+    <circle cx="540" cy="560" r="260" fill="url(#sun)"/>
+    <circle cx="540" cy="572" r="62" fill="#FFFBEC"/>
+    <path d="M300 590 C380 556 450 566 520 586 C600 560 690 548 780 580 L780 820 L300 820Z" fill="url(#h1)"/>
+    <path d="M300 640 C370 610 440 618 500 640 C560 660 640 618 780 630 L780 820 L300 820Z" fill="url(#h2)"/>
+    <path d="M300 700 C360 680 420 690 470 706 C560 732 660 680 780 690 L780 820 L300 820Z" fill="url(#h3)"/>
+    <!-- the road winding out toward the sunrise -->
+    <path d="M410 800 C450 760 520 744 560 718 C600 692 520 668 532 640 C540 620 556 606 548 594 L552 594 C566 606 556 622 552 642 C546 668 628 690 594 722 C560 754 640 776 700 800Z" fill="url(#road)"/>
+    <path d="M555 800 C560 770 575 748 578 722" fill="none" stroke="#E6B061" stroke-width="3" stroke-dasharray="10 12" opacity="0.6"/>
+    <g id="birds" fill="none" stroke="#1E3A48" stroke-width="2.4" stroke-linecap="round" opacity="0.75"></g>
+  </g>
+  <!-- door frame glow -->
+  <path d="M330 800 L330 330 Q330 200 540 200 Q750 200 750 330 L750 800" fill="none" stroke="#F3C27A" stroke-width="5" opacity="0.9"/>
+  <path d="M312 800 L312 326 Q312 182 540 182 Q768 182 768 326 L768 800" fill="none" stroke="#F3C27A" stroke-width="1.5" opacity="0.35"/>
+  <!-- the door itself, swung wide open inward -->
+  <path d="M750 222 L880 172 L880 852 L750 800Z" fill="url(#leaf)"/>
+  <path d="M750 222 L880 172 L880 852 L750 800Z" fill="none" stroke="#F3C27A" stroke-width="2" opacity="0.6"/>
+  <g fill="none" stroke="#F3C27A" stroke-width="1.4" opacity="0.35">
+    <path d="M774 280 L856 250 L856 470 L774 486Z"/><path d="M774 530 L856 524 L856 806 L774 770Z"/>
+  </g>
+  <circle cx="850" cy="508" r="6.5" fill="#F6CF86"/>
+  <!-- threshold and the light pouring in across the floor -->
+  <rect x="320" y="796" width="440" height="10" rx="3" fill="#F3C27A" opacity="0.85"/>
+  <path d="M330 806 L750 806 L1000 1350 L80 1350Z" fill="url(#spill)" opacity="0.55"/>
+  <rect y="900" width="1080" height="450" fill="url(#fade)" opacity="0.85"/>
+</svg>
+
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">Deuteronomy 28:6 &middot; Out the Door</div>
+  <h1>Blessed when<em>you go out.</em></h1>
+  <p class="sub">Fifteen fiery points for the road ahead: angels on your commute, the blood over your home, every enemy fleeing seven ways. <b>Pray it before you step out.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;They shall come out against thee one way, and flee before thee seven ways.&rdquo;<span>Deuteronomy 28:7</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1203; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const ra = document.getElementById("rays");
+  for (let i = 0; i < 22; i++) { const a = Math.PI + (i + 0.5) / 22 * Math.PI;
+    el("path", { d: `M540 572 L${(540 + Math.cos(a) * 520).toFixed(0)} ${(572 + Math.sin(a) * 520).toFixed(0)}`, stroke: "#FFF6DA", "stroke-width": (2 + r() * 5).toFixed(1), opacity: (0.08 + r() * 0.14).toFixed(2), fill: "none" }, ra); }
+  const bd = document.getElementById("birds");
+  [[600,420,14],[630,398,11],[652,430,9],[470,450,8]].forEach(([x,y,w]) => el("path", { d: `M${x-w} ${y-w*0.35} Q${x-w*0.45} ${y-w*0.7} ${x} ${y} Q${x+w*0.45} ${y-w*0.7} ${x+w} ${y-w*0.35}` }, bd));
+</script>
+</div></body></html>

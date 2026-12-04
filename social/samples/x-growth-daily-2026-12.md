@@ -423,3 +423,137 @@ You're not rootless. You're just not fully home yet — not here, not there eith
 "But now they desire a better country, that is, an heavenly." — Hebrews 11:16
 
 Tag someone else building a life far from where they started.
+
+## December 4
+
+### Morning (6-8am): Work/Fear: The "can we hop on a call" message before your coffee's ready
+
+The Slack message says "can we hop on a quick call" and it's 7:14am on a Friday.
+
+Your stomach drops before your coffee's even ready.
+
+"The righteous cry, and the LORD heareth, and delivereth them out of all their troubles." — Psalm 34:17
+
+Reply "heard" if He's already working on your behalf before that call even starts.
+
+### Midday (12-1pm): Money: Doing quiet math in the checkout line
+
+Doing quiet math in the checkout line, card already tapped before the total even loads.
+
+God isn't short on what you need. He's just waiting for you to stop panicking long enough to receive it.
+
+"...prove me now herewith, saith the LORD of hosts, if I will not open you the windows of heaven, and pour you out a blessing, that there shall not be room enough to receive it." — Malachi 3:10
+
+Type "open" if you're believing God to stretch what's left this month.
+
+### Evening (8-9pm): Grief/Family: Almost calling them with good news, out of habit
+
+You got good news today and your thumb was halfway to their contact before you remembered.
+
+That reflex doesn't mean you're not healing. It means you loved well.
+
+"But now he is dead... I shall go to him, but he shall not return to me." — 2 Samuel 12:23
+
+Tell us who you almost called tonight. We'll hold that name with you.
+
+### 1. Prayer life: A prayer to pray along with before the weekend starts
+
+Pray this with me before the weekend starts:
+
+Lord, thank You for this week, even the parts I didn't enjoy. Quiet the noise in my head tonight. Go ahead of me into tomorrow. Mend what I can't fix myself. Watch over the people I love who are far from me right now. In Jesus' name, amen.
+
+If you prayed that, reply "amen" so I know I wasn't praying alone.
+
+### 2. Comfort (pure shoulder, no verse): Saying "I'm okay" and meaning it less each time
+
+You said "I'm okay" four times today and meant it a little less every time you said it.
+
+You don't have to perform fine for me. Just sit here a second. You're not as alone in this as it feels tonight.
+
+Like this if today was heavier than it looked from the outside.
+
+### 3. Prayer life (explicit prayer nudge): Stop scrolling for ten seconds, right now
+
+Stop scrolling for ten seconds. Close your eyes. Say whatever's actually true right now, out loud, to Him — not the polished version.
+
+"Evening, and morning, and at noon, will I pray, and cry aloud: and he shall hear my voice." — Psalm 55:17
+
+Reply "prayed" when you're done. I mean it — actually do it first.
+
+### 4. Family (humor): The aunty whose "call me when you're free" means right now
+
+Aunty: "call me when you're free 😊"
+
+Also aunty, 90 seconds later: "u don't see my message?"
+
+There is no "when you're free." There is only now. 😂
+
+Tag the aunty who invented this.
+
+### 5. Singleness (humor): Mum's "so, nothing new?" on the fourth call this week
+
+Mum, every single call this month: "so... nothing new?"
+
+Me: "Mum, we spoke Tuesday."
+
+Mum: "a lot can happen in three days."
+
+Reply with how many times this has happened to you in December alone.
+
+### 6. Career/Hope: Checking if this is finally the week they reply
+
+Opening your email before anything else, again, to see if this is finally the week they reply.
+
+Nothing yet. Still.
+
+"Be ye strong therefore, and let not your hands be weak: for your work shall be rewarded." — 2 Chronicles 15:7
+
+Save this for the next time you check that inbox.
+
+### 7. Health: Finally still enough on a Friday night to feel the ache you ignored all week
+
+Friday night, finally still enough to notice the ache you've been too busy to feel all week.
+
+Book the appointment. Don't just pray about it and keep moving.
+
+"Daughter, thy faith hath made thee whole; go in peace, and be whole of thy plague." — Mark 5:34
+
+Type "booking it" if this is your sign.
+
+### 8. Waiting: The phone buzz you hope is finally the offer
+
+Your phone buzzes and for half a second you think it's finally the offer.
+
+It's a promo code. Again.
+
+"I wait for the LORD, my soul doth wait, and in his word do I hope." — Psalm 130:5
+
+Type "still waiting" and let's hope together.
+
+### 9. Marriage: Snapping at them over something work did to you hours earlier
+
+You snapped at them tonight over something work did to you three hours earlier. They just asked if you wanted tea.
+
+"A wrathful man stirreth up strife: but he that is slow to anger appeaseth strife." — Proverbs 15:18
+
+Apologize before you sleep. Not tomorrow. Tonight.
+
+### 10. Singleness: Watching your friend's proposal video for the third time
+
+Watching your friend's proposal video for the third time. Genuinely happy for her. Also quietly aching for you.
+
+Both can be true. Neither makes you bitter.
+
+"Strength and honour are her clothing; and she shall rejoice in time to come." — Proverbs 31:25
+
+Repost if you can hold joy for someone else and hope for yourself at the same time.
+
+### 11. Living abroad: Converting the price of garri into your old currency
+
+Converting the price of a bag of garri into your old currency in your head, in the middle of the store, and wincing audibly.
+
+This isn't home. It's just where you're planted right now.
+
+"For here have we no continuing city, but we seek one to come." — Hebrews 13:14
+
+Tag someone doing currency math in the grocery aisle tonight.

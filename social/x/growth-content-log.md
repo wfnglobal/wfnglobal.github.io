@@ -514,4 +514,37 @@ Deuteronomy 28:6) or yesterday's sermon/study verses (Romans 8:26-27, John
 | 10 | Purpose/Hope: Wondering if "stuck" is just what life feels like now | 2 Timothy 1:9 |
 | 11 | Living abroad: Explaining, again, why you can't "just pop home for the weekend" | Hebrews 11:16 |
 
+## December 4, 2026
+
+14 posts today (3 anchors + 11 more), a Friday (today's sermon is Hebrews
+12:1-2, "Lay Aside Every Weight," this morning's Command-the-Morning post
+used Proverbs 21:1, and tonight's Fire Prayer used Revelation 3:5 with Luke
+10:20 referenced; yesterday's study used 1 Kings 19:7 and referenced Psalm
+42), continuing the daily volume standard ("I insisted on at least 10
+content posts a day") with a deliberate mix of formats — a pure prayer, a
+pure comfort/shoulder post, an explicit prayer nudge, two humor posts, and a
+spread across work/fear, money, grief/family, career/hope, health, waiting,
+marriage, singleness and living abroad — so nothing repeats the "Fear says /
+Faith says / God says" or hook-verse-Pray-save shape back to back, and
+nothing echoes today's or yesterday's sermon/study/morning/fire-prayer
+verses (Hebrews 12:1, Proverbs 21:1, Revelation 3:5, Luke 10:20, 1 Kings
+19:7). Full post text also in `social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Work/Fear: The "can we hop on a call" message before your coffee's ready | Psalm 34:17 |
+| Midday | Money: Doing quiet math in the checkout line | Malachi 3:10 |
+| Evening | Grief/Family: Almost calling them with good news, out of habit | 2 Samuel 12:23 |
+| 1 | Prayer life: A prayer to pray along with before the weekend starts | (none: the post is the prayer itself) |
+| 2 | Comfort (pure shoulder, no verse): Saying "I'm okay" and meaning it less each time | (none: comfort only) |
+| 3 | Prayer life (explicit prayer nudge): Stop scrolling for ten seconds, right now | Psalm 55:17 |
+| 4 | Family (humor): The aunty whose "call me when you're free" means right now | (none: humor, tag) |
+| 5 | Singleness (humor): Mum's "so, nothing new?" on the fourth call this week | (none: humor, reply) |
+| 6 | Career/Hope: Checking if this is finally the week they reply | 2 Chronicles 15:7 |
+| 7 | Health: Finally still enough on a Friday night to feel the ache you ignored all week | Mark 5:34 |
+| 8 | Waiting: The phone buzz you hope is finally the offer | Psalm 130:5 |
+| 9 | Marriage: Snapping at them over something work did to you hours earlier | Proverbs 15:18 |
+| 10 | Singleness: Watching your friend's proposal video for the third time | Proverbs 31:25 |
+| 11 | Living abroad: Converting the price of garri into your old currency | Hebrews 13:14 |
+
 <!-- Next batch appends below this line. Keep the table format. -->

@@ -1,0 +1,15 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "There's a great cloud of witnesses watching your race tonight — not to count your lost laps, but to cheer you toward the finish.", "visual": "witnesses" },
+    { "text": "So lay aside the weight: the guilt you keep replaying, the grudge you keep feeding, the need to prove yourself to people who were never really watching.", "visual": "shedweight" },
+    { "text": "Let us run with patience the race that is set before us, looking unto Jesus the author and finisher of our faith.", "visual": "fixedeyes", "scripture": true },
+    { "text": "He already saw the finish line before you ever started. Put the weight down, fix your eyes on Him, and keep running — you were never meant to run this race alone. In Jesus' name, amen.", "visual": "crossline" }
+  ],
+  "bold": "fix your eyes on Him",
+  "title": "Word and Faith Network",
+  "subtitle": "Lay Aside Every Weight",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A four-scene illustrated short film on Hebrews 12:1-2: a hushed grandstand of ghostly silhouette witnesses under an indigo pre-dawn moon, a weary runner shedding a heavy cloak and sack in ochre trackside dust, a lone figure running a dark road through deep violet night toward one steady point of warm light on the horizon, and a runner breaking a gold finish-line tape at sunrise with arms lifted high."
+}

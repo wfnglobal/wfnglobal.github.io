@@ -195,6 +195,10 @@
   body[data-shot="calebstand"]{--accent:#F2C27A;}
   body[data-shot="giantsridge"]{--accent:#E8A05A;}
   body[data-shot="mountaintaken"]{--accent:#FFECC4;}
+  body[data-shot="witnesses"]{--accent:#AEB8E8;}
+  body[data-shot="shedweight"]{--accent:#E8A868;}
+  body[data-shot="fixedeyes"]{--accent:#F2C98A;}
+  body[data-shot="crossline"]{--accent:#FFE4A0;}
 
   #stage{position:absolute; inset:0; overflow:hidden;}
   /* Only the live scene(s) exist in the render tree at all - keeping all
@@ -4354,6 +4358,166 @@
         </defs>
         <path d="M 0 1060 C 280 1034 760 1052 1080 1028 L 1080 1920 L 0 1920 Z" fill="url(#mt-floor)"/>
         <g transform="translate(540 1430) scale(0.62)">
+          <ellipse cx="0" cy="58" rx="160" ry="24" fill="#1A0E06" opacity="0.4"/>
+          <use href="#fig-raise" fill="#FFECC4" filter="url(#glow8)" opacity="0.6"/>
+          <use href="#fig-raise" fill="#1E1408" style="--rim:#FFECC4"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="motes" data-n="22" data-color="255,236,196"></div>
+    <div class="fx" data-type="bokeh" data-n="10" data-color="255,220,160"></div>
+  </section>
+
+  <!-- ============ WITNESSES: indigo pre-dawn stadium, tiered grandstand filled with hushed silhouette witnesses ============ -->
+  <section class="scene" data-scene="witnesses" data-kb="pull" style="--ox:50%; --oy:40%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="wn-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0A0C22"/><stop offset="0.45" stop-color="#1C2448"/>
+            <stop offset="0.78" stop-color="#3E4A78"/><stop offset="1" stop-color="#6A74A2"/>
+          </linearGradient>
+          <radialGradient id="wn-haze" cx="0.5" cy="0.62" r="0.5"><stop offset="0" stop-color="#AEB8E8" stop-opacity="0.3"/><stop offset="1" stop-color="#AEB8E8" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#wn-sky)"/>
+        <rect width="1080" height="1920" fill="url(#wn-haze)"/>
+        <circle cx="540" cy="860" r="70" fill="#E4E8FA" opacity="0.5"/>
+      </svg>
+      <div class="drift" style="--drift:-60px; --ddur:50s;">
+        <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+          <g filter="url(#cblur)" opacity="0.5">
+            <path d="M -200 1020 C 200 1000 600 1010 1300 996 L 1300 1030 C 600 1044 200 1040 -200 1056 Z" fill="#5A648E"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="wn-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262E54" stop-opacity="0.6"/><stop offset="1" stop-color="#06070F"/></linearGradient>
+        </defs>
+        <g fill="#0E1230" opacity="0.92">
+          <path d="M 0 1120 L 1080 1120 L 1080 1200 L 0 1200 Z"/>
+          <path d="M 0 1040 L 1080 1040 L 1080 1100 L 0 1100 Z" opacity="0.85"/>
+          <path d="M 0 970 L 1080 970 L 1080 1020 L 0 1020 Z" opacity="0.7"/>
+        </g>
+        <g fill="#161C3E">
+          <ellipse cx="90" cy="1178" rx="22" ry="30"/><ellipse cx="190" cy="1178" rx="22" ry="30"/><ellipse cx="290" cy="1178" rx="22" ry="30"/>
+          <ellipse cx="400" cy="1178" rx="22" ry="30"/><ellipse cx="510" cy="1178" rx="22" ry="30"/><ellipse cx="620" cy="1178" rx="22" ry="30"/>
+          <ellipse cx="730" cy="1178" rx="22" ry="30"/><ellipse cx="840" cy="1178" rx="22" ry="30"/><ellipse cx="950" cy="1178" rx="22" ry="30"/>
+          <ellipse cx="140" cy="1080" rx="20" ry="27"/><ellipse cx="250" cy="1080" rx="20" ry="27"/><ellipse cx="360" cy="1080" rx="20" ry="27"/>
+          <ellipse cx="470" cy="1080" rx="20" ry="27"/><ellipse cx="580" cy="1080" rx="20" ry="27"/><ellipse cx="690" cy="1080" rx="20" ry="27"/>
+          <ellipse cx="800" cy="1080" rx="20" ry="27"/><ellipse cx="910" cy="1080" rx="20" ry="27"/>
+          <ellipse cx="190" cy="1000" rx="18" ry="24"/><ellipse cx="300" cy="1000" rx="18" ry="24"/><ellipse cx="410" cy="1000" rx="18" ry="24"/>
+          <ellipse cx="520" cy="1000" rx="18" ry="24"/><ellipse cx="630" cy="1000" rx="18" ry="24"/><ellipse cx="740" cy="1000" rx="18" ry="24"/><ellipse cx="850" cy="1000" rx="18" ry="24"/>
+        </g>
+        <path d="M 0 1300 C 300 1280 760 1292 1080 1300 L 1080 1920 L 0 1920 Z" fill="url(#wn-floor)"/>
+        <ellipse cx="540" cy="1560" rx="110" ry="18" fill="#000" opacity="0.4"/>
+        <g transform="translate(540 1500) scale(0.5)">
+          <use href="#fig-robe" fill="#AEB8E8" filter="url(#glow8)" opacity="0.4"/>
+          <use href="#fig-robe" fill="#05060F" style="--rim:#AEB8E8"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="motes" data-n="18" data-color="174,184,232"></div>
+  </section>
+
+  <!-- ============ SHEDWEIGHT: ochre dust-lit trackside at dawn, a runner's silhouette unclasping a heavy cloak and dropping a sack ============ -->
+  <section class="scene" data-scene="shedweight" data-kb="panr" style="--ox:46%; --oy:60%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="wt-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2A1A12"/><stop offset="0.4" stop-color="#7A4420"/>
+            <stop offset="0.72" stop-color="#D08A3E"/><stop offset="1" stop-color="#F2C98A"/>
+          </linearGradient>
+          <radialGradient id="wt-sun" cx="0.5" cy="0.55" r="0.42"><stop offset="0" stop-color="#FFE2B0" stop-opacity="0.85"/><stop offset="1" stop-color="#FFE2B0" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#wt-sky)"/>
+        <circle cx="620" cy="1060" r="440" fill="url(#wt-sun)"/>
+        <path d="M 0 1120 L 220 1060 L 440 1110 L 660 1040 L 880 1100 L 1080 1050 L 1080 1240 L 0 1240 Z" fill="#4A2A16" opacity="0.6"/>
+      </svg>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="wt-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A86E36" stop-opacity="0.5"/><stop offset="1" stop-color="#180E06"/></linearGradient>
+        </defs>
+        <path d="M 0 1300 C 280 1272 760 1288 1080 1270 L 1080 1920 L 0 1920 Z" fill="url(#wt-floor)"/>
+        <ellipse cx="470" cy="1600" rx="150" ry="22" fill="#000" opacity="0.4"/>
+        <g transform="translate(680 1540) scale(0.3) rotate(6)">
+          <ellipse cx="0" cy="40" rx="150" ry="52" fill="#1C1006"/>
+          <path d="M -140 10 C -100 -40 100 -40 140 10 C 150 40 130 60 0 66 C -130 60 -150 40 -140 10 Z" fill="#241408"/>
+        </g>
+        <g transform="translate(440 1480) scale(0.58)">
+          <use href="#fig-robe" fill="#F2C98A" filter="url(#glow8)" opacity="0.5"/>
+          <use href="#fig-robe" fill="#1A0E06" style="--rim:#F2C98A"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="dust" data-n="26" data-color="208,138,62"></div>
+  </section>
+
+  <!-- ============ FIXEDEYES: deep violet night track, a small distant runner silhouette fixed on one steady point of warm light far ahead ============ -->
+  <section class="scene" data-scene="fixedeyes" data-kb="push" style="--ox:50%; --oy:50%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="fe-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#07060F"/><stop offset="0.55" stop-color="#201A3A"/>
+            <stop offset="0.85" stop-color="#3E2E56"/><stop offset="1" stop-color="#5A4270"/>
+          </linearGradient>
+          <radialGradient id="fe-point" cx="0.5" cy="0.58" r="0.16"><stop offset="0" stop-color="#FFEAC2" stop-opacity="1"/><stop offset="0.4" stop-color="#F2C98A" stop-opacity="0.55"/><stop offset="1" stop-color="#F2C98A" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#fe-sky)"/>
+        <rect width="1080" height="1920" fill="url(#fe-point)"/>
+        <circle cx="540" cy="1114" r="9" fill="#FFF6E2"/>
+      </svg>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="fe-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241A3A" stop-opacity="0.7"/><stop offset="1" stop-color="#040308"/></linearGradient>
+        </defs>
+        <path d="M 0 1180 C 300 1158 760 1168 1080 1150 L 1080 1920 L 0 1920 Z" fill="url(#fe-floor)"/>
+        <path d="M 330 1920 L 520 1118 L 560 1118 L 750 1920 Z" fill="#0C0816" opacity="0.6"/>
+        <path d="M 540 1118 L 540 1920" stroke="#4A3A66" stroke-width="3" stroke-dasharray="26 34" opacity="0.4"/>
+        <ellipse cx="540" cy="1660" rx="90" ry="16" fill="#000" opacity="0.4"/>
+        <g transform="translate(540 1600) scale(0.4)">
+          <use href="#fig-staff" fill="#F2C98A" filter="url(#glow8)" opacity="0.4"/>
+          <use href="#fig-staff" fill="#040308" style="--rim:#F2C98A"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="motes" data-n="14" data-color="242,201,138"></div>
+  </section>
+
+  <!-- ============ CROSSLINE: gold-flooded dawn finish line, a runner's silhouette breaking the tape with arms raised ============ -->
+  <section class="scene" data-scene="crossline" data-kb="rise" style="--ox:50%; --oy:56%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="xl-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2A2038"/><stop offset="0.32" stop-color="#C2762E"/>
+            <stop offset="0.64" stop-color="#F4B258"/><stop offset="1" stop-color="#FFF0C8"/>
+          </linearGradient>
+          <radialGradient id="xl-sun" cx="0.5" cy="0.4" r="0.4"><stop offset="0" stop-color="#FFFBEE" stop-opacity="0.95"/><stop offset="1" stop-color="#FFFBEE" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#xl-sky)"/>
+        <circle cx="540" cy="760" r="420" fill="url(#xl-sun)"/>
+        <path d="M 0 920 L 200 820 L 400 880 L 600 800 L 800 870 L 1080 820 L 1080 1100 L 0 1100 Z" fill="#6E4826" opacity="0.5"/>
+      </svg>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="xl-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0B468" stop-opacity="0.55"/><stop offset="1" stop-color="#1E1206"/></linearGradient>
+        </defs>
+        <path d="M 0 1100 C 280 1074 760 1092 1080 1068 L 1080 1920 L 0 1920 Z" fill="url(#xl-floor)"/>
+        <rect x="90" y="1180" width="18" height="340" fill="#1C1206" opacity="0.8"/>
+        <rect x="972" y="1180" width="18" height="340" fill="#1C1206" opacity="0.8"/>
+        <rect x="90" y="1200" width="900" height="14" fill="#FFF6E2" opacity="0.8"/>
+        <g transform="translate(540 1440) scale(0.64)">
           <ellipse cx="0" cy="58" rx="160" ry="24" fill="#1A0E06" opacity="0.4"/>
           <use href="#fig-raise" fill="#FFECC4" filter="url(#glow8)" opacity="0.6"/>
           <use href="#fig-raise" fill="#1E1408" style="--rim:#FFECC4"/>

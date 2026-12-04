@@ -1,0 +1,228 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  WFN X poster, 1080x1350 (4:5): "Not Their Book" (Dec 4, 2026) — tonight's
+  Fire Prayer poster for "No Scribe of Darkness Writes My Name." New scene:
+  a glowing open Book of Life radiating light high over a sleeper, while a
+  torn black witchcraft ledger disintegrates into ash below it. New palette
+  (deep emerald night instead of midnight-blue/purple), new accent gradient
+  (gold into rose-copper instead of orange-red). Brand elements kept: WFN
+  lockup, status chip, glass CTA bar, 1080x1350, font-face paths.
+-->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#02100C;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden;
+    background:linear-gradient(180deg,#02100C 0%,#06241A 30%,#0B3426 52%,#123226 68%,#0C1E16 84%,#070E0A 100%);}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.72);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FFD9A0; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(255,170,90,0.45); background:rgba(255,120,40,0.1); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FF8A3A; box-shadow:0 0 12px 3px rgba(255,120,40,0.8);}
+  .copy{position:absolute; left:0; right:0; top:762px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:16.5px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(199,240,214,0.85);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:116px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em;
+    background:linear-gradient(180deg,#FFF1C7 0%,#FFC266 36%,#E6A15E 66%,#B4553F 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(230,161,94,0.45)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:800px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(234,240,232,0.86);}
+  .sub b{color:#FFD49A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(246,236,214,0.9); max-width:520px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8C77E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#1A0C05; background:linear-gradient(180deg,#FFD488,#FF9A45); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(255,120,40,0.7);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <radialGradient id="bookHalo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF6DD" stop-opacity="0.65"/><stop offset="0.4" stop-color="#FFD899" stop-opacity="0.22"/><stop offset="1" stop-color="#FFD899" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pageL" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FFFCF2"/><stop offset="1" stop-color="#FFE9BC"/></linearGradient>
+    <linearGradient id="pageR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFCF2"/><stop offset="1" stop-color="#FFE9BC"/></linearGradient>
+    <radialGradient id="glowSoft" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFD899" stop-opacity="0.5"/><stop offset="0.5" stop-color="#FFB65A" stop-opacity="0.14"/><stop offset="1" stop-color="#FFB65A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9BC" stop-opacity="0.38"/><stop offset="1" stop-color="#FFE9BC" stop-opacity="0"/></linearGradient>
+    <linearGradient id="shadow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#05120C" stop-opacity="0.95"/><stop offset="1" stop-color="#0B2A1E" stop-opacity="0"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#132A20"/><stop offset="1" stop-color="#050C08"/></linearGradient>
+    <linearGradient id="blanket" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6E6C8"/><stop offset="1" stop-color="#C9A877"/></linearGradient>
+    <linearGradient id="ash" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1A1410"/><stop offset="0.6" stop-color="#4A3024"/><stop offset="1" stop-color="#B3482A"/></linearGradient>
+    <filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="blur14"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="blur3"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="smoke" x="-60%" y="-60%" width="220%" height="220%"><feTurbulence type="fractalNoise" baseFrequency="0.014 0.03" numOctaves="3" seed="11"/><feDisplacementMap in="SourceGraphic" scale="70"/><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+
+  <g id="stars"></g>
+
+  <!-- the Book of Life, open, radiant, high above — drawn in page coordinates -->
+  <g transform="translate(540 272)">
+    <circle r="250" fill="url(#bookHalo)"/>
+    <g stroke="#FFEFC6" stroke-width="2" opacity="0.4">
+      <line x1="0" y1="10" x2="0" y2="-180"/>
+      <line x1="0" y1="10" x2="0" y2="-196" transform="rotate(26)"/>
+      <line x1="0" y1="10" x2="0" y2="-196" transform="rotate(-26)"/>
+      <line x1="0" y1="10" x2="0" y2="-168" transform="rotate(52)"/>
+      <line x1="0" y1="10" x2="0" y2="-168" transform="rotate(-52)"/>
+      <line x1="0" y1="10" x2="0" y2="-140" transform="rotate(78)"/>
+      <line x1="0" y1="10" x2="0" y2="-140" transform="rotate(-78)"/>
+    </g>
+    <!-- open book -->
+    <g transform="translate(0 20)">
+      <path d="M0 -14 C-70 -34 -138 -30 -186 -8 C-178 24 -176 58 -186 86 C-138 64 -70 66 0 86 Z" fill="url(#pageL)"/>
+      <path d="M0 -14 C70 -34 138 -30 186 -8 C178 24 176 58 186 86 C138 64 70 66 0 86 Z" fill="url(#pageR)"/>
+      <path d="M0 -14 L0 86" stroke="#D8B06A" stroke-width="2.5" opacity="0.7"/>
+      <g stroke="#C9A877" stroke-width="1.6" opacity="0.55">
+        <path d="M-150 -2 C-110 -14 -70 -12 -32 -2" fill="none"/>
+        <path d="M-158 20 C-116 8 -72 10 -30 20" fill="none"/>
+        <path d="M-156 42 C-114 32 -70 34 -28 44" fill="none"/>
+        <path d="M150 -2 C110 -14 70 -12 32 -2" fill="none"/>
+        <path d="M158 20 C116 8 72 10 30 20" fill="none"/>
+        <path d="M156 42 C114 32 70 34 28 44" fill="none"/>
+      </g>
+      <circle r="34" fill="url(#glowSoft)"/>
+    </g>
+  </g>
+
+  <!-- beam of light falling from the book above onto the sleeper -->
+  <path d="M478 360 L602 360 L682 616 L398 616Z" fill="url(#beam)" opacity="0.6"/>
+
+  <g transform="translate(540 660) scale(1.1) translate(-540 -742)">
+  <!-- distant hills, deep emerald -->
+  <path d="M0 640 C140 600 260 615 380 590 C520 562 620 600 760 580 C880 563 980 590 1080 572 L1080 760 L0 760Z" fill="#0A2419" opacity="0.9"/>
+  <path d="M0 690 C180 660 300 680 460 655 C620 632 760 670 900 650 C980 640 1040 648 1080 642 L1080 780 L0 780Z" fill="#0E2E20"/>
+
+  <!-- thin wisps of smoke rising off the dying register -->
+  <g filter="url(#smoke)" opacity="0.5">
+    <path d="M200 520 C196 460 230 420 214 360 C246 400 222 450 236 500 C216 500 206 510 200 520Z" fill="#2A2016"/>
+  </g>
+  <!-- the dark register: a torn black book, broken open, going to ash -->
+  <g transform="translate(214 560) rotate(-10)">
+    <path d="M-86 24 C-70 44 -30 50 6 44 C44 50 78 40 90 18 L84 -8 C56 6 10 10 -16 2 C-46 -8 -70 -4 -86 24Z" fill="#15100C"/>
+    <path d="M-86 24 L-78 -30 C-54 -40 -14 -36 10 -24 L6 44 C-30 50 -70 44 -86 24Z" fill="#1E1710"/>
+    <path d="M10 -24 L84 -36 L90 18 L6 44Z" fill="#0E0B08"/>
+    <path d="M-78 -30 C-54 -40 -14 -36 10 -24" stroke="#4A3828" stroke-width="1.4" fill="none" opacity="0.6"/>
+    <path d="M18 -30 L78 -40" stroke="#4A3828" stroke-width="1.2" fill="none" opacity="0.5"/>
+    <!-- torn corner lifting away -->
+    <path d="M70 -34 C86 -50 100 -46 96 -28 C90 -20 78 -22 70 -34Z" fill="#241B13"/>
+  </g>
+  <!-- torn fragments scattering off the register, turning to ash and embers -->
+  <g opacity="0.85">
+    <path d="M118 486 L142 474 L150 496 L124 506Z" fill="url(#ash)" opacity="0.75" filter="url(#blur3)"/>
+    <path d="M90 436 L110 424 L120 444 L98 454Z" fill="url(#ash)" opacity="0.55" filter="url(#blur3)"/>
+    <path d="M70 388 L86 380 L94 396 L76 404Z" fill="url(#ash)" opacity="0.35" filter="url(#blur3)"/>
+    <circle cx="258" cy="548" r="3" fill="#D9602E" opacity="0.7"/>
+    <circle cx="272" cy="532" r="2" fill="#E6793F" opacity="0.6"/>
+    <circle cx="142" cy="440" r="1.8" fill="#D9602E" opacity="0.5"/>
+  </g>
+
+  <!-- faint retreating eyes, far off, going dark -->
+  <g opacity="0.4"><circle cx="958" cy="500" r="3" fill="#FF3B2F"/><circle cx="975" cy="498" r="3" fill="#FF3B2F"/></g>
+
+  <!-- ground -->
+  <path d="M0 735 C300 716 780 716 1080 735 L1080 1350 L0 1350Z" fill="url(#ground)"/>
+  <ellipse cx="540" cy="735" rx="420" ry="110" fill="url(#glowSoft)"/>
+
+  <g id="fireBack"></g>
+  <!-- the bed and the sleeper, at peace beneath the light -->
+  <g transform="translate(540 700)">
+    <ellipse cx="0" cy="38" rx="210" ry="20" fill="#000" opacity="0.4" filter="url(#blur8)"/>
+    <!-- headboard -->
+    <rect x="-204" y="-100" width="13" height="130" rx="5" fill="#1F3A2C"/>
+    <rect x="-150" y="-100" width="13" height="130" rx="5" fill="#1F3A2C"/>
+    <rect x="-193" y="-88" width="44" height="66" rx="4" fill="#294F3B"/>
+    <path d="M-187 -80 L-154 -80 M-187 -67 L-154 -67 M-187 -54 L-154 -54 M-187 -41 L-154 -41" stroke="#1F3A2C" stroke-width="2"/>
+    <circle cx="-197" cy="-104" r="6.5" fill="#355E46"/><circle cx="-144" cy="-104" r="6.5" fill="#355E46"/>
+    <!-- frame -->
+    <rect x="-200" y="0" width="400" height="28" rx="8" fill="#223F30"/>
+    <rect x="172" y="-32" width="24" height="60" rx="6" fill="#1F3A2C"/>
+    <!-- mattress -->
+    <rect x="-142" y="-24" width="318" height="28" rx="10" fill="#E9DCC4"/>
+    <!-- pillow -->
+    <path d="M-140 -28 C-142 -53 -121 -61 -91 -59 C-66 -57 -59 -46 -61 -30 C-85 -23 -118 -23 -140 -28Z" fill="#FFF8EA"/>
+    <!-- head -->
+    <circle cx="-93" cy="-53" r="20" fill="#6B3F2A"/>
+    <path d="M-113 -57 C-112 -74 -91 -80 -78 -70 C-84 -68 -95 -65 -102 -57Z" fill="#2A1710"/>
+    <path d="M-87 -51 C-83 -48 -79 -48 -76 -51" stroke="#2A1710" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- blanket -->
+    <path d="M-79 -38 C-56 -66 9 -74 66 -59 C113 -47 151 -44 178 -38 L180 2 L-81 2Z" fill="url(#blanket)"/>
+    <path d="M-56 -47 C0 -62 57 -57 113 -44" stroke="#B48E5C" stroke-width="2" fill="none" opacity="0.6"/>
+    <path d="M-79 -38 L-81 2" stroke="#B48E5C" stroke-width="3"/>
+    <!-- small open Bible on the nightstand, catching the light -->
+    <g transform="translate(-246 -4)">
+      <rect x="-27" y="4" width="54" height="8" rx="2" fill="#223F30"/>
+      <path d="M-24 4 C-16 -6 -4 -6 0 2 C4 -6 16 -6 24 4 L24 -4 C16 -12 4 -12 0 -5 C-4 -12 -16 -12 -24 -4Z" fill="#FFF6DD"/>
+      <circle cx="0" cy="-4" r="16" fill="url(#glowSoft)"/>
+    </g>
+    <!-- Zzz of peace -->
+    <g font-family="Fraunces, serif" font-style="italic" fill="#CFE9D8" opacity="0.8">
+      <text x="-66" y="-94" font-size="21">z</text><text x="-47" y="-117" font-size="27">z</text><text x="-22" y="-146" font-size="33">z</text>
+    </g>
+  </g>
+  </g>
+</svg>
+
+<div class="top">
+  <div class="lock">
+    <svg viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#g)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#g)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#g)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#g)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg>
+    <div class="rule"></div>
+    <div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div>
+  </div>
+  <div class="chip"><i></i>Fire Prayer · Tonight</div>
+</div>
+
+<div class="copy">
+  <div class="kicker">Before any register opens tonight</div>
+  <h1>Not their book.<em>Already His.</em></h1>
+  <p class="sub">Every coven's ledger, every midnight roll call entered against your name &mdash; <b>your name was written in heaven before the ink was ever mixed.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;Rejoice, because your names are written in heaven.&rdquo;<span>Luke 10:20</span></div>
+  <div class="btn"><span class="l1">Pray it before bed &rarr;</span><span class="l2">wfnglobal.org/dreams</span></div>
+</div>
+</div>
+<script>
+  // deterministic RNG
+  let s = 23; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 170; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const y = r() * 600;
+    c.setAttribute("cx", r() * 1080); c.setAttribute("cy", y);
+    c.setAttribute("r", (r() * 1.4 + 0.35).toFixed(2));
+    c.setAttribute("fill", r() > 0.85 ? "#FFE4B5" : "#D9F2E2");
+    c.setAttribute("opacity", (0.25 + r() * 0.7 * (1 - y / 800)).toFixed(2));
+    stars.appendChild(c);
+  }
+  // drifting ash motes off the burning register
+  const back = document.getElementById("fireBack");
+  for (let i = 0; i < 46; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const a = r() * Math.PI * 2;
+    const rad = 40 + r() * 230;
+    c.setAttribute("cx", 290 + Math.cos(a) * rad * 0.9);
+    c.setAttribute("cy", 600 + Math.sin(a) * rad * 0.5 - r() * 120);
+    c.setAttribute("r", (r() * 2 + 0.5).toFixed(2));
+    c.setAttribute("fill", r() > 0.6 ? "#B3482A" : "#4A3024");
+    c.setAttribute("opacity", (0.25 + r() * 0.5).toFixed(2));
+    back.appendChild(c);
+  }
+</script>
+</body></html>

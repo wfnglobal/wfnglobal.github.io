@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "I have fought a good fight, I have finished my course, I have kept the faith:", ref: "2 Timothy 4:7" },
     { text: "Thy shoes shall be iron and brass; and as thy days, so shall thy strength be.", ref: "Deuteronomy 33:25" },
     { text: "Trust in him at all times; ye people, pour out your heart before him: God is a refuge for us. Selah.", ref: "Psalm 62:8" },
     { text: "Thou crownest the year with thy goodness; and thy paths drop fatness.", ref: "Psalm 65:11" },
@@ -107,22 +108,23 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that my promise has not expired!",
-      "The LORD has kept me alive, as He said — and He kept me for a reason!",
-      "The wilderness I did not choose cannot cancel the word I was given!",
+      "Father, I declare today that I am not running alone — a great cloud of witnesses surrounds me!",
+      "I lay aside every weight You never asked me to carry!",
+      "The sin that so easily besets me will not wrap around my legs again — I lay it down at the cross!",
       "",
-      "As my strength was then, even so is my strength now!",
-      "As my days, so shall my strength be!",
-      "I am planted in the house of the LORD, and I will still bring forth fruit!",
+      "I will run my own race, in my own lane, with patience!",
+      "Slow is not stopped, and tired is not finished!",
+      "I will not be wearied and faint in my mind!",
       "",
-      "I will wholly follow the LORD, and I will not settle for the flat land!",
-      "Every giant on my mountain is proof the land is worth having!",
-      "If the LORD be with me, I shall drive them out, as the LORD said!",
+      "My eyes are fixed on Jesus, the author and finisher of my faith!",
+      "What He started in me, He will finish!",
+      "I will fight the good fight, I will finish my course, and I will keep the faith!",
       "",
-      "Save this. Speak it over your house today. It is not too late and I am not too old — give me this mountain, giants and all! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. I drop the weight, I lift my eyes, and I run to finish! In Jesus' mighty name, amen!"
     ],
-    ref: "Joshua 14:10-12; Deuteronomy 33:25"
+    ref: "Hebrews 12:1-2; 2 Timothy 4:7"
   };
+
 
   // Night Prayer, shown on Home stacked behind the Verse of the Day card —
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
@@ -193,6 +195,7 @@
   };
 
   const SERMONS = [
+    { slug: "lay-aside-every-weight", title: "Lay Aside Every Weight", ref: "Hebrews 12:1-2", date: "December 4, 2026", excerpt: "You're not slow because you're weak. You're slow because you're carrying what God never packed. Hebrews 12 hands every tired runner the same instruction: drop the weight, deal with the sin, fix your eyes on Jesus — and finish." },
     { slug: "give-me-this-mountain", title: "Give Me This Mountain", ref: "Joshua 14:10-12", date: "December 3, 2026", excerpt: "Forty-five years after God promised him Hebron, an eighty-five-year-old Caleb stepped forward and asked for the hardest hill in the land — the one with the giants that had scared a whole generation. The promise hadn't expired. Neither had he." },
     { slug: "groanings-which-cannot-be-uttered", title: "Groanings Which Cannot Be Uttered", ref: "Romans 8:26-27", date: "December 2, 2026", excerpt: "Some nights you kneel down and nothing comes out — no words, just a sigh. Paul says that isn't failed prayer. The Spirit Himself takes hold of the other end of your burden and prays for you with groanings which cannot be uttered." },
     { slug: "from-this-day-will-i-bless-you", title: "From This Day Will I Bless You", ref: "Haggai 2:18-19", date: "December 1, 2026", excerpt: "They worked harder than ever and kept pouring their wages into a bag with holes. Then they put God's house first again — and before one seed came up, God named the date: from this day will I bless you." },

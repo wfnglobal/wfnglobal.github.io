@@ -1,0 +1,155 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN Bible study poster - Blessed Are They That Have Not Seen (John 20:24-29), Dec 5, 2026 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#070A14;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#070A14;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#DCE6F2; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(160,190,211,0.45); background:rgba(14,24,40,0.45); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#BFD9F2; box-shadow:0 0 12px 3px #BFD9F2;}
+  .copy{position:absolute; left:0; right:0; top:800px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(214,226,240,0.88);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:122px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.02em; background:linear-gradient(180deg,#FFFBEF 0%,#F6E3B0 35%,#E3B65C 70%,#B9843A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 26px rgba(255,222,150,0.4)); padding:0 10px 10px;}
+  .sub{margin:16px auto 0; max-width:830px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(234,238,246,0.88);}
+  .sub b{color:#F3DDA0; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(240,238,230,0.92); max-width:560px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8C77E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#1A1405; background:linear-gradient(180deg,#FFE7A6,#E9B24F); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,178,79,0.6);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A1020"/><stop offset="0.42" stop-color="#121A30"/><stop offset="0.72" stop-color="#0C1120"/><stop offset="1" stop-color="#070A14"/>
+    </linearGradient>
+    <linearGradient id="windowlight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9D9EC" stop-opacity="0.55"/><stop offset="1" stop-color="#4C6485" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="doorwood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C140E"/><stop offset="1" stop-color="#0A0705"/></linearGradient>
+    <radialGradient id="wound" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFCF2"/><stop offset="0.22" stop-color="#FFE9B8" stop-opacity="0.95"/><stop offset="0.55" stop-color="#E9B65A" stop-opacity="0.55"/><stop offset="1" stop-color="#E9B65A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="woundcore" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFFFA"/><stop offset="0.6" stop-color="#FFE9B8"/><stop offset="1" stop-color="#FFE9B8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFD98F"/><stop offset="0.35" stop-color="#E9A23B" stop-opacity="0.55"/><stop offset="1" stop-color="#E9A23B" stop-opacity="0"/></radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05070D"/><stop offset="1" stop-color="#020305"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070A14" stop-opacity="0"/><stop offset="1" stop-color="#070A14"/></linearGradient>
+    <filter id="b4"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="b10"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="b20"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+
+  <rect width="1080" height="800" fill="url(#room)"/>
+
+  <!-- arched upper window, cold moonlight falling into the shut room -->
+  <path d="M126 58 C126 -6 258 -6 258 58 L258 430 L126 430 Z" fill="#050810" opacity="0.9"/>
+  <path d="M136 70 C136 10 248 10 248 70 L248 420 L136 420 Z" fill="url(#windowlight)"/>
+  <path d="M192 18 L192 420 M136 220 L248 220" stroke="#070A14" stroke-width="5" opacity="0.8"/>
+  <path d="M150 420 L150 800 L80 800 C80 620 100 480 150 420Z" fill="url(#windowlight)" opacity="0.35"/>
+  <g id="stars"></g>
+
+  <!-- far wall seam + floor -->
+  <path d="M0 770 C260 752 760 752 1080 772 L1080 800 L0 800Z" fill="#0A0E1A" opacity="0.6"/>
+  <rect y="800" width="1080" height="550" fill="url(#floor)"/>
+
+  <!-- heavy bolted door, foreground left -->
+  <g>
+    <path d="M30 486 L246 462 L258 800 L18 800Z" fill="url(#doorwood)"/>
+    <path d="M30 486 L246 462 L258 800 L18 800Z" fill="none" stroke="#2A1D12" stroke-width="2" opacity="0.6"/>
+    <path d="M55 520 L232 500 M50 600 L240 583 M46 690 L246 672" stroke="#000" stroke-width="3" opacity="0.5"/>
+    <path d="M40 560 L250 538" stroke="#5C4326" stroke-width="10" opacity="0.85"/>
+    <circle cx="150" cy="545" r="6" fill="#2A1D12"/><circle cx="208" cy="540" r="6" fill="#2A1D12"/>
+    <circle cx="95" cy="549" r="6" fill="#2A1D12"/>
+  </g>
+
+  <!-- hanging oil lamp, small warm accent -->
+  <g>
+    <path d="M598 0 L598 96" stroke="#1C2438" stroke-width="3"/>
+    <circle cx="598" cy="118" r="60" fill="url(#lamp)"/>
+    <path d="M580 100 L616 100 L610 134 L586 134Z" fill="#1A1408"/>
+    <ellipse cx="598" cy="100" rx="20" ry="7" fill="#2A2210"/>
+    <circle cx="598" cy="136" r="4" fill="#FFD98F"/>
+  </g>
+
+  <!-- the resurrection light pooling on the floor where the hand is met -->
+  <ellipse cx="655" cy="796" rx="230" ry="40" fill="url(#wound)" opacity="0.45" filter="url(#b10)"/>
+
+  <!-- Thomas, kneeling low, robe pooled on the floor, reaching up toward the wound -->
+  <g id="thomas" fill="#040609">
+    <path d="M404 800 C396 744 404 698 432 664 C452 640 478 628 506 630 C536 632 558 650 566 676 C584 698 592 730 586 764 C592 776 592 788 588 800 Z"/>
+    <path d="M478 606 C476 588 512 586 516 604 C519 618 512 630 500 634 C486 631 480 618 478 606Z"/>
+    <circle cx="497" cy="596" r="28"/>
+    <!-- reaching arm, fingertips just short of the glow -->
+    <path d="M498 634 C536 624 574 630 602 652 C620 666 632 682 638 698 C633 703 624 705 617 701 C608 684 594 670 576 659 C554 646 526 641 500 646Z"/>
+    <circle cx="634" cy="694" r="7"/>
+  </g>
+
+  <!-- Jesus, standing taller at right, arm extended with the mark of the nail glowing at the palm -->
+  <g id="jesus" fill="#040609">
+    <path d="M706 800 C698 690 706 592 724 528 C732 498 730 468 718 446 C708 428 712 406 730 396 C752 384 776 400 778 424 C780 448 770 466 776 488 C814 512 836 556 832 610 C846 668 848 738 834 800Z"/>
+    <path d="M702 384 C700 364 756 362 758 384 C760 398 752 412 740 418 L714 416 C706 410 704 396 702 384Z"/>
+    <circle cx="730" cy="376" r="32"/>
+    <!-- extended arm, palm open toward Thomas -->
+    <path d="M712 486 C676 488 646 504 622 532 C606 550 614 566 630 570 C648 574 658 566 668 552 C684 530 700 508 718 488Z"/>
+  </g>
+  <circle cx="655" cy="596" r="26" fill="url(#woundcore)"/>
+  <circle cx="655" cy="596" r="62" fill="url(#wound)" opacity="0.85"/>
+  <g id="motes"></g>
+
+  <rect y="690" width="1080" height="112" fill="url(#fade)"/>
+  <rect y="800" width="1080" height="2" fill="#000" opacity="0.3"/>
+
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Daily Bible Study</div>
+</div>
+<div class="copy">
+  <div class="kicker">John 20 &middot; Thomas in the upper room</div>
+  <h1>Not seen.<em>Still believed.</em></h1>
+  <p class="sub">Thomas said he needed the nail prints before he&rsquo;d believe &mdash; <b>Jesus met his exact demand, then blessed everyone who&rsquo;d never get the chance.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;Blessed are they that have not seen, and yet have believed.&rdquo;<span>John 20:29</span></div>
+  <div class="btn"><span class="l1">Study it today &rarr;</span><span class="l2">wfnglobal.org/study</span></div>
+</div>
+</div>
+<script>
+  let s = 11; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || document.querySelector("svg.art")).appendChild(e); return e; }
+
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 26; i++) { el("circle", { cx: 140 + r() * 100, cy: 20 + r() * 150, r: (r() * 1.1 + 0.3).toFixed(2), fill: "#E8F0FA", opacity: (0.3 + r() * 0.5).toFixed(2) }, stars); }
+
+  // dust motes drifting through the light between them
+  const motes = document.getElementById("motes");
+  for (let i = 0; i < 46; i++) {
+    const a = r() * Math.PI * 2, d = r() * 170;
+    const x = 650 + Math.cos(a) * d * 1.1, y = 640 + Math.sin(a) * d * 0.7;
+    el("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (r() * 1.6 + 0.4).toFixed(2), fill: "#FFE9B8", opacity: (0.15 + r() * 0.5).toFixed(2) }, motes);
+  }
+</script>
+</body></html>

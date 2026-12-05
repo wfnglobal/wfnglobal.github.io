@@ -130,7 +130,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for keeping me alive and standing today, the same way You kept Caleb all those wilderness years without letting the wait turn into bitterness. Tonight I hand You the promise I am tempted to believe has quietly expired, the mountain I keep avoiding because the giants on it still look taller than I feel, and the fear that my best years are already behind me — You are faithful enough to answer all three before I sleep. Let me wake tomorrow with Caleb's resolve: not asking for an easier hill, but ready to wholly follow You up the one You already promised me.",
+    text: "Father, thank You for surrounding me today with a cloud of witnesses I could not even see, cheering me toward the finish on the very miles I wanted to quit. Tonight I lay down every weight I have been dragging that You never asked me to carry, the sin that keeps wrapping itself around my feet no matter how many times I have already renounced it, and the fear that I have fallen too far behind to ever finish well — You are mighty enough to settle all three before I sleep. Let me wake tomorrow lighter, with my eyes fixed on Jesus, and still running the race You marked out for me.",
     amen: "In Jesus' name, amen."
   };
 

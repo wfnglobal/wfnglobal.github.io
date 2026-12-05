@@ -1,0 +1,15 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "Some mornings all you can see is what the fire left behind — grey, quiet, and impossible to fix on your own.", "visual": "ashheap" },
+    { "text": "God isn't asking you to pretend it didn't burn. He's asking for the ashes, so He can make the trade only He can make.", "visual": "trade" },
+    { "text": "To give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness.", "visual": "rooted", "scripture": true },
+    { "text": "He's not just repairing what broke. He's planting you so deep this time that the next storm won't be able to move you. In Jesus' name, amen.", "visual": "radiant" }
+  ],
+  "bold": "the trade only He can make",
+  "title": "Word and Faith Network",
+  "subtitle": "Beauty for Ashes",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A four-scene illustrated short film on Isaiah 61:3: a lone figure kneeling in grey ash-covered ruins under a flat, smouldering dusk sky, a standing figure caught between dark ash ground and a warm gold light breaking in, a glowing seed at the soil line sending roots driving deep into dark earth, and a single flourishing tree in full gold-lit bloom at sunrise with a figure standing beneath it, arms lifted."
+}

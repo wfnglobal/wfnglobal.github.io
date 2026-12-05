@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.", ref: "Psalm 34:18" },
     { text: "I have fought a good fight, I have finished my course, I have kept the faith:", ref: "2 Timothy 4:7" },
     { text: "Thy shoes shall be iron and brass; and as thy days, so shall thy strength be.", ref: "Deuteronomy 33:25" },
     { text: "Trust in him at all times; ye people, pour out your heart before him: God is a refuge for us. Selah.", ref: "Psalm 62:8" },
@@ -108,21 +109,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I am not running alone — a great cloud of witnesses surrounds me!",
-      "I lay aside every weight You never asked me to carry!",
-      "The sin that so easily besets me will not wrap around my legs again — I lay it down at the cross!",
+      "Father, I declare today that I am not forgotten in my mourning — You came for me!",
+      "I hand You my ashes, and I receive Your beauty!",
+      "What the fire left in my life, You are rearranging into a crown!",
       "",
-      "I will run my own race, in my own lane, with patience!",
-      "Slow is not stopped, and tired is not finished!",
-      "I will not be wearied and faint in my mind!",
+      "I receive the oil of joy for my mourning!",
+      "I put on the garment of praise for the spirit of heaviness — before I feel it!",
+      "Heaviness has no place in my house, because praise lives here now!",
       "",
-      "My eyes are fixed on Jesus, the author and finisher of my faith!",
-      "What He started in me, He will finish!",
-      "I will fight the good fight, I will finish my course, and I will keep the faith!",
+      "The Lord is nigh unto my broken heart, and He is saving me!",
+      "I am not buried — I am planted!",
+      "I am a tree of righteousness, the planting of the Lord, and He will be glorified in my life!",
       "",
-      "Save this. Speak it over your house today. I drop the weight, I lift my eyes, and I run to finish! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. My ashes are His, my crown is mine, and my next season is already growing! In Jesus' mighty name, amen!"
     ],
-    ref: "Hebrews 12:1-2; 2 Timothy 4:7"
+    ref: "Isaiah 61:3; Psalm 34:18"
   };
 
 
@@ -196,6 +197,7 @@
   };
 
   const SERMONS = [
+    { slug: "beauty-for-ashes", title: "Beauty for Ashes", ref: "Isaiah 61:3", date: "December 5, 2026", excerpt: "God doesn't ask you to pretend the fire never happened. He walks into the ashes and makes a trade nobody else would make — beauty for ashes, joy for mourning, praise for heaviness — and then He plants you so deep the next storm can't move you." },
     { slug: "lay-aside-every-weight", title: "Lay Aside Every Weight", ref: "Hebrews 12:1-2", date: "December 4, 2026", excerpt: "You're not slow because you're weak. You're slow because you're carrying what God never packed. Hebrews 12 hands every tired runner the same instruction: drop the weight, deal with the sin, fix your eyes on Jesus — and finish." },
     { slug: "give-me-this-mountain", title: "Give Me This Mountain", ref: "Joshua 14:10-12", date: "December 3, 2026", excerpt: "Forty-five years after God promised him Hebron, an eighty-five-year-old Caleb stepped forward and asked for the hardest hill in the land — the one with the giants that had scared a whole generation. The promise hadn't expired. Neither had he." },
     { slug: "groanings-which-cannot-be-uttered", title: "Groanings Which Cannot Be Uttered", ref: "Romans 8:26-27", date: "December 2, 2026", excerpt: "Some nights you kneel down and nothing comes out — no words, just a sigh. Paul says that isn't failed prayer. The Spirit Himself takes hold of the other end of your burden and prays for you with groanings which cannot be uttered." },

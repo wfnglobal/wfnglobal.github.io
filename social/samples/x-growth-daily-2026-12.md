@@ -557,3 +557,152 @@ This isn't home. It's just where you're planted right now.
 "For here have we no continuing city, but we seek one to come." — Hebrews 13:14
 
 Tag someone doing currency math in the grocery aisle tonight.
+
+## December 5
+
+### Morning (6-8am): Rest/Fear: Falling asleep with the phone still lit, waking up already tired
+
+Fell asleep with the phone still lit in your hand, the group chat still unread, your mind still replaying the day.
+
+Woke up the exact same way: already tired.
+
+God offers peace for your pillow, not just your day.
+
+"When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet." — Proverbs 3:24
+
+Reply "sweet sleep" if tonight's trade is scrolling for rest.
+
+### Midday (12-1pm): Money: Quiet math in the checkout line before the total even loads
+
+Quiet math in the checkout line, already deciding what goes back on the shelf before the cashier says the total.
+
+He's not surprised by your balance. He's not worried either.
+
+"They shall not be ashamed in the evil time: and in the days of famine they shall be satisfied." — Psalm 37:19
+
+Type "satisfied" if you're trusting Him to stretch what's left this weekend.
+
+### Evening (8-9pm): Grief: Looking for something else in the closet and finding their sweater instead
+
+Went looking for something else in the closet tonight. Found their sweater instead. Sat on the floor with it longer than you meant to.
+
+He didn't just notice the tears. He carried the grief behind them first.
+
+"Surely he hath borne our griefs, and carried our sorrows..." — Isaiah 53:4
+
+Tell us whose name still catches you off guard like that.
+
+### 1. Prayer life: A Saturday prayer to pray along with
+
+Pray this with me before tonight ends:
+
+Lord, thank You for this Saturday — for breath, for rest, for one more day with the people I love. Quiet my mind from everything I'm still carrying. Go ahead of me into tomorrow, and into the week coming. Watch over the ones I can't watch over myself. In Jesus' name, amen.
+
+Reply "amen" if you prayed that with me — I want to know I wasn't praying alone.
+
+### 2. Comfort (pure shoulder, no verse): Saying "I'm just tired" when it's really more than that
+
+You keep saying "I'm just tired." It's easier than explaining what's actually going on.
+
+You don't have to perform "fine" here. Whatever this week cost you, it's allowed to be more than tired.
+
+I see you. You're not being dramatic, and you're not carrying this alone.
+
+Reply with one honest word for how you actually are today. No judgment, just us.
+
+### 3. Prayer life (explicit prayer nudge): Five apps refreshed today, zero real words said to God
+
+Five apps refreshed today. One inbox checked twice. Not one real sentence said to God.
+
+Stop scrolling right now. Not a quick "Lord help" under your breath — an actual sentence, out loud if you can.
+
+"In the day of my trouble I will call upon thee: for thou wilt answer me." — Psalm 86:7
+
+Reply "called" the moment you've said it.
+
+### 4. Family (humor): The Saturday chores list on the fridge with your name on three things you never agreed to
+
+Woke up Saturday to a chores list on the fridge. My name's on three things I never agreed to, one of them "declutter the garage."
+
+Mum's signature at the bottom, like a contract. 😂
+
+Tag whoever's name is also somehow on "clean the gutters."
+
+### 5. Career/Hope: Scrolling job listings on your one day off because weekday hope ran out
+
+Saturday, still scrolling job listings. Weekday hope ran out around Thursday, so you came looking for more of it here.
+
+God was with Joseph in the pit long before the palace. The waiting room isn't where He left you.
+
+"And the LORD was with Joseph, and he was a prosperous man..." — Genesis 39:2
+
+Reply "still with me" if that includes this season too.
+
+### 6. Health: First quiet Saturday in weeks, and the ache you've been outrunning finally caught up
+
+First quiet Saturday in weeks, and the ache you've been too busy for all week finally caught up with you on the couch.
+
+Don't just pray about it from there. Book the appointment too — both are faith.
+
+"...I have heard thy prayer, I have seen thy tears: behold, I will heal thee..." — 2 Kings 20:5
+
+Type "booking it" if this is your sign.
+
+### 7. Waiting: Checking your email three times knowing full well nobody replies on weekends
+
+Checked your email three times this morning, fully aware HR doesn't work weekends. You just needed somewhere to put the hope.
+
+The silence isn't His final answer. It's just the part before it.
+
+"Wait on the LORD, and keep his way, and he shall exalt thee to inherit the land..." — Psalm 37:34
+
+Reply "still waiting" — let's carry it together till Monday.
+
+### 8. Marriage: Grocery shopping together quietly became your actual date night
+
+Somewhere this year, the Saturday grocery run quietly became your date night. Arguing sweetly over which plantain is ripe enough.
+
+Nobody warned you romance would look like this. It still counts.
+
+"My beloved is mine, and I am his." — Song of Solomon 2:16
+
+Tag the person whose cart you share.
+
+### 9. Singleness (humor): Every story on your feed is a couple's brunch, meanwhile you perfected solo jollof for one
+
+Every story on your timeline is a couple's brunch. You've perfected a one-person jollof portion down to the exact cup of rice. 😂
+
+This season isn't a waiting room with your name on the door. It's a gift with your name already on it.
+
+"...every man hath his proper gift of God, one after this manner, and another after that." — 1 Corinthians 7:7
+
+Reply with your solo-Saturday specialty.
+
+### 10. Friendship: The standing Saturday morning call that used to be routine, hasn't happened in months
+
+There used to be a standing Saturday morning call. No fight, no falling out — life just got busy, and it quietly stopped happening.
+
+Love doesn't need a weekly slot to still be real. A text wouldn't hurt though.
+
+"And Jonathan caused David to swear again, because he loved him: for he loved him as he loved his own soul." — 1 Samuel 20:17
+
+Tag the friend you miss on a Saturday like this one.
+
+### 11. Living abroad: Timing a Saturday call home around a time difference that means it's already tomorrow there
+
+Timing a Saturday call home around a time difference that means it's already tomorrow there. Half your family's asleep before your day's started.
+
+He's not confused by either time zone. And He's not done bringing you back — in His time.
+
+"Return unto the land of thy fathers, and to thy kindred; and I will be with thee." — Genesis 31:3
+
+Reply with how many hours separate you from home right now.
+
+### 12. Engagement: Poll — 26 days left in 2026. What are you still believing God for before the year ends?
+
+26 days left in 2026. Before the year closes — what's the one thing you're still believing God for?
+
+- A breakthrough
+- A healing
+- An answer
+- Just peace of mind

@@ -547,4 +547,35 @@ verses (Hebrews 12:1, Proverbs 21:1, Revelation 3:5, Luke 10:20, 1 Kings
 | 10 | Singleness: Watching your friend's proposal video for the third time | Proverbs 31:25 |
 | 11 | Living abroad: Converting the price of garri into your old currency | Hebrews 13:14 |
 
+## December 5, 2026
+
+15 posts today (3 anchors + 12 more), a Saturday, continuing the daily volume
+standard ("I insisted on at least 10 content posts a day") with a deliberate
+mix of formats — a pure prayer, a pure comfort/shoulder post, an explicit
+prayer nudge, two humor posts, and a spread across rest/fear, money, grief,
+career/hope, health, waiting, marriage, singleness, friendship and living
+abroad — so nothing repeats the "Fear says / Faith says / God says" or
+hook-verse-Pray-save shape back to back, and nothing echoes today's sermon
+(Isaiah 61:3, Beauty for Ashes, with Isaiah 64:6 referenced), this morning's
+Command-the-Morning post (Psalm 27:1) or tonight's Fire Prayer (Genesis 1:27).
+Full post text also in `social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Rest/Fear: Falling asleep with the phone still lit, waking up already tired | Proverbs 3:24 |
+| Midday | Money: Quiet math in the checkout line before the total even loads | Psalm 37:19 |
+| Evening | Grief: Looking for something else in the closet and finding their sweater instead | Isaiah 53:4 |
+| 1 | Prayer life: A Saturday prayer to pray along with | (none: the post is the prayer itself) |
+| 2 | Comfort (pure shoulder, no verse): Saying "I'm just tired" when it's really more than that | (none: comfort only) |
+| 3 | Prayer life (explicit prayer nudge): Five apps refreshed today, zero real words said to God | Psalm 86:7 |
+| 4 | Family (humor): The Saturday chores list on the fridge with your name on three things you never agreed to | (none: humor, tag) |
+| 5 | Career/Hope: Scrolling job listings on your one day off because weekday hope ran out | Genesis 39:2 |
+| 6 | Health: First quiet Saturday in weeks, and the ache you've been outrunning finally caught up | 2 Kings 20:5 |
+| 7 | Waiting: Checking your email three times knowing full well nobody replies on weekends | Psalm 37:34 |
+| 8 | Marriage: Grocery shopping together quietly became your actual date night | Song of Solomon 2:16 |
+| 9 | Singleness (humor): Every story on your feed is a couple's brunch, meanwhile you perfected solo jollof for one | 1 Corinthians 7:7 |
+| 10 | Friendship: The standing Saturday morning call that used to be routine, hasn't happened in months | 1 Samuel 20:17 |
+| 11 | Living abroad: Timing a Saturday call home around a time difference that means it's already tomorrow there | Genesis 31:3 |
+| 12 | Engagement: Poll — 26 days left in 2026, what are you still believing God for | (none: X poll) |
+
 <!-- Next batch appends below this line. Keep the table format. -->

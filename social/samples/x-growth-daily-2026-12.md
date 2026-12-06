@@ -706,3 +706,137 @@ Reply with how many hours separate you from home right now.
 - A healing
 - An answer
 - Just peace of mind
+
+## December 6
+
+### Morning (6-8am): Rest/Worship: Waking up before the alarm, pulled to pray
+
+Eyes open before the alarm does. Instead of reaching for the phone, you just lie there a second — like something nudged you awake on purpose.
+
+Take the nudge. Talk to Him before the group chats load.
+
+"I prevented the dawning of the morning, and cried: I hoped in thy word." — Psalm 119:147
+
+Reply "I'm up" if you're giving God the first words today.
+
+### Midday (12-1pm): Family: The cousin's engagement announced mid-lunch
+
+Cousin announces the engagement mid-rice, and somehow every eye at the table swings straight to you. You smile. You change the subject. You survive.
+
+Family can ask the hard questions and still be exactly where you belong.
+
+"Wherefore receive ye one another, as Christ also received us." — Romans 15:7
+
+Tag whoever got "the look" at lunch today.
+
+### Evening (8-9pm): Fear/Work: Monday's meeting already looping before you've changed out of church clothes
+
+Still in your church clothes, and Monday's 9am meeting is already running on a loop in your head.
+
+Let today's peace cover tonight too, not just the morning service.
+
+"The God of peace shall be with you." — Philippians 4:9
+
+Reply "covered" if you're letting today's peace carry you into Monday.
+
+### 1. Prayer life: A Sunday-night prayer to pray along with
+
+Pray this with me before tonight closes:
+
+Lord, thank You for today, for Your word, and the people who sat with me in it. Quiet every loud thought about tomorrow. Go ahead of me into this week and make a way where I can't see one yet. Watch over the ones I love who weren't here today. In Jesus' name, amen.
+
+Reply "amen" if you prayed it with me.
+
+### 2. Comfort (pure shoulder, no verse): Smiling and singing while carrying something heavy all service
+
+You sang every word today. Lifted your hands at the right parts. And underneath all of it, something in you was heavy the entire service.
+
+Nobody at church needs to know. I see it anyway.
+
+Whatever you walked in carrying, you're not carrying it alone tonight.
+
+Reply with one word for how you actually are — not the Sunday version.
+
+### 3. Prayer life (explicit prayer nudge): Said "blessed" three times today, hasn't said one honest word to God
+
+Told three different people "blessed and highly favoured" today. Haven't said one honest sentence to God about any of it yet.
+
+Stop right here. Not a quick "Lord help me" — an actual sentence, out loud, about the real thing.
+
+"O thou that hearest prayer, unto thee shall all flesh come." — Psalm 65:2
+
+Reply "said it" the second you have.
+
+### 4. Friendship (humor): The friend who only loves you through the double-tap
+
+She's liked every story you've posted since Tuesday. Reacted to the photo within ninety seconds. Your actual text from two weeks ago? Still sitting there, unanswered. 😅
+
+Tag the friend who shows love entirely through the double-tap.
+
+### 5. Career/Hope: Rewritten the same resume line four times, still hasn't hit send
+
+Fourth rewrite of the same resume bullet point this month. Still haven't hit send.
+
+He already knows which doors open before you even apply.
+
+"I am the LORD thy God which teacheth thee to profit, which leadeth thee by the way that thou shouldest go." — Isaiah 48:17
+
+Type "sending it" the moment you finally do.
+
+### 6. Money: Giving in the offering even though you did the math on the way there
+
+Offering basket came around and you gave anyway — math already done, account already thin.
+
+He feeds birds that never once worried about rent.
+
+"Consider the ravens: for they neither sow nor reap... and God feedeth them: how much more are ye better than the fowls?" — Luke 12:24
+
+Reply "fed" if you're trusting Him to stretch what's left.
+
+### 7. Health: Smiling through the handshake line, carrying the week in your shoulders
+
+Hugged half the church in the handshake line today, smiling each time, while your shoulders are still carrying whatever this week left in them.
+
+He's not waiting for an explanation before He touches it.
+
+"Daughter, be of good comfort; thy faith hath made thee whole." — Matthew 9:22
+
+Reply "touched" if you're trusting Him with the thing nobody noticed.
+
+### 8. Waiting: Checking the portal the second service ended, knowing nothing updates on Sunday
+
+Checked the portal again the second service ended, fully aware nothing updates on a Sunday. You just needed somewhere to put the hope for five more minutes.
+
+"But if we hope for that we see not, then do we with patience wait for it." — Romans 8:25
+
+Reply "still waiting" — let's hold it together until the update comes.
+
+### 9. Marriage: Whispered "stop it" mid-sermon, still holding hands by the closing song
+
+Whispered "stop it" to each other mid-sermon over something completely petty. Still ended up holding hands by the closing song anyway.
+
+That's not fake. That's a whole marriage, working exactly as designed.
+
+"Husbands, love your wives, even as Christ also loved the church, and gave himself for it." — Ephesians 5:25
+
+Tag the one you make up with before the closing song ends.
+
+### 10. Singleness: Hands free in the pew, and actually fine today
+
+Every couple in your row stood a little closer during worship today. You stood there with both hands free — and realized, actually, you're fine. Really fine.
+
+This season isn't empty. It's just not finished being written yet.
+
+"The LORD is the portion of mine inheritance and of my cup: thou maintainest my lot." — Psalm 16:5
+
+Reply with what's filling your cup this season.
+
+### 11. Living abroad: Everyone else went home to a full table, you queued up a video call
+
+Everyone from service went home to a house full of family and a pot already on the stove. You went home to a quiet apartment and a video call instead.
+
+He planned exactly where you'd land, down to the postal code.
+
+"And hath made of one blood all nations of men for to dwell on all the face of the earth... the bounds of their habitation." — Acts 17:26
+
+Reply with how far "home" is from you tonight.

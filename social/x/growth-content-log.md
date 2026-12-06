@@ -578,4 +578,37 @@ Full post text also in `social/samples/x-growth-daily-2026-12.md`.
 | 11 | Living abroad: Timing a Saturday call home around a time difference that means it's already tomorrow there | Genesis 31:3 |
 | 12 | Engagement: Poll — 26 days left in 2026, what are you still believing God for | (none: X poll) |
 
+## December 6, 2026
+
+14 posts today (3 anchors + 11 more), a Sunday, continuing the daily volume
+standard ("I insisted on at least 10 content posts a day") with a deliberate
+mix of formats — a pure prayer, a pure comfort/shoulder post, an explicit
+prayer nudge, a humor post, and a spread across rest/worship, family,
+fear/work, career/hope, money, health, waiting, marriage, singleness and
+living abroad — so nothing repeats the "Fear says / Faith says / God says"
+or hook-verse-Pray-save shape back to back, and nothing echoes today's
+sermon (Genesis 32:26-28, I Will Not Let Thee Go), today's Fire Prayer
+(Psalm 25:15) or Command-the-Morning post (Acts 2:24), or yesterday's
+sermon (Isaiah 61:3, Beauty for Ashes) and study (John 20:24-29; 1 Peter
+1:8, Blessed Are They That Have Not Seen). Every verse below was checked
+against app/, social/, articles/ and library/ and had zero prior hits. Full
+post text also in `social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Rest/Worship: Waking up before the alarm, pulled to pray | Psalm 119:147 |
+| Midday | Family: The cousin's engagement announced mid-lunch | Romans 15:7 |
+| Evening | Fear/Work: Monday's meeting already looping before you've changed out of church clothes | Philippians 4:9 |
+| 1 | Prayer life: A Sunday-night prayer to pray along with | (none: the post is the prayer itself) |
+| 2 | Comfort (pure shoulder, no verse): Smiling and singing while carrying something heavy all service | (none: comfort only) |
+| 3 | Prayer life (explicit prayer nudge): Said "blessed" three times today, hasn't said one honest word to God | Psalm 65:2 |
+| 4 | Friendship (humor): The friend who only loves you through the double-tap | (none: humor, tag) |
+| 5 | Career/Hope: Rewritten the same resume line four times, still hasn't hit send | Isaiah 48:17 |
+| 6 | Money: Giving in the offering even though you did the math on the way there | Luke 12:24 |
+| 7 | Health: Smiling through the handshake line, carrying the week in your shoulders | Matthew 9:22 |
+| 8 | Waiting: Checking the portal the second service ended, knowing nothing updates on Sunday | Romans 8:25 |
+| 9 | Marriage: Whispered "stop it" mid-sermon, still holding hands by the closing song | Ephesians 5:25 |
+| 10 | Singleness: Hands free in the pew, and actually fine today | Psalm 16:5 |
+| 11 | Living abroad: Everyone else went home to a full table, you queued up a video call | Acts 17:26 |
+
 <!-- Next batch appends below this line. Keep the table format. -->

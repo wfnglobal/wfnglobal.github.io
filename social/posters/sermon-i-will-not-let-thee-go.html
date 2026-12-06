@@ -1,0 +1,136 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN sermon poster - I Will Not Let Thee Go (Genesis 32:26-28), Dec 6, 2026 -->
+<style>
+  
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0A0E1C;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0A0E1C;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(170,200,240,0), rgba(170,200,240,0.85), rgba(170,200,240,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#F2F4FA;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(214,224,240,0.82);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F2F4FA; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(150,190,240,0.55); background:rgba(10,14,28,0.6); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#F0F8FF; box-shadow:0 0 12px 3px #9CC4F0;}
+  .copy{position:absolute; left:0; right:0; top:832px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#9CC4F0;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:88px; line-height:0.98; letter-spacing:-0.035em; color:#F2F4FA; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#EAF4FF 0%,#B8D6FF 30%,#F2B4B8 64%,#F7CF7A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(184,214,255,0.35)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:850px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(220,228,242,0.9); text-wrap:balance;}
+  .sub b{white-space:nowrap; color:#F7CF7A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(156,196,240,0.07); border:1px solid rgba(156,196,240,0.3); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(234,240,250,0.95); max-width:640px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#9CC4F0;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#0E1830; background:linear-gradient(180deg,#FFF4EA,#9CC4F0); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(156,196,240,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#F2F4FA;}
+</style>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="620"><stop offset="0" stop-color="#060914"/><stop offset="0.35" stop-color="#121A3A"/><stop offset="0.62" stop-color="#2E3566"/><stop offset="0.8" stop-color="#8A5C7E"/><stop offset="0.92" stop-color="#E8A08A"/><stop offset="1" stop-color="#FFDDA6"/></linearGradient>
+    <radialGradient id="dawn" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF4D6"/><stop offset="0.18" stop-color="#FFD9A0" stop-opacity="0.9"/><stop offset="0.5" stop-color="#E89A9A" stop-opacity="0.3"/><stop offset="1" stop-color="#8A5C7E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8B49A"/><stop offset="0.25" stop-color="#5A5884"/><stop offset="1" stop-color="#121834"/></linearGradient>
+    <linearGradient id="bank" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C2240"/><stop offset="1" stop-color="#0A0E1C"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0E1C" stop-opacity="0"/><stop offset="1" stop-color="#0A0E1C"/></linearGradient>
+    <filter id="b6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="b14" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <circle cx="760" cy="590" r="300" fill="url(#dawn)"/>
+  <g id="rays"></g>
+  <!-- far hills of Gilead -->
+  <path d="M0 560 Q140 500 300 540 Q420 568 540 530 Q680 486 820 540 Q930 580 1080 548 L1080 640 L0 640Z" fill="#3A3460" opacity="0.85"/>
+  <path d="M0 600 Q200 560 380 590 Q560 618 720 586 Q900 552 1080 590 L1080 660 L0 660Z" fill="#232848"/>
+  <path d="M0 600 Q200 560 380 590 Q560 618 720 586 Q900 552 1080 590" stroke="#FFD9A0" stroke-width="1.6" fill="none" opacity="0.4"/>
+  <!-- the ford of Jabbok -->
+  <path d="M0 640 Q300 628 540 650 T1080 640 L1080 720 Q760 700 540 712 T0 716Z" fill="url(#water)"/>
+  <g id="glints"></g>
+  <!-- near stony bank -->
+  <path d="M0 704 Q260 690 540 700 T1080 698 L1080 1350 L0 1350Z" fill="url(#bank)"/>
+  <g id="stones"></g>
+  <ellipse cx="545" cy="630" rx="170" ry="120" fill="#FFD9A0" opacity="0.13" filter="url(#b14)"/>
+  <g id="wrestlers"></g>
+  <rect x="0" y="770" width="1080" height="160" fill="url(#fade)"/><rect x="0" y="928" width="1080" height="422" fill="#0A0E1C"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Today's Sermon</div>
+</div>
+<div class="copy">
+  <div class="kicker">Genesis 32:26-28 &middot; Holding On to God</div>
+  <h1>Hold on till dawn.<em>Leave with a new name.</em></h1>
+  <p class="sub">The night you wrestled with God <b>is the night He renamed you.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;I will not let thee go, except thou bless me.&rdquo;<span>Genesis 32:26</span></div>
+  <div class="btn"><span class="l1">Read the sermon &rarr;</span><span class="l2">wfnglobal.org</span></div>
+</div>
+</div>
+<script>
+  let s = 32262; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 110; i++) { const y = 20 + r() * 380; el("circle", { cx: (r() * 1080).toFixed(1), cy: y.toFixed(1), r: (0.5 + r() * 1.3).toFixed(2), fill: "#EAF2FF", opacity: ((0.3 + r() * 0.65) * (1 - y / 420)).toFixed(2) }, st); }
+  el("circle", { cx: 210, cy: 170, r: 2.6, fill: "#FFFFFF" }, st); el("circle", { cx: 210, cy: 170, r: 12, fill: "#CFE2FF", opacity: 0.25, filter: "url(#b6)" }, st);
+  const ry = document.getElementById("rays");
+  for (let k = 0; k < 11; k++) { const a = -Math.PI * 0.95 + k * (Math.PI * 0.9 / 10); const R = 820, w = 0.03;
+    el("path", { d: `M760 590 L${(760 + Math.cos(a) * R).toFixed(0)} ${(590 + Math.sin(a) * R).toFixed(0)} L${(760 + Math.cos(a + w) * R).toFixed(0)} ${(590 + Math.sin(a + w) * R).toFixed(0)}Z`, fill: "#FFE2B0", opacity: 0.07, filter: "url(#b6)" }, ry); }
+  const gl = document.getElementById("glints");
+  for (let i = 0; i < 46; i++) { const y = 648 + r() * 60; const x = 560 + (r() - 0.5) * (420 - (y - 648) * 2);
+    el("rect", { x: x.toFixed(0), y: y.toFixed(0), width: (8 + r() * 34).toFixed(0), height: 1.6, rx: 1, fill: "#FFE6B8", opacity: (0.25 + r() * 0.55).toFixed(2) }, gl); }
+  const sn = document.getElementById("stones");
+  for (let i = 0; i < 26; i++) { const x = r() * 1080, y = 712 + r() * 70, w = 10 + r() * 30;
+    el("ellipse", { cx: x.toFixed(0), cy: y.toFixed(0), rx: w.toFixed(0), ry: (w * 0.42).toFixed(0), fill: "#2A3054", opacity: 0.9 }, sn);
+    el("path", { d: `M${(x - w * 0.7).toFixed(0)} ${(y - w * 0.25).toFixed(0)} Q${x.toFixed(0)} ${(y - w * 0.5).toFixed(0)} ${(x + w * 0.7).toFixed(0)} ${(y - w * 0.25).toFixed(0)}`, stroke: "#E8B49A", "stroke-width": 1.2, fill: "none", opacity: 0.35 }, sn); }
+  // two wrestlers locked together, silhouetted against the dawn
+  const w = document.getElementById("wrestlers"); const M = "#070A16", L = "#FFD9A0";
+  const G = 752;
+  el("ellipse", { cx: 540, cy: G + 4, rx: 170, ry: 12, fill: "#000", opacity: 0.5 }, w);
+  function limb(d, sw) { el("path", { d, stroke: M, "stroke-width": sw, fill: "none", "stroke-linecap": "round", "stroke-linejoin": "round" }, w); }
+  function rim(d, o) { el("path", { d, stroke: L, "stroke-width": 2.2, fill: "none", "stroke-linecap": "round", opacity: o }, w); }
+  // Jacob (left): driving forward, right knee buckling from the touched hip
+  limb(`M372 ${G} L418 690 L452 640`, 30);           // back leg, braced
+  limb(`M476 ${G-2} L462 700 L452 640`, 30);         // front leg, knee giving
+  el("path", { d: "M436 652 Q450 600 506 560 L530 584 Q480 620 470 662Z", fill: M }, w); // torso leaning in
+  limb("M440 646 L506 566", 48);
+  el("circle", { cx: 528, cy: 548, r: 22, fill: M }, w); // head tucked against the opponent
+  limb("M512 578 Q560 610 598 600", 18);             // arm locked round the waist
+  limb("M500 566 Q548 560 590 580", 18);
+  // The Man (right): standing over him, gripping his back
+  limb(`M700 ${G} L668 690 L630 636`, 30);
+  limb(`M612 ${G-2} L626 694 L630 636`, 30);
+  limb("M628 640 L572 552", 50);
+  el("circle", { cx: 560, cy: 520, r: 23, fill: M }, w);
+  limb("M582 566 Q540 586 498 600", 18);              // arm over Jacob's back
+  limb("M596 560 Q560 548 520 566", 16);
+  // tunics: short robes belted at the waist, flaring over the thighs
+  el("path", { d: "M498 552 L532 586 L486 652 L496 712 L410 700 L428 646Z", fill: M }, w);
+  el("path", { d: "M556 540 L604 560 L640 640 L668 708 L590 712 L606 650Z", fill: M }, w);
+  rim("M604 560 L640 640 L668 708", 0.75);
+  el("path", { d: "M432 650 L478 662", stroke: "#2A3054", "stroke-width": 4, "stroke-linecap": "round" }, w);
+  el("path", { d: "M608 648 L644 640", stroke: "#2A3054", "stroke-width": 4, "stroke-linecap": "round" }, w);
+  // dawn rim light on the right-hand edges
+  rim("M583 500 Q588 520 580 540", 0.95); rim("M598 566 L648 640", 0.7); rim("M650 646 L684 690 L716 752", 0.7);
+  rim("M548 534 Q552 548 546 562", 0.8); rim("M486 752 L474 700", 0.5);
+  // dust kicked up from the struggle
+  for (let i = 0; i < 40; i++) el("circle", { cx: (420 + r() * 300).toFixed(1), cy: (G - 4 - r() * 40).toFixed(1), r: (0.8 + r() * 2).toFixed(2), fill: "#E8C8A8", opacity: (0.15 + r() * 0.35).toFixed(2) }, w);
+</script>
+</body></html>

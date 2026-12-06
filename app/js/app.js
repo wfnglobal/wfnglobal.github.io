@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.", ref: "Isaiah 43:1" },
     { text: "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.", ref: "Psalm 34:18" },
     { text: "I have fought a good fight, I have finished my course, I have kept the faith:", ref: "2 Timothy 4:7" },
     { text: "Thy shoes shall be iron and brass; and as thy days, so shall thy strength be.", ref: "Deuteronomy 33:25" },
@@ -109,21 +110,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I am not forgotten in my mourning — You came for me!",
-      "I hand You my ashes, and I receive Your beauty!",
-      "What the fire left in my life, You are rearranging into a crown!",
+      "Father, I declare today that I will not let You go until You bless me!",
+      "I am done running — today I am holding on!",
+      "Whatever I have been wrestling in the dark is about to meet the breaking of the day!",
       "",
-      "I receive the oil of joy for my mourning!",
-      "I put on the garment of praise for the spirit of heaviness — before I feel it!",
-      "Heaviness has no place in my house, because praise lives here now!",
+      "I tell You my real name, and You give me a new one!",
+      "I am no longer the schemer, the one who hides, the one who grabs — I am Israel!",
+      "As a prince I have power with God and with men, and I prevail!",
       "",
-      "The Lord is nigh unto my broken heart, and He is saving me!",
-      "I am not buried — I am planted!",
-      "I am a tree of righteousness, the planting of the Lord, and He will be glorified in my life!",
+      "What You touched in me was not wounded to ruin me, but to teach me to lean on You!",
+      "If I limp, I limp blessed — and the sun is rising on me!",
+      "The Lord who formed me has called me by my name, and I am His!",
       "",
-      "Save this. Speak it over your house today. My ashes are His, my crown is mine, and my next season is already growing! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. I held on, He renamed me, and the morning is mine! In Jesus' mighty name, amen!"
     ],
-    ref: "Isaiah 61:3; Psalm 34:18"
+    ref: "Genesis 32:26-28; Isaiah 43:1"
   };
 
 
@@ -196,6 +197,7 @@
   };
 
   const SERMONS = [
+    { slug: "i-will-not-let-thee-go", title: "I Will Not Let Thee Go", ref: "Genesis 32:26-28", date: "December 6, 2026", excerpt: "Twenty years of running ended at a river in the dark. Jacob sent everything he owned across the Jabbok, got left alone, and found himself wrestling God until the breaking of the day. He came out limping, holding on, and wearing a new name." },
     { slug: "beauty-for-ashes", title: "Beauty for Ashes", ref: "Isaiah 61:3", date: "December 5, 2026", excerpt: "God doesn't ask you to pretend the fire never happened. He walks into the ashes and makes a trade nobody else would make — beauty for ashes, joy for mourning, praise for heaviness — and then He plants you so deep the next storm can't move you." },
     { slug: "lay-aside-every-weight", title: "Lay Aside Every Weight", ref: "Hebrews 12:1-2", date: "December 4, 2026", excerpt: "You're not slow because you're weak. You're slow because you're carrying what God never packed. Hebrews 12 hands every tired runner the same instruction: drop the weight, deal with the sin, fix your eyes on Jesus — and finish." },
     { slug: "give-me-this-mountain", title: "Give Me This Mountain", ref: "Joshua 14:10-12", date: "December 3, 2026", excerpt: "Forty-five years after God promised him Hebron, an eighty-five-year-old Caleb stepped forward and asked for the hardest hill in the land — the one with the giants that had scared a whole generation. The promise hadn't expired. Neither had he." },

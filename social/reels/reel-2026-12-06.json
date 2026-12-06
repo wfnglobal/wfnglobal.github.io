@@ -1,0 +1,16 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "Jacob sent everything he owned across the river that night, and stayed behind utterly alone.", "visual": "riverbank" },
+    { "text": "A stranger met him in the dark, and wrestled with him until the breaking of the day.", "visual": "clasp" },
+    { "text": "And he said, Let me go, for the day breaketh. And he said, I will not let thee go, except thou bless me.", "visual": "clasp", "scripture": true },
+    { "text": "He held on through every bruise, because this was the one fight worth losing everything else to win.", "visual": "riverdawn" },
+    { "text": "He walked away limping, and renamed — not Jacob the schemer anymore, but Israel, a prince with God. In Jesus' name, amen.", "visual": "newnameblessed" }
+  ],
+  "bold": "I will not let thee go",
+  "title": "Word and Faith Network",
+  "subtitle": "I Will Not Let Thee Go",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A five-scene illustrated short film on Genesis 32:24-30: a lone figure with a staff standing at a dark riverbank under a starfield after sending his whole household across, a close, tense grip between a straining human hand and a radiant forearm reaching out of the mist, the same grip held as the indigo sky over the river breaks slowly into gold dawn, and a figure standing in full sunrise light with arms lifted, favoring one leg, carrying a new name."
+}

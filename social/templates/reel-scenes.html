@@ -211,6 +211,10 @@
   body[data-shot="trade"]{--accent:#FFE2A8;}
   body[data-shot="rooted"]{--accent:#F2C878;}
   body[data-shot="radiant"]{--accent:#FFD24A;}
+  body[data-shot="riverbank"]{--accent:#8CA0D8;}
+  body[data-shot="clasp"]{--accent:#FFE9B0;}
+  body[data-shot="riverdawn"]{--accent:#FFD98C;}
+  body[data-shot="newnameblessed"]{--accent:#FFECB0;}
 
   #stage{position:absolute; inset:0; overflow:hidden;}
   /* Only the live scene(s) exist in the render tree at all - keeping all
@@ -4705,6 +4709,154 @@
       </svg>
     </div>
     <div class="fx" data-type="bokeh" data-n="14" data-color="255,222,130"></div>
+  </section>
+
+  <!-- ============ RIVERBANK: a lone figure with a staff at a dark river's edge under a starfield, after sending everyone else across ============ -->
+  <section class="scene" data-scene="riverbank" data-kb="pull" style="--ox:50%; --oy:62%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="rb-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#05060C"/><stop offset="0.5" stop-color="#0E1226"/>
+            <stop offset="0.82" stop-color="#1C2440"/><stop offset="1" stop-color="#2E3A5C"/>
+          </linearGradient>
+          <radialGradient id="rb-moon" cx="0.68" cy="0.22" r="0.16"><stop offset="0" stop-color="#E8EEFF" stop-opacity="0.9"/><stop offset="1" stop-color="#E8EEFF" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#rb-sky)"/>
+        <circle cx="734" cy="420" r="150" fill="url(#rb-moon)"/>
+        <circle cx="734" cy="420" r="46" fill="#F2F4FF" opacity="0.85"/>
+      </svg>
+      <div class="fx" data-type="star" data-n="90" data-area="0,0,1080,900"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="rb-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2846" stop-opacity="0.7"/><stop offset="1" stop-color="#05070E"/></linearGradient>
+          <linearGradient id="rb-glint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CBD8FF" stop-opacity="0.4"/><stop offset="1" stop-color="#CBD8FF" stop-opacity="0"/></linearGradient>
+        </defs>
+        <path d="M 0 1180 C 320 1150 760 1168 1080 1140 L 1080 1920 L 0 1920 Z" fill="url(#rb-water)"/>
+        <rect x="690" y="1180" width="70" height="520" fill="url(#rb-glint)" opacity="0.5"/>
+        <g fill="#060810" opacity="0.9">
+          <path d="M 0 1140 C 60 1110 140 1120 200 1100 L 200 1920 L 0 1920 Z"/>
+        </g>
+        <ellipse cx="300" cy="1420" rx="130" ry="26" fill="#000" opacity="0.4"/>
+        <g transform="translate(300 1340) scale(0.72)">
+          <use href="#fig-staff" fill="#4A5A86" filter="url(#glow8)" opacity="0.35"/>
+          <use href="#fig-staff" fill="#05060C" style="--rim:#8CA0D8"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="dust" data-n="18" data-color="140,160,210"></div>
+  </section>
+
+  <!-- ============ CLASP: two forearms reaching up out of darkness and gripping hands at center — one human, one radiant — neither letting go ============ -->
+  <section class="scene" data-scene="clasp" data-kb="push" style="--ox:50%; --oy:56%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="cl-glow" cx="0.5" cy="0.58" r="0.34"><stop offset="0" stop-color="#FFD98A" stop-opacity="0.5"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="#06070C"/>
+        <circle cx="540" cy="1110" r="440" fill="url(#cl-glow)"/>
+      </svg>
+      <div class="fx" data-type="star" data-n="26" data-area="0,0,1080,460"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="cl-light" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#F2B94A"/><stop offset="1" stop-color="#FFF6DC"/></linearGradient>
+        </defs>
+        <g stroke="#232738" stroke-width="88" stroke-linecap="round" fill="none">
+          <path d="M 130 1900 C 230 1700 360 1420 486 1170"/>
+        </g>
+        <g stroke="#3C4260" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.6">
+          <path d="M 130 1900 C 230 1700 360 1420 486 1170"/>
+        </g>
+        <g stroke="url(#cl-light)" stroke-width="80" stroke-linecap="round" fill="none" filter="url(#glow8)" opacity="0.7">
+          <path d="M 950 1900 C 850 1700 720 1420 594 1170"/>
+        </g>
+        <g stroke="url(#cl-light)" stroke-width="80" stroke-linecap="round" fill="none">
+          <path d="M 950 1900 C 850 1700 720 1420 594 1170"/>
+        </g>
+        <circle cx="540" cy="1140" r="92" fill="#FFECB0" filter="url(#glow8)" opacity="0.55"/>
+        <path d="M 468 1118 C 492 1086 540 1078 566 1100 C 592 1078 632 1090 636 1122 C 640 1150 614 1180 566 1192 C 518 1184 478 1156 468 1118 Z" fill="#232738"/>
+        <path d="M 560 1104 C 584 1084 622 1094 626 1120 C 630 1146 604 1174 562 1184" fill="none" stroke="url(#cl-light)" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+        <g stroke="#0C0E16" stroke-width="6" fill="none" opacity="0.55" stroke-linecap="round">
+          <path d="M 486 1128 C 500 1114 520 1110 536 1114"/>
+          <path d="M 480 1148 C 496 1138 516 1136 532 1142"/>
+          <path d="M 480 1168 C 498 1162 516 1162 530 1168"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="ember" data-n="12"></div>
+    <div class="fx" data-type="motes" data-n="18" data-color="255,230,170"></div>
+  </section>
+
+  <!-- ============ RIVERDAWN: the same riverbank grip, now lit by a sky breaking from indigo into gold as morning arrives ============ -->
+  <section class="scene" data-scene="riverdawn" data-kb="rise" style="--ox:50%; --oy:58%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="rvd-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#141B34"/><stop offset="0.28" stop-color="#3A3356"/>
+            <stop offset="0.52" stop-color="#9A5A3A"/><stop offset="0.78" stop-color="#E8A04A"/><stop offset="1" stop-color="#FFE0A0"/>
+          </linearGradient>
+          <radialGradient id="rvd-sun" cx="0.5" cy="0.6" r="0.34"><stop offset="0" stop-color="#FFF0C4" stop-opacity="0.95"/><stop offset="1" stop-color="#FFF0C4" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#rvd-sky)"/>
+        <circle cx="540" cy="1060" r="340" fill="url(#rvd-sun)"/>
+      </svg>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="rvd-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9843E" stop-opacity="0.55"/><stop offset="1" stop-color="#140E10"/></linearGradient>
+        </defs>
+        <path d="M 0 1300 C 320 1270 760 1288 1080 1256 L 1080 1920 L 0 1920 Z" fill="url(#rvd-water)"/>
+        <rect x="610" y="1040" width="46" height="320" rx="23" fill="#FFE9B0" filter="url(#glow8)" opacity="0.6"/>
+        <rect x="610" y="1040" width="46" height="320" rx="23" fill="#FFF6DC"/>
+        <ellipse cx="470" cy="1420" rx="150" ry="26" fill="#000" opacity="0.4"/>
+        <g transform="translate(470 1330) rotate(-8) scale(0.66)">
+          <use href="#fig-staff" fill="#E8A04A" filter="url(#glow8)" opacity="0.4"/>
+          <use href="#fig-staff" fill="#140E10" style="--rim:#FFE2A0"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="bokeh" data-n="12" data-color="255,214,140"></div>
+    <div class="fx" data-type="ember" data-n="10"></div>
+  </section>
+
+  <!-- ============ NEWNAMEBLESSED: full gold sunrise over the same river, a figure standing with arms lifted, a staff lying at his feet ============ -->
+  <section class="scene" data-scene="newnameblessed" data-kb="pull" style="--ox:50%; --oy:60%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="nn-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2E2208"/><stop offset="0.34" stop-color="#D68A3A"/>
+            <stop offset="0.68" stop-color="#FAC766"/><stop offset="1" stop-color="#FFF2CE"/>
+          </linearGradient>
+          <radialGradient id="nn-sun" cx="0.5" cy="0.42" r="0.4"><stop offset="0" stop-color="#FFFBEA" stop-opacity="0.95"/><stop offset="1" stop-color="#FFFBEA" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#nn-sky)"/>
+        <circle cx="540" cy="840" r="400" fill="url(#nn-sun)"/>
+      </svg>
+      <div class="fx" data-type="motes" data-n="18" data-color="255,236,180"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="nn-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8B868" stop-opacity="0.45"/><stop offset="1" stop-color="#201406"/></linearGradient>
+        </defs>
+        <path d="M 0 1360 C 320 1330 760 1348 1080 1316 L 1080 1920 L 0 1920 Z" fill="url(#nn-water)"/>
+        <rect x="360" y="1500" width="220" height="16" rx="8" fill="#140E06" opacity="0.8" transform="rotate(-4 470 1508)"/>
+        <ellipse cx="560" cy="1470" rx="170" ry="24" fill="#000" opacity="0.3"/>
+        <g transform="translate(560 1420) scale(0.68)">
+          <use href="#fig-raise" fill="#FFECB0" filter="url(#glow8)" opacity="0.55"/>
+          <use href="#fig-raise" fill="#1E1406" style="--rim:#FFECB0"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="bokeh" data-n="16" data-color="255,222,140"></div>
   </section>
 
 </div>

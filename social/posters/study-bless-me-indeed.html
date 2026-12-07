@@ -1,0 +1,160 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN Bible study poster - Oh That Thou Wouldest Bless Me Indeed (1 Chronicles 4:9-10, Jabez), Dec 7, 2026 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0E0A1C;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0E0A1C;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#F4D9A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(248,232,208,0.8);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FBE6C8; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(246,199,140,0.42); background:rgba(28,24,50,0.45); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFB85E; box-shadow:0 0 12px 3px #FFB85E;}
+  .copy{position:absolute; left:0; right:0; top:772px; text-align:center; padding:0 66px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.3em; text-transform:uppercase; color:rgba(252,222,185,0.9);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:92px; line-height:1.0; letter-spacing:-0.03em; color:#FDF3E3; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.02em; background:linear-gradient(180deg,#F7E7A8 0%,#D9B35A 40%,#8FAE55 75%,#4E7A4A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(180,200,110,0.3)); padding:0 14px 10px;}
+  .sub{margin:18px auto 0; max-width:800px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(250,238,222,0.9);}
+  .sub b{color:#FFCE8E; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:22px; line-height:1.32; color:rgba(250,238,220,0.92); max-width:550px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F4D9A0;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#2A1206; background:linear-gradient(180deg,#FFE0A0,#F0963F); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(240,150,63,0.6);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FDF3E3;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E0A22"/><stop offset="0.3" stop-color="#2E1A42"/><stop offset="0.52" stop-color="#7A3B52"/><stop offset="0.7" stop-color="#D98B56"/><stop offset="0.86" stop-color="#F6CE86"/><stop offset="1" stop-color="#FBE7B4"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFAE6"/><stop offset="0.3" stop-color="#FCE2A0" stop-opacity="0.9"/><stop offset="0.65" stop-color="#F0AE5E" stop-opacity="0.3"/><stop offset="1" stop-color="#F0AE5E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="farfield" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B99A58"/><stop offset="1" stop-color="#7A8349"/></linearGradient>
+    <linearGradient id="rowA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FA359" stop-opacity="0.9"/><stop offset="1" stop-color="#28381E" stop-opacity="0.95"/></linearGradient>
+    <linearGradient id="rowB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C7B06A" stop-opacity="0.85"/><stop offset="1" stop-color="#1E2A17" stop-opacity="0.95"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E0A1C" stop-opacity="0"/><stop offset="1" stop-color="#0E0A1C"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE9B0" stop-opacity="0.65"/><stop offset="1" stop-color="#FFE9B0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="stoneL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A4036"/><stop offset="1" stop-color="#201A16"/></linearGradient>
+    <linearGradient id="stoneR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7C98E"/><stop offset="1" stop-color="#9C7E48"/></linearGradient>
+    <filter id="b5"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="b10"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="1080" height="800" fill="url(#sky)"/>
+  <circle cx="540" cy="596" r="230" fill="url(#sun)"/>
+  <circle cx="540" cy="596" r="46" fill="#FFF6DE"/>
+  <!-- the far boundary line, dissolved in haze -->
+  <path d="M0 606 C220 596 420 602 540 596 C660 590 860 596 1080 604 L1080 800 L0 800Z" fill="url(#farfield)" opacity="0.6"/>
+  <g id="rows"></g>
+  <g id="birds"></g>
+  <g id="stone"></g>
+  <g id="figure"></g>
+  <rect y="690" width="1080" height="112" fill="url(#fade)"/>
+  <rect y="800" width="1080" height="550" fill="#0E0A1C"/>
+
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Daily Bible Study</div>
+</div>
+<div class="copy">
+  <div class="kicker">1 Chronicles 4:9-10 &middot; the prayer of Jabez</div>
+  <h1>Oh that thou wouldest<em>bless me indeed.</em></h1>
+  <p class="sub">His mother named him Sorrow at birth &mdash; <b>he prayed until God gave him a bigger name.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;And Jabez called on the God of Israel... and God granted him that which he requested.&rdquo;<span>1 Chronicles 4:10</span></div>
+  <div class="btn"><span class="l1">Study it today &rarr;</span><span class="l2">wfnglobal.org/study</span></div>
+</div>
+</div>
+<script>
+  let s = 71; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || document.querySelector("svg.art")).appendChild(e); return e; }
+
+  // the field opening wide toward the horizon: furrow rows fanning out from the
+  // vanishing point at the sun, widening as they come toward us -- "enlarge my coast"
+  const rows = document.getElementById("rows");
+  const vx = 540, vy = 604;
+  const N = 15;
+  for (let i = -N; i < N; i++) {
+    const topX1 = vx + i * 3.2, topX2 = vx + (i + 1) * 3.2;
+    const spread = 46;
+    const botX1 = vx + i * spread, botX2 = vx + (i + 1) * spread;
+    el("path", { d: `M${topX1} ${vy} L${topX2} ${vy} L${botX2} 800 L${botX1} 800 Z`, fill: (i % 2 === 0) ? "url(#rowA)" : "url(#rowB)", opacity: 0.55 + r() * 0.2 }, rows);
+  }
+  // soft golden haze where the rows meet the light
+  el("ellipse", { cx: vx, cy: vy + 30, rx: 340, ry: 90, fill: "url(#glow)" }, rows);
+
+  // a line of birds lifting off toward the open horizon
+  const birds = document.getElementById("birds");
+  for (let i = 0; i < 7; i++) {
+    const x = 300 + i * 70 + (r() - 0.5) * 30; const y = 330 + r() * 120 - i * 6;
+    const sc = 0.7 + r() * 0.5;
+    el("path", { d: `M${x - 13*sc} ${y} Q${x - 5*sc} ${y - 9*sc} ${x} ${y} Q${x + 5*sc} ${y - 9*sc} ${x + 13*sc} ${y}`, stroke: "#2A1A14", "stroke-width": 2.4 * sc, fill: "none", "stroke-linecap": "round", opacity: 0.75 }, birds);
+  }
+
+  // the broken boundary stone in the foreground: dark, cracked half (the old
+  // name, sorrow) beside a sunlit half (the territory that opened up) --
+  // split by a jagged fracture line, pieces fallen at its base
+  const stone = document.getElementById("stone");
+  el("path", { d: "M330 800 L340 706 L372 672 L408 664 L406 800 Z", fill: "url(#stoneL)" }, stone);
+  el("path", { d: "M406 800 L408 664 L452 660 L492 690 L498 800 Z", fill: "url(#stoneR)" }, stone);
+  el("path", { d: "M408 664 L398 706 L412 740 L402 800", stroke: "#0E0A1C", "stroke-width": 5, fill: "none", "stroke-linecap": "round" }, stone);
+  // small fallen fragments at the base, old boundary giving way
+  el("path", { d: "M300 800 L312 778 L336 782 L330 800 Z", fill: "url(#stoneL)", opacity: 0.85 }, stone);
+  el("path", { d: "M506 800 L520 772 L552 776 L546 800 Z", fill: "url(#stoneR)", opacity: 0.85 }, stone);
+  el("ellipse", { cx: 450, cy: 668, rx: 70, ry: 20, fill: "url(#glow)", opacity: 0.5 }, stone);
+
+  // the solitary figure, standing at the stone, one arm lifted toward the
+  // open field -- a man praying his way into a bigger name. Built as one
+  // robed silhouette (like the choir figures in prior posters) rather than
+  // separate limb-strokes, so the arms read as sleeves, not wires.
+  const figure = document.getElementById("figure");
+  const fx = 648, fy = 800;
+  el("path", {
+    d: `M${fx-32} ${fy}
+        C${fx-36} ${fy-66} ${fx-28} ${fy-100} ${fx-14} ${fy-112}
+        L${fx-14} ${fy-120}
+        C${fx-30} ${fy-112} ${fx-50} ${fy-94} ${fx-58} ${fy-62}
+        C${fx-61} ${fy-50} ${fx-60} ${fy-40} ${fx-55} ${fy-34}
+        C${fx-47} ${fy-40} ${fx-40} ${fy-56} ${fx-30} ${fy-78}
+        L${fx-26} ${fy-30} L${fx-30} ${fy} Z`,
+    fill: "#140D20"
+  }, figure);
+  // torso + raised arm as one continuous robed shape, sleeve widening toward the shoulder
+  el("path", {
+    d: `M${fx-14} ${fy-112}
+        C${fx-18} ${fy-128} ${fx-10} ${fy-140} ${fx+6} ${fy-142}
+        L${fx+20} ${fy-140}
+        C${fx+30} ${fy-134} ${fx+34} ${fy-124} ${fx+32} ${fy-114}
+        C${fx+46} ${fy-124} ${fx+60} ${fy-148} ${fx+70} ${fy-182}
+        C${fx+72} ${fy-190} ${fx+80} ${fy-192} ${fx+86} ${fy-186}
+        C${fx+88} ${fy-178} ${fx+86} ${fy-170} ${fx+82} ${fy-162}
+        C${fx+70} ${fy-128} ${fx+52} ${fy-104} ${fx+30} ${fy-92}
+        L${fx+38} ${fy} L${fx-14} ${fy} Z`,
+    fill: "#140D20"
+  }, figure);
+  el("circle", { cx: fx + 5, cy: fy - 158, r: 17, fill: "#140D20" }, figure);
+  el("circle", { cx: fx + 82, cy: fy - 198, r: 34, fill: "url(#glow)" }, figure);
+
+</script>
+</body></html>

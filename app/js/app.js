@@ -132,7 +132,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for walking into the ashes of today and making a trade with me that I could never have arranged on my own. Tonight I hand You what the fire actually took that I am still grieving over, the heaviness I have been wearing so long it started to feel like my own skin, and the fear that what is gone is gone for good — You are able to turn all three into beauty before I sleep. Let me wake tomorrow with the oil of joy already resting on me, planted deep enough that no next storm can uproot what You have begun to grow.",
+    text: "Father, thank You for staying in the dark with me today the way You stayed with Jacob at the Jabbok, when everything else had already crossed over and I was left alone with You. Tonight I will not let go until You bless what is still unsettled in me — the name I am ashamed to carry, the thing I have been wrestling so long I can barely remember a time before it, and the fear that daybreak will come and nothing will have changed. You are strong enough to answer all three before I sleep. Let me wake tomorrow limping if I must, but blessed, walking into the day under a new name only You could give me.",
     amen: "In Jesus' name, amen."
   };
 

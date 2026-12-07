@@ -840,3 +840,131 @@ He planned exactly where you'd land, down to the postal code.
 "And hath made of one blood all nations of men for to dwell on all the face of the earth... the bounds of their habitation." — Acts 17:26
 
 Reply with how far "home" is from you tonight.
+
+## December 7
+
+### Morning (6-8am): Fear/Work: The Friday 5:01pm email, opened Monday at 6am
+
+That email that landed Friday at 5:01pm. You saw the preview, closed your phone, and told Monday-you to deal with it.
+
+Monday-you is opening it right now, 6am, hands a little cold.
+
+"He will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed." — Deuteronomy 31:8
+
+Reply "opening it" if today starts with one of these too.
+
+### Midday (12-1pm): Work/Money: The office farewell-gift contribution
+
+The farewell card for a coworker you barely know is going around, and so is the "let's all chip in $20" message. You send it anyway and do the math on the walk back to your desk.
+
+"He that ministereth seed to the sower both minister bread for your food, and multiply your seed sown, and increase the fruits of your righteousness." — 2 Corinthians 9:10
+
+Generosity and a tight month can both be true. Reply "sent" once it's handled.
+
+### Evening (8-9pm): Grief: Reaching for the phone out of habit
+
+You did something small today — found a recipe, heard a song, got good news — and your hand moved for the phone before your mind caught up.
+
+Some habits don't know they're not needed anymore.
+
+"Precious in the sight of the LORD is the death of his saints." — Psalm 116:15
+
+You still mattered to them. They still matter to Him. Reply with their name if tonight's one of those nights.
+
+### 1. Prayer life: A prayer to pray along with on Monday night
+
+A prayer for Monday night:
+
+Lord, the week already started running before I did. Before it gets away from me completely, I want to start it over with You.
+
+Forgive what I rushed past today. Steady what tomorrow is already threatening to shake.
+
+Be Lord over this week before it becomes just another one.
+
+In Jesus' name.
+
+Pray this with me — reply "amen."
+
+### 2. Rest (pure shoulder, no verse): Cried in the shower, told no one
+
+You cried in the shower this morning where no one could hear it over the water, then got dressed and went to work like it never happened.
+
+Nobody clapped for that. I will.
+
+You held it together today. That's not nothing. Reply if this was you.
+
+### 3. Prayer life (explicit prayer nudge): Five group chats, zero real words to God
+
+Five group chats open today. Three voice notes sent. Zero real words said to God.
+
+"The LORD will hear when I call unto him." — Psalm 4:3
+
+Close this tab. Say one true sentence to Him right now, out loud if you can. He's not busy.
+
+### 4. Family (humor): The 6am voice note with zero context
+
+6:03am. A voice note from an aunty. No "good morning," no context, just "call me when you get this" — then radio silence for four hours.
+
+The suspense is doing more to my blood pressure than anything in my work inbox.
+
+Tag someone who's been summoned like this before.
+
+### 5. Trust: The plan you wrote in January
+
+The plan you wrote in January looks nothing like this December. Different job, different city, different name in the "plus one" box, or none at all.
+
+"What is your life? It is even a vapour, that appeareth for a little time, and then vanisheth away." — James 4:14
+
+Your plans can shift and His faithfulness still holds the year together. Reply with the one thing that went differently than you wrote it.
+
+### 6. Career/Hope: The rejection email before your coffee
+
+The rejection email beat your coffee machine to the punch this morning. Polite. Fast. Final-sounding.
+
+"After he had patiently endured, he obtained the promise." — Hebrews 6:15
+
+No isn't the whole story, just this chapter of it. Reply with how many "no"s you've survived so far — you're still here.
+
+### 7. Health: The cough you've called "just allergies" since Thanksgiving
+
+That cough you've been calling "just allergies" since Thanksgiving is still here in December.
+
+"Himself took our infirmities, and bare our sicknesses." — Matthew 8:17
+
+Pray over it, and book the appointment too — both can be faith. Reply "booking it" if today's the day.
+
+### 8. Waiting: The embassy auto-reply from September
+
+The embassy's auto-reply you could recite from memory by now. It landed in September. It's still the last word you've heard.
+
+Noah sent the dove out, waited seven days, then sent it again — not knowing if it would come back with nothing a second time.
+
+"He stayed yet other seven days; and again he sent forth the dove out of the ark." — Genesis 8:10
+
+Send it out again. Reply with what you're still waiting to hear back on.
+
+### 9. Marriage: The thermostat argument that became 2019
+
+Still mid-argument about who keeps bumping the thermostat, and somehow it's become about 2019.
+
+"Let us follow after the things which make for peace, and things wherewith one may edify another." — Romans 14:19
+
+Somebody has to put the argument down first. Let it be you tonight. Reply "going first" if you're about to.
+
+### 10. Singleness (humor): Mum's TikTok algorithm has a plan for you
+
+Mum's TikTok algorithm has decided she only needs wedding proposal videos now, and she "accidentally" forwards three a week.
+
+The algorithm is not being subtle. Neither is she.
+
+Reply if your family's notifications have also become a whole campaign.
+
+### 11. Living abroad: The care package stuck "in transit"
+
+The care package from home, "in transit" for three weeks now. You check the tracking number more than the weather.
+
+Some love just takes longer to arrive. It still counts.
+
+"Being taken from you for a short time in presence, not in heart, endeavoured the more abundantly to see your face with great desire." — 1 Thessalonians 2:17
+
+Reply with what's still "in transit" from home — a package, a call, or just news.

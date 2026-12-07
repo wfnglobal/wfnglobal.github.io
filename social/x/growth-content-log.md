@@ -611,4 +611,38 @@ post text also in `social/samples/x-growth-daily-2026-12.md`.
 | 10 | Singleness: Hands free in the pew, and actually fine today | Psalm 16:5 |
 | 11 | Living abroad: Everyone else went home to a full table, you queued up a video call | Acts 17:26 |
 
+## December 7, 2026
+
+14 posts today (3 anchors + 11 more), a Monday (three Mondays — today, the
+14th and the 21st — are all that's left before Christmas), continuing the
+daily volume standard ("I insisted on at least 10 content posts a day") with
+a deliberate mix of formats — a pure prayer, a pure comfort/shoulder post, an
+explicit prayer nudge, two humor posts, and a spread across fear/work,
+work/money, grief, trust, career/hope, health, waiting, marriage, singleness
+and living abroad — so nothing repeats the "Fear says / Faith says / God
+says" or hook-verse-Pray-save shape back to back, and nothing echoes today's
+sermon (Genesis 26:20-22, The Lord Hath Made Room), this morning's
+Command-the-Morning post (Psalm 46:5) or tonight's Fire Prayer (Revelation
+3:5), or yesterday's study (2 Chronicles 20:3-4, 12, 15, 17, 21-22). Every
+verse below was checked against app/, social/, articles/ and library/ and
+had zero prior hits. Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Fear/Work: The Friday 5:01pm email, opened Monday at 6am | Deuteronomy 31:8 |
+| Midday | Work/Money: The office farewell-gift contribution | 2 Corinthians 9:10 |
+| Evening | Grief: Reaching for the phone out of habit | Psalm 116:15 |
+| 1 | Prayer life: A prayer to pray along with on Monday night | (none: the post is the prayer itself) |
+| 2 | Rest (pure shoulder, no verse): Cried in the shower, told no one | (none: comfort only) |
+| 3 | Prayer life (explicit prayer nudge): Five group chats, zero real words to God | Psalm 4:3 |
+| 4 | Family (humor): The 6am voice note with zero context | (none: humor, tag) |
+| 5 | Trust: The plan you wrote in January | James 4:14 |
+| 6 | Career/Hope: The rejection email before your coffee | Hebrews 6:15 |
+| 7 | Health: The cough you've called "just allergies" since Thanksgiving | Matthew 8:17 |
+| 8 | Waiting: The embassy auto-reply from September | Genesis 8:10 |
+| 9 | Marriage: The thermostat argument that became 2019 | Romans 14:19 |
+| 10 | Singleness (humor): Mum's TikTok algorithm has a plan for you | (none: humor, reply) |
+| 11 | Living abroad: The care package stuck "in transit" | 1 Thessalonians 2:17 |
+
 <!-- Next batch appends below this line. Keep the table format. -->

@@ -1,0 +1,160 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN sermon poster - The Lord Hath Made Room (Genesis 26:20-22), Dec 7, 2026 -->
+<style>
+  
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0B1517;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0B1517;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(127,224,208,0), rgba(127,224,208,0.85), rgba(127,224,208,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#F3F8F6;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(214,236,232,0.82);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3F8F6; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(127,224,208,0.55); background:rgba(11,21,23,0.6); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#F0FFFB; box-shadow:0 0 12px 3px #7FE0D0;}
+  .copy{position:absolute; left:0; right:0; top:832px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#7FE0D0;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:88px; line-height:0.98; letter-spacing:-0.035em; color:#F3F8F6; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#E6FFF9 0%,#8FEADB 34%,#F5D58E 72%,#F3A867 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(127,224,208,0.35)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:850px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(222,236,232,0.9); text-wrap:balance;}
+  .sub b{white-space:nowrap; color:#F5D58E; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(127,224,208,0.07); border:1px solid rgba(127,224,208,0.3); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(236,246,242,0.95); max-width:560px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#7FE0D0;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#0B2622; background:linear-gradient(180deg,#FFF6E2,#7FE0D0); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(127,224,208,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#F3F8F6;}
+</style>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="540"><stop offset="0" stop-color="#0B3640"/><stop offset="0.4" stop-color="#1F6E78"/><stop offset="0.7" stop-color="#7FC4BC"/><stop offset="0.9" stop-color="#F2D6A2"/><stop offset="1" stop-color="#FBE6BC"/></linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFBEA"/><stop offset="0.16" stop-color="#FFE7A8" stop-opacity="0.95"/><stop offset="0.5" stop-color="#F7C27A" stop-opacity="0.3"/><stop offset="1" stop-color="#F7C27A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sand" gradientUnits="userSpaceOnUse" x1="0" y1="520" x2="0" y2="900"><stop offset="0" stop-color="#EBC287"/><stop offset="0.35" stop-color="#C98D56"/><stop offset="0.75" stop-color="#7A4A2E"/><stop offset="1" stop-color="#2A1D16"/></linearGradient>
+    <radialGradient id="water" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#E9FFF8"/><stop offset="0.35" stop-color="#7FE0D0"/><stop offset="1" stop-color="#1E7C78"/></radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9B07C"/><stop offset="1" stop-color="#6E4429"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1517" stop-opacity="0"/><stop offset="1" stop-color="#0B1517"/></linearGradient>
+    <filter id="b6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="b18" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="clouds"></g>
+  <circle cx="250" cy="470" r="260" fill="url(#sun)"/>
+  <g id="rays"></g>
+  <!-- far mesas -->
+  <path d="M0 500 L60 500 L80 470 L190 466 L210 500 L380 506 Q460 496 520 504 L560 478 L700 472 L724 500 L860 504 L890 482 L1000 480 L1020 502 L1080 500 L1080 560 L0 560Z" fill="#C98F66" opacity="0.7"/>
+  <path d="M0 520 Q200 508 420 522 T840 516 T1080 522 L1080 580 L0 580Z" fill="#D9A26E"/>
+  <!-- the broad valley floor -->
+  <path d="M0 540 Q300 528 540 538 T1080 536 L1080 1350 L0 1350Z" fill="url(#sand)"/>
+  <g id="dunes"></g>
+  <g id="oldwells"></g>
+  <g id="sheep"></g>
+  <ellipse cx="560" cy="690" rx="230" ry="90" fill="#9BF0E0" opacity="0.18" filter="url(#b18)"/>
+  <g id="well"></g>
+  <g id="man"></g>
+  <rect x="0" y="770" width="1080" height="160" fill="url(#fade)"/><rect x="0" y="928" width="1080" height="422" fill="#0B1517"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Today's Sermon</div>
+</div>
+<div class="copy">
+  <div class="kicker">Genesis 26:20-22 &middot; Room to Flourish</div>
+  <h1>Keep digging.<em>God is making room.</em></h1>
+  <p class="sub">Two wells of strife can't cancel <b>the one God already cleared.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;For now the LORD hath made room for us, and we shall be fruitful in the land.&rdquo;<span>Genesis 26:22</span></div>
+  <div class="btn"><span class="l1">Read the sermon &rarr;</span><span class="l2">wfnglobal.org</span></div>
+</div>
+</div>
+<script>
+  let s = 26222; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  // soft high clouds
+  const cl = document.getElementById("clouds");
+  [[700,150,180],[900,230,120],[480,90,140],[140,260,110]].forEach(([x,y,w]) => {
+    el("ellipse", { cx: x, cy: y, rx: w, ry: w * 0.12, fill: "#E8FBF6", opacity: 0.22, filter: "url(#b6)" }, cl);
+    el("ellipse", { cx: x + w * 0.3, cy: y - 8, rx: w * 0.5, ry: w * 0.08, fill: "#FFFFFF", opacity: 0.18, filter: "url(#b6)" }, cl); });
+  // sun rays fanning across the open valley
+  const ry = document.getElementById("rays");
+  for (let k = 0; k < 13; k++) { const a = -Math.PI * 0.92 + k * (Math.PI * 1.0 / 12); const R = 900, w = 0.028;
+    el("path", { d: `M250 470 L${(250 + Math.cos(a) * R).toFixed(0)} ${(470 + Math.sin(a) * R).toFixed(0)} L${(250 + Math.cos(a + w) * R).toFixed(0)} ${(470 + Math.sin(a + w) * R).toFixed(0)}Z`, fill: "#FFF0C8", opacity: 0.08, filter: "url(#b6)" }, ry); }
+  // wind lines in the sand: the sense of wide, empty, open room
+  const du = document.getElementById("dunes");
+  for (let i = 0; i < 18; i++) { const y = 560 + i * i * 0.9 + i * 6; const x0 = r() * 200 - 100;
+    el("path", { d: `M${x0} ${y.toFixed(0)} Q${(300 + r() * 200).toFixed(0)} ${(y - 6 - r() * 8).toFixed(0)} ${(620 + r() * 200).toFixed(0)} ${(y + 2).toFixed(0)} T1180 ${(y - 4).toFixed(0)}`, stroke: "#FBE2B0", "stroke-width": (0.8 + i * 0.08).toFixed(2), fill: "none", opacity: (0.28 - i * 0.012).toFixed(2) }, du); }
+  // far behind: Esek and Sitnah, stopped with heaps of earth, quarrelling herdmen beside them
+  const ow = document.getElementById("oldwells"); const D = "#5A3420";
+  function oldWell(x, y, k) {
+    el("ellipse", { cx: x, cy: y + 2 * k, rx: 30 * k, ry: 6 * k, fill: "#000", opacity: 0.18 }, ow);
+    el("ellipse", { cx: x, cy: y, rx: 22 * k, ry: 7 * k, fill: "#8A5A36" }, ow);
+    el("ellipse", { cx: x, cy: y - 1 * k, rx: 16 * k, ry: 4.5 * k, fill: "#4A2C1A" }, ow);
+    el("path", { d: `M${x - 18 * k} ${y - 2 * k} Q${x - 2 * k} ${y - 26 * k} ${x + 20 * k} ${y - 2 * k}Z`, fill: "#6E4227" }, ow); // dirt heaped in
+    el("path", { d: `M${x + 30 * k} ${y + 2 * k} Q${x + 44 * k} ${y - 16 * k} ${x + 60 * k} ${y + 2 * k}Z`, fill: "#7A4A2C", opacity: 0.9 }, ow);
+    function fig(fx, arm) { // tiny herdman with staff, arm raised in argument
+      el("path", { d: `M${fx - 4 * k} ${y + 3 * k} L${fx - 3 * k} ${y - 18 * k} L${fx + 3 * k} ${y - 18 * k} L${fx + 4 * k} ${y + 3 * k}Z`, fill: D }, ow);
+      el("circle", { cx: fx, cy: y - 22 * k, r: 3.4 * k, fill: D }, ow);
+      el("path", { d: `M${fx} ${y - 16 * k} L${fx + arm * 9 * k} ${y - 28 * k}`, stroke: D, "stroke-width": 2 * k, "stroke-linecap": "round" }, ow);
+      el("path", { d: `M${fx - arm * 6 * k} ${y + 3 * k} L${fx - arm * 6 * k} ${y - 26 * k}`, stroke: D, "stroke-width": 1.3 * k }, ow); }
+    fig(x - 34 * k, 1); fig(x - 22 * k, -1); fig(x + 72 * k, -1);
+  }
+  oldWell(150, 572, 1.0); oldWell(400, 556, 0.75);
+  // a few sheep heading toward the new water
+  const sh = document.getElementById("sheep");
+  [[330,668,1.1],[380,684,1.25],[284,690,1.2],[430,662,1.0]].forEach(([x,y,k]) => {
+    el("ellipse", { cx: x, cy: y + 14 * k, rx: 18 * k, ry: 3 * k, fill: "#000", opacity: 0.2 }, sh);
+    el("ellipse", { cx: x, cy: y, rx: 16 * k, ry: 10 * k, fill: "#F3E2C4" }, sh);
+    el("ellipse", { cx: x - 4 * k, cy: y - 3 * k, rx: 10 * k, ry: 5 * k, fill: "#FFF5E2", opacity: 0.8 }, sh);
+    el("ellipse", { cx: x + 17 * k, cy: y + 1 * k, rx: 5 * k, ry: 4 * k, fill: "#3A2418" }, sh);
+    [-9, -3, 5, 10].forEach(dx => el("path", { d: `M${x + dx * k} ${y + 7 * k} L${x + dx * k} ${y + 14 * k}`, stroke: "#3A2418", "stroke-width": 2 * k }, sh)); });
+  // Rehoboth: a freshly dug stone well, brimming with bright water
+  const wl = document.getElementById("well"); const WX = 560, WY = 690;
+  el("ellipse", { cx: WX + 20, cy: WY + 40, rx: 150, ry: 20, fill: "#000", opacity: 0.25 }, wl);
+  el("path", { d: `M${WX - 120} ${WY} L${WX - 120} ${WY + 44} Q${WX} ${WY + 82} ${WX + 120} ${WY + 44} L${WX + 120} ${WY}Z`, fill: "url(#stone)" }, wl);
+  [16, 30].forEach(dy => el("path", { d: `M${WX - 120} ${WY + dy} Q${WX} ${WY + dy + 38} ${WX + 120} ${WY + dy}`, stroke: "#5A3620", "stroke-width": 1.3, fill: "none", opacity: 0.55 }, wl));
+  for (let row = 0; row < 2; row++) for (let i = 0; i < 8; i++) { const t = (i + (row % 2) * 0.5) / 8, x = WX - 120 + t * 240, yb = WY + 4 + row * 14 + Math.sin(t * Math.PI) * 30;
+    if (t > 0.02 && t < 0.98) el("path", { d: `M${x.toFixed(0)} ${yb.toFixed(0)} L${x.toFixed(0)} ${(yb + 11).toFixed(0)}`, stroke: "#5A3620", "stroke-width": 1.2, opacity: 0.45 }, wl); }
+  el("ellipse", { cx: WX, cy: WY, rx: 120, ry: 30, fill: "#E2BC88" }, wl);
+  el("ellipse", { cx: WX, cy: WY, rx: 104, ry: 23, fill: "url(#water)" }, wl);
+  for (let i = 0; i < 22; i++) { const a = r() * Math.PI * 2, d = r() * 0.85; el("rect", { x: (WX + Math.cos(a) * 95 * d - 8).toFixed(0), y: (WY + Math.sin(a) * 19 * d).toFixed(0), width: (6 + r() * 18).toFixed(0), height: 1.6, rx: 1, fill: "#FFFFFF", opacity: (0.4 + r() * 0.5).toFixed(2) }, wl); }
+  el("ellipse", { cx: WX, cy: WY - 4, rx: 70, ry: 14, fill: "#E9FFF8", opacity: 0.35, filter: "url(#b6)" }, wl);
+  // overflow rivulet running out across the sand
+  el("path", { d: `M${WX - 100} ${WY + 18} Q${WX - 160} ${WY + 50} ${WX - 260} ${WY + 46} Q${WX - 330} ${WY + 44} ${WX - 380} ${WY + 70}`, stroke: "#9BEFE0", "stroke-width": 3, fill: "none", opacity: 0.35, "stroke-linecap": "round" }, wl);
+  // the digger: leaning on his shovel, looking out over the open valley
+  const mn = document.getElementById("man"); const M = "#1A110C", L = "#FFE2A8"; const G = 742, X = 770;
+  el("ellipse", { cx: X + 10, cy: G + 4, rx: 70, ry: 9, fill: "#000", opacity: 0.35 }, mn);
+  el("path", { d: `M${X - 34} ${G} L${X - 26} 660 L${X - 22} 600 Q${X - 18} 572 ${X - 2} 566 L${X + 22} 566 Q${X + 36} 574 ${X + 34} 604 L${X + 30} 660 L${X + 36} ${G}Z`, fill: M }, mn); // robe
+  el("path", { d: `M${X - 22} 614 L${X + 32} 610`, stroke: "#5A3A26", "stroke-width": 5, "stroke-linecap": "round" }, mn); // belt
+  el("circle", { cx: X + 4, cy: 540, r: 17, fill: M }, mn); // head
+  el("path", { d: `M${X - 14} 538 Q${X - 12} 514 ${X + 6} 512 Q${X + 26} 512 ${X + 24} 540 L${X + 34} 584 L${X + 14} 572 L${X + 18} 548 Q${X + 4} 530 ${X - 14} 538Z`, fill: M }, mn); // headcloth
+  el("path", { d: `M${X - 12} 546 Q${X - 10} 566 ${X + 4} 568 L${X + 10} 552Z`, fill: M }, mn); // beard
+  el("path", { d: `M${X - 2} 556 L${X + 14} 556 L${X + 14} 570 L${X - 2} 570Z`, fill: M }, mn); // neck
+  // shovel planted in the sand, both hands resting on the handle
+  el("path", { d: `M${X - 70} ${G - 2} L${X - 44} 586`, stroke: "#3A2618", "stroke-width": 6, "stroke-linecap": "round" }, mn);
+  el("path", { d: `M${X - 82} ${G + 2} L${X - 76} ${G - 26} L${X - 60} ${G - 22} L${X - 60} ${G + 4}Z`, fill: "#2A1D16" }, mn);
+  el("path", { d: `M${X - 10} 584 Q${X - 30} 596 ${X - 44} 592`, stroke: M, "stroke-width": 12, fill: "none", "stroke-linecap": "round" }, mn);
+  el("path", { d: `M${X + 10} 590 Q${X - 20} 606 ${X - 46} 598`, stroke: M, "stroke-width": 11, fill: "none", "stroke-linecap": "round" }, mn);
+  // sunlight rim on the side facing the low sun
+  [`M${X - 14} 538 Q${X - 12} 514 ${X + 6} 512`, `M${X - 12} 546 Q${X - 10} 566 ${X + 2} 568`, `M${X - 22} 600 L${X - 26} 660 L${X - 34} ${G}`, `M${X - 76} ${G - 26} L${X - 60} ${G - 22}`].forEach(d => el("path", { d, stroke: L, "stroke-width": 2.2, fill: "none", opacity: 0.8, "stroke-linecap": "round" }, mn));
+  // freshly turned earth beside the new well
+  el("path", { d: `M${X - 150} ${G + 2} Q${X - 120} ${G - 24} ${X - 90} ${G + 2}Z`, fill: "#7A4A2C" }, mn);
+  for (let i = 0; i < 30; i++) el("circle", { cx: (X - 160 + r() * 90).toFixed(1), cy: (G - r() * 10).toFixed(1), r: (0.8 + r() * 1.8).toFixed(2), fill: "#B07A4C", opacity: (0.4 + r() * 0.4).toFixed(2) }, mn);
+</script>
+</body></html>

@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "I called upon the LORD in distress: the LORD answered me, and set me in a large place.", ref: "Psalm 118:5" },
     { text: "But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.", ref: "Isaiah 43:1" },
     { text: "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.", ref: "Psalm 34:18" },
     { text: "I have fought a good fight, I have finished my course, I have kept the faith:", ref: "2 Timothy 4:7" },
@@ -110,21 +111,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I will not let You go until You bless me!",
-      "I am done running — today I am holding on!",
-      "Whatever I have been wrestling in the dark is about to meet the breaking of the day!",
+      "Father, I declare today that the Lord hath made room for me!",
+      "Every well the enemy filled with earth, I dig again!",
+      "What envy buried in my family is coming back up as living water!",
       "",
-      "I tell You my real name, and You give me a new one!",
-      "I am no longer the schemer, the one who hides, the one who grabs — I am Israel!",
-      "As a prince I have power with God and with men, and I prevail!",
+      "I will not waste my strength at Esek, and I refuse to camp at Sitnah!",
+      "Every fight You did not assign me, I release today!",
+      "I keep digging, because my Rehoboth is one well away!",
       "",
-      "What You touched in me was not wounded to ruin me, but to teach me to lean on You!",
-      "If I limp, I limp blessed — and the sun is rising on me!",
-      "The Lord who formed me has called me by my name, and I am His!",
+      "I build the altar first, and the water follows!",
+      "I called upon the Lord in distress, and He set me in a large place!",
+      "Even my enemies will see that the Lord is with me!",
       "",
-      "Save this. Speak it over your house today. I held on, He renamed me, and the morning is mine! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. The Lord has made room, and I shall be fruitful in the land! In Jesus' mighty name, amen!"
     ],
-    ref: "Genesis 32:26-28; Isaiah 43:1"
+    ref: "Genesis 26:22; Psalm 118:5"
   };
 
 
@@ -198,6 +199,7 @@
   };
 
   const SERMONS = [
+    { slug: "the-lord-hath-made-room", title: "The Lord Hath Made Room", ref: "Genesis 26:20-22", date: "December 7, 2026", excerpt: "Isaac sowed in a famine and reaped a hundredfold, and his neighbours answered with dirt. Every well he dug, somebody fought him for. He named the fights Contention and Hatred, kept digging anyway, and struck the well where God had already made room." },
     { slug: "i-will-not-let-thee-go", title: "I Will Not Let Thee Go", ref: "Genesis 32:26-28", date: "December 6, 2026", excerpt: "Twenty years of running ended at a river in the dark. Jacob sent everything he owned across the Jabbok, got left alone, and found himself wrestling God until the breaking of the day. He came out limping, holding on, and wearing a new name." },
     { slug: "beauty-for-ashes", title: "Beauty for Ashes", ref: "Isaiah 61:3", date: "December 5, 2026", excerpt: "God doesn't ask you to pretend the fire never happened. He walks into the ashes and makes a trade nobody else would make — beauty for ashes, joy for mourning, praise for heaviness — and then He plants you so deep the next storm can't move you." },
     { slug: "lay-aside-every-weight", title: "Lay Aside Every Weight", ref: "Hebrews 12:1-2", date: "December 4, 2026", excerpt: "You're not slow because you're weak. You're slow because you're carrying what God never packed. Hebrews 12 hands every tired runner the same instruction: drop the weight, deal with the sin, fix your eyes on Jesus — and finish." },

@@ -1,0 +1,173 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning (daily). Reference template: copy it to social/x/morning-poster-YYYY-MM-DD.html, draw a NEW scene and palette each day, keep the lockup, chip, CTA bar and size. -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0C1A2A;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0C1A2A;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(8,24,32,0.55); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:842px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#FFC46E;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:84px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFFBEA 0%,#FFE7A6 30%,#FFBE5C 64%,#F2894A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,214,140,0.38)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFE09A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:24px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:640px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#FFC46E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E2238"/><stop offset="0.13" stop-color="#1D4664"/><stop offset="0.25" stop-color="#3F7C93"/><stop offset="0.34" stop-color="#9DB7A8"/><stop offset="0.41" stop-color="#F2CF8E"/><stop offset="0.47" stop-color="#FFE7B2"/><stop offset="0.56" stop-color="#F6B871"/><stop offset="1" stop-color="#0C1A2A"/></linearGradient>
+    <radialGradient id="glory" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFFF4"/><stop offset="0.16" stop-color="#FFF3CC"/><stop offset="0.45" stop-color="#FFD98E" stop-opacity="0.5"/><stop offset="1" stop-color="#FFB45C" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pillar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6D8" stop-opacity="0"/><stop offset="0.55" stop-color="#FFF6D8" stop-opacity="0.55"/><stop offset="1" stop-color="#FFFFF4" stop-opacity="0.95"/></linearGradient>
+    <linearGradient id="hills" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5D7F88"/><stop offset="1" stop-color="#2C4A5C"/></linearGradient>
+    <linearGradient id="plain" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B5463"/><stop offset="1" stop-color="#0C1A2A"/></linearGradient>
+    <linearGradient id="bld" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1D3346"/><stop offset="0.6" stop-color="#2E4A5C"/><stop offset="1" stop-color="#C9945E"/></linearGradient>
+    <linearGradient id="bldR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#1D3346"/><stop offset="0.6" stop-color="#2E4A5C"/><stop offset="1" stop-color="#C9945E"/></linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFF6D6"/><stop offset="0.3" stop-color="#FFE08A"/><stop offset="0.72" stop-color="#FFB24A"/><stop offset="1" stop-color="#F58A3A" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C1A2A" stop-opacity="0"/><stop offset="0.35" stop-color="#0C1A2A" stop-opacity="0.86"/><stop offset="1" stop-color="#0C1A2A"/></linearGradient>
+    <radialGradient id="inner" cx="0.5" cy="0.35" r="0.6"><stop offset="0" stop-color="#FFF0C4" stop-opacity="0.75"/><stop offset="0.6" stop-color="#E8B874" stop-opacity="0.35"/><stop offset="1" stop-color="#C98E58" stop-opacity="0.15"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="blur2"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stars" fill="#E8F1F4"></g>
+  <!-- the glory in the midst: light rising from the centre of the city -->
+  <circle cx="540" cy="520" r="520" fill="url(#glory)" opacity="0.95"/>
+  <g id="rays"></g>
+  <rect x="500" y="120" width="80" height="480" fill="url(#pillar)" filter="url(#blur)" opacity="0.8"/>
+  <circle cx="540" cy="520" r="70" fill="#FFFFF4"/>
+  <!-- distant hills -->
+  <path d="M0 560 C120 530 220 552 330 540 C430 528 470 552 540 548 C640 542 720 520 830 536 C940 552 1010 534 1080 544 L1080 1350 L0 1350Z" fill="url(#hills)" opacity="0.9"/>
+  <!-- the plain around the city -->
+  <path d="M0 610 C200 600 380 606 540 604 C720 602 880 598 1080 608 L1080 1350 L0 1350Z" fill="url(#plain)"/>
+  <!-- glow of the wall on the ground -->
+  <ellipse cx="540" cy="664" rx="480" ry="136" fill="#FFC96E" opacity="0.22" filter="url(#blur2)"/>
+  <ellipse cx="540" cy="664" rx="440" ry="112" fill="#FFE7B0" opacity="0.10"/>
+  <!-- back half of the wall of fire -->
+  <g id="fireBack"></g>
+  <!-- the city inside the wall -->
+  <g id="city"></g>
+  <!-- front half of the wall of fire -->
+  <g id="fireFront"></g>
+  <g id="embers"></g>
+  <!-- road going out of the city, lit -->
+  <path d="M512 778 L568 778 L700 1000 L380 1000Z" fill="#FFE9B8" opacity="0.28"/>
+  <!-- birds -->
+  <g stroke="#24465C" stroke-width="2.4" fill="none" stroke-linecap="round" opacity="0.7">
+    <path d="M760 330 q10 -9 20 0 q10 -9 20 0"/><path d="M820 292 q8 -7 16 0 q8 -7 16 0"/><path d="M290 340 q8 -7 16 0 q8 -7 16 0"/>
+  </g>
+  <rect y="790" width="1080" height="560" fill="url(#fade)"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">Zechariah 2:5 &middot; A Wall of Fire</div>
+  <h1>Fire on every side.<em>Glory in the midst.</em></h1>
+  <p class="sub">Your home, your road, your office, your children at school: this week the Lord Himself is the wall around all of it. <b>Pray it before you step out.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;For I, saith the LORD, will be unto her a wall of fire round about&hellip;&rdquo;<span>Zechariah 2:5</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1207; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 34; i++) el("circle", { cx: (r() * 1080).toFixed(0), cy: (30 + r() * 180).toFixed(0), r: (0.6 + r() * 1.3).toFixed(1), opacity: (0.2 + r() * 0.45).toFixed(2) }, st);
+  const ra = document.getElementById("rays");
+  for (let i = 0; i < 36; i++) { const a = Math.PI + (i + 0.5) / 36 * Math.PI;
+    el("path", { d: `M540 520 L${(540 + Math.cos(a) * 1100).toFixed(0)} ${(520 + Math.sin(a) * 1100).toFixed(0)}`, stroke: "#FFF2D0", "stroke-width": (2 + r() * 8).toFixed(1), opacity: (0.05 + r() * 0.12).toFixed(2), fill: "none" }, ra); }
+  // wall of fire: flames along an ellipse, bigger in front
+  const CX = 540, CY = 664, RX = 440, RY = 112;
+  function flame(x, y, h, w, p, op) {
+    const sway = (r() - 0.5) * w * 0.9;
+    el("path", { d: `M${x - w / 2} ${y} C${x - w / 2} ${y - h * 0.45} ${x + sway - w * 0.3} ${y - h * 0.7} ${x + sway} ${y - h} C${x + sway + w * 0.3} ${y - h * 0.7} ${x + w / 2} ${y - h * 0.45} ${x + w / 2} ${y} Z`, fill: "url(#flame)", opacity: op }, p);
+  }
+  const back = document.getElementById("fireBack"), front = document.getElementById("fireFront");
+  // soft base band
+  el("ellipse", { cx: CX, cy: CY, rx: RX, ry: RY, fill: "none", stroke: "#FFE6A6", "stroke-width": 10, opacity: 0.55, filter: "url(#blur)" }, back);
+  el("ellipse", { cx: CX, cy: CY, rx: RX - 4, ry: RY - 3, fill: "url(#inner)" }, back);
+  const N = 150;
+  const pts = [];
+  for (let i = 0; i < N; i++) { const t = (i + r() * 0.6) / N * Math.PI * 2; pts.push({ t, x: CX + Math.cos(t) * RX, y: CY + Math.sin(t) * RY }); }
+  pts.sort((a, b) => a.y - b.y);
+  for (const p of pts) {
+    const depth = (Math.sin(p.t) + 1) / 2; // 0 back, 1 front
+    const h = Math.sin(p.t) < 0 ? 46 + r() * 34 : 24 + (1 - depth) * 40 + r() * 16, w = 14 + depth * 12 + r() * 8;
+    flame(p.x, p.y + 2, h, w, Math.sin(p.t) < 0 ? back : front, (0.75 + depth * 0.2).toFixed(2));
+  }
+  el("ellipse", { cx: CX, cy: CY, rx: RX, ry: RY, fill: "none", stroke: "#FFF2C4", "stroke-width": 14, opacity: 0.7, filter: "url(#blur)" }, front);
+  el("ellipse", { cx: CX, cy: CY, rx: RX, ry: RY, fill: "none", stroke: "#FFFBEA", "stroke-width": 3, opacity: 0.9 }, front);
+  const em = document.getElementById("embers");
+  for (let i = 0; i < 70; i++) { const t = r() * Math.PI * 2; const x = CX + Math.cos(t) * RX + (r() - 0.5) * 40, y = CY + Math.sin(t) * RY - 40 - r() * 160;
+    el("circle", { cx: x.toFixed(0), cy: y.toFixed(0), r: (1 + r() * 2.2).toFixed(1), fill: r() > 0.5 ? "#FFE7A0" : "#FFB860", opacity: (0.4 + r() * 0.5).toFixed(2) }, em); }
+  // the city: houses, towers, a church, water tanks
+  const city = document.getElementById("city");
+  const B = [
+    [175,612,46,34,"h"],[222,606,40,42,"h"],[262,560,46,88,"t"],[310,598,56,50,"h"],[360,520,52,128,"t"],[414,588,44,60,"h"],
+    [452,548,40,100,"t"],[494,600,54,48,"church"],[586,604,50,44,"h"],[630,530,48,118,"t"],[680,590,58,58,"h"],[738,500,46,148,"t"],
+    [786,594,48,54,"h"],[832,572,40,76,"t"],[872,612,44,36,"h"]
+  ];
+  for (const [x, y, w, h, k] of B) {
+    const grad = x + w / 2 < 540 ? "url(#bld)" : "url(#bldR)";
+    if (k === "t") {
+      el("rect", { x, y, width: w, height: h, fill: grad }, city);
+      for (let yy = y + 12; yy < y + h - 10; yy += 16) for (let xx = x + 8; xx < x + w - 8; xx += 13) if (r() > 0.45) el("rect", { x: xx, y: yy, width: 6, height: 8, fill: "#FFE2A0", opacity: (0.5 + r() * 0.5).toFixed(2) }, city);
+    } else if (k === "church") {
+      el("path", { d: `M${x} ${y + h} L${x} ${y + 14} L${x + w / 2} ${y - 8} L${x + w} ${y + 14} L${x + w} ${y + h}Z`, fill: grad }, city);
+      el("rect", { x: x + w / 2 - 9, y: y - 40, width: 18, height: 40, fill: grad }, city);
+      el("path", { d: `M${x + w / 2 - 9} ${y - 40} L${x + w / 2} ${y - 56} L${x + w / 2 + 9} ${y - 40}Z`, fill: grad }, city);
+      el("path", { d: `M${x + w / 2} ${y - 76} L${x + w / 2} ${y - 56} M${x + w / 2 - 7} ${y - 69} L${x + w / 2 + 7} ${y - 69}`, stroke: "#FFFBEA", "stroke-width": 4, fill: "none" }, city);
+      el("path", { d: `M${x + w / 2 - 7} ${y + h} L${x + w / 2 - 7} ${y + 30} Q${x + w / 2} ${y + 20} ${x + w / 2 + 7} ${y + 30} L${x + w / 2 + 7} ${y + h}Z`, fill: "#FFE7A8" }, city);
+    } else {
+      el("rect", { x, y: y + 12, width: w, height: h - 12, fill: grad }, city);
+      el("path", { d: `M${x - 4} ${y + 14} L${x + w / 2} ${y - 6} L${x + w + 4} ${y + 14}Z`, fill: grad }, city);
+      el("rect", { x: x + w / 2 - 6, y: y + 24, width: 12, height: 10, fill: "#FFE2A0", opacity: 0.85 }, city);
+    }
+  }
+  // water tanks on roofs
+  [[268,548],[744,488]].forEach(([x,y]) => { el("rect", { x, y, width: 18, height: 12, rx: 2, fill: "#2E4A5C" }, city); });
+  // ground line of the city
+  el("ellipse", { cx: 540, cy: 652, rx: 392, ry: 16, fill: "#1A2E3E" }, city);
+  el("path", { d: "M510 660 L530 660 L560 776 L470 776Z", fill: "#FFF4D2", opacity: 0.55 }, city);
+  // trees
+  [[200,648],[452,650],[620,648],[890,650]].forEach(([x,y]) => { el("rect", { x: x - 2, y: y - 18, width: 4, height: 18, fill: "#1A2E3E" }, city); el("ellipse", { cx: x, cy: y - 26, rx: 13, ry: 12, fill: "#24414E" }, city); });
+</script>
+</div></body></html>

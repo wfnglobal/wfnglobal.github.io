@@ -1,0 +1,16 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "There's a man in Genesis 26 who dug wells in a famine, and every well he found, somebody fought him for it.", "visual": "welldig" },
+    { "text": "He named the fights Esek and Sitnah, contention and hatred, and instead of defending them, he simply moved and dug again.", "visual": "contested" },
+    { "text": "And he builded an altar there, and called upon the name of the LORD, and pitched his tent there.", "visual": "altarfirst", "scripture": true },
+    { "text": "And he called the name of it Rehoboth: for now the LORD hath made room for us, and we shall be fruitful in the land.", "visual": "openfield", "scripture": true },
+    { "text": "Whatever the enemy filled with dirt, dig it again. Build the altar before you build the house. In Jesus' name, amen.", "visual": "openfield" }
+  ],
+  "bold": "the LORD hath made room for us",
+  "title": "Word and Faith Network",
+  "subtitle": "The Lord Hath Made Room",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A four-scene illustrated short film on Genesis 26:20-22: a stooped figure digging at a stone-ringed well in harsh amber midday glare over cracked ground, a tense rust-orange standoff between a lone digger and accusing figures across a contested well, an indigo pre-dawn breaking into gold over a stacked stone altar and tent with a figure worshipping before the next well is ever dug, and a wide gold-teal dawn where a figure stands free in open ground beside water that finally came up unguarded."
+}

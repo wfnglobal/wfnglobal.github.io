@@ -81,6 +81,10 @@
     trade      - ash-grey ground fading into warm gold light, a standing figure caught between the two
     rooted     - a cross-section of dark soil, deep gold roots driving down from a breaking sapling at the surface
     radiant    - brilliant gold sunrise, a single flourishing tree in full bloom, a figure standing with arms lifted beneath it
+    welldig    - harsh amber midday glare over cracked dry ground, a stooped figure digging at a stone-ringed well mouth
+    contested  - dusty rust-orange haze, a lone digger and two accusing figures facing off across a small well
+    altarfirst - indigo pre-dawn breaking into gold, a stacked stone altar and a tent, a figure with arms lifted in worship beside it
+    openfield  - wide bright gold-teal dawn over open ground, water welling up unguarded, a figure standing with arms raised in open space
 
   Each scene is built from layers (l-back / l-front) that get different
   Ken Burns moves for a 2.5D parallax camera, plus an HTML particle layer
@@ -215,6 +219,10 @@
   body[data-shot="clasp"]{--accent:#FFE9B0;}
   body[data-shot="riverdawn"]{--accent:#FFD98C;}
   body[data-shot="newnameblessed"]{--accent:#FFECB0;}
+  body[data-shot="welldig"]{--accent:#E2A94E;}
+  body[data-shot="contested"]{--accent:#D98A54;}
+  body[data-shot="altarfirst"]{--accent:#C98A5A;}
+  body[data-shot="openfield"]{--accent:#8FE0C8;}
 
   #stage{position:absolute; inset:0; overflow:hidden;}
   /* Only the live scene(s) exist in the render tree at all - keeping all
@@ -4857,6 +4865,167 @@
       </svg>
     </div>
     <div class="fx" data-type="bokeh" data-n="16" data-color="255,222,140"></div>
+  </section>
+
+  <!-- ============ WELLDIG: harsh amber midday glare over cracked dry ground, a stooped figure digging at a stone-ringed well mouth ============ -->
+  <section class="scene" data-scene="welldig" data-kb="push" style="--ox:46%; --oy:66%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="wd-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#3A2408"/><stop offset="0.5" stop-color="#9C6A28"/>
+            <stop offset="0.82" stop-color="#E2A94E"/><stop offset="1" stop-color="#F6D590"/>
+          </linearGradient>
+          <radialGradient id="wd-glare" cx="0.5" cy="0.58" r="0.42"><stop offset="0" stop-color="#FFEEC0" stop-opacity="0.9"/><stop offset="1" stop-color="#FFEEC0" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#wd-sky)"/>
+        <circle cx="560" cy="1120" r="380" fill="url(#wd-glare)"/>
+      </svg>
+      <div class="fx" data-type="dust" data-n="14" data-color="226,169,78"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="wd-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9C6A28" stop-opacity="0.5"/><stop offset="1" stop-color="#140C04"/></linearGradient>
+          <radialGradient id="wd-hole" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#050302"/><stop offset="1" stop-color="#1A1006"/></radialGradient>
+        </defs>
+        <path d="M 0 1380 C 300 1350 760 1368 1080 1340 L 1080 1920 L 0 1920 Z" fill="url(#wd-floor)"/>
+        <g stroke="#1A0E04" stroke-width="3" opacity="0.4" fill="none">
+          <path d="M 120 1420 L 220 1480 L 180 1560"/>
+          <path d="M 760 1440 L 840 1500 L 900 1560"/>
+          <path d="M 900 1400 L 960 1460"/>
+        </g>
+        <ellipse cx="640" cy="1500" rx="190" ry="54" fill="#1E1408" opacity="0.5"/>
+        <ellipse cx="640" cy="1486" rx="168" ry="46" fill="url(#wd-hole)" stroke="#5A3C18" stroke-width="10"/>
+        <ellipse cx="640" cy="1472" rx="150" ry="38" fill="#030202"/>
+        <path d="M 820 1560 C 860 1500 940 1496 980 1548 C 1000 1580 970 1600 920 1598 C 870 1596 830 1588 820 1560 Z" fill="#4A3012" stroke="#1E1406" stroke-width="5"/>
+        <g transform="translate(420 1500) scale(0.56) rotate(30)">
+          <use href="#fig-robe" fill="#E8B05C" filter="url(#glow4)" opacity="0.5"/>
+          <use href="#fig-robe" fill="#140C04" style="--rim:#F6D590"/>
+        </g>
+        <g stroke="#140C04" stroke-width="10" stroke-linecap="round">
+          <path d="M 590 1440 L 520 1530"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="dust" data-n="10" data-color="246,213,144"></div>
+  </section>
+
+  <!-- ============ CONTESTED: dusty rust-orange haze, a lone digger and two accusing figures facing off across a small well ============ -->
+  <section class="scene" data-scene="contested" data-kb="panl" style="--ox:50%; --oy:62%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="ct-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2A1810"/><stop offset="0.55" stop-color="#8A4A2C"/>
+            <stop offset="1" stop-color="#C97A48"/>
+          </linearGradient>
+          <radialGradient id="ct-haze" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#D98A54" stop-opacity="0.35"/><stop offset="1" stop-color="#D98A54" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#ct-sky)"/>
+        <circle cx="540" cy="1000" r="420" fill="url(#ct-haze)"/>
+      </svg>
+      <div class="fx" data-type="dust" data-n="18" data-color="201,122,72"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="ct-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A4A2C" stop-opacity="0.5"/><stop offset="1" stop-color="#0E0602"/></linearGradient>
+        </defs>
+        <path d="M 0 1400 C 300 1372 760 1392 1080 1364 L 1080 1920 L 0 1920 Z" fill="url(#ct-floor)"/>
+        <ellipse cx="540" cy="1460" rx="130" ry="30" fill="#0A0402" opacity="0.6"/>
+        <ellipse cx="540" cy="1448" rx="100" ry="26" fill="#050302" stroke="#4A2C14" stroke-width="7"/>
+        <g transform="translate(260 1460) scale(0.62)">
+          <use href="#fig-staff" fill="#C9743E" filter="url(#glow4)" opacity="0.5"/>
+          <use href="#fig-staff" fill="#0E0602" style="--rim:#F2B06A"/>
+        </g>
+        <g transform="translate(860 1460) scale(-0.56 0.56)">
+          <use href="#fig-robe" fill="#C9743E" filter="url(#glow4)" opacity="0.5"/>
+          <use href="#fig-robe" fill="#0E0602" style="--rim:#F2B06A"/>
+        </g>
+        <g transform="translate(760 1480) scale(-0.46 0.46)">
+          <use href="#fig-robe" fill="#C9743E" filter="url(#glow4)" opacity="0.4"/>
+          <use href="#fig-robe" fill="#0E0602" style="--rim:#F2B06A"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="dust" data-n="14" data-color="217,138,84"></div>
+  </section>
+
+  <!-- ============ ALTARFIRST: indigo pre-dawn breaking into gold, a stacked stone altar and a tent, a figure with arms lifted in worship beside it ============ -->
+  <section class="scene" data-scene="altarfirst" data-kb="rise" style="--ox:50%; --oy:58%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="af-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0E1230"/><stop offset="0.5" stop-color="#3A3E78"/>
+            <stop offset="0.82" stop-color="#C98A5A"/><stop offset="1" stop-color="#F2C988"/>
+          </linearGradient>
+          <radialGradient id="af-glow" cx="0.5" cy="0.66" r="0.4"><stop offset="0" stop-color="#FFE9C0" stop-opacity="0.85"/><stop offset="1" stop-color="#FFE9C0" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#af-sky)"/>
+        <circle cx="540" cy="1200" r="340" fill="url(#af-glow)"/>
+      </svg>
+      <div class="fx" data-type="star" data-n="10" data-color="226,222,255"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="af-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A4A78" stop-opacity="0.5"/><stop offset="1" stop-color="#08060C"/></linearGradient>
+          <linearGradient id="af-stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9B088"/><stop offset="1" stop-color="#5A4426"/></linearGradient>
+        </defs>
+        <path d="M 0 1440 C 300 1412 760 1430 1080 1404 L 1080 1920 L 0 1920 Z" fill="url(#af-floor)"/>
+        <path d="M 760 1420 L 900 1280 L 1040 1420 Z" fill="#0A0612"/>
+        <rect x="380" y="1340" width="220" height="56" rx="4" fill="url(#af-stone)" stroke="#2A1E10" stroke-width="4"/>
+        <rect x="400" y="1296" width="180" height="48" rx="4" fill="url(#af-stone)" stroke="#2A1E10" stroke-width="4"/>
+        <rect x="420" y="1256" width="140" height="44" rx="4" fill="url(#af-stone)" stroke="#2A1E10" stroke-width="4"/>
+        <ellipse cx="490" cy="1402" rx="140" ry="20" fill="#000" opacity="0.4"/>
+        <g transform="translate(640 1400) scale(0.6)">
+          <use href="#fig-raise" fill="#F2C988" filter="url(#glow8)" opacity="0.55"/>
+          <use href="#fig-raise" fill="#08060C" style="--rim:#FFE9C0"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="motes" data-n="14" data-color="255,222,170"></div>
+  </section>
+
+  <!-- ============ OPENFIELD: wide bright gold-teal dawn over open ground, water welling up unguarded, a figure standing with arms raised in open space ============ -->
+  <section class="scene" data-scene="openfield" data-kb="pull" style="--ox:50%; --oy:60%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="of-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#123028"/><stop offset="0.42" stop-color="#3C8C78"/>
+            <stop offset="0.78" stop-color="#E8C868"/><stop offset="1" stop-color="#FFF2CE"/>
+          </linearGradient>
+          <radialGradient id="of-sun" cx="0.5" cy="0.56" r="0.42"><stop offset="0" stop-color="#FFFBE8" stop-opacity="0.95"/><stop offset="1" stop-color="#FFFBE8" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#of-sky)"/>
+        <circle cx="540" cy="1120" r="420" fill="url(#of-sun)"/>
+      </svg>
+      <div class="fx" data-type="bokeh" data-n="16" data-color="232,200,104"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="of-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3C8C78" stop-opacity="0.4"/><stop offset="1" stop-color="#06140E"/></linearGradient>
+          <radialGradient id="of-water" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#BDEFE4"/><stop offset="1" stop-color="#3CA0A0"/></radialGradient>
+        </defs>
+        <path d="M 0 1380 C 320 1350 760 1370 1080 1340 L 1080 1920 L 0 1920 Z" fill="url(#of-floor)"/>
+        <g transform="translate(540 1360) scale(0.72)">
+          <use href="#fig-raise" fill="#FFE9A0" filter="url(#glow8)" opacity="0.55"/>
+          <use href="#fig-raise" fill="#06140E" style="--rim:#FFF6D8"/>
+        </g>
+        <ellipse cx="540" cy="1620" rx="260" ry="58" fill="url(#of-water)" opacity="0.88"/>
+        <ellipse cx="540" cy="1620" rx="260" ry="58" fill="none" stroke="#FFF6D8" stroke-width="3" opacity="0.5"/>
+        <g fill="#FFF6D8" opacity="0.8">
+          <circle cx="460" cy="1596" r="6"/>
+          <circle cx="620" cy="1608" r="5"/>
+          <circle cx="540" cy="1580" r="7"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="bokeh" data-n="14" data-color="255,230,160"></div>
   </section>
 
 </div>

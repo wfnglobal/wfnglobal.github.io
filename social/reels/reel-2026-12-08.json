@@ -1,0 +1,15 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "Joshua was old, the wars were over, and Israel was settling into a land still crowded with other people's gods.", "visual": "crossroad" },
+    { "text": "He gathered the whole nation and gave them a choice no one could drift past: put away the gods your fathers served, and choose you this day whom ye will serve.", "visual": "putaway", "scripture": true },
+    { "text": "Then Joshua didn't wait for a vote. He answered first, out loud, so nobody could ever misquote him: as for me and my house, we will serve the LORD.", "visual": "housealtar", "scripture": true },
+    { "text": "Whatever gods your family inherited without ever choosing them, you get to choose again tonight. In Jesus' name, amen.", "visual": "housealtar" }
+  ],
+  "bold": "we will serve the LORD",
+  "title": "Word and Faith Network",
+  "subtitle": "As for Me and My House",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A four-scene illustrated short film on Joshua 24:14-15: a lone figure standing where a dusty road splits, one side cluttered with small household idols under a cold sky, the other warm toward a distant hill-altar glow; a close, dark, earth-toned shot of hands lowering a small carved idol into a freshly dug pit while one window glows far behind; and a father figure with arms lifted beside two smaller family figures in front of a modest home catching its first gold light."
+}

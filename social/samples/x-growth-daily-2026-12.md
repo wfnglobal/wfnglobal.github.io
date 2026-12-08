@@ -968,3 +968,139 @@ Some love just takes longer to arrive. It still counts.
 "Being taken from you for a short time in presence, not in heart, endeavoured the more abundantly to see your face with great desire." — 1 Thessalonians 2:17
 
 Reply with what's still "in transit" from home — a package, a call, or just news.
+
+## December 8
+
+### Morning: Fear: The unread email you're guessing is bad news
+
+6am and you saw the notification. You haven't opened it yet and you've already decided it's bad news.
+
+Breathe before you tap it.
+
+"Though an host should encamp against me, my heart shall not fear... in this will I be confident." — Psalm 27:3
+
+Reply "guarded" if your heart needs it this morning.
+
+### Midday: Trust: The plan you've had to redraw twice this week
+
+Second time this week the plan changed on you. New date. New number. New everything, again.
+
+You keep redrawing it. His plan for you hasn't moved an inch.
+
+Reply "steady" if you need reminding today.
+
+### Evening: Grief: The recipe card you found while decorating
+
+You were only looking for the extension cord. Then you found their recipe card, handwriting and all, folded into the decorations box.
+
+Grief waits all year for moments like this one.
+
+"We are troubled on every side, yet not distressed; we are perplexed, but not in despair." — 2 Corinthians 4:8
+
+Tag someone who'd understand why tonight is heavy.
+
+### 1. Prayer life: A prayer to pray along with tonight
+
+Lord, tonight I'm not asking for anything big. Just sit with me a minute. Quiet the noise in my head. Remind me You're still writing this story, and You haven't lost the plot anywhere in it. In Jesus' name, amen.
+
+Pray this with me — type "amen" if you did.
+
+### 2. Career/Hope: The portfolio you keep almost sending
+
+Three times this month you've opened the email, attached the file, and closed the laptop without hitting send.
+
+Your beginning doesn't have to look finished to be real.
+
+"Though thy beginning was small, yet thy latter end should greatly increase." — Job 8:7
+
+Reply "sending it" and let that be your deadline.
+
+### 3. Rest (pure shoulder, no verse): Smiling through rehearsal, exhausted underneath
+
+You hit every note at rehearsal tonight. Smiled through the whole thing. Nobody in that room knew how tired you actually are underneath it.
+
+I see you. You don't have to perform okay for anybody here.
+
+Reply with a 🤍 if today wore you out too.
+
+### 4. Family (humor): The family voice note that hit 4 minutes
+
+The family WhatsApp voice note just hit 4 minutes 12 seconds and it's still "just a quick one before I forget."
+
+You've replayed it twice. You still don't know what she's actually asking for.
+
+Reply with the longest voice note you've ever survived. 😂
+
+### 5. Prayer life (explicit prayer nudge): Say thank You before you ask for anything
+
+Stop whatever you're doing for ten seconds. Put the phone face down. Don't ask God for anything yet — just say thank You, out loud, for today.
+
+Do it now. Then come back and reply "done."
+
+### 6. Marriage: The Christmas list conversation that turned into something else
+
+Nobody raised their voice, but the Christmas list conversation turned into something else tonight, and you both know it.
+
+You don't have to agree on everything. Just agree you're on the same side.
+
+"...be likeminded, having the same love, being of one accord, of one mind." — Philippians 2:2
+
+Send this to the one you're figuring December out with.
+
+### 7. Singleness (humor + hope): Three cousin weddings, three aso-ebi outfits this year
+
+Three cousin weddings this year. Three aso-ebi outfits. And every aunty at every one asking the same question with her eyes before she opens her mouth.
+
+You're not behind. You're being prepared for what they can't see yet.
+
+"It is not good that the man should be alone; I will make him an help meet for him." — Genesis 2:18
+
+Reply with how many aso-ebi you've bought this year. 😅
+
+### 8. Health: The results sitting in the portal since Tuesday
+
+The portal's had your results since Tuesday. You keep opening the app and closing it again without tapping in.
+
+Whatever it says, you don't have to carry it alone.
+
+"...he laid his hands on every one of them, and healed them." — Luke 4:40
+
+Open it today. Save this if you need the push.
+
+### 9. Money: The landlord's rate email and the 13th month still pending
+
+Landlord's "let's discuss the new rate" email landed the same morning the 13th month message still says pending.
+
+Both can be true: the pressure is real, and God hasn't lost track of your file.
+
+"...the living God, who giveth us richly all things to enjoy." — 1 Timothy 6:17
+
+Type "provided for" if December's math is tight too.
+
+### 10. Waiting (pure comfort, no verse): The interview rescheduled a third time
+
+Third time this month they've pushed the interview back. "Something came up" again, apparently.
+
+You haven't lost the opportunity. You're just not running on their clock, and that's alright.
+
+Reply "still waiting" if something's been rescheduled on you more than once this year.
+
+### 11. Living abroad: Owambe season back home, three layers at the bus stop here
+
+Timeline's full of owambe back home this wedding season. You're in three layers waiting on a bus that's twelve minutes late in the cold.
+
+Different season. Same God, both addresses.
+
+"By faith he sojourned in the land of promise, as in a strange country..." — Hebrews 11:9
+
+Tag someone else bundled up far from the party. 🧥
+
+### 12. Engagement: Poll — what do you want to let go of before the year ends
+
+Be honest. What's one thing you want to let go of before the year ends?
+
+Poll options (post as an X poll):
+1. A grudge
+2. A fear
+3. A habit
+4. An old version of me

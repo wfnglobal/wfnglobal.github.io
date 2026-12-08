@@ -645,4 +645,43 @@ had zero prior hits. Full post text also in
 | 10 | Singleness (humor): Mum's TikTok algorithm has a plan for you | (none: humor, reply) |
 | 11 | Living abroad: The care package stuck "in transit" | 1 Thessalonians 2:17 |
 
+## December 8, 2026
+
+15 posts today (3 anchors + 12 more), a Tuesday (today's sermon is Joshua
+24:14-15, "As for Me and My House," this morning's Command-the-Morning post
+used Psalm 68:19, and tonight's Fire Prayer used Malachi 3:6; yesterday's
+sermon used Genesis 26:20-22 and yesterday's study used 1 Chronicles 4:9-10
+and Genesis 35:16-18), continuing the daily volume standard ("I insisted on
+at least 10 content posts a day") with a deliberate mix of formats — a pure
+prayer, a pure comfort/shoulder post, an explicit prayer nudge, two humor
+posts, and a spread across fear, trust, grief, career/hope, rest, family,
+marriage, singleness, health, money, waiting and living abroad — so nothing
+repeats the "Fear says / Faith says / God says" or hook-verse-Pray-save
+shape back to back, and nothing echoes today's or yesterday's sermon/study/
+morning/fire-prayer verses (Joshua 24:14-15, Psalm 68:19, Malachi 3:6,
+Genesis 26:20-22, 1 Chronicles 4:9-10, Genesis 35:16-18). Every verse below
+was checked against app/, social/, articles/ and library/ and had zero
+prior hits, with exact KJV wording verified against a live source for all
+but Genesis 2:18 and 1 Timothy 6:17 (confirmed instead from well-established
+standard KJV text after live verification was blocked). Full post text also
+in `social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Fear: The unread email you're guessing is bad news | Psalm 27:3 |
+| Midday | Trust: The plan you've had to redraw twice this week | (none: declaration, reply) |
+| Evening | Grief: The recipe card you found while decorating | 2 Corinthians 4:8 |
+| 1 | Prayer life: A prayer to pray along with tonight | (none: the post is the prayer itself) |
+| 2 | Career/Hope: The portfolio you keep almost sending | Job 8:7 |
+| 3 | Rest (pure shoulder, no verse): Smiling through rehearsal, exhausted underneath | (none: comfort only) |
+| 4 | Family (humor): The family voice note that hit 4 minutes | (none: humor, reply) |
+| 5 | Prayer life (explicit prayer nudge): Say thank You before you ask for anything | (none: prayer nudge) |
+| 6 | Marriage: The Christmas list conversation that turned into something else | Philippians 2:2 |
+| 7 | Singleness (humor + hope): Three cousin weddings, three aso-ebi outfits this year | Genesis 2:18 |
+| 8 | Health: The results sitting in the portal since Tuesday | Luke 4:40 |
+| 9 | Money: The landlord's rate email and the 13th month still pending | 1 Timothy 6:17 |
+| 10 | Waiting (pure comfort, no verse): The interview rescheduled a third time | (none: comfort, reply) |
+| 11 | Living abroad: Owambe season back home, three layers at the bus stop here | Hebrews 11:9 |
+| 12 | Engagement: Poll — what do you want to let go of before the year ends | (none: X poll) |
+
 <!-- Next batch appends below this line. Keep the table format. -->

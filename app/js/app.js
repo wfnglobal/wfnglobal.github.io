@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "And all thy children shall be taught of the LORD; and great shall be the peace of thy children.", ref: "Isaiah 54:13" },
     { text: "I called upon the LORD in distress: the LORD answered me, and set me in a large place.", ref: "Psalm 118:5" },
     { text: "But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.", ref: "Isaiah 43:1" },
     { text: "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.", ref: "Psalm 34:18" },
@@ -111,21 +112,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that the Lord hath made room for me!",
-      "Every well the enemy filled with earth, I dig again!",
-      "What envy buried in my family is coming back up as living water!",
+      "Father, I declare today that as for me and my house, we will serve the LORD!",
+      "I choose You this day, not tomorrow, not after the holidays!",
+      "I will not halt between two opinions in my home!",
       "",
-      "I will not waste my strength at Esek, and I refuse to camp at Sitnah!",
-      "Every fight You did not assign me, I release today!",
-      "I keep digging, because my Rehoboth is one well away!",
+      "Every god my fathers served on the other side of the flood, I put away!",
+      "Every pattern that ran down my bloodline stops with me!",
+      "No idol of this culture will raise my children!",
       "",
-      "I build the altar first, and the water follows!",
-      "I called upon the Lord in distress, and He set me in a large place!",
-      "Even my enemies will see that the Lord is with me!",
+      "I set up a stone in my house, and it will witness that we chose the LORD!",
+      "My children shall be taught of the LORD, and great shall be their peace!",
+      "I choose life, that both I and my seed may live!",
       "",
-      "Save this. Speak it over your house today. The Lord has made room, and I shall be fruitful in the land! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. Somebody has to go first, and it is me! In Jesus' mighty name, amen!"
     ],
-    ref: "Genesis 26:22; Psalm 118:5"
+    ref: "Joshua 24:15; Isaiah 54:13"
   };
 
 
@@ -198,6 +199,7 @@
   };
 
   const SERMONS = [
+    { slug: "as-for-me-and-my-house", title: "As for Me and My House", ref: "Joshua 24:14-15", date: "December 8, 2026", excerpt: "Joshua was a hundred and ten, the battles were won, and Israel was settling into a land full of other people's gods. He gathered the nation at Shechem and refused to let them drift: choose you this day whom ye will serve. Then he went first: as for me and my house, we will serve the LORD." },
     { slug: "the-lord-hath-made-room", title: "The Lord Hath Made Room", ref: "Genesis 26:20-22", date: "December 7, 2026", excerpt: "Isaac sowed in a famine and reaped a hundredfold, and his neighbours answered with dirt. Every well he dug, somebody fought him for. He named the fights Contention and Hatred, kept digging anyway, and struck the well where God had already made room." },
     { slug: "i-will-not-let-thee-go", title: "I Will Not Let Thee Go", ref: "Genesis 32:26-28", date: "December 6, 2026", excerpt: "Twenty years of running ended at a river in the dark. Jacob sent everything he owned across the Jabbok, got left alone, and found himself wrestling God until the breaking of the day. He came out limping, holding on, and wearing a new name." },
     { slug: "beauty-for-ashes", title: "Beauty for Ashes", ref: "Isaiah 61:3", date: "December 5, 2026", excerpt: "God doesn't ask you to pretend the fire never happened. He walks into the ashes and makes a trade nobody else would make — beauty for ashes, joy for mourning, praise for heaviness — and then He plants you so deep the next storm can't move you." },

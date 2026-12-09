@@ -85,6 +85,13 @@
     contested  - dusty rust-orange haze, a lone digger and two accusing figures facing off across a small well
     altarfirst - indigo pre-dawn breaking into gold, a stacked stone altar and a tent, a figure with arms lifted in worship beside it
     openfield  - wide bright gold-teal dawn over open ground, water welling up unguarded, a figure standing with arms raised in open space
+    crossroad  - dusk crossroad, cold cluttered idols on one side, a warm distant altar-glow on the other, a lone figure at the split
+    putaway    - close dark earth-toned shot, hands lowering a small carved idol into a freshly dug pit, one window glowing far behind
+    housealtar - father figure with arms lifted beside two smaller family figures in front of a home catching its first gold light
+    bowed      - dim stone-blue synagogue interior, faint arched windows, a woman bent double staring at the same patch of floor
+    noticed    - the same dim room with a small crowd now visible, one warm shaft of gaze finding the bowed woman where no one else looks
+    spoken     - close warm gold light, a robed hand and sleeve reaching down, a bright flare where it rests on her bowed shoulders
+    upright    - wide gold sunrise burst, the same woman standing fully straight at last, arms lifted high in praise
 
   Each scene is built from layers (l-back / l-front) that get different
   Ken Burns moves for a 2.5D parallax camera, plus an HTML particle layer
@@ -226,6 +233,10 @@
   body[data-shot="crossroad"]{--accent:#E0B35E;}
   body[data-shot="putaway"]{--accent:#C98A4A;}
   body[data-shot="housealtar"]{--accent:#FFD98A;}
+  body[data-shot="bowed"]{--accent:#6E7A98;}
+  body[data-shot="noticed"]{--accent:#FFD98A;}
+  body[data-shot="spoken"]{--accent:#FFE9B0;}
+  body[data-shot="upright"]{--accent:#FFF3C8;}
 
   #stage{position:absolute; inset:0; overflow:hidden;}
   /* Only the live scene(s) exist in the render tree at all - keeping all
@@ -5182,6 +5193,168 @@
       </svg>
     </div>
     <div class="fx" data-type="bokeh" data-n="14" data-color="255,226,160"></div>
+  </section>
+
+  <!-- ============ BOWED: a woman bent double in a dim stone synagogue, eyes fixed on the same patch of floor she's known for eighteen years ============ -->
+  <section class="scene" data-scene="bowed" data-kb="push" style="--ox:50%; --oy:72%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="bw-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0C0F16"/><stop offset="0.5" stop-color="#1A2030"/>
+            <stop offset="0.85" stop-color="#232B3C"/><stop offset="1" stop-color="#2A3344"/>
+          </linearGradient>
+          <radialGradient id="bw-win" cx="0.78" cy="0.2" r="0.22"><stop offset="0" stop-color="#9EB0D4" stop-opacity="0.75"/><stop offset="1" stop-color="#9EB0D4" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#bw-sky)"/>
+        <circle cx="840" cy="400" r="200" fill="url(#bw-win)"/>
+        <path d="M 792 320 L 840 244 L 888 320 L 888 450 L 792 450 Z" fill="#141A26" opacity="0.75"/>
+        <path d="M 170 290 L 220 210 L 270 290 L 270 440 L 170 440 Z" fill="#141A26" opacity="0.55"/>
+      </svg>
+      <div class="fx" data-type="star" data-n="10" data-area="700,120,380,380"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="bw-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C3446" stop-opacity="0.5"/><stop offset="1" stop-color="#05060A"/></linearGradient>
+        </defs>
+        <path d="M 0 1280 C 300 1252 760 1268 1080 1240 L 1080 1920 L 0 1920 Z" fill="url(#bw-floor)"/>
+        <g stroke="#05060A" stroke-width="4" fill="none" opacity="0.55" stroke-linecap="round">
+          <path d="M 120 1920 C 200 1700 260 1480 300 1300"/>
+          <path d="M 980 1920 C 900 1700 830 1480 780 1300"/>
+          <path d="M 540 1920 L 548 1280"/>
+        </g>
+        <ellipse cx="560" cy="1350" rx="150" ry="26" fill="#000" opacity="0.4"/>
+        <g transform="translate(560 1340) scale(0.92)">
+          <path d="M -32 0 L -48 -168 L -10 -168 L 8 0 Z" fill="#070A10"/>
+          <path d="M 10 0 L 0 -168 L 38 -168 L 58 0 Z" fill="#070A10"/>
+          <path d="M -62 -40 C -72 -108 -42 -162 18 -172 L 70 -148 C 50 -108 10 -58 -10 -8 Z" fill="#05060A"/>
+          <path d="M 10 -172 C 55 -182 95 -167 110 -138 C 122 -114 118 -90 100 -76 C 115 -68 120 -54 112 -42 C 104 -30 86 -26 72 -34 C 50 -46 36 -69 30 -96 C 24 -124 14 -153 10 -172 Z" fill="#05060A"/>
+          <path d="M 10 -172 C 55 -182 95 -167 110 -138 C 122 -114 118 -90 100 -76" fill="none" stroke="#7E8CAC" stroke-width="3" opacity="0.6"/>
+          <ellipse cx="90" cy="-34" rx="26" ry="24" fill="#070A10"/>
+          <ellipse cx="90" cy="-34" rx="26" ry="24" fill="none" stroke="#7E8CAC" stroke-width="2" opacity="0.45"/>
+          <path d="M 40 -148 C 52 -118 54 -88 44 -58 C 40 -46 32 -40 24 -40 C 22 -56 26 -80 28 -102 C 30 -122 30 -140 40 -148 Z" fill="#05060A"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="dust" data-n="12" data-color="110,120,150"></div>
+  </section>
+
+  <!-- ============ NOTICED: the same dim room, but a crowd of small silhouettes now visible, and one warm shaft of gaze finding the bowed woman where no one else is looking ============ -->
+  <section class="scene" data-scene="noticed" data-kb="panr" style="--ox:48%; --oy:68%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="nc-sky" x1="0" y1="0" x2="1" y2="0.2">
+            <stop offset="0" stop-color="#242C3E"/><stop offset="0.5" stop-color="#4A4238"/>
+            <stop offset="1" stop-color="#C98A42"/>
+          </linearGradient>
+          <radialGradient id="nc-glow" cx="0.82" cy="0.4" r="0.42"><stop offset="0" stop-color="#FFD98A" stop-opacity="0.85"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#nc-sky)"/>
+        <circle cx="886" cy="770" r="460" fill="url(#nc-glow)"/>
+      </svg>
+      <div class="fx" data-type="motes" data-n="14" data-color="255,222,150"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="nc-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A6A3C" stop-opacity="0.55"/><stop offset="1" stop-color="#0A0A0E"/></linearGradient>
+        </defs>
+        <path d="M 0 1280 C 300 1254 760 1270 1080 1244 L 1080 1920 L 0 1920 Z" fill="url(#nc-floor)"/>
+        <g fill="#241F2A" opacity="0.9" stroke="#C98A42" stroke-width="1.5" stroke-opacity="0.35">
+          <g transform="translate(760 1470) scale(0.3)"><use href="#fig-robe"/></g>
+          <g transform="translate(880 1510) scale(0.34)"><use href="#fig-staff"/></g>
+          <g transform="translate(960 1460) scale(0.27)"><use href="#fig-robe"/></g>
+          <g transform="translate(300 1500) scale(0.24)"><use href="#fig-robe"/></g>
+        </g>
+        <ellipse cx="420" cy="1350" rx="150" ry="26" fill="#000" opacity="0.4"/>
+        <g transform="translate(420 1340) scale(0.92)">
+          <path d="M -32 0 L -48 -168 L -10 -168 L 8 0 Z" fill="#07090E"/>
+          <path d="M 10 0 L 0 -168 L 38 -168 L 58 0 Z" fill="#07090E"/>
+          <path d="M -62 -40 C -72 -108 -42 -162 18 -172 L 70 -148 C 50 -108 10 -58 -10 -8 Z" fill="#05060A"/>
+          <path d="M 10 -172 C 55 -182 95 -167 110 -138 C 122 -114 118 -90 100 -76 C 115 -68 120 -54 112 -42 C 104 -30 86 -26 72 -34 C 50 -46 36 -69 30 -96 C 24 -124 14 -153 10 -172 Z" fill="#05060A" filter="url(#glow4)" opacity="0.9"/>
+          <path d="M 10 -172 C 55 -182 95 -167 110 -138 C 122 -114 118 -90 100 -76" fill="none" stroke="#FFD98A" stroke-width="3" opacity="0.7"/>
+          <ellipse cx="90" cy="-34" rx="26" ry="24" fill="#070A10"/>
+          <ellipse cx="90" cy="-34" rx="26" ry="24" fill="none" stroke="#FFD98A" stroke-width="2" opacity="0.55"/>
+          <path d="M 40 -148 C 52 -118 54 -88 44 -58 C 40 -46 32 -40 24 -40 C 22 -56 26 -80 28 -102 C 30 -122 30 -140 40 -148 Z" fill="#05060A"/>
+          <ellipse cx="60" cy="-80" rx="60" ry="70" fill="#FFD98A" opacity="0.28" filter="url(#glow8)"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="dust" data-n="16" data-color="220,190,130"></div>
+  </section>
+
+  <!-- ============ SPOKEN: close warm gold light, a robed figure's hand reaching down, a bright flare where it meets her bowed shoulders ============ -->
+  <section class="scene" data-scene="spoken" data-kb="rise" style="--ox:50%; --oy:58%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="sp-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#241606"/><stop offset="0.45" stop-color="#8A5A24"/>
+            <stop offset="1" stop-color="#F2C878"/>
+          </linearGradient>
+          <radialGradient id="sp-sun" cx="0.5" cy="0.4" r="0.4"><stop offset="0" stop-color="#FFF3CE" stop-opacity="0.9"/><stop offset="1" stop-color="#FFF3CE" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#sp-sky)"/>
+        <circle cx="540" cy="760" r="360" fill="url(#sp-sun)"/>
+      </svg>
+      <div class="fx" data-type="motes" data-n="16" data-color="255,236,180"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="sp-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9923E" stop-opacity="0.5"/><stop offset="1" stop-color="#1C1206"/></linearGradient>
+          <radialGradient id="sp-flare" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF3CE" stop-opacity="0.95"/><stop offset="1" stop-color="#FFF3CE" stop-opacity="0"/></radialGradient>
+        </defs>
+        <path d="M 0 1320 C 300 1294 760 1310 1080 1284 L 1080 1920 L 0 1920 Z" fill="url(#sp-floor)"/>
+        <ellipse cx="540" cy="1330" rx="150" ry="26" fill="#000" opacity="0.35"/>
+        <g transform="translate(540 1322) scale(1.05)">
+          <path d="M -32 0 L -48 -168 L -10 -168 L 8 0 Z" fill="#241606"/>
+          <path d="M 10 0 L 0 -168 L 38 -168 L 58 0 Z" fill="#241606"/>
+          <path d="M -62 -40 C -72 -108 -42 -162 18 -172 L 70 -148 C 50 -108 10 -58 -10 -8 Z" fill="#1C1206"/>
+          <path d="M 10 -172 C 55 -182 95 -167 110 -138 C 122 -114 118 -90 100 -76 C 115 -68 120 -54 112 -42 C 104 -30 86 -26 72 -34 C 50 -46 36 -69 30 -96 C 24 -124 14 -153 10 -172 Z" fill="#1C1206"/>
+          <path d="M 10 -172 C 55 -182 95 -167 110 -138 C 122 -114 118 -90 100 -76" fill="none" stroke="#FFE9B0" stroke-width="2.5" opacity="0.6"/>
+          <ellipse cx="90" cy="-34" rx="26" ry="24" fill="#241606"/>
+          <ellipse cx="90" cy="-34" rx="26" ry="24" fill="none" stroke="#FFE9B0" stroke-width="2" opacity="0.5"/>
+          <circle cx="86" cy="-82" r="80" fill="url(#sp-flare)"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="bokeh" data-n="16" data-color="255,226,160"></div>
+  </section>
+
+  <!-- ============ UPRIGHT: a wide sunrise burst, the same woman standing fully straight at last, arms lifted high in praise ============ -->
+  <section class="scene" data-scene="upright" data-kb="panl" style="--ox:50%; --oy:56%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="up-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2A1A06"/><stop offset="0.34" stop-color="#D08A3C"/>
+            <stop offset="0.68" stop-color="#F7C258"/><stop offset="1" stop-color="#FFF3CC"/>
+          </linearGradient>
+          <radialGradient id="up-sun" cx="0.5" cy="0.4" r="0.42"><stop offset="0" stop-color="#FFFCEC" stop-opacity="0.95"/><stop offset="1" stop-color="#FFFCEC" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#up-sky)"/>
+        <circle cx="540" cy="780" r="420" fill="url(#up-sun)"/>
+      </svg>
+      <div class="fx" data-type="motes" data-n="18" data-color="255,236,180"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="up-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFA23C" stop-opacity="0.5"/><stop offset="1" stop-color="#241A04"/></linearGradient>
+        </defs>
+        <path d="M 0 1320 C 280 1292 760 1310 1080 1284 L 1080 1920 L 0 1920 Z" fill="url(#up-floor)"/>
+        <ellipse cx="540" cy="1460" rx="170" ry="24" fill="#000" opacity="0.35"/>
+        <g transform="translate(540 1420) scale(0.68)">
+          <ellipse cx="0" cy="60" rx="150" ry="24" fill="#2A1C06" opacity="0.4"/>
+          <use href="#fig-raise" fill="#FFF3C8" filter="url(#glow8)" opacity="0.65"/>
+          <use href="#fig-raise" fill="#1E1408" style="--rim:#FFF3C8"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="bokeh" data-n="16" data-color="255,222,130"></div>
   </section>
 
 </div>

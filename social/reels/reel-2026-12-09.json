@@ -1,0 +1,20 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "Somewhere in that room was a woman who'd been bent double for eighteen years.", "visual": "bowed" },
+    { "text": "She never asked Jesus for anything. She couldn't even lift her head to see Him.", "visual": "bowed" },
+    { "text": "But Jesus saw her.", "visual": "noticed" },
+    { "text": "He called her over, in front of everyone who'd stopped noticing her years ago.", "visual": "noticed" },
+    { "text": "Woman, thou art loosed from thine infirmity.", "visual": "spoken", "scripture": true },
+    { "text": "He said it before her body believed it.", "visual": "spoken" },
+    { "text": "Then He laid His hands on her, and immediately she stood straight — and the first thing she did was praise God.", "visual": "upright" },
+    { "text": "Whatever's bent you, a little more every year, He still sees it.", "visual": "upright" },
+    { "text": "Lift up your head. In Jesus' name, amen.", "visual": "upright" }
+  ],
+  "bold": "she stood straight",
+  "title": "Word and Faith Network",
+  "subtitle": "Made Straight",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A four-scene illustrated short film on Luke 13:11-13: a woman bent double in a dim stone synagogue, staring at the only floor she's known for eighteen years; the same room revealed full of people, one warm shaft of gaze finding her where no one else looks; a close shot of a robed hand resting on her bowed shoulders as gold light floods in; and the woman standing fully upright at last in a wide sunrise burst, arms lifted high in praise."
+}

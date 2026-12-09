@@ -134,7 +134,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for making room for me today even in the places that stayed contested, the way You made room for Isaac at Rehoboth only after two wells were fought over and taken. Tonight I hand You the strength I wasted defending ground I never had to defend, the argument I keep re-digging long after the day's contention actually ended, and the fear that there simply isn't enough room left anywhere for me — You are able to settle all three before I sleep. Let me wake tomorrow finished camping at Sitnah, finished striving at Esek, and already walking toward the wide, open place You have set aside with my name over it.",
+    text: "Father, thank You for standing with me today in a house full of other voices all pulling toward other gods, the way You stood with Joshua at Shechem when he refused to let Israel drift one more day without deciding. Tonight I hand You every small compromise I almost let slide because it looked too little to count as an idol, the halting between two opinions I still do in private even after I have said out loud that I am Yours, and the fear that choosing You once was never going to be the same as choosing You again tomorrow — You are faithful enough to settle all three before I sleep. Let me wake tomorrow already decided, before the day asks me anything, that as for me and my house, we will serve the LORD.",
     amen: "In Jesus' name, amen."
   };
 

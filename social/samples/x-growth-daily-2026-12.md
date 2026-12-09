@@ -1104,3 +1104,150 @@ Poll options (post as an X poll):
 2. A fear
 3. A habit
 4. An old version of me
+
+## December 9
+
+### Morning (6-8am): Rest/Work: Wednesday, and your body already voted for Friday
+
+It's only Wednesday, and your body already voted for Friday.
+
+You're not lazy. You're just human, running a full week on a half-charged battery.
+
+"My help cometh from the LORD, which made heaven and earth." — Psalm 121:2
+
+Reply "refill" if today needs borrowed strength.
+
+### Midday (12-1pm): Career/Hope: The recruiter who went quiet in September texts back
+
+The recruiter who went quiet in September just texted: "you free for a quick call?"
+
+Your heart knows how to hope again faster than your head gives it permission to.
+
+"Now thanks be unto God, which always causeth us to triumph in Christ." — 2 Corinthians 2:14
+
+Save this for when the silence finally breaks.
+
+### Evening (8-9pm): Family/Living abroad: Calling home at 8pm, already mid-afternoon there
+
+It's 8pm here. Already mid-afternoon back home. You called just to hear their voice, and they're half-listening between errands.
+
+Love doesn't need perfect timing to still be love.
+
+"I have set the LORD always before me: because he is at my right hand, I shall not be moved." — Psalm 16:8
+
+Tag someone you call across a time zone.
+
+### 1. Prayer life: A prayer to pray along with tonight
+
+Lord, I don't have perfect words tonight — just You.
+
+Thank You for carrying what I couldn't say out loud today.
+Steady the parts of me still shaking.
+Go ahead of tomorrow before I even get there.
+Remind me, again, that I'm not doing this alone.
+
+In Jesus' name, amen.
+
+Pray this with me, out loud if you can.
+
+### 2. Comfort (pure shoulder, no verse): You don't have to have it together today
+
+You don't have to have it together today.
+
+Not the smile, not the answer, not the plan. Just you, still here, still trying — that's already enough for today.
+
+I'm not going anywhere. Neither is He.
+
+Reply with 🤍 if today's been heavy.
+
+### 3. Prayer life (explicit prayer nudge): Say His name, right now
+
+Stop scrolling for ten seconds.
+
+Say His name. Out loud if you can, in your head if you can't.
+
+"Hear me when I call, O God of my righteousness." — Psalm 4:1
+
+That's it. That's the whole prayer. Do it now, then come back and reply "done."
+
+### 4. Family (humor): The video call with three people talking at once
+
+Family video call tonight: three people talking over each other, one frozen screen, somebody yelling "CAN YOU HEAR ME" at full volume — and somehow everyone's still laughing by the end. 😂
+
+Reply with the relative who always has the worst connection.
+
+### 5. Purpose/Hope: The dream you stopped saying out loud this year
+
+Somewhere this year, you stopped saying the dream out loud. Easier to let it go quiet than watch another face look unsure for you.
+
+It's still yours. Quiet isn't the same as dead.
+
+"I press toward the mark for the prize of the high calling of God in Christ Jesus." — Philippians 3:14
+
+Reply with one word for the dream you haven't said out loud in a while.
+
+### 6. Health: The headache that's been "just stress" for three weeks
+
+Three weeks of calling it "just stress," and you still haven't booked the appointment.
+
+Managing it isn't the same as healing it.
+
+"I have seen his ways, and will heal him: I will lead him also, and restore comforts unto him." — Isaiah 57:18
+
+Type "booked" if you're finally making the call this week.
+
+### 7. Marriage: "I'm fine," the third time today
+
+Third time today they've said "I'm fine," and you both know it isn't. Nobody wants to be the one who starts it.
+
+Somebody has to go first. It might as well be the one reading this.
+
+"...that your prayers be not hindered." — 1 Peter 3:7
+
+Say the real sentence tonight, not the "fine" one.
+
+### 8. Singleness: Scrolling past another save-the-date
+
+Another save-the-date in your notifications. You scrolled past it without typing anything, and honestly, that's growth. 🙂
+
+"Thou shalt no more be termed Forsaken... for the LORD delighteth in thee." — Isaiah 62:4
+
+Repost if you're genuinely at peace with your own timeline right now.
+
+### 9. Friendship: Found out three weeks later she was struggling
+
+You found out three weeks later she'd been struggling. Everyone assumed somebody else had already told you.
+
+Don't wait for the group chat to catch you up. Reach out today.
+
+"To him that is afflicted pity should be shewed from his friend." — Job 6:14
+
+Tag the friend you're about to check on properly.
+
+### 10. Waiting: The January start date promised back in July
+
+They promised a January start date back in July. It's December now, and the portal still hasn't moved.
+
+Waiting isn't the same as forgotten.
+
+"Lo, this is our God; we have waited for him, and he will save us." — Isaiah 25:9
+
+Type "still waiting" if a date keeps moving on you.
+
+### 11. Trust: Made peace with "maybe this isn't it" before the prayer ended
+
+You made peace with "maybe this isn't it" before you'd even finished praying about it. Protecting your heart early, just in case.
+
+You're allowed to hope again before the answer comes.
+
+"I know whom I have believed, and am persuaded that he is able to keep that which I have committed unto him." — 2 Timothy 1:12
+
+Reply with the thing you're scared to hope for again.
+
+### 12. Engagement: Fill-in-the-blank — "If 2026 taught me anything, it's ___"
+
+Finish this sentence honestly:
+
+"If 2026 taught me anything, it's ______."
+
+Drop yours below. We're reading every single one. 👇

@@ -684,4 +684,41 @@ in `social/samples/x-growth-daily-2026-12.md`.
 | 11 | Living abroad: Owambe season back home, three layers at the bus stop here | Hebrews 11:9 |
 | 12 | Engagement: Poll — what do you want to let go of before the year ends | (none: X poll) |
 
+## December 9, 2026
+
+15 posts today (3 anchors + 12 more), a Wednesday (today's sermon is Luke
+13:11-13, Made Straight, this morning's Command-the-Morning post used Luke
+5:5, and tonight's Fire Prayer used Revelation 1:18; yesterday's sermon used
+Joshua 24:14-15 and yesterday's study used Matthew 14:25-31/Psalm 107:23-30/
+Isaiah 43:2), continuing the daily volume standard ("I insisted on at least
+10 content posts a day") with a deliberate mix of formats — a pure prayer, a
+pure comfort/shoulder post, an explicit prayer nudge, a humor post, and a
+spread across rest, career/hope, family, living abroad, purpose, health,
+marriage, singleness, friendship, waiting and trust — so nothing repeats the
+"Fear says / Faith says / God says" or hook-verse-Pray-save shape back to
+back, grief gets a rest after seven straight evening slots on it, and
+nothing echoes today's or yesterday's sermon/study/morning/fire-prayer
+verses (Luke 13:13, Luke 5:5, Revelation 1:18, Joshua 24:14-15, Matthew
+14:30). Every verse below was checked against app/, social/, articles/ and
+library/ and had zero prior hits. Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Rest/Work: Wednesday, and your body already voted for Friday | Psalm 121:2 |
+| Midday | Career/Hope: The recruiter who went quiet in September texts back | 2 Corinthians 2:14 |
+| Evening | Family/Living abroad: Calling home at 8pm, already mid-afternoon there | Psalm 16:8 |
+| 1 | Prayer life: A prayer to pray along with tonight | (none: the post is the prayer itself) |
+| 2 | Comfort (pure shoulder, no verse): You don't have to have it together today | (none: comfort only) |
+| 3 | Prayer life (explicit prayer nudge): Say His name, right now | Psalm 4:1 |
+| 4 | Family (humor): The video call with three people talking at once | (none: humor, reply) |
+| 5 | Purpose/Hope: The dream you stopped saying out loud this year | Philippians 3:14 |
+| 6 | Health: The headache that's been "just stress" for three weeks | Isaiah 57:18 |
+| 7 | Marriage: "I'm fine," the third time today | 1 Peter 3:7 |
+| 8 | Singleness: Scrolling past another save-the-date | Isaiah 62:4 |
+| 9 | Friendship: Found out three weeks later she was struggling | Job 6:14 |
+| 10 | Waiting: The January start date promised back in July | Isaiah 25:9 |
+| 11 | Trust: Made peace with "maybe this isn't it" before the prayer ended | 2 Timothy 1:12 |
+| 12 | Engagement: Fill-in-the-blank — "If 2026 taught me anything, it's ___" | (none: pure reply driver) |
+
 <!-- Next batch appends below this line. Keep the table format. -->

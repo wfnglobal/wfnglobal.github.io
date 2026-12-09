@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "I am the LORD your God, which brought you forth out of the land of Egypt, that ye should not be their bondmen; and I have broken the bands of your yoke, and made you go upright.", ref: "Leviticus 26:13" },
     { text: "And all thy children shall be taught of the LORD; and great shall be the peace of thy children.", ref: "Isaiah 54:13" },
     { text: "I called upon the LORD in distress: the LORD answered me, and set me in a large place.", ref: "Psalm 118:5" },
     { text: "But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.", ref: "Isaiah 43:1" },
@@ -112,21 +113,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that as for me and my house, we will serve the LORD!",
-      "I choose You this day, not tomorrow, not after the holidays!",
-      "I will not halt between two opinions in my home!",
+      "Father, I declare today that I am loosed from every infirmity!",
+      "Jesus sees me, even on the days I can't see Him!",
+      "I will not live bent over one more year!",
       "",
-      "Every god my fathers served on the other side of the flood, I put away!",
-      "Every pattern that ran down my bloodline stops with me!",
-      "No idol of this culture will raise my children!",
+      "Every bond the enemy tied on my life is broken, in the name of Jesus!",
+      "What has been on me is not who I am!",
+      "I am a child of the covenant, and my freedom is my portion, not a favour!",
       "",
-      "I set up a stone in my house, and it will witness that we chose the LORD!",
-      "My children shall be taught of the LORD, and great shall be their peace!",
-      "I choose life, that both I and my seed may live!",
+      "The LORD has broken the bands of my yoke and made me go upright!",
+      "He upholds me when I fall and raises me when I am bowed down!",
+      "I lift up my head, and my mouth will glorify God!",
       "",
-      "Save this. Speak it over your house today. Somebody has to go first, and it is me! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. What bent you for years ends today, and you will stand up straight! In Jesus' mighty name, amen!"
     ],
-    ref: "Joshua 24:15; Isaiah 54:13"
+    ref: "Luke 13:12-13; Leviticus 26:13"
   };
 
 
@@ -199,6 +200,7 @@
 
 
   const SERMONS = [
+    { slug: "made-straight", title: "Made Straight", ref: "Luke 13:11-13", date: "December 9, 2026", excerpt: "Eighteen years bent double, staring at the synagogue floor, she could not lift herself an inch. She never asked for anything. Jesus saw her anyway, called her out of the crowd, said one sentence and laid His hands on her, and immediately she was made straight." },
     { slug: "as-for-me-and-my-house", title: "As for Me and My House", ref: "Joshua 24:14-15", date: "December 8, 2026", excerpt: "Joshua was a hundred and ten, the battles were won, and Israel was settling into a land full of other people's gods. He gathered the nation at Shechem and refused to let them drift: choose you this day whom ye will serve. Then he went first: as for me and my house, we will serve the LORD." },
     { slug: "the-lord-hath-made-room", title: "The Lord Hath Made Room", ref: "Genesis 26:20-22", date: "December 7, 2026", excerpt: "Isaac sowed in a famine and reaped a hundredfold, and his neighbours answered with dirt. Every well he dug, somebody fought him for. He named the fights Contention and Hatred, kept digging anyway, and struck the well where God had already made room." },
     { slug: "i-will-not-let-thee-go", title: "I Will Not Let Thee Go", ref: "Genesis 32:26-28", date: "December 6, 2026", excerpt: "Twenty years of running ended at a river in the dark. Jacob sent everything he owned across the Jabbok, got left alone, and found himself wrestling God until the breaking of the day. He came out limping, holding on, and wearing a new name." },

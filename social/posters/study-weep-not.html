@@ -1,0 +1,184 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN Bible study poster - Weep Not (Luke 7:11-17, the widow of Nain), Dec 11, 2026 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0A0E16;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0A0E16;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FFE3BC; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(255,206,140,0.45); background:rgba(30,22,10,0.45); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFC979; box-shadow:0 0 12px 3px #FFC979;}
+  .copy{position:absolute; left:0; right:0; top:790px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(255,222,180,0.88);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:100px; line-height:0.98; letter-spacing:-0.03em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.02em; background:linear-gradient(180deg,#FFF1C2 0%,#FFCE7E 40%,#E9963F 75%,#B45E1E 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,170,80,0.4)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:800px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(238,232,224,0.88);}
+  .sub b{color:#FFD79A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8C77E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#2A1708; background:linear-gradient(180deg,#FFE7A6,#E9A24F); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,162,79,0.6);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070A12"/><stop offset="0.26" stop-color="#121E2F"/><stop offset="0.48" stop-color="#2B3B45"/><stop offset="0.66" stop-color="#6E6248"/><stop offset="0.82" stop-color="#D79A54"/><stop offset="1" stop-color="#F7D698"/>
+    </linearGradient>
+    <linearGradient id="farhill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2A35"/><stop offset="1" stop-color="#0C141C"/></linearGradient>
+    <linearGradient id="town" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141F29"/><stop offset="1" stop-color="#070C11"/></linearGradient>
+    <linearGradient id="wallNear" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F161E"/><stop offset="1" stop-color="#05080C"/></linearGradient>
+    <radialGradient id="dawn" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE9B0" stop-opacity="0.8"/><stop offset="0.45" stop-color="#F0AE5E" stop-opacity="0.3"/><stop offset="1" stop-color="#F0AE5E" stop-opacity="0"/></radialGradient>
+    <radialGradient id="touch" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF6DE"/><stop offset="0.35" stop-color="#FFCB7E" stop-opacity="0.85"/><stop offset="0.7" stop-color="#F2A25A" stop-opacity="0.3"/><stop offset="1" stop-color="#F2A25A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2113"/><stop offset="1" stop-color="#0A0804"/></linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A4A2E" stop-opacity="0.8"/><stop offset="1" stop-color="#2A2113" stop-opacity="0.2"/></linearGradient>
+    <linearGradient id="shroud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8DCC2"/><stop offset="1" stop-color="#B8A77E"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0E16" stop-opacity="0"/><stop offset="1" stop-color="#0A0E16"/></linearGradient>
+    <filter id="b6"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="b16"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="b28"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+
+  <rect width="1080" height="800" fill="url(#sky)"/>
+  <g id="stars"></g>
+
+  <!-- dawn glow low on the horizon, right of the gate -->
+  <circle cx="860" cy="560" r="340" fill="url(#dawn)" filter="url(#b16)"/>
+  <g id="birds"></g>
+
+  <!-- far hills -->
+  <path d="M0 470 C140 448 230 460 330 440 C440 418 540 440 650 424 C770 406 880 428 1000 414 C1040 410 1060 412 1080 410 L1080 800 L0 800Z" fill="url(#farhill)" opacity="0.85"/>
+
+  <!-- the hill town of Nain, walls either side of the gate -->
+  <path d="M60 800 C140 660 220 560 300 520 L420 490 L420 800Z" fill="url(#town)"/>
+  <path d="M660 490 L780 520 C860 560 940 660 1020 800 L660 800Z" fill="url(#town)"/>
+  <g fill="#0B131A">
+    <rect x="130" y="560" width="26" height="40"/><rect x="190" y="540" width="22" height="46"/><rect x="250" y="520" width="30" height="50"/><rect x="330" y="500" width="24" height="44"/>
+    <rect x="740" y="540" width="26" height="46"/><rect x="800" y="560" width="22" height="42"/><rect x="860" y="580" width="30" height="48"/><rect x="930" y="610" width="24" height="44"/>
+  </g>
+  <!-- the gate itself, arched, stone, flanked by the near walls -->
+  <path d="M420 800 L420 560 C420 480 660 480 660 560 L660 800Z" fill="url(#wallNear)"/>
+  <path d="M452 800 L452 572 C452 508 628 508 628 572 L628 800Z" fill="#171014" opacity="0.001"/>
+  <path d="M452 800 L452 578 C452 514 628 514 628 578 L628 800Z" fill="url(#town)"/>
+  <ellipse cx="540" cy="578" rx="88" ry="30" fill="#0B131A"/>
+
+  <!-- ground / the road at the gate -->
+  <path d="M0 680 C220 650 360 640 540 648 C720 656 860 650 1080 672 L1080 800 L0 800Z" fill="url(#ground)"/>
+  <path d="M300 800 C380 730 460 700 540 698 C620 700 700 730 780 800Z" fill="url(#road)" opacity="0.6"/>
+
+  <!-- mourners trailing back into the gate, behind the bier -->
+  <g id="mourners"></g>
+
+  <!-- the glow where His hand will meet the bier, drawn beneath everything -->
+  <!-- disciples / the crowd with Jesus, receding into the dawn light -->
+  <g id="crowd"></g>
+
+  <g transform="translate(540 772) scale(1.38) translate(-540 -772)">
+    <circle cx="580" cy="650" r="58" fill="url(#touch)"/>
+
+    <!-- the bier: two bearers, front and rear, carrying a shrouded body -->
+    <g id="bier">
+      <!-- rear bearer: hem wide, tapering up to the shoulders, head on top, hem corners rounded -->
+      <path d="M376 734 Q376 742 386 742 L414 742 Q424 742 424 734 L415 676 L385 676Z" fill="#0A0604"/>
+      <circle cx="400" cy="657" r="16" fill="#0A0604"/>
+      <!-- front bearer -->
+      <path d="M538 740 Q538 748 548 748 L576 748 Q586 748 586 740 L577 682 L547 682Z" fill="#0A0604"/>
+      <circle cx="562" cy="663" r="16" fill="#0A0604"/>
+      <!-- the plank, held at shoulder height -->
+      <path d="M368 668 L596 668 L596 680 L368 680Z" fill="#140E08"/>
+      <!-- the shrouded body resting on it -->
+      <path d="M386 668 C384 640 400 622 432 620 L534 620 C564 622 580 640 578 668Z" fill="url(#shroud)" opacity="0.94"/>
+      <path d="M402 634 C416 628 434 626 448 627" stroke="#8A7A58" stroke-width="2.4" opacity="0.5" fill="none"/>
+      <path d="M460 632 C476 627 494 626 508 628" stroke="#8A7A58" stroke-width="2.4" opacity="0.4" fill="none"/>
+    </g>
+
+    <!-- the widow, veiled, hand to her chest, standing just left of the bier -->
+    <g>
+      <path d="M273 752 Q273 760 283 760 L327 760 Q337 760 337 752 L324 694 L292 694Z" fill="#0A0604"/>
+      <circle cx="308" cy="672" r="18" fill="#0A0604"/>
+      <path d="M288 662 C288 644 328 644 328 662 L325 682 C321 690 295 690 291 682Z" fill="#0A0604"/>
+      <circle cx="324" cy="722" r="8" fill="#0A0604"/>
+    </g>
+
+    <!-- Jesus, approaching, one arm reaching to touch the bier -->
+    <g>
+      <path d="M640 740 Q640 748 650 748 L694 748 Q704 748 704 740 L687 682 L657 682Z" fill="#0A0604"/>
+      <circle cx="672" cy="661" r="17" fill="#0A0604"/>
+      <path d="M658 688 L584 651" stroke="#0A0604" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <circle cx="580" cy="649" r="9" fill="#0A0604"/>
+    </g>
+  </g>
+
+  <rect y="686" width="1080" height="114" fill="url(#fade)"/>
+  <rect y="800" width="1080" height="550" fill="#0A0E16"/>
+
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Daily Bible Study</div>
+</div>
+<div class="copy">
+  <div class="kicker">Luke 7:11&ndash;17 &middot; the widow of Nain</div>
+  <h1>Weep not.<em>He meant it.</em></h1>
+  <p class="sub">She'd already buried a husband. Jesus stopped her son's funeral anyway &mdash; <b>and placed the boy back in her arms.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;Young man, I say unto thee, Arise.&rdquo;<span>Luke 7:14</span></div>
+  <div class="btn"><span class="l1">Study it today &rarr;</span><span class="l2">wfnglobal.org/study</span></div>
+</div>
+</div>
+<script>
+  let s = 11; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || document.querySelector("svg.art")).appendChild(e); return e; }
+
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 70; i++) { const y = r() * 330; el("circle", { cx: r() * 1080, cy: y, r: (r() * 1.2 + 0.3).toFixed(2), fill: "#E6EEF2", opacity: (0.15 + r() * 0.55 * (1 - y / 400)).toFixed(2) }, stars); }
+
+  const birds = document.getElementById("birds");
+  for (let i = 0; i < 3; i++) {
+    const x = 700 + i * 55 + r() * 20, y = 300 + i * 26 + r() * 16, w = 15 + r() * 5;
+    el("path", { d: `M${x - w} ${y} Q${x - w / 2} ${y - w * 0.7} ${x} ${y} Q${x + w / 2} ${y - w * 0.7} ${x + w} ${y}`, stroke: "#2A2016", "stroke-width": 2, fill: "none", opacity: 0.55, "stroke-linecap": "round" }, birds);
+  }
+
+  // mourners along the roadside to the left, smaller and fainter with distance
+  const mourners = document.getElementById("mourners");
+  for (let i = 0; i < 7; i++) {
+    const t = i / 6; const x = 300 - t * 150 + (r() - 0.5) * 16; const y = 752 - t * 50 + (r() - 0.5) * 6; const sc = 0.72 - t * 0.34;
+    const hemhw = 20 * sc, shhw = 12 * sc, shY = y - 62 * sc, headR = 12 * sc, headCy = y - 78 * sc;
+    el("path", { d: `M${x - hemhw} ${y} L${x - shhw} ${shY} L${x + shhw} ${shY} L${x + hemhw} ${y}Z`, fill: "#0D0A08", opacity: (0.55 + t * 0.15).toFixed(2) }, mourners);
+    el("circle", { cx: x, cy: headCy, r: headR, fill: "#0D0A08", opacity: (0.55 + t * 0.15).toFixed(2) }, mourners);
+  }
+
+  // the crowd with Jesus, receding to the right into the dawn glow (rim-lit silhouettes)
+  const crowd = document.getElementById("crowd");
+  for (let i = 0; i < 9; i++) {
+    const t = i / 8; const x = 740 + t * 260 + (r() - 0.5) * 18; const y = 756 - t * 54 + (r() - 0.5) * 6; const sc = 0.68 - t * 0.36;
+    const hemhw = 20 * sc, shhw = 12 * sc, shY = y - 62 * sc, headR = 12 * sc, headCy = y - 78 * sc;
+    el("path", { d: `M${x - hemhw} ${y} L${x - shhw} ${shY} L${x + shhw} ${shY} L${x + hemhw} ${y}Z`, fill: "#120B06", opacity: (0.55 + (1 - t) * 0.15).toFixed(2) }, crowd);
+    el("circle", { cx: x, cy: headCy, r: headR, fill: "#120B06", opacity: (0.55 + (1 - t) * 0.15).toFixed(2) }, crowd);
+  }
+</script>
+</body></html>

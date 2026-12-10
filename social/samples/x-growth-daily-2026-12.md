@@ -1251,3 +1251,136 @@ Finish this sentence honestly:
 "If 2026 taught me anything, it's ______."
 
 Drop yours below. We're reading every single one. 👇
+
+## December 10
+
+### Morning (6-8am): Work/Trust — The performance review sitting unread since Monday
+
+The performance review has been sitting unread in your inbox since Monday. You've opened your laptop four times and closed it four times.
+
+Whatever's in there, you didn't get this far by accident.
+
+"The thoughts of the diligent tend only to plenteousness." — Proverbs 21:5
+
+Open it. Today.
+
+### Midday (12-1pm): Money/Family — School fees invoice lands the same week as the Christmas list
+
+School fees invoice landed the same week as the kids' Christmas list. Both due before the 25th.
+
+"If there be first a willing mind, it is accepted according to that a man hath." — 2 Corinthians 8:12
+
+Pray: Lord, stretch what I have and multiply what I sow.
+
+Reply "stretching" if this is you this week.
+
+### Evening (8-9pm): Grief — Typed their name on the gift list before remembering
+
+You were scrolling the gift list and typed their name before you remembered. Deleted it slowly.
+
+December doesn't ask permission to remind you who's missing this year.
+
+"O death, where is thy sting? O grave, where is thy victory?" — 1 Corinthians 15:55
+
+You're allowed to grieve and decorate the same week.
+
+### 1. Prayer life: A prayer to pray along with tonight
+
+A prayer for tonight — pray it exactly as it is:
+
+Lord, I'm tired in places I haven't told anyone about. Tonight, You already know. Quiet my mind before it tries to fix everything at once. Remind me You're still awake when I'm not. Carry what I can't. In Jesus' name, amen.
+
+Say it again if you need to. 🙏
+
+### 2. Rest (pure shoulder, no verse): Smiled through the work Christmas party, sat in the car after
+
+You smiled through the whole work Christmas party, laughed at the right moments, said "I'm good" eleven times. Then you got in the car, shut the door, and just sat there before you turned the key.
+
+That minute counts too. You don't have to perform right now.
+
+If today was more performance than peace, just reply 🤍.
+
+### 3. Prayer life (explicit prayer nudge): Say thank You out loud before the next scroll
+
+Before you open the next tab, the next app, the next notification — stop. Say thank You out loud. Just once, for one thing. Right now, before you scroll any further.
+
+"Enter into his gates with thanksgiving, and into his courts with praise." — Psalm 100:4
+
+Go on, we'll wait. 🙏
+
+### 4. Family (humor): The uncle who brought your old report card to the Christmas table
+
+Your uncle found your JSS3 report card and brought it. To the Christmas table. In front of everyone. "Further Mathematics: needs improvement."
+
+Sir, that was eleven years ago.
+
+Tag the relative who still has receipts on you from childhood. 😂
+
+### 5. Trust: The January 1st resolution doc, still at 0%
+
+The resolution doc from January 1st is still open in a tab somewhere. Still at 0%. You've seen it every day since and closed the laptop instead.
+
+"My heart is fixed, O God, my heart is fixed: I will sing and give praise." — Psalm 57:7
+
+Fixed doesn't mean finished. It means decided. Start there.
+
+### 6. Career/Hope: Forty applications, two replies, still applying
+
+Forty applications this year. Two replies. You keep hitting submit anyway, like something in you refuses to stop believing a yes is still coming.
+
+"...tribulation worketh patience; and patience, experience; and experience, hope." — Romans 5:3-4
+
+That refusal to quit is hope, working. Keep going.
+
+### 7. Health: The blood pressure reading you haven't told anyone about
+
+The blood pressure reading from Sunday's check is still sitting in your notes app. You haven't told anyone.
+
+"...and I will take sickness away from the midst of thee." — Exodus 23:25
+
+Tell someone today. Book the follow-up. Prayer and the doctor's office aren't in competition.
+
+### 8. Waiting: The scholarship portal still says "under review" on December 10
+
+The scholarship portal said "decisions by December." It's the 10th. Still says "under review." You've refreshed it more times than you'd admit.
+
+"...for they shall not be ashamed that wait for me." — Isaiah 49:23
+
+Type "still refreshing" if a portal has your whole year on pause.
+
+### 9. Marriage: Fifteen years in, he still saves you the crispy end of the rice
+
+Fifteen years in, and he still quietly slides you the crispy end of the rice before anyone else gets to it. No one taught him that.
+
+"Many waters cannot quench love, neither can the floods drown it." — Song of Solomon 8:7
+
+Tag the one who still does the small thing, fifteen years later.
+
+### 10. Singleness (humor): The dating app "like" that's clearly a crypto bot
+
+Phone buzzed: "Someone new liked you! 💕" Opened the app. Profile picture: a crypto logo. Bio: "DM me for guaranteed returns."
+
+Lord, when is MY breakthrough coming. 😭
+
+Reply with your worst dating app story. We need the laugh today.
+
+### 11. Living abroad: Scraping ice off the windshield while home posts harmattan photos
+
+Everyone back home is posting harmattan dust and sunshine. You're scraping ice off a windshield at 6:45am in gloves you still haven't gotten used to.
+
+"I am a stranger with thee, and a sojourner, as all my fathers were." — Psalm 39:12
+
+Reply "still adjusting" if this is your first real winter away from home.
+
+### 12. Engagement: Poll — one word for how 2026 has treated you
+
+Quick one before the week ends:
+
+What's one word for how 2026 has treated you so far?
+
+🔥 Stretching
+🌱 Growing
+😮‍💨 Surviving
+🙏 Surprising
+
+Vote, then tell us why in the replies.

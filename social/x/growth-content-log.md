@@ -721,4 +721,47 @@ library/ and had zero prior hits. Full post text also in
 | 11 | Trust: Made peace with "maybe this isn't it" before the prayer ended | 2 Timothy 1:12 |
 | 12 | Engagement: Fill-in-the-blank — "If 2026 taught me anything, it's ___" | (none: pure reply driver) |
 
+## December 10, 2026
+
+15 posts today (3 anchors + 12 more), a Thursday (today's sermon is 2
+Corinthians 4:16-18, We Faint Not, this morning's Command-the-Morning post
+used Micah 2:13, and tonight's Fire Prayer uses Exodus 15:26; yesterday's
+sermon used Luke 13:11-13 and yesterday's study used Matthew 14:25-31/Psalm
+107:23-30/Isaiah 43:2), continuing the daily volume standard ("I insisted on
+at least 10 content posts a day") with a deliberate mix of formats — a pure
+prayer, a pure comfort/shoulder post, an explicit prayer nudge, two humor
+posts, and a spread across work/trust, money, grief, rest, career/hope,
+trust, health, waiting, marriage, singleness and living abroad — so nothing
+repeats the "Fear says / Faith says / God says" or hook-verse-Pray-save
+shape back to back, and nothing echoes today's or yesterday's sermon/study/
+morning/fire-prayer verses (2 Corinthians 4:16-18, Micah 2:13, Exodus 15:26,
+Luke 13:11-13, Matthew 14:25-31, Psalm 107:23-30, Isaiah 43:2). Every verse
+below was checked against app/, social/, articles/ and library/ and had zero
+prior hits (Isaiah 49:23's only incidental appearance was inside Easton's
+Bible Dictionary data, not published content), with exact KJV wording
+verified against a live source for Proverbs 21:5, Psalm 57:7 and the
+opening of Song of Solomon 8:7; live verification was blocked for 2
+Corinthians 8:12, Romans 5:3-4, Exodus 23:25, Isaiah 49:23, Psalm 39:12, 1
+Corinthians 15:55 and Psalm 100:4, so those are confirmed instead from
+well-established standard KJV text. Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Work/Trust: The performance review sitting unread since Monday | Proverbs 21:5 |
+| Midday | Money/Family: School fees invoice lands the same week as the Christmas list | 2 Corinthians 8:12 |
+| Evening | Grief: Typed their name on the gift list before remembering | 1 Corinthians 15:55 |
+| 1 | Prayer life: A prayer to pray along with tonight | (none: the post is the prayer itself) |
+| 2 | Rest (pure shoulder, no verse): Smiled through the work Christmas party, sat in the car after | (none: comfort only) |
+| 3 | Prayer life (explicit prayer nudge): Say thank You out loud before the next scroll | Psalm 100:4 |
+| 4 | Family (humor): The uncle who brought your old report card to the Christmas table | (none: humor, tag) |
+| 5 | Trust: The January 1st resolution doc, still at 0% | Psalm 57:7 |
+| 6 | Career/Hope: Forty applications, two replies, still applying | Romans 5:3-4 |
+| 7 | Health: The blood pressure reading you haven't told anyone about | Exodus 23:25 |
+| 8 | Waiting: The scholarship portal still says "under review" on December 10 | Isaiah 49:23 |
+| 9 | Marriage: Fifteen years in, he still saves you the crispy end of the rice | Song of Solomon 8:7 |
+| 10 | Singleness (humor): The dating app "like" that's clearly a crypto bot | (none: humor, reply) |
+| 11 | Living abroad: Scraping ice off the windshield while home posts harmattan photos | Psalm 39:12 |
+| 12 | Engagement: Poll — one word for how 2026 has treated you | (none: X poll) |
+
 <!-- Next batch appends below this line. Keep the table format. -->

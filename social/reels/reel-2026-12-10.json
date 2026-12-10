@@ -1,0 +1,19 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "Your outward strength might be wearing thin right now.", "visual": "cracked" },
+    { "text": "Paul called himself a jar of clay — cracked, carrying more than it could hold alone.", "visual": "cracked" },
+    { "text": "Though our outward man perish, yet the inward man is renewed day by day.", "visual": "renewed", "scripture": true },
+    { "text": "Not healed all at once. Renewed like this: one day, then the next.", "visual": "renewed" },
+    { "text": "So we fix our eyes, not on what's falling apart, but on what we can't yet see.", "visual": "unseen" },
+    { "text": "The things which are seen are temporal; but the things which are not seen are eternal.", "visual": "unseen", "scripture": true },
+    { "text": "Your affliction is light next to the glory it's working in you.", "visual": "weight" },
+    { "text": "Lift your eyes today. You will not faint. In Jesus' name, amen.", "visual": "weight" }
+  ],
+  "bold": "You will not faint",
+  "title": "Word and Faith Network",
+  "subtitle": "We Faint Not",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A four-scene illustrated short film on 2 Corinthians 4:16-18: a weathered clay jar cracked open on a table in a dim room at dusk; the same jar's crack glowing gold as dawn breaks through the window; a lone figure on a dusk hillside gazing past a crumbling ruin toward a radiant unseen horizon; and the same figure standing in a wide gold sunrise burst, arms lifted beneath a soft crown of light."
+}

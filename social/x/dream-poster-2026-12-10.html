@@ -1,0 +1,239 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  WFN X poster, 1080x1350 (4:5): "No Knife Touches What's Sealed" (Dec 10,
+  2026), tonight's Fire Prayer poster for "No Knife Touches What God
+  Sealed" — a shield prayer against every operation, implant, injection,
+  or alteration attempted on the body in the dream realm (Genesis 2:21,
+  1 Corinthians 6:19-20, Isaiah 53:5, etc.). New scene (never used before):
+  a steel examining table stands empty under a falling pillar of
+  white-gold light; the dark instruments laid on it — a blade, a vial, a
+  coiled tube — are caught mid-dissolve, cracking into embers and rising
+  as motes into the beam instead of ever being lifted, while a small
+  hooded surgeon-shadow at the far edge shrinks back and sinks into a
+  crack in the ground. No table touches the sleeper, who rests at peace,
+  untouched, far to the left as always. New palette: clinical cool
+  teal-cyan night deepening to near-black (not the warm ember/amber/wine
+  tones of recent nights), with a white-into-cyan accent gradient on the
+  headline instead of gold-to-orange or gold-to-rose. Brand elements
+  kept: WFN lockup top-left, status chip top-right, kicker + 2-line
+  headline, one-sentence sub, glass CTA bar (verse + button + link),
+  1080x1350, font-face paths (../fonts/). Render with
+  social/render-poster.js.
+-->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#04080A;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden;
+    background:linear-gradient(180deg,#03070A 0%,#061218 22%,#0A1E26 42%,#0E2832 58%,#0A1C22 76%,#050B0D 100%);}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.72);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#CFF6FF; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(130,230,255,0.4); background:rgba(80,210,255,0.1); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#7EE8FF; box-shadow:0 0 12px 3px rgba(126,232,255,0.8);}
+  .copy{position:absolute; left:0; right:0; top:756px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(200,240,255,0.85);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:124px; line-height:0.95; letter-spacing:-0.035em; color:#F2FAFC; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em;
+    background:linear-gradient(180deg,#FFFFFF 0%,#D8F6FF 32%,#7EE8FF 68%,#3FA9C9 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(126,232,255,0.5)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:800px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(226,244,248,0.86);}
+  .sub b{color:#BDEFFC; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.06); border:1px solid rgba(160,230,255,0.16); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(232,248,252,0.92); max-width:520px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#8FE6FA;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#042229; background:linear-gradient(180deg,#E7FBFF,#7EE8FF); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(126,232,255,0.6);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#F2FAFC;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="0.35" stop-color="#D9F7FF" stop-opacity="0.55"/><stop offset="0.75" stop-color="#7EE8FF" stop-opacity="0.18"/><stop offset="1" stop-color="#7EE8FF" stop-opacity="0"/></linearGradient>
+    <radialGradient id="beamGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#D9F7FF" stop-opacity="0.5"/><stop offset="0.5" stop-color="#4FC9E8" stop-opacity="0.14"/><stop offset="1" stop-color="#4FC9E8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="tableGlow" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#EAFEFF" stop-opacity="0.8"/><stop offset="0.5" stop-color="#5AD4EE" stop-opacity="0.22"/><stop offset="1" stop-color="#5AD4EE" stop-opacity="0"/></radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A5E64"/><stop offset="0.5" stop-color="#27363B"/><stop offset="1" stop-color="#121D20"/></linearGradient>
+    <linearGradient id="steelLeg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#32444A"/><stop offset="1" stop-color="#121A1C"/></linearGradient>
+    <radialGradient id="emberCrack" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFBE8"/><stop offset="0.45" stop-color="#FFC56B"/><stop offset="1" stop-color="#FF8A3A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="dissolve" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A3A" stop-opacity="0"/><stop offset="0.4" stop-color="#FFC56B" stop-opacity="0.7"/><stop offset="1" stop-color="#FFFBE6" stop-opacity="0.95"/></linearGradient>
+    <linearGradient id="shadow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#02050A" stop-opacity="0.95"/><stop offset="1" stop-color="#0A1A1E" stop-opacity="0"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#132126"/><stop offset="1" stop-color="#040809"/></linearGradient>
+    <linearGradient id="blanket" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDF4F2"/><stop offset="1" stop-color="#A9C2BE"/></linearGradient>
+    <filter id="blur10"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="blur3"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+
+  <g id="stars"></g>
+
+  <!-- faint cool glow low at the horizon -->
+  <ellipse cx="540" cy="760" rx="500" ry="140" fill="url(#tableGlow)" opacity="0.4"/>
+
+  <!-- the hooded surgeon-shadow, shrinking, sinking into a crack at the far edge -->
+  <g transform="translate(966 688) scale(0.68)" opacity="0.85">
+    <g filter="url(#blur6)">
+      <path d="M-40 70 C-46 20 -24 -34 0 -34 C24 -34 46 18 42 70 C24 58 -22 58 -40 70Z" fill="#020607"/>
+    </g>
+    <path d="M-34 66 C-40 24 -20 -24 0 -24 C20 -24 40 22 36 66 C20 54 -18 54 -34 66Z" fill="#04090B"/>
+    <ellipse cx="-9" cy="4" rx="2.6" ry="3.2" fill="#FF5A3A" opacity="0.55"/>
+    <ellipse cx="7" cy="4" rx="2.6" ry="3.2" fill="#FF5A3A" opacity="0.55"/>
+    <!-- a small dark instrument, dropped, already dissolving from its tip -->
+    <path d="M30 40 C44 46 54 44 60 36" stroke="#1A2628" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <circle cx="61" cy="35" r="4.5" fill="url(#emberCrack)"/>
+  </g>
+  <g opacity="0.5" filter="url(#blur6)">
+    <path d="M1130 718 C1050 722 1000 740 972 762 C958 774 956 786 966 794 C978 786 992 782 1004 786 C994 798 994 810 1004 818 C1020 804 1040 800 1130 804Z" fill="#030709"/>
+  </g>
+
+  <!-- ground -->
+  <path d="M0 762 C300 744 780 744 1080 762 L1080 1350 L0 1350Z" fill="url(#ground)"/>
+
+  <!-- pillar of light falling from above, striking the table -->
+  <rect x="612" y="92" width="128" height="560" fill="url(#beam)"/>
+  <ellipse cx="676" cy="92" rx="90" ry="46" fill="url(#beamGlow)"/>
+  <!-- small cross of light at the source of the beam -->
+  <g transform="translate(676 92)" opacity="0.95">
+    <circle r="26" fill="url(#beamGlow)"/>
+    <rect x="-2.2" y="-18" width="4.4" height="36" rx="2" fill="#FFFFFF"/>
+    <rect x="-11" y="-8" width="22" height="4.4" rx="2" fill="#FFFFFF"/>
+  </g>
+
+  <!-- the empty examining table, bathed in the beam -->
+  <g transform="translate(676 652)">
+    <ellipse cx="0" cy="56" rx="190" ry="24" fill="#000" opacity="0.4" filter="url(#blur10)"/>
+    <ellipse cx="0" cy="-10" rx="170" ry="120" fill="url(#tableGlow)"/>
+    <!-- legs -->
+    <rect x="-150" y="10" width="12" height="46" rx="3" fill="url(#steelLeg)"/>
+    <rect x="138" y="10" width="12" height="46" rx="3" fill="url(#steelLeg)"/>
+    <rect x="-96" y="10" width="10" height="46" rx="3" fill="url(#steelLeg)"/>
+    <rect x="86" y="10" width="10" height="46" rx="3" fill="url(#steelLeg)"/>
+    <!-- slab -->
+    <rect x="-168" y="-18" width="336" height="30" rx="8" fill="url(#steel)"/>
+    <rect x="-168" y="-18" width="336" height="5" rx="2.5" fill="#6B8288" opacity="0.6"/>
+
+    <!-- the instruments, caught mid-dissolve: a blade, a vial, a coiled tube -->
+    <g transform="translate(-92 -30)">
+      <path d="M-30 6 C-14 -10 10 -14 26 -4" stroke="#2C3C40" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M8 -12 C16 -16 22 -14 26 -6" stroke="url(#dissolve)" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <circle cx="27" cy="-6" r="7" fill="url(#emberCrack)"/>
+    </g>
+    <g transform="translate(6 -32)">
+      <rect x="-7" y="-20" width="14" height="30" rx="5" fill="#2C3C40"/>
+      <rect x="-7" y="-26" width="14" height="8" rx="3" fill="#1A2428"/>
+      <rect x="-5" y="-6" width="10" height="12" rx="3" fill="url(#dissolve)" opacity="0.9"/>
+      <circle cx="0" cy="-22" r="6" fill="url(#emberCrack)"/>
+    </g>
+    <g transform="translate(96 -26)">
+      <path d="M-20 10 C-24 -6 -10 -18 6 -16 C22 -14 28 0 18 8" stroke="#2C3C40" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path d="M10 -14 C20 -12 26 -4 20 6" stroke="url(#dissolve)" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <circle cx="19" cy="7" r="6" fill="url(#emberCrack)"/>
+    </g>
+    <g id="sealShards" stroke="#FFE29A" stroke-width="1.6" opacity="0.8"></g>
+  </g>
+
+  <!-- rising motes of light, lifting the dissolved instruments up into the beam -->
+  <g id="motes"></g>
+
+  <!-- the sleeper, at rest, untouched, far from the table -->
+  <g transform="translate(272 726) scale(0.8)">
+    <ellipse cx="0" cy="34" rx="210" ry="20" fill="#000" opacity="0.4" filter="url(#blur10)"/>
+    <rect x="-196" y="-96" width="13" height="124" rx="5" fill="#1E2A2C"/>
+    <rect x="-146" y="-96" width="13" height="124" rx="5" fill="#1E2A2C"/>
+    <rect x="-184" y="-84" width="42" height="64" rx="4" fill="#2B3A3C"/>
+    <circle cx="-189" cy="-100" r="6.5" fill="#3E4F50"/><circle cx="-139" cy="-100" r="6.5" fill="#3E4F50"/>
+    <rect x="-192" y="0" width="384" height="28" rx="8" fill="#243030"/>
+    <rect x="166" y="-30" width="24" height="58" rx="6" fill="#1E2A2C"/>
+    <rect x="-136" y="-24" width="306" height="28" rx="10" fill="#DCE8E6"/>
+    <path d="M-134 -28 C-136 -52 -116 -58 -86 -56 C-62 -54 -55 -43 -57 -29 C-82 -22 -113 -22 -134 -28Z" fill="#F6FBFA"/>
+    <circle cx="-88" cy="-50" r="19" fill="#6B3F2A"/>
+    <path d="M-107 -54 C-106 -70 -86 -75 -73 -66 C-79 -64 -90 -61 -97 -54Z" fill="#241016"/>
+    <path d="M-83 -48 C-79 -45 -76 -45 -73 -48" stroke="#241016" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M-75 -36 C-53 -63 14 -70 68 -56 C108 -46 142 -42 168 -36 L170 2 L-77 2Z" fill="url(#blanket)"/>
+    <path d="M-53 -46 C0 -60 54 -54 108 -42" stroke="#8FACA6" stroke-width="2" fill="none" opacity="0.6"/>
+    <g transform="translate(-232 -4)">
+      <rect x="-24" y="0" width="48" height="32" rx="3" fill="#1E2A20"/>
+      <rect x="-20" y="-10" width="40" height="10" rx="2" fill="#5A7A62"/>
+      <rect x="-20" y="-10" width="40" height="2.2" fill="#9FE0D4"/>
+    </g>
+    <g font-family="Fraunces, serif" font-style="italic" fill="#D8F6FF" opacity="0.78">
+      <text x="-62" y="-90" font-size="19">z</text><text x="-44" y="-112" font-size="24">z</text><text x="-22" y="-138" font-size="30">z</text>
+    </g>
+  </g>
+</svg>
+
+<div class="top">
+  <div class="lock">
+    <svg viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#g)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#g)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#g)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#g)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg>
+    <div class="rule"></div>
+    <div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div>
+  </div>
+  <div class="chip"><i></i>Fire Prayer · Tonight</div>
+</div>
+
+<div class="copy">
+  <div class="kicker">Before any table is set tonight</div>
+  <h1>No knife<em>touches me.</em></h1>
+  <p class="sub">Every needle, every implant, every operation attempted on your body in the dream realm &mdash; <b>the fence still stands, and the Physician never left.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;I will put none of these diseases upon thee&hellip; for I am the LORD that healeth thee.&rdquo;<span>Exodus 15:26</span></div>
+  <div class="btn"><span class="l1">Pray it before bed &rarr;</span><span class="l2">wfnglobal.org/dreams</span></div>
+</div>
+</div>
+<script>
+  let s = 53; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 160; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const y = r() * 600;
+    c.setAttribute("cx", r() * 1080); c.setAttribute("cy", y);
+    c.setAttribute("r", (r() * 1.3 + 0.35).toFixed(2));
+    c.setAttribute("fill", r() > 0.82 ? "#D9F7FF" : "#CFE9EE");
+    c.setAttribute("opacity", (0.2 + r() * 0.65 * (1 - y / 800)).toFixed(2));
+    stars.appendChild(c);
+  }
+  // shards of light flying off the dissolving instruments
+  const shards = document.getElementById("sealShards");
+  for (let i = 0; i < 10; i++) {
+    const a = (i / 10) * Math.PI * 2 + r() * 0.2;
+    const len = 20 + r() * 20;
+    const x1 = Math.cos(a) * 10, y1 = -30 + Math.sin(a) * 10;
+    const x2 = Math.cos(a) * len, y2 = -30 + Math.sin(a) * len;
+    const p = document.createElementNS(NS, "line");
+    p.setAttribute("x1", x1.toFixed(1)); p.setAttribute("y1", y1.toFixed(1));
+    p.setAttribute("x2", x2.toFixed(1)); p.setAttribute("y2", y2.toFixed(1));
+    p.setAttribute("opacity", (0.35 + r() * 0.5).toFixed(2));
+    shards.appendChild(p);
+  }
+  // motes of light lifting the dissolved instruments up into the beam
+  const motes = document.getElementById("motes");
+  for (let i = 0; i < 46; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const cx = 676 + (r() - 0.5) * 240;
+    const cy = 600 - r() * 480;
+    c.setAttribute("cx", cx.toFixed(1)); c.setAttribute("cy", cy.toFixed(1));
+    c.setAttribute("r", (r() * 2.2 + 0.6).toFixed(2));
+    c.setAttribute("fill", r() > 0.5 ? "#D9F7FF" : "#FFE9B0");
+    c.setAttribute("opacity", (0.3 + r() * 0.6).toFixed(2));
+    motes.appendChild(c);
+  }
+</script>
+</body></html>

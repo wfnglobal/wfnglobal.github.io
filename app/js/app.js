@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever.", ref: "Psalm 73:26" },
     { text: "I am the LORD your God, which brought you forth out of the land of Egypt, that ye should not be their bondmen; and I have broken the bands of your yoke, and made you go upright.", ref: "Leviticus 26:13" },
     { text: "And all thy children shall be taught of the LORD; and great shall be the peace of thy children.", ref: "Isaiah 54:13" },
     { text: "I called upon the LORD in distress: the LORD answered me, and set me in a large place.", ref: "Psalm 118:5" },
@@ -113,21 +114,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I am loosed from every infirmity!",
-      "Jesus sees me, even on the days I can't see Him!",
-      "I will not live bent over one more year!",
+      "Father, I declare today that I will not faint!",
+      "My outward man may be tired, but my inward man is renewed day by day!",
+      "God is the strength of my heart and my portion for ever!",
       "",
-      "Every bond the enemy tied on my life is broken, in the name of Jesus!",
-      "What has been on me is not who I am!",
-      "I am a child of the covenant, and my freedom is my portion, not a favour!",
+      "This affliction is light, and it is only for a moment!",
+      "It is not working against me; it is working for me!",
+      "Nothing I have carried is wasted; it is being weighed into glory!",
       "",
-      "The LORD has broken the bands of my yoke and made me go upright!",
-      "He upholds me when I fall and raises me when I am bowed down!",
-      "I lift up my head, and my mouth will glorify God!",
+      "I will not fix my eyes on the things which are seen!",
+      "The diagnosis is temporal, the debt is temporal, the delay is temporal!",
+      "The God I cannot see is eternal, and He is holding me up!",
       "",
-      "Save this. Speak it over your house today. What bent you for years ends today, and you will stand up straight! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. What you see is passing, what God promised is forever, and you will not faint! In Jesus' mighty name, amen!"
     ],
-    ref: "Luke 13:12-13; Leviticus 26:13"
+    ref: "2 Corinthians 4:16-18; Psalm 73:26"
   };
 
 
@@ -203,6 +204,7 @@
 
 
   const SERMONS = [
+    { slug: "we-faint-not", title: "We Faint Not", ref: "2 Corinthians 4:16-18", date: "December 10, 2026", excerpt: "Paul had been whipped five times, stoned once and shipwrecked three times, and he still called it light affliction. Not because it didn't hurt, but because he had put it on a scale next to eternity. Your outward man may be wearing out, but your inward man is being renewed day by day. We faint not." },
     { slug: "made-straight", title: "Made Straight", ref: "Luke 13:11-13", date: "December 9, 2026", excerpt: "Eighteen years bent double, staring at the synagogue floor, she could not lift herself an inch. She never asked for anything. Jesus saw her anyway, called her out of the crowd, said one sentence and laid His hands on her, and immediately she was made straight." },
     { slug: "as-for-me-and-my-house", title: "As for Me and My House", ref: "Joshua 24:14-15", date: "December 8, 2026", excerpt: "Joshua was a hundred and ten, the battles were won, and Israel was settling into a land full of other people's gods. He gathered the nation at Shechem and refused to let them drift: choose you this day whom ye will serve. Then he went first: as for me and my house, we will serve the LORD." },
     { slug: "the-lord-hath-made-room", title: "The Lord Hath Made Room", ref: "Genesis 26:20-22", date: "December 7, 2026", excerpt: "Isaac sowed in a famine and reaped a hundredfold, and his neighbours answered with dirt. Every well he dug, somebody fought him for. He named the fights Contention and Hatred, kept digging anyway, and struck the well where God had already made room." },

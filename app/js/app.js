@@ -135,7 +135,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for standing with me today in a house full of other voices all pulling toward other gods, the way You stood with Joshua at Shechem when he refused to let Israel drift one more day without deciding. Tonight I hand You every small compromise I almost let slide because it looked too little to count as an idol, the halting between two opinions I still do in private even after I have said out loud that I am Yours, and the fear that choosing You once was never going to be the same as choosing You again tomorrow — You are faithful enough to settle all three before I sleep. Let me wake tomorrow already decided, before the day asks me anything, that as for me and my house, we will serve the LORD.",
+    text: "Father, thank You for seeing me today the way You saw the woman bent eighteen years, before she ever asked You for anything and long after everyone else had stopped looking her way. Tonight I hand You the weight I have carried so long I started calling it my posture instead of my affliction, the quiet fear that I have been overlooked for too many years to still be noticed, and the doubt that anything this old could really be loosed in a single sentence — You are gentle enough to settle all three before I sleep. Let me wake tomorrow already straightened, already lifted, with my eyes up and my mouth ready to glorify You.",
     amen: "In Jesus' name, amen."
   };
 

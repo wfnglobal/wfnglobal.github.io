@@ -1,0 +1,148 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning, December 11, 2026: Finished This Day (a stone arch at sunrise, the keystone just set). -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0C2126;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0C2126;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(8,34,40,0.55); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:842px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#F6CF7E;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:86px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFFBEA 0%,#FFEBB0 30%,#F8C562 64%,#EE9A4E 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,214,140,0.38)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFE09A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:24px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F6CF7E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D2836"/><stop offset="0.14" stop-color="#1D4A58"/><stop offset="0.27" stop-color="#4F8C8E"/><stop offset="0.38" stop-color="#A9CDB4"/><stop offset="0.46" stop-color="#FFE7B4"/><stop offset="0.5" stop-color="#FFF6DE"/><stop offset="0.52" stop-color="#1A3E44"/><stop offset="1" stop-color="#0C2126"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFFF6"/><stop offset="0.22" stop-color="#FFF0C4" stop-opacity="0.85"/><stop offset="0.55" stop-color="#F6CB7A" stop-opacity="0.3"/><stop offset="1" stop-color="#F0B060" stop-opacity="0"/></radialGradient>
+    <radialGradient id="kglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFBE8"/><stop offset="0.3" stop-color="#FFE39A" stop-opacity="0.7"/><stop offset="1" stop-color="#F5B84E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9C994"/><stop offset="0.6" stop-color="#B88A5A"/><stop offset="1" stop-color="#6E5038"/></linearGradient>
+    <linearGradient id="pier" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9C7650"/><stop offset="1" stop-color="#3A2E28"/></linearGradient>
+    <linearGradient id="key" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6D6"/><stop offset="0.5" stop-color="#FFD978"/><stop offset="1" stop-color="#E8A443"/></linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D5A58"/><stop offset="1" stop-color="#0C2126"/></linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4D2"/><stop offset="0.55" stop-color="#F4C77E" stop-opacity="0.6"/><stop offset="1" stop-color="#C9894E" stop-opacity="0.1"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C2126" stop-opacity="0"/><stop offset="1" stop-color="#0C2126"/></linearGradient>
+    <clipPath id="opening"><path d="M330 900 L330 640 A210 210 0 0 1 750 640 L750 900Z"/></clipPath>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <g id="rays"></g>
+  <circle cx="540" cy="660" r="520" fill="url(#glow)"/>
+  <!-- the rising sun, seen through the finished arch -->
+  <circle cx="540" cy="690" r="96" fill="#FFFDF0" opacity="0.95" filter="url(#soft)"/>
+  <circle cx="540" cy="690" r="74" fill="#FFFFFA"/>
+  <!-- distant hills on the horizon -->
+  <path d="M0 690 C140 662 260 672 380 690 C460 700 500 704 540 702 C600 700 680 676 790 668 C900 660 1000 676 1080 686 L1080 1350 L0 1350Z" fill="#3E6E6A" opacity="0.85"/>
+  <path d="M0 716 C200 700 380 712 540 712 C720 712 900 698 1080 708 L1080 1350 L0 1350Z" fill="url(#field)"/>
+  <!-- the road from the arch to the sun -->
+  <path d="M534 712 L546 712 L690 900 L390 900Z" fill="url(#path)"/>
+  <!-- the arch: piers -->
+  <g id="piers"></g>
+  <!-- the arch: voussoirs -->
+  <g id="arch"></g>
+  <!-- the keystone, just set, blazing -->
+  <circle cx="540" cy="378" r="150" fill="url(#kglow)" opacity="0.9"/>
+  <g id="kray"></g>
+  <path id="keystone" d="M506 326 L574 326 L560 448 L520 448Z" fill="url(#key)" stroke="#FFF3CC" stroke-width="2"/>
+  <path d="M528 340 L552 340" stroke="#FFFBEA" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+  <!-- the traveller under the arch, facing the sunrise -->
+  <g transform="translate(540 772) scale(1.2)">
+    <ellipse cx="0" cy="40" rx="18" ry="3.5" fill="#0C2126" opacity="0.5"/>
+    <circle cx="0" cy="-6" r="5.8" fill="#142C30"/>
+    <path d="M-6.5 1 C-8 14 -7 28 -6 40 L-1.5 40 L0 26 L1.5 40 L6 40 C7 28 8 14 6.5 1Z" fill="#142C30"/>
+    <path d="M6 4 L14 -14" stroke="#142C30" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M-6 4 L-14 -14" stroke="#142C30" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M-5.8 -9 C-3 -13 3 -13 5.8 -9" fill="none" stroke="#FFE9B6" stroke-width="1.4" opacity="0.9"/>
+  </g>
+  <rect y="730" width="1080" height="120" fill="url(#fade)"/>
+  <rect y="849" width="1080" height="501" fill="#0C2126"/>
+</svg>
+
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">Ruth 3:18 &middot; Finished This Day</div>
+  <h1>What He started,<em>He finishes today.</em></h1>
+  <p class="sub">The file, the approval, the project, the prayer: no more &ldquo;almost,&rdquo; no more &ldquo;after the weekend.&rdquo; <b>Pray it before you step out.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;The LORD will perfect that which concerneth me&hellip;&rdquo;<span>Psalm 138:8</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1211; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 55; i++) el("circle", { cx: r() * 1080, cy: r() * 230, r: (r() * 1.1 + 0.3).toFixed(2), fill: "#EAF6F2", opacity: (0.08 + r() * 0.4).toFixed(2) }, st);
+  const ra = document.getElementById("rays");
+  for (let i = 0; i < 34; i++) { const a = Math.PI * 1.02 + (i + 0.5) / 34 * Math.PI * 0.96;
+    el("path", { d: `M540 690 L${(540 + Math.cos(a) * 1000).toFixed(0)} ${(690 + Math.sin(a) * 1000).toFixed(0)}`, stroke: "#FFF1CC", "stroke-width": (1.4 + r() * 4).toFixed(1), opacity: (0.04 + r() * 0.09).toFixed(2), fill: "none" }, ra); }
+  // voussoirs: ring between radius 210 and 318 around (540,640), keystone excluded
+  const ar = document.getElementById("arch"), cx = 540, cy = 640, R1 = 210, R2 = 318, N = 13;
+  for (let i = 0; i < N; i++) {
+    if (i === 6) continue;
+    const g = 0.012, a0 = Math.PI + i / N * Math.PI + g, a1 = Math.PI + (i + 1) / N * Math.PI - g;
+    const p = (R, a) => `${(cx + Math.cos(a) * R).toFixed(1)} ${(cy + Math.sin(a) * R).toFixed(1)}`;
+    const lit = 1 - Math.abs(i - 6) / 7;
+    el("path", { d: `M${p(R1, a0)} A${R1} ${R1} 0 0 1 ${p(R1, a1)} L${p(R2, a1)} A${R2} ${R2} 0 0 0 ${p(R2, a0)}Z`, fill: "url(#stone)", stroke: "#F8E2B4", "stroke-width": 1.2, "stroke-opacity": (0.3 + lit * 0.5).toFixed(2), opacity: (0.88 + lit * 0.12).toFixed(2) }, ar);
+    // inner warm edge from the sunrise
+    el("path", { d: `M${p(R1 + 2, a0)} A${R1 + 2} ${R1 + 2} 0 0 1 ${p(R1 + 2, a1)}`, fill: "none", stroke: "#FFF0C4", "stroke-width": 3, opacity: (0.4 + lit * 0.5).toFixed(2) }, ar);
+  }
+  // piers: courses of blocks
+  const pi = document.getElementById("piers");
+  [[222, 330], [750, 858]].forEach(([x0, x1], side) => {
+    for (let k = 0; k < 4; k++) { const y = 640 + k * 50, off = k % 2 ? 0 : 1;
+      const mid = x0 + (x1 - x0) * (off ? 0.45 : 0.6);
+      el("rect", { x: x0, y: y + 2, width: mid - x0 - 2, height: 46, fill: "url(#pier)", stroke: "#E9C994", "stroke-opacity": 0.25 }, pi);
+      el("rect", { x: mid + 2, y: y + 2, width: x1 - mid - 2, height: 46, fill: "url(#pier)", stroke: "#E9C994", "stroke-opacity": 0.25 }, pi);
+      el("rect", { x: side ? x0 : x1 - 4, y: y + 2, width: 4, height: 46, fill: "#FFE9B6", opacity: 0.55 - k * 0.08 }, pi);
+    }
+  });
+  // keystone rays
+  const kr = document.getElementById("kray");
+  for (let i = 0; i < 18; i++) { const a = -Math.PI * 0.95 + i / 17 * Math.PI * 0.9;
+    el("path", { d: `M540 380 L${(540 + Math.cos(a) * 240).toFixed(0)} ${(380 + Math.sin(a) * 240).toFixed(0)}`, stroke: "#FFF2C6", "stroke-width": (1 + r() * 2.5).toFixed(1), opacity: (0.18 + r() * 0.25).toFixed(2), "stroke-linecap": "round" }, kr); }
+</script>
+</div></body></html>

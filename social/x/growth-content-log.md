@@ -764,4 +764,43 @@ well-established standard KJV text. Full post text also in
 | 11 | Living abroad: Scraping ice off the windshield while home posts harmattan photos | Psalm 39:12 |
 | 12 | Engagement: Poll — one word for how 2026 has treated you | (none: X poll) |
 
+## December 11, 2026
+
+15 posts today (3 anchors + 12 more), a Friday (today's sermon is Exodus
+17:11-12, His Hands Were Steady, and today's Bible study is Luke 7:11-17 /
+Psalm 68:5 / James 1:27, Weep Not; this morning's Command-the-Morning post
+used Psalm 138:8, and tonight's Fire Prayer used Daniel 5:27; yesterday's
+sermon used 2 Corinthians 4:16-18), continuing the daily volume standard
+("I insisted on at least 10 content posts a day") with a deliberate mix of
+formats — a pure prayer, a pure comfort/shoulder post, an explicit prayer
+nudge, a humor post, and a spread across rest, career/hope, grief, money,
+marriage, singleness, health, waiting, friendship and living abroad — so
+nothing repeats the "Fear says / Faith says / God says" or hook-verse-Pray-
+save shape back to back, and nothing echoes today's or yesterday's sermon/
+study/morning/fire-prayer verses (Exodus 17:11-12, Luke 7:11-17, Psalm 68:5,
+James 1:27, Psalm 138:8, Daniel 5:27, 2 Corinthians 4:16-18). Every verse
+below was checked against app/, social/, articles/ and library/ and had zero
+prior hits, with exact KJV wording verified against a live source for
+Numbers 12:13, 2 Corinthians 9:11 and 1 Corinthians 7:17; the rest are
+confirmed from well-established standard KJV text. Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Rest: The Friday you didn't set an alarm for and still woke up on time | Psalm 55:6 |
+| Midday | Career/Hope: The LinkedIn notification about the role you applied for | Ecclesiastes 3:13 |
+| Evening | Grief: Autocomplete finishing their name before you do | Psalm 73:23 |
+| 1 | Prayer life: A Friday-night prayer to pray along with | (none: the post is the prayer itself) |
+| 2 | Comfort (pure shoulder, no verse): Nobody's asked how you're really doing in a while | (none: comfort only) |
+| 3 | Prayer life (explicit prayer nudge): Say it to Him too, right now | (none: prayer nudge) |
+| 4 | Family (humor): The matching-ankara Christmas card photo, 18 hours' notice | (none: humor, tag) |
+| 5 | Money: The Christmas delivery deadline banner vs. your account balance | 2 Corinthians 9:11 |
+| 6 | Marriage: Rewrapping the gifts at midnight, no comment, already halfway through the tape | Colossians 3:14 |
+| 7 | Singleness: Deleting the "days since him" countdown app, starting over at Day 1 | 1 Corinthians 7:17 |
+| 8 | Health: The headaches you've called "just the weather," paracetamol pack nearly empty | Numbers 12:13 |
+| 9 | Waiting: Five weeks past the "decision within two weeks" | Isaiah 41:13 |
+| 10 | Friendship: She showed up with soup before you told anyone you were sick | 1 Samuel 18:1 |
+| 11 | Living abroad: Christmas lights on a balcony eight time zones from home | Psalm 137:4 |
+| 12 | Engagement: Poll — one prayer you're carrying into 2027 | (none: X poll) |
+
 <!-- Next batch appends below this line. Keep the table format. -->

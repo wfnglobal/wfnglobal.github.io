@@ -1384,3 +1384,132 @@ What's one word for how 2026 has treated you so far?
 🙏 Surprising
 
 Vote, then tell us why in the replies.
+
+## December 11
+
+### Morning (6-8am): Rest — The Friday you didn't set an alarm for and still woke up on time
+
+6:47am, Friday, no alarm set — and you still woke up right on time. Your body hasn't learned yet that it's allowed to clock out too.
+
+"Oh that I had wings like a dove! for then would I fly away, and be at rest." — Psalm 55:6
+
+Pray: Lord, teach my body it's safe to stop.
+
+Reply "still waking up tired" if your weekends don't feel like rest yet.
+
+### Midday (12-1pm): Career/Hope — The LinkedIn notification about the role you applied for
+
+The notification said "Congratulate Tunde on his new role." Same title you applied for in September. You read it twice before you could admit why it stung.
+
+His yes isn't proof of your no.
+
+"...every man should eat and drink, and enjoy the good of all his labour, it is the gift of God." — Ecclesiastes 3:13
+
+Reply "still in the room" if you're still showing up for work that hasn't paid off yet.
+
+### Evening (8-9pm): Grief — Autocomplete finishing their name before you do
+
+You typed the first two letters of their name out of habit, and your phone finished the rest before you could stop it. Some contacts you just can't delete yet.
+
+"Nevertheless I am continually with thee: thou hast holden me by my right hand." — Psalm 73:23
+
+You haven't let go of them. He hasn't let go of you either.
+
+### 1. Prayer life: A Friday-night prayer to pray along with
+
+A prayer for tonight — pray it exactly as it is:
+
+Lord, this week took more out of me than I planned for. Before I sleep, empty my hands of everything I've been gripping too tight — the schedule, the money, the people I can't fix. Hold what I can't carry into the weekend. Meet me again in the morning. In Jesus' name, amen.
+
+Say it again if you need to. 🙏
+
+### 2. Comfort (pure shoulder, no verse): Nobody's asked how you're really doing in a while
+
+You've been strong for everyone else so long you can't remember the last time someone asked how YOU'RE doing and actually stayed still for the real answer.
+
+I'm asking. Take your time.
+
+You don't have to perform right now — not even here.
+
+### 3. Prayer life (explicit prayer nudge): Say it to Him too, right now
+
+You've typed "pray for me" to three people today. Here's the One you haven't said it to yet.
+
+Stop scrolling for ten seconds. Say it to Him too — out loud, right now, before you put the phone down.
+
+He's not waiting for you to get the words right. Just start.
+
+### 4. Family (humor): The matching-ankara Christmas card photo, 18 hours' notice
+
+The family Christmas card photo is tomorrow and everyone's in matching ankara except you — because "we told you last week" (they told you yesterday, 11pm, zero fabric details, group chat already at 47 unread).
+
+Tag the relative who plans group outfits with 18 hours' notice. 😂
+
+### 5. Money: The Christmas delivery deadline banner vs. your account balance
+
+Every site has a "last day to order for Christmas delivery" banner today. Your account balance has a banner too. It's a lot less cheerful.
+
+"Being enriched in every thing to all bountifulness, which causeth through us thanksgiving to God." — 2 Corinthians 9:11
+
+Pray: Lord, stretch what's left and multiply what I give.
+
+Reply "stretching it" if December math isn't mathing yet.
+
+### 6. Marriage: Rewrapping the gifts at midnight, no comment, already halfway through the tape
+
+At midnight you found your spouse quietly rewrapping the kids' gifts you'd already wrapped. "No comment," they said, already halfway through the tape.
+
+"And above all these things put on charity, which is the bond of perfectness." — Colossians 3:14
+
+Tag the one who fixes things without making you feel small about it.
+
+### 7. Singleness: Deleting the "days since him" countdown app, starting over at Day 1
+
+You deleted the app counting "days since him" and downloaded one that just says "Day 1." Small thing. Felt like the first real decision you've made about your own life in months.
+
+"...as God hath distributed to every man, as the Lord hath called every one, so let him walk." — 1 Corinthians 7:17
+
+Repost if you're done counting backward.
+
+### 8. Health: The headaches you've called "just the weather," paracetamol pack nearly empty
+
+Three days of headaches you've called "just the weather changing," and the paracetamol pack is down to its last two. You know that's not weather.
+
+"And Moses cried unto the LORD, saying, Heal her now, O God, I beseech thee." — Numbers 12:13
+
+Book the appointment today. Prayer and the doctor's office are on the same team.
+
+### 9. Waiting: Five weeks past the "decision within two weeks"
+
+The offer letter said "a decision within two weeks." Today makes five weeks of checking your email before you're even out of bed.
+
+"For I the LORD thy God will hold thy right hand, saying unto thee, Fear not; I will help thee." — Isaiah 41:13
+
+Type "still checking" if a "soon" has stretched longer than they promised.
+
+### 10. Friendship: She showed up with soup before you told anyone you were sick
+
+She showed up at your door with soup before you'd told anyone you were sick. Didn't ask what was wrong first. Just started unpacking the bag.
+
+"...the soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul." — 1 Samuel 18:1
+
+Tag the friend who shows up before you even ask.
+
+### 11. Living abroad: Christmas lights on a balcony eight time zones from home
+
+You hung lights on a balcony eight time zones from the house you grew up in. Your mum asked on the video call if you'd remembered to set up the nativity scene, the way she always does.
+
+"How shall we sing the LORD's song in a strange land?" — Psalm 137:4
+
+He still sings with you in this one. Reply with the thing you miss most this December.
+
+### 12. Engagement: Poll — one prayer you're carrying into 2027
+
+As the year winds down, one prayer you're carrying into 2027:
+
+🙏 Healing
+💰 Breakthrough
+❤️ Restoration
+🎯 Direction
+
+Vote, then tell us why in the replies.

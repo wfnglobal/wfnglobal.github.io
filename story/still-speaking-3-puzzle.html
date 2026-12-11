@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Fool at Carmel: Word Puzzle · Nothing New Under the Sun · WFN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="description" content="A word puzzle from Chapter 3 of Nothing New Under the Sun. Solve the clues from the story and 1 Samuel 25, and your answers write the summary.">
+<link rel="canonical" href="https://wfnglobal.org/story/still-speaking-3-puzzle.html">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1017;--panel:#121A25;--line:#243044;--ink:#F3EEE4;--mute:#8FA0B8;--gold:#C9A968;--red:#E5372B;--ok:#7FB98A;--cs:34px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+body{padding:max(18px,env(safe-area-inset-top)) 16px 60px;background:radial-gradient(ellipse 90% 40% at 50% 0,#17233a 0,transparent 70%),var(--bg)}
+.wrap{max-width:760px;margin:0 auto}
+.eyebrow{font-size:11px;letter-spacing:.26em;font-weight:600;color:var(--gold);text-transform:uppercase}
+h1{font:600 clamp(32px,8vw,48px)/1.05 Fraunces,serif;margin:10px 0 8px}
+.sub{font:italic 400 17px/1.5 Fraunces,serif;color:#CFC5B3;margin:0 0 6px}
+.how{font-size:13.5px;line-height:1.55;color:var(--mute);margin:0 0 18px}
+.bar{display:flex;align-items:center;gap:12px;margin:0 0 14px}
+.track{flex:1;height:6px;border-radius:3px;background:var(--line);overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,#8E7440,var(--gold));transition:width .4s}
+.count{font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--gold);white-space:nowrap}
+.now{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:12px;min-height:84px}
+.now .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:3px 8px;border-radius:99px;margin-right:8px}
+.tag.story{background:#1E3B66;color:#BFD6FF}.tag.scripture{background:#4A1620;color:#F0C9CF}
+.now .ref{font-size:12px;color:var(--mute)}.now .txt{font:400 17px/1.45 Fraunces,serif;margin-top:7px}
+.gridbox{display:flex;justify-content:center;margin:6px 0 14px;overflow:hidden}
+#grid{display:grid;gap:2px;touch-action:manipulation}
+.c{width:var(--cs);height:var(--cs);position:relative;border-radius:5px;background:#0F1620;border:1px solid #1E2938;display:flex;align-items:center;justify-content:center;font:600 calc(var(--cs)*.52)/1 Inter;color:var(--ink);cursor:pointer;user-select:none}
+.c.x{background:transparent;border:0;cursor:default}
+.c .n{position:absolute;top:1px;left:3px;font-size:calc(var(--cs)*.28);font-weight:600;color:var(--gold);line-height:1}
+.c.w{background:#1A2536;border-color:#38506f}.c.cur{background:#3A3016;border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.c.bad{color:#FF8A80;background:#3a1516}.c.done{color:var(--gold)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+button{font:600 13px Inter;letter-spacing:.04em;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer}
+button:active{transform:scale(.97)}button.pri{background:var(--gold);color:#241a07;border-color:var(--gold)}
+h2{font:600 22px/1.2 Fraunces,serif;margin:26px 0 10px}
+.cols{display:grid;grid-template-columns:1fr;gap:18px}@media(min-width:640px){.cols{grid-template-columns:1fr 1fr}}
+.cl h3{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.cl ol{list-style:none;margin:0;padding:0}.cl li{display:flex;gap:10px;padding:9px 10px;border-radius:10px;cursor:pointer;font-size:14.5px;line-height:1.45;color:#D9D3C6}
+.cl li b{color:var(--gold);min-width:22px}.cl li.on{background:#1A2536}.cl li.ok{color:var(--mute);text-decoration:line-through;text-decoration-color:#4a5a73}
+.cl li small{display:block;color:var(--mute);font-size:11.5px;margin-top:2px}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 18px;margin-top:8px}
+.sum p{font:400 18px/1.75 Fraunces,serif;margin:0 0 14px;color:#E8E1D2}
+.sum p em{color:var(--gold)}
+.bl{display:inline-block;min-width:3.2em;border-bottom:2px solid #55688a;margin:0 2px;padding:0 3px;text-align:center;font:600 .86em Inter;letter-spacing:.14em;color:transparent;cursor:pointer;vertical-align:baseline;position:relative}
+.bl i{position:absolute;left:0;right:0;top:-.9em;font:600 9px Inter;letter-spacing:.08em;color:var(--mute);font-style:normal}
+.bl.f{color:var(--gold);border-color:var(--gold)}.bl.f i{display:none}
+.fin{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:16px}.fin.on{display:block}
+.fin q{display:block;font:italic 400 22px/1.4 Fraunces,serif;color:var(--gold);quotes:none;margin-bottom:14px}
+.fin a{display:inline-block;background:var(--gold);color:#241a07;text-decoration:none;font:600 14px Inter;padding:12px 18px;border-radius:12px}
+.foot{margin-top:30px;font-size:12px;color:var(--mute);text-align:center;letter-spacing:.06em}
+#kb{position:fixed;left:-200px;top:0;width:10px;height:10px;opacity:0;font-size:16px}
+</style></head><body><div class="wrap">
+<div class="eyebrow">Nothing New Under the Sun · Still Speaking</div>
+<h1>The Fool at Carmel: Word Puzzle</h1>
+<p class="sub">Solve it to understand the story. When the grid is full, so is the summary.</p>
+<p class="how">Tap a square, then type. Tap it again to switch between across and down. Clues come from Maya’s Chapter Three and from 1 Samuel 25, so they teach you the story and the verses as you solve. Every answer drops into the summary below.</p>
+<div class="bar"><div class="track"><div class="fill" id="fill"></div></div><div class="count" id="count">0 / 16</div></div>
+<div class="now" id="now"></div>
+<div class="gridbox"><div id="grid"></div></div>
+<div class="btns"><button id="chk" class="pri">Check</button><button id="hint">Reveal letter</button><button id="rev">Reveal word</button><button id="rst">Start over</button></div>
+<div class="cols"><div class="cl"><h3>Across</h3><ol id="ac"></ol></div><div class="cl"><h3>Down</h3><ol id="dn"></ol></div></div>
+<h2>The story, in your words</h2>
+<div class="sum" id="sum"><div id="sumtxt"></div>
+<div class="fin" id="fin"><q>Who stopped you from sending it?</q><a href="https://wfnglobal.org/story/still-speaking-3.html" target="_blank" rel="noopener">Read Chapter Three: The Fool at Carmel</a></div></div>
+<div class="foot"><a href="/story/still-speaking-3.html" style="color:#C9A968">Read Chapter Three</a> · <a href="/story/" style="color:#C9A968">All chapters</a><br><br>WORD AND FAITH NETWORK · wfnglobal.org/story</div>
+<input id="kb" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false">
+</div>
+<script>
+const D={"rows": 14, "cols": 14, "ents": [{"a": "PENALTIES", "clue": "Four million in ______ went away when Maya rebuilt the Harlow contract. On paper.", "tag": "story", "ref": "Chapter 3", "r": 7, "c": 0, "dir": "A", "n": 10}, {"a": "PORRIDGE", "clue": "What Pryce ordered for Maya, because people who sleep badly like it", "tag": "story", "ref": "Chapter 3", "r": 0, "c": 7, "dir": "D", "n": 1}, {"a": "KEYCARD", "clue": "It opened the fourteenth floor at 11:41, and it was hanging in a hospital coat", "tag": "story", "ref": "Chapter 3", "r": 6, "c": 1, "dir": "D", "n": 9}, {"a": "ABIGAIL", "clue": "The wife of Nabal, a woman of good understanding, who rode out with the donkeys", "tag": "scripture", "ref": "1 Samuel 25:3", "r": 7, "c": 3, "dir": "D", "n": 11}, {"a": "ADVICE", "clue": "“Blessed be thy ______, and blessed be thou, which hast kept me this day from coming to shed blood”", "tag": "scripture", "ref": "1 Samuel 25:33", "r": 12, "c": 0, "dir": "A", "n": 15}, {"a": "SALARY", "clue": "What Pryce said Maya was paid, instead of owed a favour", "tag": "story", "ref": "Chapter 3", "r": 7, "c": 8, "dir": "D", "n": 12}, {"a": "BANANA", "clue": "Abigail brought two hundred loaves. Tessa brought one of these", "tag": "story", "ref": "Chapter 3", "r": 10, "c": 5, "dir": "A", "n": 14}, {"a": "MARLOW", "clue": "The road where the children’s hospital stands, and where Graham really was", "tag": "story", "ref": "Chapter 3", "r": 3, "c": 5, "dir": "A", "n": 4}, {"a": "SWORD", "clue": "“Gird ye on every man his ______”", "tag": "scripture", "ref": "1 Samuel 25:13", "r": 1, "c": 9, "dir": "D", "n": 2}, {"a": "STONE", "clue": "“His heart died within him, and he became as a ______”", "tag": "scripture", "ref": "1 Samuel 25:37", "r": 1, "c": 9, "dir": "A", "n": 2}, {"a": "DRAFT", "clue": "Maya swiped it away: the grown-up version of putting down a knife", "tag": "story", "ref": "Chapter 3", "r": 5, "c": 9, "dir": "A", "n": 7}, {"a": "FOLLY", "clue": "“As his name is, so is he; Nabal is his name, and ______ is with him”", "tag": "scripture", "ref": "1 Samuel 25:25", "r": 5, "c": 12, "dir": "D", "n": 8}, {"a": "NABAL", "clue": "“Nabal is his name, and folly is with him”: the man named for this word", "tag": "scripture", "ref": "1 Samuel 25:25", "r": 9, "c": 10, "dir": "D", "n": 13}, {"a": "FOOL", "clue": "Tessa’s nan’s word for a man who thinks the bill can’t find him", "tag": "story", "ref": "Chapter 3", "r": 4, "c": 4, "dir": "D", "n": 5}, {"a": "UPON", "clue": "“______ me, my lord, upon me let this iniquity be”", "tag": "scripture", "ref": "1 Samuel 25:24", "r": 5, "c": 2, "dir": "A", "n": 6}, {"a": "EGG", "clue": "What Pryce peeled with the concentration of a bomb disposal officer", "tag": "story", "ref": "Chapter 3", "r": 1, "c": 13, "dir": "D", "n": 3}], "summary": ["At 6:52 on Thursday, Maya sat across from Alistair Pryce at the Carlisle Club. He was peeling an {EGG} and had already ordered her {PORRIDGE}. She asked for one sentence at Friday’s vote. He answered that a favour is a service rendered, and she had been paid a {SALARY}. Then he offered a deal: the screenshot for her title. She refused. “Then you are of no use to me.” He would vote to consolidate her role. Behind it, though, was a number: the four million in {PENALTIES} that she alone could explain.", "On level three of the car park her thumb found the folder, and the All Staff list: 412 names. Then a knock on the glass. Tessa had brought a {BANANA}, two coffees and a folder. She said her nan had a word for a man who thinks the bill can’t find him: a {FOOL}. She told Maya to put the phone face down, and said that if anyone had to wear it, it should be her. Maya swiped the {DRAFT} away. That night a machine chimed at 11:59 and a message went out under her name, opened with a {KEYCARD} that turned out to belong to Graham, who had been at the hospital on {MARLOW} Road beside his sleeping daughter.", "Three thousand years earlier, {NABAL} refused David’s men with a question: Who is David? His own servants ran to his wife {ABIGAIL}. David told his men to gird on every {SWORD}. But Abigail rode out first and said, “{UPON} me, my lord, upon me.” She named her husband’s {FOLLY}, and David answered, “Blessed be thy {ADVICE}.” In the morning, when the wine was gone, Nabal’s heart died within him and he became as a {STONE}.", "The bill finds the fool. It should never be you who carries it to him."]};
+const E=D.ents.map((e,i)=>({...e,i,cells:[...e.a].map((_,k)=>[e.r+(e.dir==='D'?k:0),e.c+(e.dir==='A'?k:0)])}));
+const cells={};E.forEach(e=>e.cells.forEach(([r,c],k)=>{const key=r+','+c;(cells[key]=cells[key]||{r,c,a:e.a[k],ents:[],num:0,v:''}).ents.push(e.i);if(k===0)cells[key].num=e.n}));
+let cur=null,dir='A',bad=new Set(),SK='carmel-puzzle-v1';
+try{const s=JSON.parse(localStorage.getItem(SK)||'{}');for(const k in s)if(cells[k])cells[k].v=s[k]}catch(_){}
+const $=id=>document.getElementById(id);
+function save(){try{const o={};for(const k in cells)if(cells[k].v)o[k]=cells[k].v;localStorage.setItem(SK,JSON.stringify(o))}catch(_){}}
+const g=$('grid');
+function size(){const w=Math.min(innerWidth-32,720);const cs=Math.max(22,Math.min(46,Math.floor((w-(D.cols-1)*2)/D.cols)));document.documentElement.style.setProperty('--cs',cs+'px')}
+g.style.gridTemplateColumns=`repeat(${D.cols},var(--cs))`;
+for(let r=0;r<D.rows;r++)for(let c=0;c<D.cols;c++){const d=document.createElement('div');const x=cells[r+','+c];d.className='c'+(x?'':' x');d.id='c'+r+'_'+c;if(x){d.innerHTML=(x.num?`<span class="n">${x.num}</span>`:'')+'<span class="l"></span>';d.onclick=()=>pick(x)}g.appendChild(d)}
+const entOf=()=>cur?E.find(e=>e.cells.some(([r,c])=>r===cur.r&&c===cur.c)&&e.dir===dir)||E[cur.ents[0]]:null;
+function pick(x){if(cur===x&&x.ents.length>1)dir=dir==='A'?'D':'A';else if(!x.ents.some(i=>E[i].dir===dir))dir=E[x.ents[0]].dir;cur=x;render();$('kb').focus({preventScroll:true})}
+const solved=e=>e.cells.every(([r,c],k)=>cells[r+','+c].v===e.a[k]);
+function render(){
+ const act=cur?E[cur.ents.find(i=>E[i].dir===dir)??cur.ents[0]]:null;
+ for(const k in cells){const x=cells[k],d=$('c'+x.r+'_'+x.c);d.querySelector('.l').textContent=x.v;
+  const ee=x.ents.map(i=>E[i]);d.className='c'+(act&&act.cells.some(([r,c])=>r===x.r&&c===x.c)?' w':'')+(cur===x?' cur':'')+(bad.has(k)?' bad':'')+(ee.some(solved)&&!bad.has(k)?' done':'')}
+ let n=0;E.forEach(e=>{const ok=solved(e);if(ok)n++;const li=$('li'+e.i);li.className=(act&&act.i===e.i?'on ':'')+(ok?'ok':'')});
+ $('fill').style.width=(n/E.length*100)+'%';$('count').textContent=n+' / '+E.length;
+ const a=act;$('now').innerHTML=a?`<span class="tag ${a.tag}">${a.tag==='story'?'Story':'Scripture'}</span><span class="ref">${a.ref} · ${a.n} ${a.dir==='A'?'across':'down'} · ${a.a.length} letters</span><div class="txt">${a.clue}</div>`:`<div class="txt" style="color:var(--mute)">Tap any square to begin. Clues from the story and from 1 Samuel 24 will appear here.</div>`;
+ document.querySelectorAll('.bl').forEach(b=>{const e=E[b.dataset.i],ok=solved(e);b.classList.toggle('f',ok);b.textContent=ok?e.a:'_'.repeat(Math.min(e.a.length,8)).replace(/_/g,'  ');if(!ok){b.innerHTML=`<i>${e.n}${e.dir==='A'?'A':'D'}</i>${' '.repeat(Math.max(3,Math.round(e.a.length*1.1)))}`}});
+ $('fin').classList.toggle('on',n===E.length);save()}
+function lists(){['A','D'].forEach(d=>{const ol=$(d==='A'?'ac':'dn');E.filter(e=>e.dir===d).sort((a,b)=>a.n-b.n).forEach(e=>{const li=document.createElement('li');li.id='li'+e.i;li.innerHTML=`<b>${e.n}</b><span>${e.clue}<small>${e.tag==='story'?'Story':'Scripture'} · ${e.ref}</small></span>`;li.onclick=()=>{cur=cells[e.cells[0].join(',')];dir=e.dir;render();$('kb').focus({preventScroll:true});window.scrollTo({top:g.getBoundingClientRect().top+scrollY-120,behavior:'smooth'})};ol.appendChild(li)})})}
+function summary(){const t=$('sumtxt');t.innerHTML=D.summary.map(p=>'<p>'+p.replace(/\{([A-Z]+)\}/g,(m,w)=>{const e=E.find(x=>x.a===w);return `<span class="bl" data-i="${e.i}"></span>`})+'</p>').join('');t.querySelectorAll('.bl').forEach(b=>b.onclick=()=>{const e=E[b.dataset.i];cur=cells[e.cells[0].join(',')];dir=e.dir;render();window.scrollTo({top:g.getBoundingClientRect().top+scrollY-120,behavior:'smooth'});$('kb').focus({preventScroll:true})})}
+function move(step){const e=entOf();if(!e)return;const k=e.cells.findIndex(([r,c])=>r===cur.r&&c===cur.c)+step;if(k>=0&&k<e.cells.length)cur=cells[e.cells[k].join(',')]}
+function type(ch){if(!cur)return;const key=cur.r+','+cur.c;bad.delete(key);cur.v=ch;move(1);render()}
+function back(){if(!cur)return;const key=cur.r+','+cur.c;bad.delete(key);if(cur.v){cur.v=''}else{move(-1);cur.v='';}render()}
+const kb=$('kb');
+kb.addEventListener('input',()=>{const v=kb.value.toUpperCase().replace(/[^A-Z]/g,'');kb.value='';if(v)type(v.slice(-1))});
+kb.addEventListener('keydown',ev=>{const k=ev.key;if(k==='Backspace'){ev.preventDefault();back()}else if(k.startsWith('Arrow')){ev.preventDefault();const dd={ArrowRight:[0,1],ArrowLeft:[0,-1],ArrowDown:[1,0],ArrowUp:[-1,0]}[k];if(!cur)return;let r=cur.r+dd[0],c=cur.c+dd[1];while(r>=0&&c>=0&&r<D.rows&&c<D.cols){if(cells[r+','+c]){cur=cells[r+','+c];break}r+=dd[0];c+=dd[1]}render()}else if(k==='Tab'||k==='Enter'){ev.preventDefault();const o=[...E].sort((a,b)=>a.dir.localeCompare(b.dir)||a.n-b.n);const e=entOf();const j=(o.indexOf(e)+(ev.shiftKey?-1:1)+o.length)%o.length;dir=o[j].dir;cur=cells[o[j].cells[0].join(',')];render()}});
+$('chk').onclick=()=>{bad.clear();for(const k in cells){const x=cells[k];if(x.v&&x.v!==x.a)bad.add(k)}render()};
+$('hint').onclick=()=>{if(!cur)return;cur.v=cur.a;bad.delete(cur.r+','+cur.c);move(1);render()};
+$('rev').onclick=()=>{const e=entOf();if(!e)return;e.cells.forEach(([r,c],k)=>{cells[r+','+c].v=e.a[k];bad.delete(r+','+c)});render()};
+$('rst').onclick=()=>{for(const k in cells)cells[k].v='';bad.clear();cur=null;render()};
+addEventListener('resize',size);size();lists();summary();render();
+</script></body></html>

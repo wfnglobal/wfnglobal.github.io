@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "Strengthen ye the weak hands, and confirm the feeble knees. Say to them that are of a fearful heart, Be strong, fear not: behold, your God will come with vengeance, even God with a recompence; he will come and save you.", ref: "Isaiah 35:3-4" },
     { text: "My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever.", ref: "Psalm 73:26" },
     { text: "I am the LORD your God, which brought you forth out of the land of Egypt, that ye should not be their bondmen; and I have broken the bands of your yoke, and made you go upright.", ref: "Leviticus 26:13" },
     { text: "And all thy children shall be taught of the LORD; and great shall be the peace of thy children.", ref: "Isaiah 54:13" },
@@ -114,21 +115,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I will not faint!",
-      "My outward man may be tired, but my inward man is renewed day by day!",
-      "God is the strength of my heart and my portion for ever!",
+      "Father, I declare today that my hands are lifted, and they will not come down!",
+      "When my hands are up, Amalek loses ground!",
+      "The battle in the valley is decided on the hill, and I am on the hill with the rod of God!",
       "",
-      "This affliction is light, and it is only for a moment!",
-      "It is not working against me; it is working for me!",
-      "Nothing I have carried is wasted; it is being weighed into glory!",
+      "My arms may be heavy, but I am not disqualified!",
+      "God has put a stone under me, and I will rest without quitting!",
+      "He has sent my Aaron and my Hur, and I am not standing alone!",
       "",
-      "I will not fix my eyes on the things which are seen!",
-      "The diagnosis is temporal, the debt is temporal, the delay is temporal!",
-      "The God I cannot see is eternal, and He is holding me up!",
+      "Weak hands are strengthened and feeble knees are confirmed in my house!",
+      "Jesus ever lives to intercede for me, and His hands never get heavy!",
+      "My hands are steady until the going down of the sun!",
       "",
-      "Save this. Speak it over your house today. What you see is passing, what God promised is forever, and you will not faint! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. Your hands are held, the LORD is your banner, and Amalek does not win this fight! In Jesus' mighty name, amen!"
     ],
-    ref: "2 Corinthians 4:16-18; Psalm 73:26"
+    ref: "Exodus 17:11-12, 15; Isaiah 35:3"
   };
 
 
@@ -203,6 +204,7 @@
 
 
   const SERMONS = [
+    { slug: "his-hands-were-steady", title: "His Hands Were Steady", ref: "Exodus 17:11-12", date: "December 11, 2026", excerpt: "Joshua fought in the valley, but the battle was decided on the hill. Every time Moses' arms came down, Amalek prevailed, and Moses' arms were heavy. So Aaron and Hur put a stone under him and held up his hands, one on each side, and they stayed steady until the going down of the sun." },
     { slug: "we-faint-not", title: "We Faint Not", ref: "2 Corinthians 4:16-18", date: "December 10, 2026", excerpt: "Paul had been whipped five times, stoned once and shipwrecked three times, and he still called it light affliction. Not because it didn't hurt, but because he had put it on a scale next to eternity. Your outward man may be wearing out, but your inward man is being renewed day by day. We faint not." },
     { slug: "made-straight", title: "Made Straight", ref: "Luke 13:11-13", date: "December 9, 2026", excerpt: "Eighteen years bent double, staring at the synagogue floor, she could not lift herself an inch. She never asked for anything. Jesus saw her anyway, called her out of the crowd, said one sentence and laid His hands on her, and immediately she was made straight." },
     { slug: "as-for-me-and-my-house", title: "As for Me and My House", ref: "Joshua 24:14-15", date: "December 8, 2026", excerpt: "Joshua was a hundred and ten, the battles were won, and Israel was settling into a land full of other people's gods. He gathered the nation at Shechem and refused to let them drift: choose you this day whom ye will serve. Then he went first: as for me and my house, we will serve the LORD." },

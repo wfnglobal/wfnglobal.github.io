@@ -136,7 +136,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for seeing me today the way You saw the woman bent eighteen years, before she ever asked You for anything and long after everyone else had stopped looking her way. Tonight I hand You the weight I have carried so long I started calling it my posture instead of my affliction, the quiet fear that I have been overlooked for too many years to still be noticed, and the doubt that anything this old could really be loosed in a single sentence — You are gentle enough to settle all three before I sleep. Let me wake tomorrow already straightened, already lifted, with my eyes up and my mouth ready to glorify You.",
+    text: "Father, thank You for renewing what felt worn out in me today, the way You kept renewing Paul's inward man even while his body kept paying the price for the gospel in whippings, stonings, and shipwrecks he never asked for. Tonight I hand You the tiredness I have started to believe is permanent, the quiet math I keep doing that weighs today's affliction as heavier than eternity, and the fear that fixing my eyes on what I cannot see is just a nicer way of saying I am pretending — You are able to settle all three before I sleep. Let me wake tomorrow with my outward man still wearing thin if it must, but my inward man renewed again, day by day, already looking past what is seen toward the weight of glory You are storing up for me.",
     amen: "In Jesus' name, amen."
   };
 

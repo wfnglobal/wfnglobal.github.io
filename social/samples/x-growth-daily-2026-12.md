@@ -1513,3 +1513,101 @@ As the year winds down, one prayer you're carrying into 2027:
 🎯 Direction
 
 Vote, then tell us why in the replies.
+
+## December 11 — year-end prayer/declaration batch (10, ad hoc)
+
+### 1. Thanksgiving: Saying thank You before asking for anything else today
+
+Before you ask God for one more thing today, stop. Say thank You first — for the job that stresses you, the body still working, the family still calling your name.
+
+"By him therefore let us offer the sacrifice of praise to God continually, that is, the fruit of our lips giving thanks to his name." — Hebrews 13:15
+
+Reply "thank You, Lord" before you ask for anything else today.
+
+### 2. Gratitude: What 2026 gave you that you almost forgot to be grateful for
+
+The year didn't give you everything you asked for. It still gave you mercy you didn't earn, every single morning you woke up.
+
+"O give thanks unto the LORD; for he is good: for his mercy endureth for ever." — Psalm 136:1
+
+Reply with one thing 2026 gave you that you almost forgot to be grateful for.
+
+### 3. Confession of sins and shortcomings: The highlight reel of who you were when nobody was watching
+
+If 2026 had a highlight reel of who you really were when nobody was watching, some scenes you wouldn't want played back.
+
+"I acknowledged my sin unto thee, and mine iniquity have I not hid... and thou forgavest the iniquity of my sin." — Psalm 32:5
+
+Lord, I'm not hiding this year's shortcomings from You anymore. I bring them, not to be judged, but to be washed.
+
+Pray this quietly before you scroll any further.
+
+### 4. Renunciation of every negative covenant: Agreements over your life you never signed
+
+Some agreements over your life were never signed by you — spoken by someone else's bitterness, your own mouth in a dark season, a pattern you inherited without asking for it.
+
+"And your covenant with death shall be disannulled, and your agreement with hell shall not stand." — Isaiah 28:18
+
+In the name of Jesus, I renounce every negative covenant working against my life, my family and my future.
+
+Say it out loud, twice.
+
+### 5. Cancellation of every evil pronouncement: The word spoken over you that wasn't from God
+
+Somebody's mouth released a word over you this year that wasn't from God — in anger, in envy, or "just joking." Words don't expire on their own.
+
+"Behold, I have received commandment to bless: and he hath blessed; and I cannot reverse it." — Numbers 23:20
+
+Every evil word spoken over my life, my home or my children this year — I cancel you now, in Jesus' name.
+
+Type "cancelled" if you're agreeing with this right now.
+
+### 6. Release from every year-end spiritual attack: December's own weather in some families
+
+December has its own weather in some families — sudden sickness, sudden quarrels, sudden losses, right when everyone's trying to close the year in peace.
+
+"When the enemy shall come in like a flood, the Spirit of the LORD shall lift up a standard against him." — Isaiah 59:19
+
+I release myself and my household from every year-end attack assigned to steal our peace before January.
+
+Tag someone you're standing in agreement with for a peaceful close to 2026.
+
+### 7. Divine recovery of lost opportunities: The door that shut in June, the chance you were too slow to take
+
+The job that didn't open. The door that shut in June. The chance you were too slow, too scared, or too broke to take. None of it is the final word.
+
+"So the LORD blessed the latter end of Job more than his beginning." — Job 42:12
+
+Lord, recover for me what this year cost me. Let my latter be greater than what I lost.
+
+Repost if you're still believing for a divine recovery before the year ends.
+
+### 8. Grace to finish well: Finishing the year without running out of faith, patience or money
+
+Starting the year was easy — everybody has a January 1st post. Finishing without running out of faith, patience or money by December 31st is the real race.
+
+"...that I might finish my course with joy." — Acts 20:24
+
+Lord, give me grace to finish this year well — not just finish, finish with joy.
+
+Reply "finish well" if that's your prayer for these last 20 days.
+
+### 9. Journey mercies: Every road, flight and last-minute bus home this December
+
+Every road to the village, every flight home, every last-minute bus this December — somebody you love is about to travel.
+
+"Then shalt thou walk in thy way safely, and thy foot shall not stumble." — Proverbs 3:23
+
+Cover every journey this season — by road, air or sea. No delay that leads to danger, no danger at all.
+
+Tag someone travelling before the year ends. We're praying journey mercies over them.
+
+### 10. Open doors for the New Year: What didn't open this year isn't proof nothing ever will
+
+What didn't open this year isn't proof nothing ever will. Some doors stay shut on purpose, because the real one hasn't been built yet.
+
+"For a great door and effectual is opened unto me, and there are many adversaries." — 1 Corinthians 16:9
+
+Lord, as this year ends, swing open the doors 2026 couldn't — and give me grace for the adversaries still standing by them.
+
+Reply with the door you're believing God to open in 2027.

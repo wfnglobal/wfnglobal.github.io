@@ -803,4 +803,27 @@ confirmed from well-established standard KJV text. Full post text also in
 | 11 | Living abroad: Christmas lights on a balcony eight time zones from home | Psalm 137:4 |
 | 12 | Engagement: Poll — one prayer you're carrying into 2027 | (none: X poll) |
 
+## December 11, 2026 — year-end prayer/declaration batch (10, requested ad hoc: "thanksgiving, gratitude, confession of sins and shortcomings, renunciation of every negative covenant, cancellation of every evil pronouncement, release from every year-end spiritual attack, divine recovery of lost opportunities, grace to finish well, and other relevant moments")
+
+Different structure on purpose: a crossover-season declaration/prayer-point set rather than
+everyday-moment posts, each still opening on a relatable scene before the verse and a
+first-person decree, plus a one-tap CTA. Every verse was checked against app/, social/,
+articles/ and library/ and had zero prior hits (Job 42:12's only incidental appearance was
+inside Easton's Bible Dictionary data as a cross-reference, not published content, so it's
+treated as unused per the same rule applied to Isaiah 49:23 on December 10). Full post text
+also in `social/samples/x-growth-daily-2026-12.md`.
+
+| # | Theme: Topic | Verse |
+| --- | --- | --- |
+| 1 | Thanksgiving: Saying thank You before asking for anything else today | Hebrews 13:15 |
+| 2 | Gratitude: What 2026 gave you that you almost forgot to be grateful for | Psalm 136:1 |
+| 3 | Confession of sins and shortcomings: The highlight reel of who you were when nobody was watching | Psalm 32:5 |
+| 4 | Renunciation of every negative covenant: Agreements over your life you never signed | Isaiah 28:18 |
+| 5 | Cancellation of every evil pronouncement: The word spoken over you that wasn't from God | Numbers 23:20 |
+| 6 | Release from every year-end spiritual attack: December's own weather in some families | Isaiah 59:19 |
+| 7 | Divine recovery of lost opportunities: The door that shut in June, the chance you were too slow to take | Job 42:12 |
+| 8 | Grace to finish well: Finishing the year without running out of faith, patience or money | Acts 20:24 |
+| 9 | Journey mercies: Every road, flight and last-minute bus home this December | Proverbs 3:23 |
+| 10 | Open doors for the New Year: What didn't open this year isn't proof nothing ever will | 1 Corinthians 16:9 |
+
 <!-- Next batch appends below this line. Keep the table format. -->

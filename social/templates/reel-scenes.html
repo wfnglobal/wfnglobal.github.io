@@ -96,6 +96,10 @@
     renewed    - the same room warmed by breaking dawn light, the jar's crack now glowing bright gold, the same figure sitting up a little straighter
     unseen     - dusk hillside, a crumbling dark stone ruin in the foreground, a radiant violet-gold horizon beyond, a robed figure gazing past the ruin
     weight     - wide gold sunrise burst, a figure standing with arms lifted high, a soft crown of light settling over them
+    ridgewatch - bright midday hilltop, blue-gold sky, a lone figure's arms lifted high toward heaven, a hazy valley skirmish far below
+    armsheavy  - the same hilltop under harsher amber glare, the figure's arms down at his sides, a staff drooping beside him
+    heldsteady - softening late-afternoon gold, the figure seated on a stone with arms still raised, two companions flanking close on either side
+    sundown    - deep gold-crimson sunset, the same three figures still standing together on the ridge, arms unmoved as the light fades
 
   Each scene is built from layers (l-back / l-front) that get different
   Ken Burns moves for a 2.5D parallax camera, plus an HTML particle layer
@@ -245,6 +249,10 @@
   body[data-shot="renewed"]{--accent:#F0C77E;}
   body[data-shot="unseen"]{--accent:#C9A6E8;}
   body[data-shot="weight"]{--accent:#FFDFA0;}
+  body[data-shot="ridgewatch"]{--accent:#FFE2A0;}
+  body[data-shot="armsheavy"]{--accent:#F2C24A;}
+  body[data-shot="heldsteady"]{--accent:#FFD98A;}
+  body[data-shot="sundown"]{--accent:#FFB15A;}
 
   #stage{position:absolute; inset:0; overflow:hidden;}
   /* Only the live scene(s) exist in the render tree at all - keeping all
@@ -5514,6 +5522,162 @@
       </svg>
     </div>
     <div class="fx" data-type="bokeh" data-n="18" data-color="255,222,130"></div>
+  </section>
+
+  <!-- ============ RIDGEWATCH: bright midday hilltop, a lone figure's arms lifted high toward heaven, a hazy valley skirmish far below ============ -->
+  <section class="scene" data-scene="ridgewatch" data-kb="pull" style="--ox:50%; --oy:58%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="rg-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2A5A7A"/><stop offset="0.4" stop-color="#6FA0B8"/>
+            <stop offset="0.74" stop-color="#D8C090"/><stop offset="1" stop-color="#F2E0B0"/>
+          </linearGradient>
+          <radialGradient id="rg-haze" cx="0.5" cy="0.8" r="0.5"><stop offset="0" stop-color="#FFE9B0" stop-opacity="0.6"/><stop offset="1" stop-color="#FFE9B0" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#rg-sky)"/>
+        <rect width="1080" height="1920" fill="url(#rg-haze)"/>
+        <path d="M 0 1180 L 220 1080 L 460 1140 L 700 1060 L 940 1120 L 1080 1090 L 1080 1300 L 0 1300 Z" fill="#8C6E46" opacity="0.5"/>
+      </svg>
+      <div class="fx" data-type="dust" data-n="10" data-color="226,196,140"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="rg-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9C7A42" stop-opacity="0.5"/><stop offset="1" stop-color="#241A0C"/></linearGradient>
+        </defs>
+        <path d="M 0 1360 C 300 1330 760 1346 1080 1330 L 1080 1920 L 0 1920 Z" fill="url(#rg-floor)"/>
+        <g fill="#7A3E24" opacity="0.45">
+          <rect x="200" y="1300" width="12" height="26" transform="rotate(30 206 1313)"/>
+          <rect x="258" y="1296" width="12" height="26" transform="rotate(-20 264 1309)"/>
+          <rect x="762" y="1300" width="12" height="26" transform="rotate(-25 768 1313)"/>
+          <rect x="818" y="1296" width="12" height="26" transform="rotate(18 824 1309)"/>
+        </g>
+        <ellipse cx="540" cy="1440" rx="150" ry="26" fill="#000" opacity="0.4"/>
+        <g transform="translate(540 1420) scale(0.64)">
+          <use href="#fig-raise" fill="#C9803E" filter="url(#glow8)" opacity="0.4"/>
+          <use href="#fig-raise" fill="#1C1004" style="--rim:#FFE9B0"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="dust" data-n="14" data-color="200,170,110"></div>
+  </section>
+
+  <!-- ============ ARMSHEAVY: the same hilltop under harsher amber glare, arms down at his sides, a staff drooping beside him ============ -->
+  <section class="scene" data-scene="armsheavy" data-kb="push" style="--ox:50%; --oy:62%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="av-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#7A6230"/><stop offset="0.45" stop-color="#C9A24E"/>
+            <stop offset="1" stop-color="#F2DCA0"/>
+          </linearGradient>
+          <radialGradient id="av-sun" cx="0.5" cy="0.3" r="0.32"><stop offset="0" stop-color="#FFF3CC" stop-opacity="0.9"/><stop offset="1" stop-color="#FFF3CC" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#av-sky)"/>
+        <circle cx="540" cy="520" r="340" fill="url(#av-sun)"/>
+        <path d="M 0 1180 L 220 1090 L 460 1150 L 700 1070 L 940 1130 L 1080 1100 L 1080 1300 L 0 1300 Z" fill="#6E5428" opacity="0.5"/>
+      </svg>
+      <div class="fx" data-type="dust" data-n="14" data-color="230,200,140"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="av-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A6A34" stop-opacity="0.5"/><stop offset="1" stop-color="#1C1406"/></linearGradient>
+        </defs>
+        <path d="M 0 1360 C 300 1330 760 1346 1080 1330 L 1080 1920 L 0 1920 Z" fill="url(#av-floor)"/>
+        <ellipse cx="540" cy="1440" rx="150" ry="26" fill="#000" opacity="0.4"/>
+        <g transform="translate(540 1420) scale(0.64)">
+          <line x1="78" y1="-404" x2="104" y2="-40" stroke="#1C1406" stroke-width="10" opacity="0.8"/>
+          <use href="#fig-robe" fill="#9A7030" filter="url(#glow8)" opacity="0.35"/>
+          <use href="#fig-robe" fill="#1C1406" style="--rim:#FFE9B0"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="dust" data-n="18" data-color="210,180,120"></div>
+  </section>
+
+  <!-- ============ HELDSTEADY: softening late-afternoon gold, the figure seated on a stone with arms still raised, two companions flanking close on either side ============ -->
+  <section class="scene" data-scene="heldsteady" data-kb="rise" style="--ox:50%; --oy:64%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="hs-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#4A3A28"/><stop offset="0.45" stop-color="#C9924E"/>
+            <stop offset="1" stop-color="#FFE2B0"/>
+          </linearGradient>
+          <radialGradient id="hs-glow" cx="0.5" cy="0.5" r="0.45"><stop offset="0" stop-color="#FFD98A" stop-opacity="0.6"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#hs-sky)"/>
+        <rect width="1080" height="1920" fill="url(#hs-glow)"/>
+        <path d="M 0 1200 L 220 1110 L 460 1160 L 700 1090 L 940 1140 L 1080 1110 L 1080 1320 L 0 1320 Z" fill="#6E4E28" opacity="0.5"/>
+      </svg>
+      <div class="fx" data-type="motes" data-n="14" data-color="255,222,160"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="hs-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A6430" stop-opacity="0.5"/><stop offset="1" stop-color="#1C1206"/></linearGradient>
+        </defs>
+        <path d="M 0 1400 C 300 1372 760 1388 1080 1370 L 1080 1920 L 0 1920 Z" fill="url(#hs-floor)"/>
+        <ellipse cx="540" cy="1500" rx="200" ry="30" fill="#000" opacity="0.4"/>
+        <rect x="470" y="1420" width="140" height="80" rx="14" fill="#2E2010" opacity="0.85"/>
+        <g stroke="#FFE2A0" stroke-width="5" opacity="0.6" filter="url(#glow8)" fill="none">
+          <path d="M 400 1250 C 440 1280 470 1310 500 1340"/>
+          <path d="M 680 1250 C 640 1280 610 1310 580 1340"/>
+        </g>
+        <g transform="translate(540 1430) scale(0.58)">
+          <use href="#fig-raise" fill="#C9924E" filter="url(#glow8)" opacity="0.4"/>
+          <use href="#fig-raise" fill="#1C1206" style="--rim:#FFE2A0"/>
+        </g>
+        <g transform="translate(372 1480) scale(0.42)">
+          <use href="#fig-robe" fill="#241608" style="--rim:#FFD98A"/>
+        </g>
+        <g transform="translate(708 1480) scale(-0.42,0.42)">
+          <use href="#fig-robe" fill="#241608" style="--rim:#FFD98A"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="motes" data-n="16" data-color="255,222,160"></div>
+  </section>
+
+  <!-- ============ SUNDOWN: deep gold-crimson sunset, the same three figures still standing together on the ridge, arms unmoved as the light fades ============ -->
+  <section class="scene" data-scene="sundown" data-kb="pull" style="--ox:50%; --oy:62%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="sn-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#241228"/><stop offset="0.36" stop-color="#8A2E3A"/>
+            <stop offset="0.7" stop-color="#E86A3E"/><stop offset="1" stop-color="#FFC878"/>
+          </linearGradient>
+          <radialGradient id="sn-sun" cx="0.5" cy="0.62" r="0.34"><stop offset="0" stop-color="#FFE9B0" stop-opacity="0.95"/><stop offset="1" stop-color="#FFE9B0" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#sn-sky)"/>
+        <circle cx="540" cy="1180" r="360" fill="url(#sn-sun)"/>
+        <path d="M 0 1220 L 220 1130 L 460 1180 L 700 1110 L 940 1160 L 1080 1130 L 1080 1340 L 0 1340 Z" fill="#3A1A16" opacity="0.6"/>
+      </svg>
+      <div class="fx" data-type="motes" data-n="14" data-color="255,200,150"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="sn-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8C3C24" stop-opacity="0.5"/><stop offset="1" stop-color="#160906"/></linearGradient>
+        </defs>
+        <path d="M 0 1420 C 300 1392 760 1408 1080 1390 L 1080 1920 L 0 1920 Z" fill="url(#sn-floor)"/>
+        <ellipse cx="540" cy="1520" rx="220" ry="32" fill="#000" opacity="0.4"/>
+        <g transform="translate(540 1440) scale(0.6)">
+          <use href="#fig-raise" fill="#E86A3E" filter="url(#glow8)" opacity="0.45"/>
+          <use href="#fig-raise" fill="#140804" style="--rim:#FFE9B0"/>
+        </g>
+        <g transform="translate(372 1490) scale(0.42)">
+          <use href="#fig-robe" fill="#140804" style="--rim:#FFD27A"/>
+        </g>
+        <g transform="translate(708 1490) scale(-0.42,0.42)">
+          <use href="#fig-robe" fill="#140804" style="--rim:#FFD27A"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="ember" data-n="12" data-color="255,150,90"></div>
   </section>
 
 </div>

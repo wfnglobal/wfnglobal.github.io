@@ -1,0 +1,16 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "Moses climbed the hill with his rod lifted toward heaven, while Joshua fought Amalek in the valley below.", "visual": "ridgewatch" },
+    { "text": "His hands stayed up, and Israel kept winning — until his hands grew heavy, the way even anointed arms do.", "visual": "armsheavy" },
+    { "text": "So Aaron and Hur sat him on a stone and held his hands up, one on each side.", "visual": "heldsteady" },
+    { "text": "His hands were steady until the going down of the sun.", "visual": "heldsteady", "scripture": true },
+    { "text": "Whoever is holding your arms up today, thank them. And whoever's arms are shaking beside you, go be the one who holds them up. In Jesus' name, amen.", "visual": "sundown" }
+  ],
+  "bold": "go be the one who holds them up",
+  "title": "Word and Faith Network",
+  "subtitle": "His Hands Were Steady",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A four-scene illustrated short film on Exodus 17:11-12: a lone figure on a bright midday ridge with arms lifted over a hazy valley skirmish, the same figure's arms sinking under harsher glare, two companions sitting him on a stone and holding his arms steady as the gold softens, and all three still standing together as a deep crimson sun goes down."
+}

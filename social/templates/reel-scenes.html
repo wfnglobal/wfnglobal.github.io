@@ -5854,77 +5854,145 @@
     <div class="fx" data-type="motes" data-n="18" data-color="255,240,210"></div>
   </section>
 
-  <!-- ============ KNOCKHELD: cool slate-blue night, a door and its iron ring-knocker, a small contained shadow ============ -->
+  <!-- ============ KNOCKHELD v2: cool slate-blue night, a door and its iron ring-knocker, a small contained shadow
+       (upgraded craft pass, Dec 2026: gradient-shaded metal/wood instead of flat fills, grain clipped to the
+       door's own alpha - see social/OBJECT-STUDY-RECIPE.md "craft upgrade" section) ============ -->
   <section class="scene" data-scene="knockheld" style="--ox:50%; --oy:62%;">
     <div class="layer l-back">
       <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
         <defs>
-          <linearGradient id="kh-wall" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#0E0F16"/><stop offset="0.6" stop-color="#1C1F2C"/><stop offset="1" stop-color="#2C2E3C"/>
+          <linearGradient id="kh2-wall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0A0C14"/><stop offset="0.55" stop-color="#171B28"/><stop offset="1" stop-color="#262B3A"/>
           </linearGradient>
-          <radialGradient id="kh-glow" cx="0.5" cy="0.4" r="0.32"><stop offset="0" stop-color="#8FA0B8" stop-opacity="0.22"/><stop offset="1" stop-color="#8FA0B8" stop-opacity="0"/></radialGradient>
+          <radialGradient id="kh2-glow" cx="0.5" cy="0.34" r="0.4"><stop offset="0" stop-color="#8FA0C8" stop-opacity="0.28"/><stop offset="0.6" stop-color="#8FA0C8" stop-opacity="0.08"/><stop offset="1" stop-color="#8FA0C8" stop-opacity="0"/></radialGradient>
         </defs>
-        <rect width="1080" height="1920" fill="url(#kh-wall)"/>
-        <rect width="1080" height="1920" fill="url(#kh-glow)"/>
+        <rect width="1080" height="1920" fill="url(#kh2-wall)"/>
+        <rect width="1080" height="1920" fill="url(#kh2-glow)"/>
       </svg>
       <div class="fx" data-type="dust" data-n="8" data-color="140,150,170"></div>
     </div>
     <div class="layer l-front">
       <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
         <defs>
-          <linearGradient id="kh-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#20222C" stop-opacity="0.5"/><stop offset="1" stop-color="#060608"/></linearGradient>
+          <linearGradient id="kh2-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C2230" stop-opacity="0.5"/><stop offset="1" stop-color="#05060A"/></linearGradient>
+          <linearGradient id="kh2-wood" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#0E0D10"/><stop offset="0.18" stop-color="#1C1B20"/><stop offset="0.5" stop-color="#28262C"/><stop offset="0.82" stop-color="#1C1B20"/><stop offset="1" stop-color="#0E0D10"/>
+          </linearGradient>
+          <linearGradient id="kh2-sheen" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8FA0C8" stop-opacity="0.10"/><stop offset="0.3" stop-color="#8FA0C8" stop-opacity="0.02"/><stop offset="1" stop-color="#000" stop-opacity="0.35"/>
+          </linearGradient>
+          <filter id="kh2-grain" x="-5%" y="-5%" width="110%" height="110%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.009 0.08" numOctaves="3" seed="11" result="n"/>
+            <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.8 0.8 0.8 0 0" result="grain"/>
+            <feComponentTransfer in="grain" result="grainSoft"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+            <feComposite in="grainSoft" in2="SourceAlpha" operator="in" result="grainClipped"/>
+            <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="grainClipped"/></feMerge>
+          </filter>
+          <radialGradient id="kh2-ringMetal" cx="0.35" cy="0.3" r="0.75">
+            <stop offset="0" stop-color="#B9C2D6"/><stop offset="0.3" stop-color="#7C8AA4"/><stop offset="0.65" stop-color="#3E4556"/><stop offset="1" stop-color="#181B24"/>
+          </radialGradient>
+          <radialGradient id="kh2-ringMetalDark" cx="0.4" cy="0.35" r="0.7">
+            <stop offset="0" stop-color="#454C5E"/><stop offset="0.6" stop-color="#262A34"/><stop offset="1" stop-color="#0E1016"/>
+          </radialGradient>
         </defs>
-        <path d="M 0 1500 L 1080 1500 L 1080 1920 L 0 1920 Z" fill="url(#kh-floor)"/>
-        <rect x="300" y="760" width="480" height="740" fill="#15110C"/>
-        <g stroke="#0C0906" stroke-width="3" opacity="0.6">
-          <line x1="360" y1="760" x2="360" y2="1500"/><line x1="540" y1="760" x2="540" y2="1500"/><line x1="720" y1="760" x2="720" y2="1500"/>
+        <path d="M 0 1480 C 300 1452 760 1468 1080 1452 L 1080 1920 L 0 1920 Z" fill="url(#kh2-floor)"/>
+        <g filter="url(#kh2-grain)">
+          <rect x="300" y="760" width="480" height="740" fill="url(#kh2-wood)"/>
+          <rect x="300" y="760" width="480" height="740" fill="url(#kh2-sheen)"/>
         </g>
-        <rect x="300" y="760" width="480" height="740" fill="none" stroke="#0A0806" stroke-width="10"/>
-        <ellipse cx="540" cy="1192" rx="54" ry="54" fill="none" stroke="#2A2018" stroke-width="14"/>
-        <ellipse cx="540" cy="1192" rx="54" ry="54" fill="none" stroke="#443526" stroke-width="3" opacity="0.5"/>
-        <path d="M 540 1130 L 566 1160 L 540 1176 L 514 1160 Z" fill="#241B12"/>
-        <ellipse cx="540" cy="1260" rx="30" ry="10" fill="#000" opacity="0.4"/>
-        <line x1="390" y1="1460" x2="690" y2="1460" stroke="#C9A24E" stroke-width="3" opacity="0.32"/>
+        <g stroke="#060608" stroke-width="3" opacity="0.5">
+          <line x1="360" y1="770" x2="360" y2="1490"/><line x1="540" y1="770" x2="540" y2="1490"/><line x1="720" y1="770" x2="720" y2="1490"/>
+        </g>
+        <rect x="300" y="760" width="480" height="740" fill="none" stroke="#04050A" stroke-width="10"/>
+        <!-- a small contained shadow - not yet the figure -->
+        <ellipse cx="540" cy="1230" rx="40" ry="14" fill="#000" opacity="0.35"/>
+        <ellipse cx="540" cy="1192" rx="56" ry="56" fill="none" stroke="url(#kh2-ringMetalDark)" stroke-width="20"/>
+        <ellipse cx="540" cy="1192" rx="56" ry="56" fill="none" stroke="url(#kh2-ringMetal)" stroke-width="12"/>
+        <path d="M 500 1156 A 56 56 0 0 1 560 1142" fill="none" stroke="#D8DEEC" stroke-width="3" opacity="0.45" stroke-linecap="round"/>
+        <path d="M 540 1128 L 568 1160 L 540 1178 L 512 1160 Z" fill="url(#kh2-ringMetalDark)"/>
+        <ellipse cx="540" cy="1256" rx="30" ry="10" fill="#000" opacity="0.4"/>
+        <line x1="390" y1="1460" x2="690" y2="1460" stroke="#8FA0C8" stroke-width="3" opacity="0.3"/>
       </svg>
     </div>
     <div class="fx" data-type="dust" data-n="10" data-color="150,160,180"></div>
   </section>
 
-  <!-- ============ KNOCKCAST: the same door and knocker warmly lit, a tall shadow of a figure rising stretched up the door ============ -->
+  <!-- ============ KNOCKCAST v2: the same door and knocker warmly lit, a tall shadow of a figure rising stretched up the door
+       (upgraded craft pass, Dec 2026) ============ -->
   <section class="scene" data-scene="knockcast" style="--ox:50%; --oy:62%;">
     <div class="layer l-back">
       <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
         <defs>
-          <linearGradient id="kc-wall" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#1C1206"/><stop offset="0.55" stop-color="#4A3414"/><stop offset="1" stop-color="#6E4A1E"/>
+          <linearGradient id="kc2-wall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1A1206"/><stop offset="0.42" stop-color="#4C3414"/><stop offset="0.68" stop-color="#8A5A26"/><stop offset="1" stop-color="#C9893E"/>
           </linearGradient>
-          <radialGradient id="kc-glow" cx="0.5" cy="0.36" r="0.4"><stop offset="0" stop-color="#FFDFA0" stop-opacity="0.5"/><stop offset="1" stop-color="#FFDFA0" stop-opacity="0"/></radialGradient>
+          <radialGradient id="kc2-glow" cx="0.5" cy="0.34" r="0.42"><stop offset="0" stop-color="#FFE3A4" stop-opacity="0.65"/><stop offset="0.6" stop-color="#FFC877" stop-opacity="0.18"/><stop offset="1" stop-color="#FFC877" stop-opacity="0"/></radialGradient>
         </defs>
-        <rect width="1080" height="1920" fill="url(#kc-wall)"/>
-        <rect width="1080" height="1920" fill="url(#kc-glow)"/>
+        <rect width="1080" height="1920" fill="url(#kc2-wall)"/>
+        <rect width="1080" height="1920" fill="url(#kc2-glow)"/>
       </svg>
       <div class="fx" data-type="motes" data-n="12" data-color="255,220,170"></div>
     </div>
     <div class="layer l-front">
       <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
         <defs>
-          <linearGradient id="kc-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E4A1E" stop-opacity="0.5"/><stop offset="1" stop-color="#140C04"/></linearGradient>
+          <linearGradient id="kc2-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E4A1E" stop-opacity="0.5"/><stop offset="1" stop-color="#140C04"/></linearGradient>
+          <linearGradient id="kc2-wood" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#1E1308"/><stop offset="0.18" stop-color="#3A2512"/><stop offset="0.5" stop-color="#52331A"/><stop offset="0.82" stop-color="#3A2512"/><stop offset="1" stop-color="#1E1308"/>
+          </linearGradient>
+          <linearGradient id="kc2-sheen" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F2CE8E" stop-opacity="0.22"/><stop offset="0.3" stop-color="#F2CE8E" stop-opacity="0.04"/><stop offset="1" stop-color="#000" stop-opacity="0.28"/>
+          </linearGradient>
+          <filter id="kc2-grain" x="-5%" y="-5%" width="110%" height="110%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.009 0.08" numOctaves="3" seed="7" result="n"/>
+            <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.9 0.9 0.9 0 0" result="grain"/>
+            <feComponentTransfer in="grain" result="grainSoft"><feFuncA type="linear" slope="0.22"/></feComponentTransfer>
+            <feComposite in="grainSoft" in2="SourceAlpha" operator="in" result="grainClipped"/>
+            <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="grainClipped"/></feMerge>
+          </filter>
+          <radialGradient id="kc2-ringMetal" cx="0.35" cy="0.3" r="0.75">
+            <stop offset="0" stop-color="#FCE9B8"/><stop offset="0.28" stop-color="#E8B968"/><stop offset="0.6" stop-color="#8A5A26"/><stop offset="1" stop-color="#3A2610"/>
+          </radialGradient>
+          <radialGradient id="kc2-ringMetalDark" cx="0.4" cy="0.35" r="0.7">
+            <stop offset="0" stop-color="#6E4A22"/><stop offset="0.6" stop-color="#3A2610"/><stop offset="1" stop-color="#1A1006"/>
+          </radialGradient>
+          <filter id="kc2-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="11"/></filter>
+          <linearGradient id="kc2-silGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1C140A" stop-opacity="0.82"/><stop offset="1" stop-color="#140D06" stop-opacity="0.7"/>
+          </linearGradient>
         </defs>
-        <path d="M 0 1500 L 1080 1500 L 1080 1920 L 0 1920 Z" fill="url(#kc-floor)"/>
-        <rect x="300" y="760" width="480" height="740" fill="#241A0E"/>
-        <g stroke="#160F08" stroke-width="3" opacity="0.6">
-          <line x1="360" y1="760" x2="360" y2="1500"/><line x1="540" y1="760" x2="540" y2="1500"/><line x1="720" y1="760" x2="720" y2="1500"/>
+        <path d="M 0 1480 C 300 1452 760 1468 1080 1452 L 1080 1920 L 0 1920 Z" fill="url(#kc2-floor)"/>
+        <!-- the risen shadow: a natural, soft-blurred head-and-shoulders bust (not the old
+             boxy flat silhouette), fully formed in the space above the door, then simply
+             continuing straight down to disappear behind the opaque door panel. -->
+        <g filter="url(#kc2-blur)" fill="url(#kc2-silGrad)">
+          <ellipse cx="540" cy="455" rx="66" ry="78"/>
+          <path d="M 512 520 L 568 520 L 578 572 L 502 572 Z"/>
+          <path d="M 502 572
+                   C 470 586, 400 616, 358 672
+                   C 330 710, 316 748, 316 800
+                   L 316 900 L 764 900 L 764 800
+                   C 764 748, 750 710, 722 672
+                   C 680 616, 610 586, 578 572
+                   Z"/>
         </g>
-        <rect x="300" y="760" width="480" height="740" fill="none" stroke="#120C06" stroke-width="10"/>
-        <g transform="translate(540 720) scale(1.0,1.65)" opacity="0.68">
-          <use href="#fig-raise" fill="#120C04"/>
+        <g filter="url(#kc2-grain)">
+          <rect x="300" y="760" width="480" height="740" fill="url(#kc2-wood)"/>
+          <rect x="300" y="760" width="480" height="740" fill="url(#kc2-sheen)"/>
         </g>
-        <ellipse cx="540" cy="1192" rx="54" ry="54" fill="none" stroke="#C9803E" filter="url(#glow8)" opacity="0.5" stroke-width="16"/>
-        <ellipse cx="540" cy="1192" rx="54" ry="54" fill="none" stroke="#3A2A18" stroke-width="14"/>
-        <ellipse cx="540" cy="1192" rx="54" ry="54" fill="none" stroke="#F2CE8E" stroke-width="3" opacity="0.8"/>
-        <path d="M 540 1130 L 566 1160 L 540 1176 L 514 1160 Z" fill="#342413"/>
-        <ellipse cx="540" cy="1260" rx="30" ry="10" fill="#000" opacity="0.4"/>
-        <line x1="390" y1="1460" x2="690" y2="1460" stroke="#F2CE8E" stroke-width="4" opacity="0.8"/>
+        <g stroke="#120B04" stroke-width="3" opacity="0.55">
+          <line x1="360" y1="770" x2="360" y2="1490"/><line x1="540" y1="770" x2="540" y2="1490"/><line x1="720" y1="770" x2="720" y2="1490"/>
+        </g>
+        <rect x="300" y="760" width="480" height="740" fill="none" stroke="#0A0603" stroke-width="10"/>
+        <circle cx="540" cy="1192" r="80" fill="#F2CE8E" filter="url(#glow8)" opacity="0.45"/>
+        <ellipse cx="540" cy="1192" rx="56" ry="56" fill="none" stroke="url(#kc2-ringMetalDark)" stroke-width="20"/>
+        <ellipse cx="540" cy="1192" rx="56" ry="56" fill="none" stroke="url(#kc2-ringMetal)" stroke-width="12"/>
+        <path d="M 500 1156 A 56 56 0 0 1 560 1142" fill="none" stroke="#FFF6DD" stroke-width="4" opacity="0.8" stroke-linecap="round"/>
+        <path d="M 540 1128 L 568 1160 L 540 1178 L 512 1160 Z" fill="url(#kc2-ringMetalDark)"/>
+        <path d="M 540 1128 L 568 1160 L 540 1178 L 512 1160 Z" fill="none" stroke="#E8B968" stroke-width="1.5" opacity="0.6"/>
+        <ellipse cx="540" cy="1256" rx="34" ry="11" fill="#000" opacity="0.4"/>
+        <line x1="390" y1="1460" x2="690" y2="1460" stroke="#F2D9A0" stroke-width="4" opacity="0.82"/>
+        <line x1="390" y1="1460" x2="690" y2="1460" stroke="#FFF3D2" stroke-width="10" opacity="0.18" filter="url(#glow8)"/>
       </svg>
     </div>
     <div class="fx" data-type="motes" data-n="16" data-color="255,220,170"></div>

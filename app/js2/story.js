@@ -96,7 +96,7 @@
       <div class="prose">${c.story.map((p) => time.test(p) ? `<p class="nn-time" data-tr>${esc(p)}</p>` : `<p data-tr>${esc(p).replace(/\*(.+?)\*/g, "<em>$1</em>")}</p>`).join("")}</div>
       <div style="display:flex;flex-direction:column;gap:14px"><span class="eyebrow amber">It has happened before</span>
         ${c.scripture.map((s) => `<blockquote class="scripture-box"><p data-tr>${esc(s.text)}</p><cite>${esc(s.ref)} · KJV</cite></blockquote>`).join("")}</div>
-      <div class="prose">${c.parallel.map((p) => `<p data-tr>${esc(p)}</p>`).join("")}</div>
+      <div class="prose">${c.parallel.map((p) => `<p data-tr>${esc(p).replace(/\*([^*]+)\*/g, "<em>$1</em>")}</p>`).join("")}</div>
       <p class="nn-q" data-tr>${esc(c.question)}</p>
       ${c.puzzle && W.puzzleCard ? W.puzzleCard("#/puzzle/story/" + c.slug, "Test what you read", "A word puzzle from the chapter and the Bible story it mirrors. Your answers write the summary.") : ""}
       ${c.next ? `<div class="nn-next"><span>Next</span><p class="serif" data-tr style="margin:0;font-size:17px;line-height:26px">${esc(c.next)}</p></div>` : ""}

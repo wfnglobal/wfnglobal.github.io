@@ -1,0 +1,17 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "Elijah sat down under a juniper tree and asked God to let him die.", "visual": "provheld" },
+    { "text": "While he slept, someone left a small cake and a jar of water at his head.", "visual": "provheld" },
+    { "text": "He ate, and slept, and woke to that same small meal — and a much bigger figure standing near it.", "visual": "provcast" },
+    { "text": "And after the fire a still small voice.", "visual": "provcast", "scripture": true },
+    { "text": "God didn't argue with his despair. He fed him first, then spoke so quietly Elijah had to go still to hear it.", "visual": "provcast" },
+    { "text": "If you're under your own tree today, let Him feed you before you explain yourself. In Jesus' name, amen.", "visual": "provcast" }
+  ],
+  "bold": "He fed him first",
+  "title": "Word and Faith Network",
+  "subtitle": "It Is Enough",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "An Object Study short film: the cake and cruse of water under Elijah's juniper tree in cool desert night, then warmly lit at dawn as a tall shadow of a mantled figure rises behind them — 1 Kings 19:3-13, Elijah fed before he was corrected."
+}

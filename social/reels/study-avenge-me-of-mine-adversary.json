@@ -1,0 +1,17 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "A widow knocked on a judge who feared no one and owed her nothing.", "visual": "knockheld" },
+    { "text": "Night after night, the same shut door — and only a small shadow at her feet.", "visual": "knockheld" },
+    { "text": "Then the door caught light, and what rose up behind it was bigger than her case.", "visual": "knockcast" },
+    { "text": "And shall not God avenge his own elect, which cry day and night unto him, though he bear long with them?", "visual": "knockcast", "scripture": true },
+    { "text": "He was never as unmoved as that judge. He was already rising before she knocked.", "visual": "knockcast" },
+    { "text": "Keep knocking. Lord, for every prayer we've grown tired of praying — don't let us stop. In Jesus' name, amen.", "visual": "knockcast" }
+  ],
+  "bold": "He was already rising before she knocked",
+  "title": "Word and Faith Network",
+  "subtitle": "Avenge Me of Mine Adversary",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "An Object Study short film: a door and its iron ring-knocker in cold night light, then warmly lit at dawn as a tall shadow of a rising figure stretches up the door behind it — Luke 18:1-8, the parable of the persistent widow and the unjust judge."
+}

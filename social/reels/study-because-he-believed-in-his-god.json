@@ -1,0 +1,17 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "They sealed Daniel into a den of lions with the king's own signet ring.", "visual": "sealheld" },
+    { "text": "All night the stone sat cold and silent, exactly where they left it.", "visual": "sealheld" },
+    { "text": "By morning the same stone was lit gold — and something massive stood calm just above it.", "visual": "sealcast" },
+    { "text": "My God hath sent his angel, and hath shut the lions' mouths, that they have not hurt me.", "visual": "sealcast", "scripture": true },
+    { "text": "No manner of hurt was found upon him, because he believed in his God.", "visual": "sealcast" },
+    { "text": "Keep kneeling toward your window. The angel is already standing by. In Jesus' name, amen.", "visual": "sealcast" }
+  ],
+  "bold": "The angel is already standing by",
+  "title": "Word and Faith Network",
+  "subtitle": "Because He Believed in His God",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "An Object Study short film: a stone sealed with the king's signet in cold moonlight, then warmly lit at dawn as a calm lion's-head shadow rests shut above it — Daniel 6, Daniel delivered from the lions' den."
+}

@@ -110,7 +110,15 @@ jobs:
             [ -z "$f" ] && continue
             base="social/posts/$(basename "$f" .json)"
             echo "::group::Rendering $f"
-            node social/generate-reel.js "$f" "$base"
+            # </dev/null: generate-reel.js shells out to ffmpeg, which (without
+            # -nostdin) reads an interactive command console from whatever
+            # stdin it inherits - including this loop's own `files` list, via
+            # the heredoc below. That silently steals later lines meant for
+            # this loop's `read -r f` and makes it look like a single-file
+            # push even when several reels were added in one commit (as with
+            # the Object Study batch). Belt-and-suspenders on top of the
+            # -nostdin fix in generate-reel.js's own ffmpeg calls.
+            node social/generate-reel.js "$f" "$base" </dev/null
             echo "::endgroup::"
             BASES="${BASES}${base}"$'\n'
           done <<< "${{ steps.find.outputs.files }}"

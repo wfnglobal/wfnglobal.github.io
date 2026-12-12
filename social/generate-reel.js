@@ -251,7 +251,7 @@ async function main() {
     // typical narration pace, so a template can be previewed end to end
     // without spending TTS credits. Never used by the real workflow.
     const est = speechText.length / 14 + lines.length * 0.5;
-    execFileSync("ffmpeg", ["-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", est.toFixed(2), "-c:a", "libmp3lame", "-q:a", "6", audioPath], { stdio: "ignore" });
+    execFileSync("ffmpeg", ["-y", "-nostdin", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", est.toFixed(2), "-c:a", "libmp3lame", "-q:a", "6", audioPath], { stdio: "ignore" });
   } else if (provider === "azure") {
     const azureVoice = pickAzureVoice(content);
     const azureVoiceFallback = pickAzureVoiceFallback(content);
@@ -571,6 +571,7 @@ async function main() {
     "ffmpeg",
     [
       "-y",
+      "-nostdin",
       "-i", rawVideoPath,
       "-i", audioPath,
       ...(sfxPath ? ["-i", sfxPath] : []),
@@ -606,7 +607,7 @@ async function main() {
   // Instagram Reel cover image.
   execFileSync(
     "ffmpeg",
-    ["-y", "-ss", String(INTRO_DURATION + (isScenes ? 4 : 1.5)), "-i", finalMp4, "-frames:v", "1", "-update", "1", coverPng],
+    ["-y", "-nostdin", "-ss", String(INTRO_DURATION + (isScenes ? 4 : 1.5)), "-i", finalMp4, "-frames:v", "1", "-update", "1", coverPng],
     { stdio: "inherit" }
   );
 

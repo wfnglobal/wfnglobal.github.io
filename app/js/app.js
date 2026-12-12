@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength.", ref: "Nehemiah 8:10" },
     { text: "Strengthen ye the weak hands, and confirm the feeble knees. Say to them that are of a fearful heart, Be strong, fear not: behold, your God will come with vengeance, even God with a recompence; he will come and save you.", ref: "Isaiah 35:3-4" },
     { text: "My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever.", ref: "Psalm 73:26" },
     { text: "I am the LORD your God, which brought you forth out of the land of Egypt, that ye should not be their bondmen; and I have broken the bands of your yoke, and made you go upright.", ref: "Leviticus 26:13" },
@@ -115,21 +116,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that my hands are lifted, and they will not come down!",
-      "When my hands are up, Amalek loses ground!",
-      "The battle in the valley is decided on the hill, and I am on the hill with the rod of God!",
+      "Father, I declare today that my joy is not in the field, my joy is in the LORD!",
+      "Although the fig tree does not blossom, yet I will rejoice!",
+      "Although the stall is empty, I will joy in the God of my salvation!",
       "",
-      "My arms may be heavy, but I am not disqualified!",
-      "God has put a stone under me, and I will rest without quitting!",
-      "He has sent my Aaron and my Hur, and I am not standing alone!",
+      "I will not let my circumstances tell me how to feel!",
+      "I name every empty branch, and I still say yet!",
+      "My praise does not wait for the harvest, my praise brings God into the harvest!",
       "",
-      "Weak hands are strengthened and feeble knees are confirmed in my house!",
-      "Jesus ever lives to intercede for me, and His hands never get heavy!",
-      "My hands are steady until the going down of the sun!",
+      "The joy of the LORD is my strength, and my strength will not fail!",
+      "God is giving me hinds' feet, and I will not slip on this mountain!",
+      "I am walking on my high places, and my bare season is becoming a song!",
       "",
-      "Save this. Speak it over your house today. Your hands are held, the LORD is your banner, and Amalek does not win this fight! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. The field may be bare, but your God is not, and joy is your strength! In Jesus' mighty name, amen!"
     ],
-    ref: "Exodus 17:11-12, 15; Isaiah 35:3"
+    ref: "Habakkuk 3:17-19; Nehemiah 8:10"
   };
 
 
@@ -204,6 +205,7 @@
 
 
   const SERMONS = [
+    { slug: "yet-i-will-rejoice", title: "Yet I Will Rejoice", ref: "Habakkuk 3:17-18", date: "December 12, 2026", excerpt: "Habakkuk could see Babylon coming, and he listed everything he was about to lose: the figs, the grapes, the olives, the harvest, the flocks, the herds. Then he wrote one word that turned the whole prayer around. Yet. Yet I will rejoice in the LORD. Joy that waits for the harvest is just weather. Joy in the God of your salvation is a decision." },
     { slug: "his-hands-were-steady", title: "His Hands Were Steady", ref: "Exodus 17:11-12", date: "December 11, 2026", excerpt: "Joshua fought in the valley, but the battle was decided on the hill. Every time Moses' arms came down, Amalek prevailed, and Moses' arms were heavy. So Aaron and Hur put a stone under him and held up his hands, one on each side, and they stayed steady until the going down of the sun." },
     { slug: "we-faint-not", title: "We Faint Not", ref: "2 Corinthians 4:16-18", date: "December 10, 2026", excerpt: "Paul had been whipped five times, stoned once and shipwrecked three times, and he still called it light affliction. Not because it didn't hurt, but because he had put it on a scale next to eternity. Your outward man may be wearing out, but your inward man is being renewed day by day. We faint not." },
     { slug: "made-straight", title: "Made Straight", ref: "Luke 13:11-13", date: "December 9, 2026", excerpt: "Eighteen years bent double, staring at the synagogue floor, she could not lift herself an inch. She never asked for anything. Jesus saw her anyway, called her out of the crowd, said one sentence and laid His hands on her, and immediately she was made straight." },

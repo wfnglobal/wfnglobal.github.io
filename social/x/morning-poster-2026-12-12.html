@@ -1,0 +1,150 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning, December 12, 2026: Pursue, Overtake, Recover All (a harvest field at sunrise, the sheaves standing gathered, the plowman's furrows running to the sun). -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#1F1420;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#1F1420;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(40,18,30,0.55); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:842px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#F6CF7E;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:86px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFFBEA 0%,#FFEBB0 30%,#F8C562 64%,#EE9A4E 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,214,140,0.38)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFE09A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:24px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F6CF7E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#21163A"/><stop offset="0.1" stop-color="#4A2A57"/><stop offset="0.2" stop-color="#A3506A"/><stop offset="0.29" stop-color="#E98A6A"/><stop offset="0.36" stop-color="#FFC98A"/><stop offset="0.41" stop-color="#FFF1CF"/><stop offset="0.42" stop-color="#B8742E"/><stop offset="1" stop-color="#1F1420"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFFF4"/><stop offset="0.2" stop-color="#FFEAB8" stop-opacity="0.85"/><stop offset="0.55" stop-color="#F7A56E" stop-opacity="0.3"/><stop offset="1" stop-color="#E8706A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2BE62"/><stop offset="0.25" stop-color="#C98A35"/><stop offset="0.7" stop-color="#7A4A22"/><stop offset="1" stop-color="#2E1B1C"/></linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6D8"/><stop offset="0.5" stop-color="#FFD99A" stop-opacity="0.75"/><stop offset="1" stop-color="#E9A35E" stop-opacity="0.15"/></linearGradient>
+    <linearGradient id="sheaf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A5424"/><stop offset="0.55" stop-color="#E4AE55"/><stop offset="1" stop-color="#FFE3A0"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F1420" stop-opacity="0"/><stop offset="1" stop-color="#1F1420"/></linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <!-- soft dawn clouds -->
+  <g opacity="0.55" filter="url(#soft)">
+    <ellipse cx="230" cy="330" rx="210" ry="16" fill="#FFB38A"/>
+    <ellipse cx="860" cy="290" rx="240" ry="14" fill="#FFA88A"/>
+    <ellipse cx="700" cy="400" rx="170" ry="10" fill="#FFD2A0"/>
+    <ellipse cx="330" cy="450" rx="150" ry="9" fill="#FFE0B0"/>
+  </g>
+  <g id="rays"></g>
+  <circle cx="540" cy="552" r="560" fill="url(#glow)"/>
+  <!-- the sun, rising over the harvest -->
+  <circle cx="540" cy="552" r="104" fill="#FFFBEA" opacity="0.95" filter="url(#soft)"/>
+  <circle cx="540" cy="552" r="80" fill="#FFFFF8"/>
+  <!-- far tree line and hills -->
+  <path d="M0 550 C120 530 230 538 340 550 C420 558 480 560 540 560 C620 560 700 540 820 534 C940 528 1020 540 1080 546 L1080 610 L0 610Z" fill="#7A3E4E" opacity="0.75"/>
+  <!-- the field -->
+  <path d="M0 562 C220 556 400 560 540 560 C700 560 880 556 1080 562 L1080 1350 L0 1350Z" fill="url(#field)"/>
+  <g id="furrows"></g>
+  <!-- the path through the field, straight to the sun -->
+  <path d="M532 560 L548 560 L790 900 L290 900Z" fill="url(#path)"/>
+  <g id="sheaves"></g>
+  <g id="glints"></g>
+  <rect y="760" width="1080" height="90" fill="url(#fade)"/>
+  <rect y="849" width="1080" height="501" fill="#1F1420"/>
+</svg>
+
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">1 Samuel 30:8 &middot; Recover All</div>
+  <h1>Pursue. Overtake.<em>Recover it all.</em></h1>
+  <p class="sub">Double for your trouble, the thief paying back sevenfold, the plowman overtaking the reaper: what this week took, go and take back. <b>Pray it before you step out.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;Pursue: for thou shalt surely overtake them, and without fail recover all.&rdquo;<span>1 Samuel 30:8</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1212; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const SX = 540, SY = 552, HZ = 560;
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 45; i++) el("circle", { cx: r() * 1080, cy: r() * 200, r: (r() * 1.1 + 0.3).toFixed(2), fill: "#FFF0F4", opacity: (0.08 + r() * 0.4).toFixed(2) }, st);
+  const ra = document.getElementById("rays");
+  for (let i = 0; i < 36; i++) { const a = Math.PI * 1.02 + (i + 0.5) / 36 * Math.PI * 0.96;
+    el("path", { d: `M${SX} ${SY} L${(SX + Math.cos(a) * 1000).toFixed(0)} ${(SY + Math.sin(a) * 1000).toFixed(0)}`, stroke: "#FFF1D6", "stroke-width": (1.4 + r() * 4).toFixed(1), opacity: (0.04 + r() * 0.1).toFixed(2), fill: "none" }, ra); }
+  // furrows / rows of standing grain converging on the sun
+  const fu = document.getElementById("furrows");
+  for (let i = -22; i <= 22; i++) { if (Math.abs(i) < 2) continue;
+    const xb = SX + i * 70;
+    el("path", { d: `M${SX + i * 0.6} ${HZ} L${xb} 900`, stroke: i % 2 ? "#5E3518" : "#FFD48A", "stroke-width": i % 2 ? 2.2 : 1.2, opacity: i % 2 ? 0.45 : 0.35, fill: "none" }, fu); }
+  // stubble glints across the field (perspective: denser and smaller near horizon)
+  const gl = document.getElementById("glints");
+  for (let i = 0; i < 260; i++) { const t = Math.pow(r(), 1.6), y = HZ + 6 + t * 290, x = r() * 1080;
+    if (Math.abs(x - SX) < 30 + t * 220) continue;
+    const h = 2 + t * 12; el("path", { d: `M${x.toFixed(1)} ${y.toFixed(1)} l${(r() * 2 - 1).toFixed(1)} ${(-h).toFixed(1)}`, stroke: "#FFE7AE", "stroke-width": (0.6 + t * 1.4).toFixed(1), opacity: (0.25 + r() * 0.35).toFixed(2), "stroke-linecap": "round" }, gl); }
+  // sheaves: gathered, standing, lit from the sun side
+  const sh = document.getElementById("sheaves");
+  function sheaf(x, y, k) {
+    const g = el("g", { transform: `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${k.toFixed(3)})` }, sh);
+    const lit = x < SX ? 1 : -1;
+    el("ellipse", { cx: -lit * 22, cy: 2, rx: 46, ry: 6, fill: "#2A1712", opacity: 0.45 }, g);
+    // body of stalks: wide at foot, tied at waist, fanning heads
+    el("path", { d: "M-30 0 C-22 -30 -10 -48 -8 -62 L8 -62 C10 -48 22 -30 30 0Z", fill: "url(#sheaf)", transform: lit < 0 ? "scale(-1 1)" : "" }, g);
+    for (let j = -6; j <= 6; j++) {
+      el("path", { d: `M${j * 1.2} -60 Q${j * 3} -80 ${j * 5.2} ${-98 - (6 - Math.abs(j)) * 2.2}`, stroke: "#E7B45C", "stroke-width": 2.4, fill: "none", "stroke-linecap": "round" }, g);
+      el("ellipse", { cx: j * 5.2, cy: -104 - (6 - Math.abs(j)) * 2.2, rx: 3.2, ry: 8, transform: `rotate(${j * 8} ${j * 5.2} ${-104 - (6 - Math.abs(j)) * 2.2})`, fill: Math.abs(j) < 3 ? "#FFE9AE" : "#F3C26A" }, g);
+    }
+    el("path", { d: "M-10 -58 L10 -58", stroke: "#7A4520", "stroke-width": 5, "stroke-linecap": "round" }, g);
+    el("path", { d: "M-10 -58 L10 -58", stroke: "#FFE2A0", "stroke-width": 1.4, "stroke-linecap": "round", opacity: 0.8 }, g);
+    el("path", { d: `M${lit * 4} -56 C${lit * 12} -34 ${lit * 20} -16 ${lit * 26} -2`, stroke: "#FFF2C8", "stroke-width": 2, fill: "none", opacity: 0.7 }, g);
+  }
+  // rows of sheaves receding toward the sun, both sides of the path
+  const rows = [[596, 0.4], [636, 0.55], [690, 0.74], [760, 0.98], [836, 1.24]];
+  rows.forEach(([y, k], ri) => {
+    const n = 3 + Math.floor(ri / 2);
+    for (let side of [-1, 1]) for (let j = 0; j < n; j++) {
+      const spread = (y - HZ) / (900 - HZ);
+      const x = SX + side * (100 + spread * 300 + (j + (ri % 2) * 0.5) * (80 + spread * 440)) + (r() - 0.5) * 10;
+      if (x < 60 || x > 1020) continue;
+      sheaf(x, y, k);
+    }
+  });
+</script>
+</div></body></html>

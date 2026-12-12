@@ -1611,3 +1611,148 @@ What didn't open this year isn't proof nothing ever will. Some doors stay shut o
 Lord, as this year ends, swing open the doors 2026 couldn't — and give me grace for the adversaries still standing by them.
 
 Reply with the door you're believing God to open in 2027.
+
+## December 12
+
+### Morning (6-8am): Rest — Saturday, no alarm, but Monday's already looping
+
+6:52am, Saturday, no alarm — and you're already rehearsing Monday's meeting. Your body got the day off. Your mind didn't get the memo.
+
+"When I remember thee upon my bed, and meditate on thee in the night watches." — Psalm 63:6
+
+Pray: Lord, give my mind what my calendar already gave my body today.
+
+Reply "still running" if your weekends haven't felt like rest lately.
+
+### Midday (12-1pm): Family — The grocery list that became the whole family's Christmas dinner
+
+"Just milk and bread" turned into the whole family's Christmas dinner list, on the back of a receipt, in a cart that filled faster than the budget did.
+
+"She riseth also while it is yet night, and giveth meat to her household." — Proverbs 31:15
+
+Nobody thanked you for the planning. He saw every bit of it.
+
+Tag the one quietly doing the holiday math for everybody else.
+
+### Evening (8-9pm): Grief — The gift bought in July
+
+You bought this gift back in July, before anything happened. Found it today wrapping everyone else's. Almost put it back in the bag — then remembered some names get to stay on the list a little longer.
+
+"We are confident, I say, and willing rather to be absent from the body, and to be present with the Lord." — 2 Corinthians 5:8
+
+They're not missing this Christmas. Just not having it here.
+
+### 1. Prayer life: A Saturday-night prayer to pray along with
+
+A prayer for tonight — pray it exactly as it is:
+
+Lord, today had more running around, more people, more noise in my own head than I planned for. Before I sleep, quiet all of it. Remind me nothing I carried today was too heavy for You to hold too. Meet me again in the morning. In Jesus' name, amen.
+
+Say it again if you need to. 🙏
+
+### 2. Comfort (pure shoulder, no verse): "I'm good" to everyone who asked today
+
+You've told everyone who asked today that you're good. You don't have to say it here.
+
+If today was heavier than it looked from the outside, I see that. You don't have to have an explanation ready. You don't have to perform — not even in this reply.
+
+Whatever it is, you're not carrying it by yourself tonight.
+
+### 3. Prayer life (explicit prayer nudge): Told three people you're praying for them today
+
+You told three different people "praying for you" today. Here's the One you haven't said it to yet.
+
+Stop scrolling for ten seconds. Say it to Him too — out loud, wherever you're sitting right now.
+
+He's not waiting for better words than that. Just start talking.
+
+### 4. Family (humor): The 5-minute-42-second family voice note
+
+The family voice note just hit 5 minutes 42 seconds. It has a cold open, a plot twist at the 3-minute mark, and somehow name-drops two cousins who left the group chat in 2021.
+
+Tag the relative whose voice notes deserve their own podcast feed. 😂
+
+### 5. Career/Hope: Three weeks since "we'll be in touch"
+
+Three weeks since "we'll be in touch," and you've refreshed your inbox more times today than you'd ever admit out loud. The silence isn't their final answer. It isn't God's either.
+
+"...the LORD will again rejoice over thee for good, as he rejoiced over thy fathers." — Deuteronomy 30:9
+
+Reply "still believing" if you're still waiting on a yes somewhere.
+
+### 6. Money: The big Saturday shop at the card reader
+
+You held your breath at the card reader during the big Saturday shop, waiting for the little screen like it was a verdict. It said approved. It usually does.
+
+"Wealth gotten by vanity shall be diminished: but he that gathereth by labour shall increase." — Proverbs 13:11
+
+Pray: Lord, stretch what's in my hand and steady what's still ahead this month.
+
+Type "stretching it" if December math is tight on your end too.
+
+### 7. Marriage: The coffee made just right, no apology said out loud
+
+Nobody apologized out loud this morning. He just made the coffee exactly how you like it, no comment, like last night never happened.
+
+"Hatred stirreth up strifes: but love covereth all sins." — Proverbs 10:12
+
+Tag the one who makes peace without ever making you say sorry first.
+
+### 8. Singleness: Every "+1" line on the holiday invites
+
+Every holiday invite this week has a "+1" line. Yours just has your name, alone, in its own little box.
+
+"Even unto them will I give... a place and a name better than of sons and of daughters: I will give them an everlasting name, that shall not be cut off." — Isaiah 56:5
+
+Repost if your name alone is still a whole, complete guest list.
+
+### 9. Health: "Let's just monitor it," a month ago
+
+The doctor said "let's just monitor it" a month ago. You're still the only one actually watching.
+
+"O Lord, by these things men live, and in all these things is the life of my spirit: so wilt thou recover me, and make me to live." — Isaiah 38:16
+
+Book the follow-up this week. Prayer and the doctor's office are on the same team.
+
+### 10. Living abroad: The Christmas market back home, on your feed, on a work Saturday
+
+Your feed is full of the Christmas market back home right now. You're clocking into a Saturday shift somewhere nobody knows what that market even smells like.
+
+"...they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us." — Acts 17:27
+
+Reply with the smell, sound or dish you miss most this December.
+
+### 11. Waiting: Tracking says "delivered," but it never arrived
+
+The tracking says "delivered." It's been three days. Whatever you were waiting on still isn't on your doorstep.
+
+"Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time." — 1 Peter 5:6
+
+Type "in due time" if you're trusting a timeline you can't see right now.
+
+### 12. Purpose: The "someday" Pinterest board, open again
+
+You still open that "someday" Pinterest board every December — the business plan, the course, the move you keep saving pins for and never starting.
+
+"Where there is no vision, the people perish." — Proverbs 29:18
+
+Reply with the "someday" you're finally ready to make a "this year."
+
+### 13. Friendship: Meant to call her back two weeks ago
+
+You've meant to call her back for two weeks. She's probably said the same about you. Both just as tired, both still thinking of the other.
+
+"Faithful are the wounds of a friend; but the kisses of an enemy are deceitful." — Proverbs 27:6
+
+Tag the friend you owe a call — and actually make it today.
+
+### 14. Engagement: Poll — 19 days left in 2026
+
+19 days left in 2026. What's the one thing you're still trusting God for before the year ends?
+
+🙏 Healing
+💰 Provision
+❤️ Restoration
+🚪 A door to open
+
+Vote, then tell us the story behind it in the replies.

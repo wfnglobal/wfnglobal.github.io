@@ -826,4 +826,46 @@ also in `social/samples/x-growth-daily-2026-12.md`.
 | 9 | Journey mercies: Every road, flight and last-minute bus home this December | Proverbs 3:23 |
 | 10 | Open doors for the New Year: What didn't open this year isn't proof nothing ever will | 1 Corinthians 16:9 |
 
+## December 12, 2026
+
+14 posts today (3 anchors + 11 more), a Saturday (today's sermon is Habakkuk
+3:17-18, Yet I Will Rejoice; yesterday's sermon used Exodus 17:11-12 and
+yesterday's study used Luke 18:1-8/Luke 11:5-10/Galatians 6:9; this morning's
+Command-the-Morning post used 1 Samuel 30:8/19 and tonight's Fire Prayer uses
+Psalm 37:24), continuing the daily volume standard ("I insisted on at least
+10 content posts a day") with a deliberate mix of formats — a pure prayer, a
+pure comfort/shoulder post, an explicit prayer nudge, a humor post, and a
+spread across rest, family, grief, career/hope, money, marriage, singleness,
+health, living abroad, waiting, purpose and friendship — so nothing repeats
+the "Fear says / Faith says / God says" or hook-verse-Pray-save shape back
+to back, and nothing echoes today's or yesterday's sermon/study/morning/
+fire-prayer verses (Habakkuk 3:17-18, Exodus 17:11-12, Luke 18:1-8, Luke
+18:7, Luke 11:5-10, Galatians 6:9, 1 Samuel 30:8, 1 Samuel 30:19, Psalm
+37:24). Every verse below was checked against app/, social/, articles/ and
+library/ and had zero prior hits; live KJV wording verification was blocked
+(the fetch tool's permission request could not be answered in this
+unattended scheduled run), so all twelve are confirmed instead from
+well-established standard KJV text, the same fallback used on December 8,
+10 and 11. Full post text also in `social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Rest: Saturday, no alarm, but Monday's already looping | Psalm 63:6 |
+| Midday | Family: The grocery list that became the whole family's Christmas dinner | Proverbs 31:15 |
+| Evening | Grief: The gift bought in July | 2 Corinthians 5:8 |
+| 1 | Prayer life: A Saturday-night prayer to pray along with | (none: the post is the prayer itself) |
+| 2 | Comfort (pure shoulder, no verse): "I'm good" to everyone who asked today | (none: comfort only) |
+| 3 | Prayer life (explicit prayer nudge): Told three people you're praying for them today | (none: prayer nudge) |
+| 4 | Family (humor): The 5-minute-42-second family voice note | (none: humor, tag) |
+| 5 | Career/Hope: Three weeks since "we'll be in touch" | Deuteronomy 30:9 |
+| 6 | Money: The big Saturday shop at the card reader | Proverbs 13:11 |
+| 7 | Marriage: The coffee made just right, no apology said out loud | Proverbs 10:12 |
+| 8 | Singleness: Every "+1" line on the holiday invites | Isaiah 56:5 |
+| 9 | Health: "Let's just monitor it," a month ago | Isaiah 38:16 |
+| 10 | Living abroad: The Christmas market back home, on your feed, on a work Saturday | Acts 17:27 |
+| 11 | Waiting: Tracking says "delivered," but it never arrived | 1 Peter 5:6 |
+| 12 | Purpose: The "someday" Pinterest board, open again | Proverbs 29:18 |
+| 13 | Friendship: Meant to call her back two weeks ago | Proverbs 27:6 |
+| 14 | Engagement: Poll — 19 days left in 2026 | (none: X poll) |
+
 <!-- Next batch appends below this line. Keep the table format. -->

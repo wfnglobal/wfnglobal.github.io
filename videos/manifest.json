@@ -1,5 +1,32 @@
 [
   {
+    "id": "study-avenge-me-of-mine-adversary",
+    "date": "2026-12-12",
+    "title": "Avenge Me of Mine Adversary",
+    "description": "An Object Study short film on Luke 18:1-8: a door and its iron ring-knocker lit in cold night light, then warmly lit at dawn as a tall shadow of a rising figure stretches up the door behind it — the parable of the persistent widow and the unjust judge.",
+    "style": "object-study",
+    "videoUrl": "/social/posts/study-avenge-me-of-mine-adversary.mp4",
+    "posterUrl": "/social/posts/study-avenge-me-of-mine-adversary.cover.png"
+  },
+  {
+    "id": "study-it-is-enough",
+    "date": "2026-12-12",
+    "title": "It Is Enough",
+    "description": "An Object Study short film on 1 Kings 19:3-13: the cake and cruse of water under Elijah's juniper tree in cool desert night, then warmly lit at dawn as a tall shadow of a mantled figure rises behind them — Elijah fed before he was corrected.",
+    "style": "object-study",
+    "videoUrl": "/social/posts/study-it-is-enough.mp4",
+    "posterUrl": "/social/posts/study-it-is-enough.cover.png"
+  },
+  {
+    "id": "study-because-he-believed-in-his-god",
+    "date": "2026-12-12",
+    "title": "Because He Believed in His God",
+    "description": "An Object Study short film on Daniel 6: a stone sealed with the king's signet in cold moonlight, then warmly lit at dawn as a calm lion's-head shadow rests shut above it — Daniel delivered from the lions' den.",
+    "style": "object-study",
+    "videoUrl": "/social/posts/study-because-he-believed-in-his-god.mp4",
+    "posterUrl": "/social/posts/study-because-he-believed-in-his-god.cover.png"
+  },
+  {
     "id": "reel-2026-12-12",
     "date": "2026-12-12",
     "title": "Yet I Will Rejoice",

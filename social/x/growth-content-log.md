@@ -868,4 +868,44 @@ well-established standard KJV text, the same fallback used on December 8,
 | 13 | Friendship: Meant to call her back two weeks ago | Proverbs 27:6 |
 | 14 | Engagement: Poll — 19 days left in 2026 | (none: X poll) |
 
+## December 12, 2026 — format change: declarative style is now the standing daily default
+
+Oladapo rejected today's earlier 14-post batch (the hook-scene/Pray/CTA format used since
+Nov 19) as not reflecting WFN's identity as a prayer, Bible study and faith page, and asked
+for the Dec 11 "year-end prayer/declaration batch" style (relatable scene → KJV verse →
+first-person declaration/decree → one-tap CTA) to become the permanent daily default
+instead. Two drafts were shown and declined before this one: draft 1 leaned too close to
+generic prosperity "declare and decree" requests (healing, financial breakthrough, wisdom,
+marriage-fixing, generational-curse-breaking, harvest); draft 2 overcorrected into a single
+repeated note ("this hardship is temporary, change is coming") across all 10 posts. This
+third batch — approved — mixes love for the lonely, congratulations/celebration, prosperity,
+family, friendship, acknowledgement of Jesus, purpose, rest for the exhausted, and God's
+faithfulness, so the daily mix doesn't over-index on any one mood. Going forward, **every
+daily batch defaults to this declarative format and this breadth of mood**, not the old
+everyday-moment-hook format and not narrowed to a single theme. Every verse below was
+checked against app/, social/, articles/ and library/ and had zero prior hits, including
+against the verses shown earlier in this same conversation in the two declined drafts
+(treated as used even though never published, per the usual rule). Live KJV wording
+verification was blocked in this unattended run; wording is confirmed from well-established
+standard KJV text. Full post text also in `social/samples/x-growth-daily-2026-12.md`.
+
+| # | Theme: Topic | Verse |
+| --- | --- | --- |
+| 1 | God's love for the lonely | 1 John 4:16 |
+| 2 | Congratulations/celebration | Genesis 12:2 |
+| 3 | Prosperity/increase | Psalm 115:14 |
+| 4 | Family blessing | Psalm 112:2 |
+| 5 | Friendship/chosen | Isaiah 41:9 |
+| 6 | Acknowledgement of Jesus | Ephesians 1:11 |
+| 7 | Strength for the long road | Psalm 84:5 |
+| 8 | Made on purpose | Isaiah 43:7 |
+| 9 | Rest for the exhausted (the empty tank) | Isaiah 28:12 |
+| 10 | God's faithfulness | 1 Samuel 12:22 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
+<!-- STANDING FORMAT NOTE (set Dec 12, 2026): the daily default is now the declarative
+format above (scene → verse → first-person declaration → CTA), mixed across love,
+celebration, prosperity, family, friendship, acknowledgement of Jesus, purpose, rest and
+faithfulness — not narrowed to any single mood, and not the old hook-scene/Pray/CTA shape
+used Nov 19 - Dec 12. See the scheduled task's own prompt for the full instruction. -->
+

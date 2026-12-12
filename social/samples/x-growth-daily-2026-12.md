@@ -1756,3 +1756,110 @@ Tag the friend you owe a call — and actually make it today.
 🚪 A door to open
 
 Vote, then tell us the story behind it in the replies.
+
+## December 12 — declarative style batch (10, new standing daily default)
+
+Replaces the hook-scene/Pray/CTA format used since Nov 19. Approved after two declined drafts
+(see growth-content-log.md for what didn't land and why). Structure: a relatable scene, a KJV
+verse, a first-person declaration/decree, a one-tap CTA — mixed across mood so no single note
+(hardship, prosperity, etc.) dominates a batch.
+
+### 1. God's love for the lonely
+
+You could be in a room full of people tonight and still feel like the loneliest person in it. Nobody's checked on you in a while, and you've stopped expecting them to.
+
+"God is love; and he that dwelleth in love dwelleth in God, and God in him." — 1 John 4:16
+
+Lord, remind me tonight that I'm not invisible to You. I dwell in Your love, even on the nights I feel forgotten by everyone else.
+
+Reply "I am loved" if you needed to hear this tonight.
+
+### 2. Congratulations/celebration
+
+Somebody reading this just got the promotion, the baby, the ring, the offer letter, the admission — and has been quietly waiting for someone to actually celebrate with them.
+
+"...I will bless thee, and make thy name great; and thou shalt be a blessing." — Genesis 12:2
+
+If this is you — congratulations. What God started in you isn't stopping here.
+
+Reply with what you're celebrating this week. We're celebrating with you.
+
+### 3. Prosperity/increase
+
+You've watched other people's accounts grow while yours stayed the same for what feels like forever.
+
+"The LORD shall increase you more and more, you and your children." — Psalm 115:14
+
+I receive increase — not borrowed, not stolen, not somebody else's. Mine, and my children's after me.
+
+Type "increase" if you're believing God for more, not less, going into the new year.
+
+### 4. Family blessing
+
+You pray for your household more than you talk about it — the ones who've drifted from church, the ones carrying things they haven't told you.
+
+"His seed shall be mighty upon earth: the generation of the upright shall be blessed." — Psalm 112:2
+
+I declare blessing over my family line — the ones walking with God, and the ones I'm still praying will come back.
+
+Tag or reply with the name of the family member you're believing for.
+
+### 5. Friendship/chosen
+
+You've been the one reaching out first in every friendship for so long, you've started to wonder if you're actually wanted or just tolerated.
+
+"...I have chosen thee, and not cast thee away." — Isaiah 41:9
+
+Whatever people have made me feel, God has already settled it: I am chosen, not cast away.
+
+Reply "chosen" if that's the word you needed today.
+
+### 6. Acknowledgement of Jesus
+
+Nothing this year has gone according to your plan — but your life was never meant to run on your plan alone.
+
+"In whom also we have obtained an inheritance, being predestinated according to the purpose of him who worketh all things after the counsel of his own will." — Ephesians 1:11
+
+Lord Jesus, my inheritance is in You, not in how this year turned out. Work all things after Your counsel, not mine.
+
+Type "in Him" if your trust is in Jesus more than in your own plans.
+
+### 7. Strength for the long road
+
+The dream has taken longer than anyone warned you it would, and the road's gone through more valleys than mountains.
+
+"Blessed is the man whose strength is in thee; in whose heart are the ways of them." — Psalm 84:5
+
+My strength isn't in how far I've come. It's in You. I'll keep walking because You're the one holding the map.
+
+Reply "still walking" if you haven't quit on the dream, even on the slow days.
+
+### 8. Made on purpose
+
+Some days you wonder if you're just filling space — showing up, getting through it, nothing more.
+
+"...I have created him for my glory, I have formed him; yea, I have made him." — Isaiah 43:7
+
+I was not an accident or an afterthought. God formed me on purpose, for a purpose.
+
+Repost if you needed reminding today that you were made on purpose.
+
+### 9. Rest for the exhausted (the empty tank)
+
+You've been running on fumes for weeks — showing up for everyone, praying on the move, never actually stopping.
+
+"This is the rest wherewith ye may cause the weary to rest; and this is the refreshing." — Isaiah 28:12
+
+Lord, I'm not asking for more hours in the day. I'm asking for the refreshing only You give.
+
+Type "refresh me" if your tank's been running on empty.
+
+### 10. God's faithfulness
+
+You keep waiting for the moment God finally gives up on you the way you've half-expected people to.
+
+"For the LORD will not forsake his people for his great name's sake." — 1 Samuel 12:22
+
+God is not done with me because of who He is, not because of how well I've performed.
+
+Reply "He hasn't let go" if you needed that reminder today.

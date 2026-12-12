@@ -1,0 +1,18 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "Habakkuk looked at a field that hadn't produced anything all year, and told God the truth about it.", "visual": "barebough" },
+    { "text": "Although the fig tree shall not blossom, and there be no herd in the stalls,", "visual": "emptystall", "scripture": true },
+    { "text": "he didn't stop at the loss. He said one more word before anything changed.", "visual": "emptystall" },
+    { "text": "Yet I will rejoice in the LORD, I will joy in the God of my salvation.", "visual": "turntoward", "scripture": true },
+    { "text": "Not because the field was full, but because his joy touched what loss couldn't.", "visual": "turntoward" },
+    { "text": "He will make my feet like hinds' feet, and he will make me to walk upon mine high places.", "visual": "surefoot", "scripture": true },
+    { "text": "Your field may stay bare a while longer. Ask God for surer feet instead. In Jesus' name, amen.", "visual": "surefoot" }
+  ],
+  "bold": "Ask God for surer feet instead",
+  "title": "Word and Faith Network",
+  "subtitle": "Yet I Will Rejoice",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A four-scene illustrated short film on Habakkuk 3:17-19: a bare winter branch in pale frost light with a lone figure beside it, the same figure standing before an empty moonlit stable, turning toward a breaking gold seam at the horizon, and a hind standing poised on a sunlit ridge above a sea of clouds."
+}

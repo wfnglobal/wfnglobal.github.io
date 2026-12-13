@@ -2044,3 +2044,132 @@ Lord, I don't have to perform wellness today. I'm precious to You exactly as tir
 
 No scripture quiz, no challenge — just reply if you need someone to know you're tired.
 ```
+
+## December 13 — ad hoc batch (10, style correction after live feedback)
+
+Requested after Oladapo said the length/shape fix missed the real point: WFN's content
+should be prayers for hope, family, the season, health, relationships "and so many more,"
+in the fuller, more personal register of his own pasted examples (richer scenes, verses
+trimmed with "..." where needed, declarations that read as real prayers, not every post
+needing a tap-CTA). See growth-content-log.md for the full context and which verses his
+examples used (treated as used, not repeated here).
+
+### 1. Hope: The promise you've stopped saying out loud
+
+```
+There's a promise you've stopped saying out loud because it's taken so long you're almost embarrassed to still be believing it.
+
+"And now, Lord, what wait I for? my hope is in thee." — Psalm 39:7
+
+Lord, my hope was never in the timeline I wrote. It's in You — and You haven't moved.
+
+Say it with me: my hope is in Him, not in how long this is taking.
+```
+
+### 2. Family: Praying for generations not yet born
+
+```
+You don't just pray for the family sitting at your table — you pray for the ones not born yet, the ones whose names you don't even know.
+
+"And I will establish my covenant between me and thee and thy seed after thee in their generations for an everlasting covenant, to be a God unto thee, and to thy seed after thee." — Genesis 17:7
+
+Lord, be a God to my children, and to their children after them. Your covenant over my house doesn't expire with me.
+
+Tag someone you're believing this over — your child, your grandchild, the next generation.
+```
+
+### 3. The season: The actual news under the gift lists
+
+```
+Somewhere between the Secret Santa budget and the flight itinerary, it's easy to lose the actual news this season was built on.
+
+"And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people." — Luke 2:10
+
+Lord, let this season be about the joy You brought, not just the noise around it.
+
+Say "good tidings" if you're remembering why this season exists.
+```
+
+### 4. Health: Covering an appointment before you even sit down
+
+```
+Whatever test, scan or appointment you're walking into this week, you're not walking in there alone.
+
+"...who went about doing good, and healing all that were oppressed of the devil; for God was with him." — Acts 10:38
+
+Lord, go ahead of every appointment on my calendar this week. Fill that room before I even sit down.
+
+Reply "go before me" if you've got an appointment you're covering in prayer.
+```
+
+### 5. Relationships: The friend who actually showed up
+
+```
+Think of the one friend who didn't just say "let me know if you need anything" — they actually showed up.
+
+"Greater love hath no man than this, that a man lay down his life for his friends." — John 15:13
+
+Lord, thank You for the ones who love me the way You described — not in theory, but in action.
+
+Tag the friend who shows up, not just the one who says they would.
+```
+
+### 6. Provision/breakthrough: Watching to see if the step of faith holds
+
+```
+You've made the move — the application, the investment, the step — and now you're just watching to see if it holds.
+
+"Believe in the LORD your God, so shall ye be established; believe his prophets, so shall ye prosper." — 2 Chronicles 20:20
+
+Lord, I believed You before I saw the result. Establish what I stepped out in faith to do.
+
+Type "established" if you're trusting God with a step you've already taken.
+```
+
+### 7. Protection: Covering someone you love you can't watch over tonight
+
+```
+Your daughter's walking to her car alone after a late shift, and you won't really relax until her name lights up your phone.
+
+"But the Lord is faithful, who shall stablish you, and keep you from evil." — 2 Thessalonians 3:3
+
+Lord, be the hands I can't be around everyone I love tonight. Keep them from evil, wherever they are, whatever time it is.
+
+Reply with the name of someone you're covering in prayer tonight.
+```
+
+### 8. Forgiveness/restoration: Quietly drifted, quietly turning back
+
+```
+Somebody reading this hasn't walked away from God loudly — they just quietly stopped showing up.
+
+"If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land." — 2 Chronicles 7:14
+
+Lord, here I am, turning back. Hear me, forgive me, and heal what's been broken.
+
+Type "I'm turning back" if today's the day you're coming home to Him.
+```
+
+### 9. Grief: The empty chair the holidays make louder
+
+```
+The holidays make the empty chair louder than it is the rest of the year.
+
+"For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him." — 1 Thessalonians 4:14
+
+Lord, I don't grieve like I have no hope. I'll see them again — that's not wishful thinking, that's Your promise.
+
+Reply with the name of someone you're missing this season.
+```
+
+### 10. Purpose/identity: Chosen before the foundation of the world
+
+```
+You weren't a surprise to God, even on the days you feel like an afterthought to everyone else.
+
+"According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love." — Ephesians 1:4
+
+Lord, You chose me before the world began. Nothing that's happened since has changed Your mind.
+
+Type "chosen before time" if you needed that reminder today.
+```

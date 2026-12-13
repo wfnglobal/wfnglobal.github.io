@@ -963,10 +963,52 @@ articles/ and library/ with zero prior hits) and a soft declaration, while
 keeping its "no challenge attached" CTA. No topics, verses or opening lines
 changed otherwise.
 
+### December 13, 2026 — ad hoc batch (10, style correction after live feedback)
+
+After the length/shape fix above, Oladapo came back in chat to say the real issue was never
+the mechanics — it was content TYPE: "WFN needs... prayers for hope, family, the season,
+health, relationships, and so many more," and pasted five of his own example posts as the
+standard ("you gave me some amazing content yesterday"). His examples ran noticeably richer
+and more personal than this day's 15-post batch: longer, unhurried scenes, verses quoted with
+a mid-verse ellipsis where the full text would drag, declarations that read like an actual
+prayer rather than a punchy decree, and — notably — not every one ended in a tap-style CTA;
+a couple were pure worship/declaration with no invite at all. One of his examples (the
+Genesis 12:2 congratulations post) is the already-published Dec 12 post reused as a style
+reference, not new content. His other four examples are new text shown only in this
+conversation — Isaiah 54:7, 1 Peter 1:7, Luke 1:37, and a longer original prayer paraphrasing
+1 Corinthians 1:27-28 ("the foolish things... to confound the wise") — none published, all
+treated as used per the standing rule that anything shown in chat counts, so none of the 10
+below reuse them, their verses, or their specific scenes. This batch is the response: 10 new
+posts, one per category, written in that fuller, more personal prayer register, covering
+hope, family, the season, health, relationships, provision/breakthrough, protection,
+forgiveness/restoration, grief and purpose/identity — a deliberately wider net than the daily
+batch's life-area spread, aimed straight at the five+ pillars he named. Every verse was
+checked against app/, social/, articles/ and library/ and had zero prior hits (and doesn't
+overlap this same day's 15-post batch above). Live KJV wording verification was not
+attempted this round (same unattended-run constraint); all ten are standard, widely known
+KJV text. Full post text also in `social/samples/x-growth-daily-2026-12.md`.
+
+| # | Category: Topic | Verse |
+| --- | --- | --- |
+| 1 | Hope: The promise you've stopped saying out loud | Psalm 39:7 |
+| 2 | Family: Praying for generations not yet born | Genesis 17:7 |
+| 3 | The season: The actual news under the gift lists | Luke 2:10 |
+| 4 | Health: Covering an appointment before you even sit down | Acts 10:38 |
+| 5 | Relationships: The friend who actually showed up | John 15:13 |
+| 6 | Provision/breakthrough: Watching to see if the step of faith holds | 2 Chronicles 20:20 |
+| 7 | Protection: Covering someone you love you can't watch over tonight | 2 Thessalonians 3:3 |
+| 8 | Forgiveness/restoration: Quietly drifted, quietly turning back | 2 Chronicles 7:14 |
+| 9 | Grief: The empty chair the holidays make louder | 1 Thessalonians 4:14 |
+| 10 | Purpose/identity: Chosen before the foundation of the world | Ephesians 1:4 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 12, 2026): the daily default is now the declarative
 format above (scene → verse → first-person declaration → CTA), mixed across love,
 celebration, prosperity, family, friendship, acknowledgement of Jesus, purpose, rest and
 faithfulness — not narrowed to any single mood, and not the old hook-scene/Pray/CTA shape
-used Nov 19 - Dec 12. See the scheduled task's own prompt for the full instruction. -->
+used Nov 19 - Dec 12. See the scheduled task's own prompt for the full instruction.
+UPDATE (Dec 13, 2026): per Oladapo's live feedback, favor fuller, more personal prayer-register
+posts over punchy short decrees — verses may be trimmed with a mid-verse ellipsis when quoting
+the full text would drag, and a CTA/tap-invite is not mandatory on every post (a pure
+worship/declaration post with no invite is fine, especially for richer prayer content). -->
 

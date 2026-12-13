@@ -279,6 +279,9 @@
   body[data-shot="provcast"]{--accent:#FFD98A;}
   body[data-shot="sealheld"]{--accent:#5A5048;}
   body[data-shot="sealcast"]{--accent:#F2C27A;}
+  body[data-shot="potterhouse"]{--accent:#E8A14E;}
+  body[data-shot="marredclay"]{--accent:#D4532E;}
+  body[data-shot="remadevessel"]{--accent:#FFD27A;}
 
   #stage{position:absolute; inset:0; overflow:hidden;}
   /* Only the live scene(s) exist in the render tree at all - keeping all
@@ -6166,6 +6169,117 @@
       </svg>
     </div>
     <div class="fx" data-type="motes" data-n="16" data-color="255,220,180"></div>
+  </section>
+
+  <!-- ============ POTTERHOUSE: warm firelit workshop at dusk, a potter bent over a turning wheel, an oil lamp glowing on the wall ============ -->
+  <section class="scene" data-scene="potterhouse" data-kb="push" style="--ox:50%; --oy:62%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="pth-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#140C08"/><stop offset="0.5" stop-color="#4A2E16"/><stop offset="1" stop-color="#C9824E"/>
+          </linearGradient>
+          <radialGradient id="pth-lamp" cx="0.76" cy="0.34" r="0.22"><stop offset="0" stop-color="#FFD9A0" stop-opacity="0.9"/><stop offset="1" stop-color="#FFD9A0" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#pth-sky)"/>
+        <rect width="1080" height="1920" fill="url(#pth-lamp)"/>
+        <circle cx="820" cy="640" r="20" fill="#FFE9C0" opacity="0.9"/>
+        <g stroke="#0E0804" stroke-width="10" opacity="0.5">
+          <line x1="140" y1="420" x2="140" y2="900"/>
+          <line x1="940" y1="420" x2="940" y2="900"/>
+        </g>
+      </svg>
+      <div class="fx" data-type="dust" data-n="14" data-color="230,180,120"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="pth-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8C5A34" stop-opacity="0.5"/><stop offset="1" stop-color="#100A06"/></linearGradient>
+        </defs>
+        <path d="M 0 1360 C 300 1332 760 1348 1080 1332 L 1080 1920 L 0 1920 Z" fill="url(#pth-floor)"/>
+        <ellipse cx="620" cy="1420" rx="260" ry="36" fill="#000" opacity="0.4"/>
+        <g transform="translate(620 1400)">
+          <ellipse cx="0" cy="0" rx="210" ry="54" fill="#1A1008"/>
+          <ellipse cx="0" cy="-10" rx="180" ry="44" fill="#2A1C10"/>
+          <ellipse cx="0" cy="-24" rx="66" ry="24" fill="#4A2E16"/>
+          <path d="M -42 -40 C -48 -66 -30 -88 0 -88 C 30 -88 48 -66 42 -40 C 30 -52 -30 -52 -42 -40 Z" fill="#5A3A1E"/>
+        </g>
+        <g transform="translate(350 1400) scale(0.6)">
+          <use href="#fig-seated" fill="#2A1A10" filter="url(#glow8)" opacity="0.4"/>
+          <use href="#fig-seated" fill="#0E0804" style="--rim:#F2B06A"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="motes" data-n="12" data-color="250,200,140"></div>
+  </section>
+
+  <!-- ============ MARREDCLAY: close on the wheel, the vessel gone lopsided and cracked, a single hard rim light on the flaw ============ -->
+  <section class="scene" data-scene="marredclay" data-kb="pull" style="--ox:50%; --oy:56%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="mc-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1C0E08"/><stop offset="0.5" stop-color="#5C2414"/><stop offset="1" stop-color="#D4532E"/>
+          </linearGradient>
+          <radialGradient id="mc-glow" cx="0.5" cy="0.42" r="0.3"><stop offset="0" stop-color="#FF8A4C" stop-opacity="0.5"/><stop offset="1" stop-color="#FF8A4C" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#mc-sky)"/>
+        <rect width="1080" height="1920" fill="url(#mc-glow)"/>
+      </svg>
+      <div class="fx" data-type="motes" data-n="10" data-color="255,150,90"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="mc-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5C2414" stop-opacity="0.5"/><stop offset="1" stop-color="#0E0604"/></linearGradient>
+        </defs>
+        <path d="M 0 1400 C 300 1372 760 1388 1080 1372 L 1080 1920 L 0 1920 Z" fill="url(#mc-floor)"/>
+        <ellipse cx="540" cy="1340" rx="230" ry="42" fill="#000" opacity="0.4"/>
+        <ellipse cx="540" cy="1328" rx="200" ry="34" fill="#20100A"/>
+        <g transform="translate(540 1300) rotate(-6) scale(1.1,0.92)">
+          <path d="M -78 0 C -92 -80 -92 -160 -70 -220 C -58 -252 -40 -268 -20 -274 L -20 -290 L 20 -290 L 20 -274 C 40 -268 58 -252 70 -220 C 92 -160 92 -80 78 0 C 48 16 -48 16 -78 0 Z" fill="#2A160C" stroke="#D4532E" stroke-width="3" opacity="0.95"/>
+          <path d="M -6 -280 C -28 -230 10 -180 -16 -132 C -34 -98 14 -54 -10 -6" fill="none" stroke="#140A06" stroke-width="7" stroke-linecap="round"/>
+          <path d="M -6 -280 C -28 -230 10 -180 -16 -132 C -34 -98 14 -54 -10 -6" fill="none" stroke="#FF8A4C" stroke-width="2.2" stroke-linecap="round" opacity="0.9" filter="url(#glow8)"/>
+        </g>
+        <g stroke="#140A06" stroke-width="18" stroke-linecap="round" fill="none" opacity="0.9">
+          <path d="M 300 1230 C 350 1255 390 1270 426 1278"/>
+          <path d="M 790 1220 C 738 1248 694 1266 656 1276"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="motes" data-n="14" data-color="255,140,80"></div>
+  </section>
+
+  <!-- ============ REMADEVESSEL: the clay re-centred and rising whole again, radiant warm gold light flooding the wheel ============ -->
+  <section class="scene" data-scene="remadevessel" data-kb="rise" style="--ox:50%; --oy:58%;">
+    <div class="layer l-back">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="rmv-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#241404"/><stop offset="0.45" stop-color="#9C6A26"/><stop offset="1" stop-color="#FFD27A"/>
+          </linearGradient>
+          <radialGradient id="rmv-glow" cx="0.5" cy="0.44" r="0.42"><stop offset="0" stop-color="#FFE9B0" stop-opacity="0.85"/><stop offset="1" stop-color="#FFE9B0" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1080" height="1920" fill="url(#rmv-sky)"/>
+        <rect width="1080" height="1920" fill="url(#rmv-glow)"/>
+      </svg>
+      <div class="fx" data-type="motes" data-n="16" data-color="255,224,160"></div>
+    </div>
+    <div class="layer l-front">
+      <svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="rmv-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9C6A26" stop-opacity="0.5"/><stop offset="1" stop-color="#160E04"/></linearGradient>
+        </defs>
+        <path d="M 0 1420 C 300 1392 760 1408 1080 1392 L 1080 1920 L 0 1920 Z" fill="url(#rmv-floor)"/>
+        <ellipse cx="540" cy="1310" rx="240" ry="42" fill="#000" opacity="0.35"/>
+        <ellipse cx="540" cy="1296" rx="206" ry="34" fill="#2A1A08"/>
+        <g transform="translate(540 1270)">
+          <path d="M -78 0 C -92 -80 -92 -160 -70 -220 C -58 -252 -40 -268 -20 -274 L -20 -290 L 20 -290 L 20 -274 C 40 -268 58 -252 70 -220 C 92 -160 92 -80 78 0 C 48 16 -48 16 -78 0 Z" fill="#E8A14E" filter="url(#glow8)" opacity="0.3"/>
+          <path d="M -78 0 C -92 -80 -92 -160 -70 -220 C -58 -252 -40 -268 -20 -274 L -20 -290 L 20 -290 L 20 -274 C 40 -268 58 -252 70 -220 C 92 -160 92 -80 78 0 C 48 16 -48 16 -78 0 Z" fill="#F2B868" stroke="#FFF3D2" stroke-width="3"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx" data-type="motes" data-n="20" data-color="255,220,160"></div>
   </section>
 
 </div>

@@ -1,0 +1,17 @@
+{
+  "template": "scenes",
+  "lines": [
+    { "text": "Jeremiah went down to a potter's house and watched a wheel turning, clay rising under patient hands.", "visual": "potterhouse" },
+    { "text": "No thunder tonight. No vision. Just a craftsman shaping something out of ordinary dust.", "visual": "potterhouse" },
+    { "text": "Then it happened — the vessel went wrong, marred right there, in the potter's own hands.", "visual": "marredclay" },
+    { "text": "So he made it again another vessel, as seemed good to the potter to make it.", "visual": "marredclay", "scripture": true },
+    { "text": "Your crack didn't happen outside His grip. He was holding you the whole time it went wrong.", "visual": "remadevessel" },
+    { "text": "He is not finished with you. He is making you again. In Jesus' name, amen.", "visual": "remadevessel" }
+  ],
+  "bold": "He is making you again",
+  "title": "Word and Faith Network",
+  "subtitle": "He Made It Again",
+  "handle": "@wordfaithnetwork",
+  "site": "wfnglobal.org",
+  "story": "A three-scene illustrated short film inside a potter's workshop at dusk: warm lamp light over a turning wheel, a hard amber-red flare across the vessel the moment it goes wrong, and a flood of radiant gold as the potter presses it back into a new, whole shape."
+}

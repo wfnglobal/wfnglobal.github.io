@@ -1021,6 +1021,15 @@ KJV text. Full post text also in `social/samples/x-growth-daily-2026-12.md`.
 | 14 | His example: Somebody just got the promotion | Genesis 12:2 |
 | 15 | His example: Do not let my beginning write my ending | 1 Corinthians 1:27-28 |
 
+Replacement samples sent the same day (also used):
+
+- Loneliness: You can be in a full room | John 16:32
+- Divorce: It tore something in you | Hosea 6:1
+- Sickness: The waiting room, the results | Matthew 8:3
+- Promotion: Doing excellent work nobody mentions | Daniel 6:3
+- Family: The child who is far from home | Jeremiah 31:17
+- Friendship: You're the one everyone calls | John 15:15
+
 The approved style (Dec 13, 2026) is in the 5:47am task and replaces the format notes below.
 
 <!-- Next batch appends below this line. Keep the table format. -->

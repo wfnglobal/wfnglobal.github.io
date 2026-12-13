@@ -1001,6 +1001,28 @@ KJV text. Full post text also in `social/samples/x-growth-daily-2026-12.md`.
 | 9 | Grief: The empty chair the holidays make louder | 1 Thessalonians 4:14 |
 | 10 | Purpose/identity: Chosen before the foundation of the world | Ephesians 1:4 |
 
+## December 13, 2026: new style approved (all used; do not repeat)
+
+| # | Area: opening line | Verse |
+|---|---|---|
+| 1 | Loneliness: Your phone is quiet | John 14:18 |
+| 2 | Exhaustion: You're not lazy, tired from being strong | Jeremiah 31:25 |
+| 3 | Sadness: You wiped your face before you walked out | Psalm 56:8 |
+| 4 | Divorce: The papers ended a marriage, not you | Joel 2:25 |
+| 5 | Sickness: From a sickbed, or sitting beside one | Psalm 41:3 |
+| 6 | Promotion: They passed you over again | Psalm 75:6 |
+| 7 | Family: Praying for a child who won't hear about God | Isaiah 54:13 |
+| 8 | Marriage: Same house. Same bed. Miles apart | Ecclesiastes 4:12 |
+| 9 | Friendship: Some friends left when life got heavy | Proverbs 17:17 |
+| 10 | Celebration: Test clear, visa through, baby arrived | Mark 7:37 |
+| 11 | His example: God stepped back this season | Isaiah 54:7 |
+| 12 | His example: Why did this have to be so hard | 1 Peter 1:7 |
+| 13 | His example: The situation that looks completely closed | Luke 1:37 |
+| 14 | His example: Somebody just got the promotion | Genesis 12:2 |
+| 15 | His example: Do not let my beginning write my ending | 1 Corinthians 1:27-28 |
+
+The approved style (Dec 13, 2026) is in the 5:47am task and replaces the format notes below.
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 12, 2026): the daily default is now the declarative
 format above (scene → verse → first-person declaration → CTA), mixed across love,

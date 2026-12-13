@@ -1863,3 +1863,151 @@ You keep waiting for the moment God finally gives up on you the way you've half-
 God is not done with me because of who He is, not because of how well I've performed.
 
 Reply "He hasn't let go" if you needed that reminder today.
+
+## December 13
+
+### Morning (6-8am): Rest/refuel: Up before dawn like Jesus, to be filled before pouring out
+
+Before your phone buzzes once, before the kids are up, before the inbox fills — Jesus got up while it was still dark just to be alone with His Father.
+
+"And in the morning, rising up a great while before day, he went out, and departed into a solitary place, and there prayed." — Mark 1:35
+
+Lord, before I pour myself out today, fill me first. I refuse to run this day on empty.
+
+Reply "fill me first" if you're meeting God before you meet your to-do list.
+
+### Midday (12-1pm): Congratulations/celebration: Little brother's graduation photos
+
+Your little brother just posted his graduation photos — cap in the air, the biggest grin you've seen from him in years — and you had to pull over in your car to let yourself cry happy tears.
+
+"The LORD hath done great things for us; whereof we are glad." — Psalm 126:3
+
+I declare it out loud: what God just did for my family is great, and I won't shrink it to make anyone comfortable.
+
+Reply with what you're celebrating right now. We're celebrating with you.
+
+### Evening (8-9pm): God's love for the lonely: Scrolling contacts with no one to call
+
+It's late, the apartment's quiet, and you've scrolled through your whole contact list without finding one person to actually call.
+
+"When the poor and needy seek water, and there is none, and their tongue faileth for thirst, I the LORD will hear them, I the God of Israel will not forsake them." — Isaiah 41:17
+
+Lord, I am not forsaken. Even in this quiet, You hear me before I finish asking.
+
+Reply "not forsaken" if you needed to hear that tonight.
+
+### 1. Fear: Hugging them tight at the departure gate this travel season
+
+You hugged them extra tight at the departure gate this morning — the kind of hug that's really a prayer with arms, because flights this time of year make you nervous.
+
+"Behold, God is my salvation; I will trust, and not be afraid: for the LORD JEHOVAH is my strength and my song; he also is become my salvation." — Isaiah 12:2
+
+I will trust and not be afraid over every flight, every road, every mile between here and home this season.
+
+Type "I will not be afraid" if you're covering someone's travel in prayer right now.
+
+### 2. Prosperity/increase: Gave when it didn't add up on paper
+
+You gave when it didn't make sense on paper, and now you're staring at a bank balance that hasn't caught up to your faith yet.
+
+"He which soweth sparingly shall reap also sparingly; and he which soweth bountifully shall reap also bountifully." — 2 Corinthians 9:6
+
+I sowed in faith, so I expect a bountiful harvest, not a sparing one. My account isn't the end of the story.
+
+Type "bountiful" if you're still believing the harvest is coming.
+
+### 3. Family blessing: Watching them sleep, realizing it's an assignment
+
+You watch them sleep, or their name pops up on your phone, and you remember — you didn't just get a family, you got an assignment.
+
+"Lo, children are an heritage of the LORD: and the fruit of the womb is his reward." — Psalm 127:3
+
+I declare my children, and the ones I'm still praying for, are God's reward — not a weight I'm carrying alone.
+
+Tag or reply with the name of a child you're believing God for today.
+
+### 4. Marriage: Laughing across the kitchen on a tired night
+
+The dishes aren't done and the inbox is still full, but for one minute tonight you looked at each other across the kitchen and actually laughed.
+
+"Whoso findeth a wife findeth a good thing, and obtaineth favour of the LORD." — Proverbs 18:22
+
+I thank God for the favor sitting across my table, even on the tired days.
+
+Tag your spouse, or reply with one thing about your marriage you're grateful for.
+
+### 5. Living abroad/identity: Snow, converted currency, two homes
+
+Snow on a sidewalk that still doesn't feel like yours, a currency you convert in your head before every purchase, a "home" that now means two different places.
+
+"For our conversation is in heaven; from whence also we look for the Saviour, the Lord Jesus Christ." — Philippians 3:20
+
+Wherever I'm planted this winter, my real citizenship was never here — it's already secured in heaven. I'm not as far from home as it feels.
+
+Reply "citizen of heaven" if you needed that reminder tonight.
+
+### 6. Acknowledgement of Jesus: What December is actually marking
+
+Between the lights going up and the gifts getting wrapped, it's easy to forget what December is actually marking.
+
+"Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us." — Matthew 1:23
+
+Jesus isn't a holiday theme to me — He's Emmanuel, God who chose to be with me in this exact season of my life.
+
+Reply "God with us" if you're pausing today to remember who this season is really about.
+
+### 7. Career/perseverance: The unseen work nobody clapped for
+
+Nobody clapped for the work you did today — the quiet, unglamorous kind that'll never make it onto a resume.
+
+"Whatsoever thy hand findeth to do, do it with thy might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest." — Ecclesiastes 9:10
+
+I will give this season everything I have, even unseen, because none of it is wasted on God's watch.
+
+Reply "with my might" if you're giving your best today without applause.
+
+### 8. Waiting/God's faithfulness: Pushed the "month 6" reminder to month 9
+
+You set a calendar reminder for "month 6" of this wait — and today, without telling anyone, you quietly pushed it to month 9.
+
+"Our soul waiteth for the LORD: he is our help and our shield." — Psalm 33:20
+
+My soul isn't waiting on a date on a calendar. It's waiting on the Lord, and He has never once failed me.
+
+Type "still waiting, still trusting" if that's you right now.
+
+### 9. Prayer life: A prayer to pray along with before you hit send
+
+Before you type another reply today, or send a message you'll wish you'd worded differently, stop and pray this over your mouth and your heart.
+
+"Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer." — Psalm 19:14
+
+Lord, guard what I say today and what I carry quietly inside. Let both be pleasing to You.
+
+Pray this out loud right now, before you put the phone down.
+
+### 10. Prayer life (explicit nudge): Scrolling in bed, not a word prayed yet
+
+The house is finally quiet, the last light's off down the hall, and you're scrolling in bed instead of saying one word to God before your eyes close.
+
+"Let my prayer be set forth before thee as incense; and the lifting up of my hands as the evening sacrifice." — Psalm 141:2
+
+Lord, let this moment — right now, nothing fancy — rise to You like incense.
+
+Put the phone down, pray that out loud, then close your eyes in peace.
+
+### 11. Family (humor): The "short grace" uncle's 20-minute sermon
+
+Every family has one: the uncle whose "short grace" before dinner turns into a 20-minute sermon while the jollof goes cold.
+
+We love him for it though — somebody's got to cover the whole family in one prayer.
+
+Tag the relative in your family known for the "quick prayer" that's never actually quick. 😂
+
+### 12. Health (pure shoulder, no verse): Canceling plans the body vetoed
+
+You canceled plans again tonight — not because you didn't want to go, but because your body said no before your mouth could say yes.
+
+You don't have to perform wellness today. Whatever this is, you're allowed to still be in the middle of it.
+
+No scripture quiz, no challenge — just reply if you need someone to know you're tired.

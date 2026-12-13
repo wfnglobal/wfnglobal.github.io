@@ -902,6 +902,51 @@ standard KJV text. Full post text also in `social/samples/x-growth-daily-2026-12
 | 9 | Rest for the exhausted (the empty tank) | Isaiah 28:12 |
 | 10 | God's faithfulness | 1 Samuel 12:22 |
 
+## December 13, 2026
+
+15 posts today (3 anchors + 12 more), a Sunday, the second day of the new declarative
+daily default (Oladapo, Dec 12, 2026: scene → KJV verse → first-person declaration →
+one-tap CTA, mixed across mood so no single note dominates), continuing the volume
+standard set Nov 24 ("I insisted on at least 10 content posts a day"). The mix covers
+love for the lonely and the exhausted, congratulations, prosperity, family blessing,
+marriage, an explicit acknowledgement of who Jesus is (tied to Advent, Matthew 1:23),
+career perseverance, waiting/God's faithfulness, a straight-up prayer to pray along
+with, an explicit prayer nudge, a pure comfort/shoulder post and a humor/tag post —
+a genuine spread across rest, career, loneliness/singleness, fear, money, family,
+marriage, living abroad, faith, work, waiting, prayer life and health, so no 2-3
+areas or moods repeat back to back. Nothing echoes today's or yesterday's sermon/
+study/fire-prayer verses (Jeremiah 18:3-4, Matthew 4:10, Ephesians 6:10-18, 2
+Corinthians 10:3-5) or the Genesis 21:1 used in this morning's Command-the-Morning
+post, and nothing reuses the Dec 12 growth batch's own verses (1 John 4:16, Genesis
+12:2, Psalm 115:14, Psalm 112:2, Isaiah 41:9, Ephesians 1:11, Psalm 84:5, Isaiah
+43:7, Isaiah 28:12, 1 Samuel 12:22) or opening lines ("Somebody reading this...",
+"Fifteen years in...", "zero real words to God," "I'm good/fine to everyone who
+asked today"), each deliberately reworked into a fresh scene. Every verse below was
+checked against app/, social/, articles/ and library/ and had zero prior hits. Live
+KJV wording verification was blocked in this unattended run (the fetch tool's
+permission request to biblegateway.com could not be answered in time), so all
+thirteen cited verses are confirmed instead from well-established standard KJV
+text, the same fallback used on December 8, 10, 11 and 12. Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Rest/refuel: Up before dawn like Jesus, to be filled before pouring out | Mark 1:35 |
+| Midday | Congratulations/celebration: Little brother's graduation photos | Psalm 126:3 |
+| Evening | God's love for the lonely: Scrolling contacts with no one to call | Isaiah 41:17 |
+| 1 | Fear: Hugging them tight at the departure gate this travel season | Isaiah 12:2 |
+| 2 | Prosperity/increase: Gave when it didn't add up on paper | 2 Corinthians 9:6 |
+| 3 | Family blessing: Watching them sleep, realizing it's an assignment | Psalm 127:3 |
+| 4 | Marriage: Laughing across the kitchen on a tired night | Proverbs 18:22 |
+| 5 | Living abroad/identity: Snow, converted currency, two homes | Philippians 3:20 |
+| 6 | Acknowledgement of Jesus: What December is actually marking | Matthew 1:23 |
+| 7 | Career/perseverance: The unseen work nobody clapped for | Ecclesiastes 9:10 |
+| 8 | Waiting/God's faithfulness: Pushed the "month 6" reminder to month 9 | Psalm 33:20 |
+| 9 | Prayer life: A prayer to pray along with before you hit send | Psalm 19:14 |
+| 10 | Prayer life (explicit nudge): Scrolling in bed, not a word prayed yet | Psalm 141:2 |
+| 11 | Family (humor): The "short grace" uncle's 20-minute sermon | (none: humor, tag) |
+| 12 | Health (pure shoulder, no verse): Canceling plans the body vetoed | (none: comfort only) |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 12, 2026): the daily default is now the declarative
 format above (scene → verse → first-person declaration → CTA), mixed across love,

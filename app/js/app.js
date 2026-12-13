@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.", ref: "Ephesians 2:10" },
     { text: "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength.", ref: "Nehemiah 8:10" },
     { text: "Strengthen ye the weak hands, and confirm the feeble knees. Say to them that are of a fearful heart, Be strong, fear not: behold, your God will come with vengeance, even God with a recompence; he will come and save you.", ref: "Isaiah 35:3-4" },
     { text: "My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever.", ref: "Psalm 73:26" },
@@ -116,21 +117,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that my joy is not in the field, my joy is in the LORD!",
-      "Although the fig tree does not blossom, yet I will rejoice!",
-      "Although the stall is empty, I will joy in the God of my salvation!",
+      "Father, I declare today that I may be marred, but I am still in Your hand!",
+      "You are the Potter and I am the clay, and You are not finished with me!",
+      "What went wrong in my life did not go wrong outside Your grip!",
       "",
-      "I will not let my circumstances tell me how to feel!",
-      "I name every empty branch, and I still say yet!",
-      "My praise does not wait for the harvest, my praise brings God into the harvest!",
+      "I am not in the drawer, I am on the wheel!",
+      "I will not jump off because it is spinning, I yield to Your hands!",
+      "You are making me again, and the new shape is good!",
       "",
-      "The joy of the LORD is my strength, and my strength will not fail!",
-      "God is giving me hinds' feet, and I will not slip on this mountain!",
-      "I am walking on my high places, and my bare season is becoming a song!",
+      "I am Your workmanship, created in Christ Jesus unto good works!",
+      "My failure was an event, it is not my name!",
+      "He which hath begun a good work in me will perform it!",
       "",
-      "Save this. Speak it over your house today. The field may be bare, but your God is not, and joy is your strength! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. The crack is not the end of the vessel, it is where the Potter starts again! In Jesus' mighty name, amen!"
     ],
-    ref: "Habakkuk 3:17-19; Nehemiah 8:10"
+    ref: "Jeremiah 18:3-4; Ephesians 2:10; Philippians 1:6"
   };
 
 
@@ -205,6 +206,7 @@
 
 
   const SERMONS = [
+    { slug: "he-made-it-again", title: "He Made It Again", ref: "Jeremiah 18:3-4", date: "December 13, 2026", excerpt: "Jeremiah went down to the potter's house and watched a vessel go wrong right in the potter's hands. The potter didn't throw it away. He didn't set it aside. He pressed it back into clay and made it again, another vessel, as seemed good to him. Your crack didn't happen outside God's grip, and it doesn't get the final word." },
     { slug: "yet-i-will-rejoice", title: "Yet I Will Rejoice", ref: "Habakkuk 3:17-18", date: "December 12, 2026", excerpt: "Habakkuk could see Babylon coming, and he listed everything he was about to lose: the figs, the grapes, the olives, the harvest, the flocks, the herds. Then he wrote one word that turned the whole prayer around. Yet. Yet I will rejoice in the LORD. Joy that waits for the harvest is just weather. Joy in the God of your salvation is a decision." },
     { slug: "his-hands-were-steady", title: "His Hands Were Steady", ref: "Exodus 17:11-12", date: "December 11, 2026", excerpt: "Joshua fought in the valley, but the battle was decided on the hill. Every time Moses' arms came down, Amalek prevailed, and Moses' arms were heavy. So Aaron and Hur put a stone under him and held up his hands, one on each side, and they stayed steady until the going down of the sun." },
     { slug: "we-faint-not", title: "We Faint Not", ref: "2 Corinthians 4:16-18", date: "December 10, 2026", excerpt: "Paul had been whipped five times, stoned once and shipwrecked three times, and he still called it light affliction. Not because it didn't hurt, but because he had put it on a scale next to eternity. Your outward man may be wearing out, but your inward man is being renewed day by day. We faint not." },

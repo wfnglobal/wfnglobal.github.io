@@ -1,0 +1,219 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  WFN X poster, 1080x1350 (4:5), for the Fire Prayer "Summoned, But I Did
+  Not Go" (Dec 13, 2026) — theme: every evil altar, tribunal or coven that
+  tries to summon you by name in the dream realm. New scene (a sealed
+  judgment gate, not a dome+ring-of-fire like recent nights), new palette
+  (deep emerald + warm gold, not midnight-blue/orange or teal/blue or
+  maroon/pink). Render with social/render-poster.js.
+-->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#050F0B;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden;
+    background:linear-gradient(180deg,#03100A 0%,#06251A 32%,#0A3022 54%,#0D2419 72%,#071A12 86%,#040D09 100%);}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(230,240,226,0.72);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#DFF3C8; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(160,230,140,0.4); background:rgba(70,200,110,0.1); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#8CE06A; box-shadow:0 0 12px 3px rgba(120,220,100,0.8);}
+  .copy{position:absolute; left:0; right:0; top:752px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(220,240,200,0.85);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:120px; line-height:0.96; letter-spacing:-0.035em; color:#F6F3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em;
+    background:linear-gradient(180deg,#FFF1C7 0%,#F0D878 32%,#B9E26A 66%,#4FAE5A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(160,220,110,0.4)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:830px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(230,238,222,0.86);}
+  .sub b{color:#E8C77E; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.055); border:1px solid rgba(255,255,255,0.12); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(238,244,228,0.9); max-width:530px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8C77E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#0A1C0F; background:linear-gradient(180deg,#D9EFA0,#8FCB5C); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(120,200,80,0.6);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#F6F3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <radialGradient id="moonHalo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#EAFFD8" stop-opacity="0.3"/><stop offset="0.4" stop-color="#9FE8A8" stop-opacity="0.08"/><stop offset="1" stop-color="#9FE8A8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moon" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#FFF8E8"/><stop offset="1" stop-color="#DCE8C8"/></radialGradient>
+    <radialGradient id="courtGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2F6B3A" stop-opacity="0.55"/><stop offset="0.5" stop-color="#1B4026" stop-opacity="0.3"/><stop offset="1" stop-color="#1B4026" stop-opacity="0"/></radialGradient>
+    <radialGradient id="bedGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE9A8" stop-opacity="0.5"/><stop offset="0.5" stop-color="#E8C77E" stop-opacity="0.16"/><stop offset="1" stop-color="#E8C77E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gateStone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E2A1C"/><stop offset="1" stop-color="#06140D"/></linearGradient>
+    <linearGradient id="gateBar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6D2"/><stop offset="0.45" stop-color="#F0D878"/><stop offset="1" stop-color="#B98F3E"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C2217"/><stop offset="1" stop-color="#040D09"/></linearGradient>
+    <linearGradient id="blanket" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6E6C8"/><stop offset="1" stop-color="#C9A877"/></linearGradient>
+    <filter id="blur10"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="blur4"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="mist" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.014 0.02" numOctaves="3" seed="11"/><feDisplacementMap in="SourceGraphic" scale="50"/><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+
+  <g id="stars"></g>
+  <!-- moon -->
+  <circle cx="190" cy="230" r="170" fill="url(#moonHalo)"/>
+  <g transform="translate(190 230)">
+    <mask id="cres"><rect x="-80" y="-80" width="160" height="160" fill="#fff"/><circle r="58" cx="-26" cy="-14" fill="#000"/></mask>
+    <circle r="58" fill="url(#moon)" mask="url(#cres)"/>
+  </g>
+
+  <!-- the summoning gate, carved into a dark cliff, far off and dissolving in mist -->
+  <g transform="translate(690 420)" opacity="0.97">
+    <ellipse cx="0" cy="190" rx="290" ry="56" fill="url(#courtGlow)"/>
+    <!-- the cliff mass -->
+    <path d="M-268 300 L-268 20 C-268 -60 -200 -110 -120 -118 C-40 -126 40 -126 120 -116 C202 -106 268 -58 268 20 L268 300Z" fill="#071A12"/>
+    <path d="M-268 20 C-268 -60 -200 -110 -120 -118 C-40 -126 40 -126 120 -116 C202 -106 268 -58 268 20" fill="none" stroke="#1E4A30" stroke-width="2" opacity="0.6"/>
+    <!-- rectangular doorway cut into the cliff -->
+    <path d="M-128 290 L-128 -14 C-128 -56 128 -56 128 -14 L128 290Z" fill="#030B07"/>
+    <!-- faint tribunal, dim and abstract, seen through the doorway -->
+    <g filter="url(#mist)" opacity="0.4">
+      <rect x="-96" y="160" width="192" height="12" rx="5" fill="#0C2518"/>
+      <g fill="#0C2518">
+        <path d="M-76 160 C-79 126 -60 110 -48 110 C-36 110 -18 126 -22 160Z"/>
+        <path d="M-12 160 C-15 118 8 100 22 100 C36 100 56 118 52 160Z"/>
+        <path d="M66 160 C63 128 84 112 96 112 C108 112 124 128 120 160Z"/>
+      </g>
+    </g>
+    <!-- the gate of light: a portcullis barred shut across the doorway -->
+    <g>
+      <rect x="-132" y="-18" width="264" height="9" rx="4.5" fill="url(#gateBar)" opacity="0.95"/>
+      <rect x="-132" y="-18" width="264" height="9" rx="4.5" fill="url(#gateBar)" filter="url(#blur10)" opacity="0.8"/>
+      <g stroke="url(#gateBar)" stroke-width="6" stroke-linecap="round" opacity="0.92">
+        <line x1="-104" y1="-14" x2="-104" y2="284"/>
+        <line x1="-62" y1="-14" x2="-62" y2="284"/>
+        <line x1="-20" y1="-14" x2="-20" y2="284"/>
+        <line x1="22" y1="-14" x2="22" y2="284"/>
+        <line x1="64" y1="-14" x2="64" y2="284"/>
+        <line x1="104" y1="-14" x2="104" y2="284"/>
+      </g>
+      <g stroke="#FFF6D2" stroke-width="1.8" stroke-linecap="round" opacity="0.45" filter="url(#blur4)">
+        <line x1="-104" y1="-14" x2="-104" y2="284"/>
+        <line x1="-20" y1="-14" x2="-20" y2="284"/>
+        <line x1="64" y1="-14" x2="64" y2="284"/>
+      </g>
+      <rect x="-128" y="150" width="256" height="7" rx="3.5" fill="url(#gateBar)" opacity="0.5"/>
+    </g>
+    <!-- small cross, a capstone set above the gate -->
+    <g transform="translate(0 -138)">
+      <circle r="22" fill="url(#gateBar)" opacity="0.35" filter="url(#blur10)"/>
+      <rect x="-2.6" y="-17" width="5.2" height="34" rx="2.5" fill="#FFFBEA"/>
+      <rect x="-12" y="-7" width="24" height="5.2" rx="2.5" fill="#FFFBEA"/>
+    </g>
+    <!-- a scroll of summons, seal already broken, nailed outside the sealed gate -->
+    <g transform="translate(178 150) rotate(-6)" opacity="0.95">
+      <rect x="-30" y="-20" width="60" height="42" rx="5" fill="#E9DCC0"/>
+      <rect x="-30" y="-20" width="60" height="42" rx="5" fill="none" stroke="#B9A06A" stroke-width="1.3"/>
+      <path d="M-20 -8 L20 -8 M-20 0 L20 0 M-20 8 L6 8" stroke="#8A7A50" stroke-width="1.5" opacity="0.7"/>
+      <circle cx="18" cy="-20" r="8" fill="#8A3A2E" opacity="0.85"/>
+      <path d="M13 -20 L17 -24 L23 -16" stroke="#E9DCC0" stroke-width="1.4" fill="none" opacity="0.8"/>
+    </g>
+  </g>
+
+  <!-- ground -->
+  <path d="M0 790 C300 772 780 772 1080 790 L1080 1350 L0 1350Z" fill="url(#ground)"/>
+
+  <!-- the sleeper, undisturbed, kept at peace in her own small light -->
+  <g transform="translate(330 700)">
+    <ellipse cx="0" cy="40" rx="260" ry="90" fill="url(#bedGlow)"/>
+    <ellipse cx="0" cy="40" rx="230" ry="24" fill="#000" opacity="0.3" filter="url(#blur10)"/>
+    <!-- headboard -->
+    <rect x="-214" y="-104" width="14" height="136" rx="5" fill="#123021"/>
+    <rect x="-158" y="-104" width="14" height="136" rx="5" fill="#123021"/>
+    <rect x="-202" y="-92" width="46" height="70" rx="4" fill="#1B4430"/>
+    <path d="M-196 -84 L-162 -84 M-196 -70 L-162 -70 M-196 -56 L-162 -56 M-196 -42 L-162 -42" stroke="#123021" stroke-width="2"/>
+    <circle cx="-207" cy="-108" r="7" fill="#245639"/><circle cx="-151" cy="-108" r="7" fill="#245639"/>
+    <!-- frame -->
+    <rect x="-210" y="0" width="420" height="30" rx="8" fill="#163626"/>
+    <rect x="180" y="-34" width="26" height="64" rx="6" fill="#123021"/>
+    <!-- mattress -->
+    <rect x="-150" y="-26" width="335" height="30" rx="10" fill="#E9DCC4"/>
+    <!-- pillow -->
+    <path d="M-148 -30 C-150 -56 -128 -64 -96 -62 C-70 -60 -62 -48 -64 -32 C-90 -24 -125 -24 -148 -30Z" fill="#FFF8EA"/>
+    <!-- head -->
+    <circle cx="-98" cy="-56" r="21" fill="#6B3F2A"/>
+    <path d="M-119 -60 C-118 -78 -96 -84 -82 -74 C-88 -72 -100 -68 -108 -60Z" fill="#2A1710"/>
+    <path d="M-92 -54 C-88 -51 -84 -51 -81 -54" stroke="#2A1710" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- blanket -->
+    <path d="M-84 -40 C-60 -70 10 -78 70 -62 C120 -50 160 -46 188 -40 L190 2 L-86 2Z" fill="url(#blanket)"/>
+    <path d="M-60 -50 C0 -66 60 -60 120 -46" stroke="#B48E5C" stroke-width="2" fill="none" opacity="0.6"/>
+    <path d="M-84 -40 L-86 2" stroke="#B48E5C" stroke-width="3"/>
+    <!-- Bible on the nightstand -->
+    <g transform="translate(-260 -6)">
+      <rect x="-28" y="0" width="56" height="38" rx="3" fill="#102A1C"/>
+      <rect x="-24" y="-12" width="48" height="12" rx="2" fill="#2E6B40"/>
+      <rect x="-24" y="-12" width="48" height="2.5" fill="#E8C77E"/>
+      <rect x="-1.2" y="-10" width="2.4" height="7" fill="#E8C77E"/>
+      <rect x="-3.5" y="-8" width="7" height="2.2" fill="#E8C77E"/>
+    </g>
+    <!-- Zzz of peace -->
+    <g font-family="Fraunces, serif" font-style="italic" fill="#FFE6B8" opacity="0.85">
+      <text x="-70" y="-98" font-size="22">z</text><text x="-50" y="-122" font-size="28">z</text><text x="-24" y="-152" font-size="34">z</text>
+    </g>
+  </g>
+  <g id="embers"></g>
+</svg>
+
+<div class="top">
+  <div class="lock">
+    <svg viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#g)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#g)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#g)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#g)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg>
+    <div class="rule"></div>
+    <div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div>
+  </div>
+  <div class="chip"><i></i>Fire Prayer · Tonight</div>
+</div>
+
+<div class="copy">
+  <div class="kicker">Before any altar calls your name tonight</div>
+  <h1>I was called.<em>I didn't go.</em></h1>
+  <p class="sub">Every altar, every table, every tribunal that tried to summon you by name in the dark &mdash; <b>the gate stayed sealed, and you never answered.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;Get thee hence, Satan: for it is written, Thou shalt worship the Lord thy God, and him only shalt thou serve.&rdquo;<span>Matthew 4:10</span></div>
+  <div class="btn"><span class="l1">Pray it before bed &rarr;</span><span class="l2">wfnglobal.org/dreams</span></div>
+</div>
+</div>
+<script>
+  // deterministic RNG
+  let s = 23; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 170; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const y = r() * 600;
+    c.setAttribute("cx", r() * 1080); c.setAttribute("cy", y);
+    c.setAttribute("r", (r() * 1.4 + 0.35).toFixed(2));
+    c.setAttribute("fill", r() > 0.85 ? "#FFE4B5" : "#DDEFD0");
+    c.setAttribute("opacity", (0.25 + r() * 0.7 * (1 - y / 800)).toFixed(2));
+    stars.appendChild(c);
+  }
+  // soft gold embers drifting up from the sleeper's own light
+  const em = document.getElementById("embers");
+  for (let i = 0; i < 46; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const a = r() * Math.PI * 2;
+    c.setAttribute("cx", 330 + Math.cos(a) * (120 + r() * 140));
+    c.setAttribute("cy", 720 - r() * 260);
+    c.setAttribute("r", (r() * 2 + 0.5).toFixed(2));
+    c.setAttribute("fill", r() > 0.5 ? "#FFE6A0" : "#E8C77E");
+    c.setAttribute("opacity", (0.3 + r() * 0.55).toFixed(2));
+    em.appendChild(c);
+  }
+</script>
+</body></html>

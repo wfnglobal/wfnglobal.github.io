@@ -945,7 +945,23 @@ text, the same fallback used on December 8, 10, 11 and 12. Full post text also i
 | 9 | Prayer life: A prayer to pray along with before you hit send | Psalm 19:14 |
 | 10 | Prayer life (explicit nudge): Scrolling in bed, not a word prayed yet | Psalm 141:2 |
 | 11 | Family (humor): The "short grace" uncle's 20-minute sermon | (none: humor, tag) |
-| 12 | Health (pure shoulder, no verse): Canceling plans the body vetoed | (none: comfort only) |
+| 12 | Health (pure shoulder, gentle verse): Canceling plans the body vetoed | Isaiah 43:4 |
+
+### December 13, 2026 — correction (same day, caught on review)
+
+Two hard-rule misses in the batch above, fixed in place (text below and in
+`social/samples/x-growth-daily-2026-12.md` is the corrected version; this
+note stays as the record): (1) 13 of the 15 posts ran 400-520 characters
+against the "most posts around 300-400 characters" rule — not "a few
+longer," nearly the whole batch; all 15 were tightened, most now land
+300-420, with fear/Jesus/health allowed to run a little long since their
+verses are themselves long. (2) The health "pure shoulder" post skipped the
+verse/declaration shape entirely — wrong: the Dec 12 format rule's skip-list
+is only polls, pure reply-drivers and tag-bait humor posts, not a comfort
+post. It now carries a verse (Isaiah 43:4, checked against app/, social/,
+articles/ and library/ with zero prior hits) and a soft declaration, while
+keeping its "no challenge attached" CTA. No topics, verses or opening lines
+changed otherwise.
 
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 12, 2026): the daily default is now the declarative

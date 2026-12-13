@@ -138,7 +138,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for holding up what I could not keep lifted on my own today, the way You sent Aaron and Hur to stand on either side of Moses so his hands stayed up when his own strength ran out. Tonight I hand You the moment somewhere in this day when I felt my arms grow heavy and let something good come down, the shame of growing tired in the exact place I most needed to stay strong, and the fear that my weariness already cost ground I cannot get back — You are strong enough to settle all three before I sleep. Let me wake tomorrow with a stone to sit on and hands held up again, steady until the going down of the sun.",
+    text: "Father, thank You for teaching me to say yet today, the way Habakkuk stood in a field with nothing left in it and still chose to rejoice in the God of his salvation before a single fig came back. Tonight I hand You every place where I let an empty harvest set the tone of my whole day, the quiet disappointment of asking for more than I received, and the fear that choosing joy on a bare branch only makes me foolish for refusing to feel what my circumstances say I should feel — You are able to settle all three before I sleep. Let me wake tomorrow still saying yet, my strength already set in You, not waiting on anything the field has yet to give.",
     amen: "In Jesus' name, amen."
   };
 

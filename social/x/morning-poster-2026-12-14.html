@@ -1,0 +1,123 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning, December 14, 2026: Sun, Stand Thou Still (Joshua on a ridge above the valley of Ajalon, arm raised, the sun held still high in a clear cobalt-to-gold sky, the pale moon waiting over the far valley). -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0B1630;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0B1630;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(10,22,48,0.55); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:830px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#FFCF6E;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:86px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFFBEA 0%,#FFE7A0 36%,#FFC24A 68%,#F08A2C 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,214,140,0.38)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFE09A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:24px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#FFCF6E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E2350"/><stop offset="0.2" stop-color="#1F4C8C"/><stop offset="0.38" stop-color="#5C8EC4"/><stop offset="0.5" stop-color="#E8C98A"/><stop offset="0.56" stop-color="#FFD98C"/><stop offset="0.62" stop-color="#2A3A5E"/><stop offset="1" stop-color="#0B1630"/></linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFFF4"/><stop offset="0.16" stop-color="#FFF2C2"/><stop offset="0.4" stop-color="#FFD873" stop-opacity="0.5"/><stop offset="1" stop-color="#FFB547" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moon" cx="0.4" cy="0.4" r="0.6"><stop offset="0" stop-color="#F4F6FF"/><stop offset="1" stop-color="#C9D4EC"/></radialGradient>
+    <linearGradient id="valley" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9B866" stop-opacity="0.55"/><stop offset="1" stop-color="#2A3A5E" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1630" stop-opacity="0"/><stop offset="1" stop-color="#0B1630"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="rays"></g>
+  <!-- the sun, standing still in the midst of heaven -->
+  <circle cx="610" cy="330" r="380" fill="url(#sun)"/>
+  <g fill="none" stroke="#FFF1C4">
+    <circle cx="610" cy="330" r="150" stroke-width="1.6" opacity="0.45"/>
+    <circle cx="610" cy="330" r="196" stroke-width="1.2" opacity="0.28" stroke-dasharray="3 10"/>
+    <circle cx="610" cy="330" r="250" stroke-width="1" opacity="0.18"/>
+  </g>
+  <circle cx="610" cy="330" r="96" fill="#FFFBE6"/>
+  <!-- the moon, stayed over the valley of Ajalon -->
+  <circle cx="930" cy="470" r="30" fill="url(#moon)" opacity="0.78"/>
+  <circle cx="942" cy="462" r="6" fill="#B9C6E2" opacity="0.35"/><circle cx="922" cy="482" r="4" fill="#B9C6E2" opacity="0.3"/>
+  <!-- far hills of Ajalon -->
+  <path d="M0 640 C90 610 170 600 260 618 C340 634 400 600 480 596 C570 592 640 628 720 622 C800 616 880 588 960 596 C1010 600 1050 612 1080 620 L1080 760 L0 760Z" fill="#7C8FB8" opacity="0.75"/>
+  <path d="M0 680 C120 656 220 668 330 676 C430 684 520 656 620 660 C720 664 800 690 900 680 C980 672 1040 664 1080 668 L1080 780 L0 780Z" fill="#4E6491"/>
+  <!-- the valley floor, lit -->
+  <path d="M0 720 C200 706 400 716 600 710 C800 704 960 712 1080 706 L1080 800 L0 800Z" fill="#33466E"/>
+  <path d="M260 724 C420 712 640 712 860 716 L1080 760 L0 790Z" fill="url(#valley)"/>
+  <!-- the camp of Israel in the valley: small tents -->
+  <g id="tents"></g>
+  <!-- Joshua's ridge, foreground left -->
+  <rect y="790" width="1080" height="560" fill="#1A2A4E"/>
+  <path d="M0 640 C60 626 120 622 170 628 C210 632 236 640 262 660 C300 690 340 716 400 742 C460 766 540 790 640 812 C740 822 900 804 1080 798 L1080 1350 L0 1350Z" fill="#14213F"/>
+  <path d="M0 640 C60 626 120 622 170 628 C210 632 236 640 262 660 C300 690 340 716 400 742 C460 766 540 790 640 812 C740 822 900 804 1080 798" fill="none" stroke="#FFD98C" stroke-width="2" opacity="0.55"/>
+  <!-- Joshua, robed, staff in one hand, the other hand lifted to the sun -->
+  <g transform="translate(168 630) scale(1.25)" fill="#0B1530">
+    <path d="M-15 0 L-10 -44 C-9 -54 -4 -60 2 -60 C8 -60 13 -54 14 -44 L19 0 Z"/>
+    <path d="M-10 -40 C-16 -30 -20 -12 -22 0 L-14 0 Z"/>
+    <ellipse cx="2" cy="-68" rx="7" ry="8"/>
+    <path d="M-5 -71 C-4 -79 8 -79 9 -71 L10 -60 L-6 -60 Z"/>
+    <path d="M7 -56 C16 -66 24 -80 32 -96 L37 -93 C30 -76 22 -60 12 -48 Z"/>
+    <ellipse cx="35.5" cy="-100" rx="3.6" ry="6" transform="rotate(25 35.5 -100)"/>
+    <path d="M-4 -54 C-10 -46 -16 -38 -20 -32 L-16 -29 C-10 -36 -4 -44 0 -50 Z"/>
+    <rect x="-22" y="-82" width="3.4" height="84" rx="1.5"/>
+  </g>
+  <!-- a thread of light from the raised hand to the sun -->
+  <path d="M222 500 L512 372" stroke="#FFF3CF" stroke-width="2" opacity="0.35" stroke-linecap="round" stroke-dasharray="2 9"/>
+  <rect y="760" width="1080" height="590" fill="url(#fade)"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">Joshua 10:12 &middot; No Day Like This</div>
+  <h1>Sun, stand thou still<em>over my Monday.</em></h1>
+  <p class="sub">Fifteen fiery points for the week ahead: five kings scattered, lost time returned, every enemy under your feet. <b>The day waits until you win.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;The sun shall not smite thee by day, nor the moon by night.&rdquo;<span>Psalm 121:6</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1214; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const ra = document.getElementById("rays");
+  for (let i = 0; i < 40; i++) { const a = (i + r() * 0.5) / 40 * Math.PI * 2;
+    el("path", { d: `M610 330 L${(610 + Math.cos(a) * 900).toFixed(0)} ${(330 + Math.sin(a) * 900).toFixed(0)}`, stroke: "#FFF0C0", "stroke-width": (1.2 + r() * 4).toFixed(1), opacity: (0.04 + r() * 0.1).toFixed(2), fill: "none" }, ra); }
+  const tn = document.getElementById("tents");
+  for (let i = 0; i < 22; i++) { const x = 480 + r() * 560, y = 712 + r() * 26, w = 9 + r() * 8;
+    el("path", { d: `M${x - w} ${y} L${x} ${y - w * 0.9} L${x + w} ${y}Z`, fill: "#F6E6C2", opacity: (0.45 + r() * 0.35).toFixed(2) }, tn); }
+</script>
+</div></body></html>

@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "Behold, I am the LORD, the God of all flesh: is there any thing too hard for me?", ref: "Jeremiah 32:27" },
     { text: "For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.", ref: "Ephesians 2:10" },
     { text: "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength.", ref: "Nehemiah 8:10" },
     { text: "Strengthen ye the weak hands, and confirm the feeble knees. Say to them that are of a fearful heart, Be strong, fear not: behold, your God will come with vengeance, even God with a recompence; he will come and save you.", ref: "Isaiah 35:3-4" },
@@ -117,21 +118,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I may be marred, but I am still in Your hand!",
-      "You are the Potter and I am the clay, and You are not finished with me!",
-      "What went wrong in my life did not go wrong outside Your grip!",
+      "Father, I declare today that what I buried is not beyond the reach of Your voice!",
+      "You are the Resurrection and the Life, and You are never too late!",
+      "No \"by this time\" in my life can outrun Your word!",
       "",
-      "I am not in the drawer, I am on the wheel!",
-      "I will not jump off because it is spinning, I yield to Your hands!",
-      "You are making me again, and the new shape is good!",
+      "I take away the stone of shame, doubt and unforgiveness!",
+      "I will not argue with the smell, I agree with what You said!",
+      "I believe first, and I shall see the glory of God!",
       "",
-      "I am Your workmanship, created in Christ Jesus unto good works!",
-      "My failure was an event, it is not my name!",
-      "He which hath begun a good work in me will perform it!",
+      "Nothing is too hard for the LORD, the God of all flesh!",
+      "Every dead thing He calls by name must come forth!",
+      "Every graveclothe on my family is loosed, and we go free!",
       "",
-      "Save this. Speak it over your house today. The crack is not the end of the vessel, it is where the Potter starts again! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. Four days dead is not too late for Jesus! In Jesus' mighty name, amen!"
     ],
-    ref: "Jeremiah 18:3-4; Ephesians 2:10; Philippians 1:6"
+    ref: "John 11:39-40; Jeremiah 32:27; John 11:43-44"
   };
 
 
@@ -207,6 +208,7 @@
 
 
   const SERMONS = [
+    { slug: "take-ye-away-the-stone", title: "Take Ye Away the Stone", ref: "John 11:39-40", date: "December 14, 2026", excerpt: "Lazarus had been dead four days, and Martha said what everybody was thinking: Lord, by this time he stinketh. Jesus didn't argue with the smell. He gave an order: Take ye away the stone. Before the dead man walked out, somebody had to move what they had sealed shut. What you buried is not too far gone for the Resurrection and the Life." },
     { slug: "he-made-it-again", title: "He Made It Again", ref: "Jeremiah 18:3-4", date: "December 13, 2026", excerpt: "Jeremiah went down to the potter's house and watched a vessel go wrong right in the potter's hands. The potter didn't throw it away. He didn't set it aside. He pressed it back into clay and made it again, another vessel, as seemed good to him. Your crack didn't happen outside God's grip, and it doesn't get the final word." },
     { slug: "yet-i-will-rejoice", title: "Yet I Will Rejoice", ref: "Habakkuk 3:17-18", date: "December 12, 2026", excerpt: "Habakkuk could see Babylon coming, and he listed everything he was about to lose: the figs, the grapes, the olives, the harvest, the flocks, the herds. Then he wrote one word that turned the whole prayer around. Yet. Yet I will rejoice in the LORD. Joy that waits for the harvest is just weather. Joy in the God of your salvation is a decision." },
     { slug: "his-hands-were-steady", title: "His Hands Were Steady", ref: "Exodus 17:11-12", date: "December 11, 2026", excerpt: "Joshua fought in the valley, but the battle was decided on the hill. Every time Moses' arms came down, Amalek prevailed, and Moses' arms were heavy. So Aaron and Hur put a stone under him and held up his hands, one on each side, and they stayed steady until the going down of the sun." },

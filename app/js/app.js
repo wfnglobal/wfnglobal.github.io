@@ -139,7 +139,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for teaching me to say yet today, the way Habakkuk stood in a field with nothing left in it and still chose to rejoice in the God of his salvation before a single fig came back. Tonight I hand You every place where I let an empty harvest set the tone of my whole day, the quiet disappointment of asking for more than I received, and the fear that choosing joy on a bare branch only makes me foolish for refusing to feel what my circumstances say I should feel — You are able to settle all three before I sleep. Let me wake tomorrow still saying yet, my strength already set in You, not waiting on anything the field has yet to give.",
+    text: "Father, thank You for staying at the wheel with me today, the way the potter in Jeremiah's story never walked away from a vessel that went wrong in his own hands. Tonight I hand You the place where I came out marred again, the old shame of believing one more crack means I am finished and not merely unfinished, and the fear that You might set me aside the way I am tempted to set myself aside — You are patient enough to settle all three before I sleep. Let me wake tomorrow still on the wheel, pressed back into shape by hands that never let go, another vessel, as seems good to You.",
     amen: "In Jesus' name, amen."
   };
 

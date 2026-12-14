@@ -2173,3 +2173,161 @@ Lord, You chose me before the world began. Nothing that's happened since has cha
 
 Type "chosen before time" if you needed that reminder today.
 ```
+
+## December 14
+
+### Morning: Waiting on God: Praying the same prayer again with no change yet
+
+```
+You prayed about the same thing again this morning. Still no change yet — but you still said it out loud.
+
+"And the Lord direct your hearts into the love of God, and into the patient waiting for Christ." — 2 Thessalonians 3:5
+
+Lord, keep my heart pointed toward You while I wait, not just toward the answer I'm waiting for.
+```
+
+### Midday: Celebration: Something you quietly prayed for actually happened
+
+```
+Today, something you've been quietly praying about actually happened.
+
+"For he satisfieth the longing soul, and filleth the hungry soul with goodness." — Psalm 107:9
+
+If this is you — stop downplaying it. Let yourself celebrate. He saw every day of the waiting, and He sees this moment too.
+
+Tag someone who needs a reason to celebrate with you today.
+```
+
+### Evening: Acknowledgement of Jesus: God didn't watch from a distance, He moved in
+
+```
+Whatever this season has felt like, this stayed true: God didn't watch from a distance. He moved in close.
+
+"And the Word was made flesh, and dwelt among us... full of grace and truth." — John 1:14
+
+Jesus, thank You for putting on skin and walking into my mess instead of staying far from it.
+```
+
+### 1. Loneliness: Scrolling your whole contacts list, still no one to call
+
+```
+You scrolled through your whole contacts list tonight and still couldn't find one person to call.
+
+"I watch, and am as a sparrow alone upon the house top." — Psalm 102:7
+
+Even the Psalmist knew this exact kind of alone. Lord, be the company in this quiet room tonight.
+```
+
+### 2. Exhaustion (pure shoulder, gentle verse): Made sure everyone else was fed and ferried, nobody checked on you
+
+```
+You made sure everyone else ate, slept, and got where they needed to go today. Nobody checked on you.
+
+"Notwithstanding the Lord stood with me, and strengthened me." — 2 Timothy 4:17
+
+You don't have to earn rest by finishing the list first. Sit down. Let Him be the one checking on you tonight.
+```
+
+### 3. Sadness/grief: Laughing for real, then feeling guilty half a second later
+
+```
+You laughed at something today, really laughed — then felt guilty half a second later, like joy was a betrayal.
+
+"...I will turn their mourning into joy, and will comfort them, and make them rejoice from their sorrow." — Jeremiah 31:13
+
+Lord, let me laugh without guilt. Grief and joy can share the same room — You made space for both.
+```
+
+### 4. Divorce/heartbreak: Papers signed, everyone treating healing like it has a deadline
+
+```
+The papers are signed. Everyone keeps asking how the healing's going, like it's a project with a deadline.
+
+"A new heart also will I give you, and a new spirit will I put within you... and I will give you an heart of flesh." — Ezekiel 36:26
+
+God, I don't need the old version of my life back. Give me a new heart for the one ahead of me.
+```
+
+### 5. Sickness: Rehearsed saying the diagnosis out loud, still haven't told half the people who love you
+
+```
+You've rehearsed how you'll finally say the diagnosis out loud, and still haven't told half the people who love you.
+
+"Fear not: believe only, and she shall be made whole." — Luke 8:50
+
+Keep the appointment. Take the medicine. Let your faith stand right next to the treatment, not instead of it.
+
+Send this to someone waiting on results today.
+```
+
+### 6. Promotion/work: Trained the person who got the role you quietly wanted
+
+```
+You trained the person who ended up getting the role you quietly wanted.
+
+"...he removeth kings, and setteth up kings: he giveth wisdom unto the wise..." — Daniel 2:21
+
+Lord, You're not confused about who's really in charge of my timeline. What's set for me won't skip me.
+```
+
+### 7. Family: Teenager rolls their eyes at church, still asks you to pray before every exam
+
+```
+Your teenager rolls their eyes the second church comes up — then quietly asks you to pray before every exam anyway.
+
+"For I will pour water upon him that is thirsty... I will pour my spirit upon thy seed, and my blessing upon thine offspring." — Isaiah 44:3
+
+Lord, I release what my words can't reach yet. Pour Your Spirit on the part of them still listening in secret.
+```
+
+### 8. Marriage: Told your phone about your day before you told your spouse
+
+```
+You told your phone about your day before you told your spouse. Neither of you noticed when that started.
+
+"...the LORD hath been witness between thee and the wife of thy youth... yet is she thy companion, and the wife of thy covenant." — Malachi 2:14
+
+Lord, turn our attention back to each other tonight. Let the first person I tell be the one I promised forever to.
+```
+
+### 9. Singleness: Prayed for everyone else's spouse and kids by name, skipped your own request again
+
+```
+You prayed for everyone else's spouse and kids by name tonight, and quietly skipped your own request again.
+
+"My beloved spake, and said unto me, Rise up, my love, my fair one, and come away." — Song of Solomon 2:10
+
+God, You haven't forgotten what You placed in me. Say the word when it's time — I'll come away.
+```
+
+### 10. Friendship: Noticed the group chat moved on without you, nobody circled back
+
+```
+You noticed the group chat kept moving without you, and nobody circled back to ask why you'd gone quiet.
+
+"Rejoice with them that do rejoice, and weep with them that weep." — Romans 12:15
+
+Be the friend who reaches first today. And Lord, send someone who'll do the same for me.
+
+Tag the friend you've been meaning to check on.
+```
+
+### 11. Living abroad: At your desk because the PTO ran out, watching today's family photos stack up
+
+```
+You're at your desk today because the PTO ran out in October, watching today's family photos stack up in the group chat.
+
+"...I had gone with the multitude... to the house of God, with the voice of joy and praise, with a multitude that kept holyday." — Psalm 42:4
+
+Lord, this distance doesn't erase me from that table. Let me feel at home in You right where this desk is.
+```
+
+### 12. Exams/applications: Refreshing the portal like checking again will load the result faster
+
+```
+You keep refreshing the portal like the result will load faster if you check it one more time.
+
+"Is any thing too hard for the LORD?" — Genesis 18:14
+
+Whatever this result says, You already know it. Help me trust the One who isn't surprised by anything on that page.
+```

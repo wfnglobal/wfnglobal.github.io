@@ -1032,14 +1032,53 @@ Replacement samples sent the same day (also used):
 
 The approved style (Dec 13, 2026) is in the 5:47am task and replaces the format notes below.
 
+## December 14, 2026
+
+15 posts today (3 anchors + 12 more), a Monday (today's sermon is John 11:39-40, Take Ye Away
+the Stone; this morning's Command-the-Morning post isn't out yet at run time, and tonight's
+Fire Prayer used Hebrews 13:5; yesterday's sermon used Jeremiah 18:3-4 and yesterday's study
+used Matthew 8:5-10, 13 / Luke 7:6-9 / Psalm 107:20), continuing the Dec 13 declarative-voice
+default (scene → KJV verse → short prayer/encouragement in the reader's own voice or straight
+to them → one-tap invitation only where it comes naturally) and the daily volume standard
+("I insisted on at least 10 content posts a day") with a deliberate mix across waiting,
+celebration, acknowledgement of Jesus, loneliness, exhaustion (pure shoulder), grief, divorce/
+heartbreak, sickness, promotion, family, marriage, singleness, friendship, living abroad and
+exams/applications — a genuine spread so no two moods repeat back to back, and nothing echoes
+today's or yesterday's sermon/study/fire-prayer verses (John 11:39-40, Jeremiah 18:3-4,
+Matthew 8:5-10, Matthew 8:13, Luke 7:6-9, Psalm 107:20, Hebrews 13:5) or the Joshua 10:14 used
+in today's Command-the-Morning poster. Every verse below was checked against app/, social/,
+articles/ and library/ and had zero prior hits. Live KJV wording verification was attempted via
+web search, but results returned only page links rather than quotable verse text, so all
+fifteen are confirmed instead from well-established standard KJV text. Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic | Verse |
+| --- | --- | --- |
+| Morning | Waiting on God: Praying the same prayer again with no change yet | 2 Thessalonians 3:5 |
+| Midday | Celebration: Something you quietly prayed for actually happened | Psalm 107:9 |
+| Evening | Acknowledgement of Jesus: God didn't watch from a distance, He moved in | John 1:14 |
+| 1 | Loneliness: Scrolling your whole contacts list, still no one to call | Psalm 102:7 |
+| 2 | Exhaustion (pure shoulder, gentle verse): Made sure everyone else was fed and ferried, nobody checked on you | 2 Timothy 4:17 |
+| 3 | Sadness/grief: Laughing for real, then feeling guilty half a second later | Jeremiah 31:13 |
+| 4 | Divorce/heartbreak: Papers signed, everyone treating healing like it has a deadline | Ezekiel 36:26 |
+| 5 | Sickness: Rehearsed saying the diagnosis out loud, still haven't told half the people who love you | Luke 8:50 |
+| 6 | Promotion/work: Trained the person who got the role you quietly wanted | Daniel 2:21 |
+| 7 | Family: Teenager rolls their eyes at church, still asks you to pray before every exam | Isaiah 44:3 |
+| 8 | Marriage: Told your phone about your day before you told your spouse | Malachi 2:14 |
+| 9 | Singleness: Prayed for everyone else's spouse and kids by name, skipped your own request again | Song of Solomon 2:10 |
+| 10 | Friendship: Noticed the group chat moved on without you, nobody circled back | Romans 12:15 |
+| 11 | Living abroad: At your desk because the PTO ran out, watching today's family photos stack up | Psalm 42:4 |
+| 12 | Exams/applications: Refreshing the portal like checking again will load the result faster | Genesis 18:14 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
-<!-- STANDING FORMAT NOTE (set Dec 12, 2026): the daily default is now the declarative
-format above (scene → verse → first-person declaration → CTA), mixed across love,
-celebration, prosperity, family, friendship, acknowledgement of Jesus, purpose, rest and
-faithfulness — not narrowed to any single mood, and not the old hook-scene/Pray/CTA shape
-used Nov 19 - Dec 12. See the scheduled task's own prompt for the full instruction.
-UPDATE (Dec 13, 2026): per Oladapo's live feedback, favor fuller, more personal prayer-register
-posts over punchy short decrees — verses may be trimmed with a mid-verse ellipsis when quoting
-the full text would drag, and a CTA/tap-invite is not mandatory on every post (a pure
-worship/declaration post with no invite is fine, especially for richer prayer content). -->
+<!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
+is Oladapo's approved style — one or two short lines naming what the reader is living or
+feeling right now, concrete and plain; one KJV verse, quoted exactly, with its reference; a
+short prayer, encouragement or word of support in the reader's own voice or straight to them;
+a one-tap invitation ONLY when it comes naturally (many posts need none, and no hashtags).
+Short, real line breaks, no church jargon, never a fill-in-the-blank template — vary the
+openings and rhythm every time. At least 10 brand-new posts a day, each a different category,
+three anchoring Morning (6-8am)/Midday (12-1pm)/Evening (8-9pm) Toronto time. See the scheduled
+task's own prompt for the full instruction, including the required categories list and the
+grep-check-every-verse rule. -->
 

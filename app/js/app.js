@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.", ref: "Isaiah 26:3" },
     { text: "Behold, I am the LORD, the God of all flesh: is there any thing too hard for me?", ref: "Jeremiah 32:27" },
     { text: "For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.", ref: "Ephesians 2:10" },
     { text: "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength.", ref: "Nehemiah 8:10" },
@@ -118,21 +119,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that what I buried is not beyond the reach of Your voice!",
-      "You are the Resurrection and the Life, and You are never too late!",
-      "No \"by this time\" in my life can outrun Your word!",
+      "Father, I declare today that I seek You first, before anything else!",
+      "You feed the birds of the air, and I am Your child!",
+      "All these things shall be added unto me!",
       "",
-      "I take away the stone of shame, doubt and unforgiveness!",
-      "I will not argue with the smell, I agree with what You said!",
-      "I believe first, and I shall see the glory of God!",
+      "I will not carry tomorrow on today's strength!",
+      "I receive this day my daily bread, and it is enough!",
+      "Your mercies are new every morning, and they have found me today!",
       "",
-      "Nothing is too hard for the LORD, the God of all flesh!",
-      "Every dead thing He calls by name must come forth!",
-      "Every graveclothe on my family is loosed, and we go free!",
+      "Worry has no seat at my table, and fear has no say in my house!",
+      "My mind is stayed on You, and You keep me in perfect peace!",
+      "My tomorrow belongs to the God who is already standing in it!",
       "",
-      "Save this. Speak it over your house today. Four days dead is not too late for Jesus! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. Tomorrow can wait, today has a Father! In Jesus' mighty name, amen!"
     ],
-    ref: "John 11:39-40; Jeremiah 32:27; John 11:43-44"
+    ref: "Matthew 6:33-34; Isaiah 26:3; Lamentations 3:22-23"
   };
 
 
@@ -208,6 +209,7 @@
 
 
   const SERMONS = [
+    { slug: "sufficient-unto-the-day", title: "Sufficient Unto the Day", ref: "Matthew 6:33-34", date: "December 15, 2026", excerpt: "Jesus looked at a crowd worried about bread, clothes and tomorrow, and told them to look at the birds. Then He drew a line around the day: Take no thought for the morrow. Sufficient unto the day is the evil thereof. Worry borrows tomorrow's trouble and spends today's strength on it. Seek Him first, and carry only what today hands you." },
     { slug: "take-ye-away-the-stone", title: "Take Ye Away the Stone", ref: "John 11:39-40", date: "December 14, 2026", excerpt: "Lazarus had been dead four days, and Martha said what everybody was thinking: Lord, by this time he stinketh. Jesus didn't argue with the smell. He gave an order: Take ye away the stone. Before the dead man walked out, somebody had to move what they had sealed shut. What you buried is not too far gone for the Resurrection and the Life." },
     { slug: "he-made-it-again", title: "He Made It Again", ref: "Jeremiah 18:3-4", date: "December 13, 2026", excerpt: "Jeremiah went down to the potter's house and watched a vessel go wrong right in the potter's hands. The potter didn't throw it away. He didn't set it aside. He pressed it back into clay and made it again, another vessel, as seemed good to him. Your crack didn't happen outside God's grip, and it doesn't get the final word." },
     { slug: "yet-i-will-rejoice", title: "Yet I Will Rejoice", ref: "Habakkuk 3:17-18", date: "December 12, 2026", excerpt: "Habakkuk could see Babylon coming, and he listed everything he was about to lose: the figs, the grapes, the olives, the harvest, the flocks, the herds. Then he wrote one word that turned the whole prayer around. Yet. Yet I will rejoice in the LORD. Joy that waits for the harvest is just weather. Joy in the God of your salvation is a decision." },

@@ -1,0 +1,763 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sufficient Unto the Day — The Library</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CWM8XH3FTC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CWM8XH3FTC');
+</script>
+<meta name="description" content="Sufficient Unto the Day: Faith for the Mind That Can&#39;t Stop Running Ahead. Free to read in the WFN Library.">
+<link rel="canonical" href="https://wfnglobal.org/library/sufficient-unto-the-day.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Word and Faith Network">
+<meta property="og:title" content="Sufficient Unto the Day — Word and Faith Network">
+<meta property="og:description" content="Sufficient Unto the Day: Faith for the Mind That Can&#39;t Stop Running Ahead. Free to read in the WFN Library.">
+<meta property="og:url" content="https://wfnglobal.org/library/sufficient-unto-the-day.html">
+<meta property="og:image" content="https://wfnglobal.org/assets/og/library/sufficient-unto-the-day.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sufficient Unto the Day — Word and Faith Network">
+<meta name="twitter:description" content="Sufficient Unto the Day: Faith for the Mind That Can&#39;t Stop Running Ahead. Free to read in the WFN Library.">
+<meta name="twitter:image" content="https://wfnglobal.org/assets/og/library/sufficient-unto-the-day.png">
+<link rel="icon" href="/app/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/app/icons/apple-touch-icon.png">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap">
+
+<style>
+:root{
+  --bg:#FBF8F1; --surface:#FFFFFF; --surface-2:#F4EEE0; --surface-3:#EEE5D2;
+  --ink:#231F18; --ink-2:#564E3E; --ink-3:#8C8370;
+  --gold:#9C7A34; --gold-light:#C9A968; --gold-wash:#E9D9AE; --blue:#5E7C94;
+  --border:rgba(35,31,24,0.11); --shadow:rgba(80,64,24,0.09);
+  --font-display:'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body:'Inter', -apple-system, system-ui, sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box; margin:0;}
+html,body{background:var(--bg);}
+body{color:var(--ink); font-family:var(--font-body); font-size:16px; line-height:1.7; -webkit-font-smoothing:antialiased;}
+img,svg{max-width:100%;} [hidden]{display:none!important;} a{color:inherit;}
+h1,h2,h3{font-family:var(--font-display); text-wrap:balance; font-weight:600;}
+.gutter{padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px));}
+
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:101; background:rgba(251,248,241,0.92);}
+.site-header{position:sticky; top:env(safe-area-inset-top,0px); z-index:100; background:rgba(251,248,241,0.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--border);}
+.read-progress-track{position:sticky; top:calc(env(safe-area-inset-top,0px) + 53px); z-index:99; height:3px; background:var(--border);}
+.read-progress-bar{height:100%; width:0%; background:linear-gradient(90deg, var(--gold-light), var(--gold)); transition:width .08s linear;}
+.header-inner.gutter{max-width:760px; margin:0 auto; padding-block:14px; display:flex; align-items:center; justify-content:space-between; gap:16px;}
+.logo-mark{display:flex; align-items:center; gap:9px; min-width:0;}
+.logo-mark svg{width:24px; height:24px; flex-shrink:0;}
+.logo-text{font-family:var(--font-display); font-size:1rem; font-weight:600; color:var(--ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.logo-text em{color:var(--gold); font-style:normal;}
+.back-link{font-size:15.5px; font-weight:700; color:var(--gold); text-decoration:none; display:flex; align-items:center; gap:6px; white-space:nowrap; padding:6px 2px;}
+
+/* ── cover / hero ─────────────────────────────── */
+.book-hero{padding-block:48px 40px;}
+.book-hero.gutter{max-width:760px; margin:0 auto;}
+.cover-wrap{max-width:240px; margin:0 auto 32px; border-radius:10px; overflow:hidden; box-shadow:0 18px 40px var(--shadow), 0 2px 8px var(--shadow);}
+.cover-wrap svg,.cover-wrap img{display:block; width:100%; height:auto;}
+.kicker{font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold); margin-bottom:14px; text-align:center;}
+.book-title{font-size:clamp(2.1rem,7vw,3rem); line-height:1.1; text-align:center; margin-bottom:14px;}
+.book-sub{font-family:var(--font-display); font-style:italic; font-size:1.15rem; color:var(--ink-2); text-align:center; max-width:480px; margin:0 auto 22px; line-height:1.5;}
+.book-meta{display:flex; justify-content:center; gap:14px; font-size:12.5px; color:var(--ink-3); margin-bottom:30px; font-weight:500; flex-wrap:wrap;}
+.hero-cta{display:flex; justify-content:center; gap:12px; flex-wrap:wrap;}
+.copyright-line{margin-top:18px; text-align:center; font-size:11.5px; color:var(--ink-3);}
+.btn{display:inline-flex; align-items:center; gap:7px; border-radius:100px; font-family:var(--font-body); font-size:13.5px; font-weight:600; padding:11px 24px; text-decoration:none; background:var(--gold); color:#FFFDF8; border:1px solid transparent;}
+.btn-outline{background:transparent; color:var(--gold); border-color:var(--gold);}
+
+/* ── resume banner ────────────────────────────── */
+.resume-banner{display:none; align-items:center; justify-content:space-between; gap:14px; max-width:680px; margin:24px auto 0; padding:14px 18px; background:var(--surface-3); border:1px solid var(--border); border-radius:12px; flex-wrap:wrap;}
+.resume-banner.is-visible{display:flex;}
+.resume-text{font-size:13.5px; color:var(--ink-2); line-height:1.5;}
+.resume-text strong{color:var(--ink); font-weight:600;}
+.resume-actions{display:flex; align-items:center; gap:14px; flex-shrink:0;}
+.resume-btn{font-size:12.5px; font-weight:700; color:var(--gold); text-decoration:none; white-space:nowrap;}
+.resume-dismiss{background:none; border:none; color:var(--ink-3); font-size:12px; cursor:pointer; padding:4px; line-height:1;}
+
+/* ── intro / toc ──────────────────────────────── */
+.book-section{max-width:680px; margin:0 auto; padding-block:8px 40px;}
+.book-section p{color:var(--ink-2); font-size:16.5px; line-height:1.85; margin-bottom:20px;}
+.toc-card{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:26px 28px; margin:36px auto; max-width:680px;}
+.toc-title{font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:16px;}
+.toc-list{list-style:none; display:flex; flex-direction:column; gap:2px;}
+.toc-list a{display:flex; align-items:baseline; gap:12px; padding:9px 2px; text-decoration:none; color:var(--ink); font-size:14.5px; font-weight:500; border-bottom:1px solid var(--border);}
+.toc-list li:last-child a{border-bottom:none;}
+
+.translate-bar{display:flex; align-items:center; gap:12px; flex-wrap:wrap; background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:14px 18px; margin:36px auto 0; max-width:680px;}
+.translate-label{font-size:13px; font-weight:600; color:var(--ink-2); white-space:nowrap;}
+.translate-select{font-family:var(--font-body); font-size:13.5px; font-weight:600; color:var(--ink); background:var(--surface-2); border:1px solid var(--border); border-radius:100px; padding:9px 16px; cursor:pointer;}
+.translate-note{max-width:680px; margin:10px auto 0; font-size:12px; color:var(--ink-3); font-style:italic; line-height:1.5; text-align:center;}
+.toc-num{font-family:var(--font-display); font-style:italic; color:var(--gold); font-size:14px; flex-shrink:0; width:18px;}
+
+.legal-block{max-width:520px; margin:0 auto 48px; text-align:center;}
+.legal-block p{font-size:11.5px; color:var(--ink-3); line-height:1.7; margin-bottom:8px;}
+
+/* ── chapters ─────────────────────────────────── */
+.chapter{max-width:712px; margin:0 auto; padding:56px max(16px, env(safe-area-inset-right,0px)) 56px max(16px, env(safe-area-inset-left,0px)); border-top:1px solid var(--border);}
+.chapter-eyebrow{font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:10px;}
+.chapter-title{font-size:clamp(1.6rem,5vw,2.1rem); margin-bottom:22px; line-height:1.2;}
+.scripture{background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--gold); border-radius:0 10px 10px 0; padding:18px 22px; margin:0 0 28px;}
+.scripture-text{font-family:var(--font-display); font-size:1.08rem; font-style:italic; color:var(--ink); line-height:1.55; margin-bottom:8px;}
+.scripture-ref{font-size:11.5px; color:var(--gold); font-weight:700; letter-spacing:0.1em; text-transform:uppercase;}
+.chapter p{color:var(--ink-2); font-size:16.5px; line-height:1.85; margin-bottom:22px;}
+.pull-verse{font-family:var(--font-display); font-style:italic; font-size:1.1rem; color:var(--ink); background:var(--surface-2); border-radius:10px; padding:18px 22px; margin:24px 0; line-height:1.55;}
+.pull-verse cite{display:block; font-family:var(--font-body); font-style:normal; font-size:11.5px; font-weight:700; letter-spacing:0.09em; text-transform:uppercase; color:var(--gold); margin-top:10px;}
+
+.story-block{margin:30px 0; padding:22px 22px 4px; background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--gold-light); border-radius:12px;}
+.story-block p{font-size:16px!important; line-height:1.8!important; margin-bottom:16px!important;}
+.story-block .story-label{font-size:11px!important; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold)!important; margin-bottom:10px!important;}
+.selah-block{margin:34px 0 26px; padding:22px 22px 8px; background:var(--surface-2); border-radius:12px;}
+.selah-block .selah-label{font-size:11px!important; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold)!important; margin-bottom:12px!important;}
+.selah-block ul{margin:0 0 16px; padding-left:20px; color:var(--ink-2);}
+.selah-block li{font-size:15.5px; line-height:1.7; margin-bottom:8px;}
+.selah-block .pass-it-on{font-size:15.5px!important; line-height:1.7!important; margin-bottom:16px!important;}
+.selah-block .pass-it-on strong{color:var(--ink);}
+.chapter-prayer{font-family:var(--font-display); font-style:italic; font-size:1.05rem!important; color:var(--ink)!important; border-top:1px solid var(--border); padding-top:20px; line-height:1.7!important;}
+.leaders-card{max-width:680px; margin:16px auto 40px; padding:30px 28px; background:var(--surface); border:1px solid var(--border); border-radius:14px;}
+.leaders-card h3{font-size:1.35rem; margin-bottom:6px;}
+.leaders-card .leaders-sub{font-size:14px; color:var(--ink-3); margin-bottom:18px;}
+.leaders-card p,.leaders-card li{font-size:15px; color:var(--ink-2); line-height:1.75;}
+.leaders-card ol{padding-left:20px; margin:12px 0 18px;}
+.leaders-card li{margin-bottom:10px;}
+/* ── closing ──────────────────────────────────── */
+.closing-card{background:var(--surface-3); border:1px solid var(--border); border-radius:14px; padding:34px 28px; text-align:center; margin:16px auto 64px; max-width:680px;}
+.closing-card h3{font-size:1.4rem; margin-bottom:12px;}
+.closing-card p{color:var(--ink-2); font-size:14.5px; margin-bottom:22px; line-height:1.65; max-width:460px; margin-inline:auto;}
+.closing-actions{display:flex; justify-content:center; gap:10px; flex-wrap:wrap;}
+
+.site-footer{padding-block:40px; border-top:1px solid var(--border);}
+.footer-inner.gutter{max-width:760px; margin:0 auto; text-align:center;}
+.footer-links{display:flex; justify-content:center; gap:20px; margin-bottom:18px; flex-wrap:wrap;}
+.footer-links a{font-size:12.5px; color:var(--ink-2); text-decoration:none; font-weight:500;}
+.footer-links a:hover{color:var(--gold);}
+.footer-copy{font-size:11.5px; color:var(--ink-3);}
+
+.scroll-top-btn{position:fixed; right:max(18px, env(safe-area-inset-right,0px)); bottom:max(18px, env(safe-area-inset-bottom,0px)); z-index:150; display:flex; align-items:center; justify-content:center; width:46px; height:46px; background:var(--ink); color:#FFFDF8; border:1px solid rgba(255,253,248,0.12); border-radius:100px; box-shadow:0 10px 28px -8px rgba(0,0,0,0.4); cursor:pointer; opacity:0; pointer-events:none; transform:translateY(8px); transition:opacity .2s ease, transform .2s ease;}
+.scroll-top-btn.visible{opacity:1; pointer-events:auto; transform:translateY(0);}
+.scroll-top-btn svg{width:20px; height:20px; flex-shrink:0;}
+.scroll-top-btn:active{transform:scale(0.94);}
+
+@media print{
+  .site-header, .fab-back-app, .read-progress-track, .resume-banner, .translate-bar, .translate-note, .hero-cta,
+  #wfnVoiceStack, #voiceStack, #wfnShareBar, #wfnShareToast, #wfnPraySheet{display:none!important;}
+  .book-hero{padding-top:24px;}
+  .chapter{border-top:none; page-break-before:always; padding-top:12px;}
+  .chapter:first-of-type{page-break-before:auto;}
+  .closing-card{page-break-before:always;}
+  .selah-block, .leaders-card{page-break-inside:avoid;}
+  body{font-size:12.5px;}
+}
+</style>
+
+<header class="site-header">
+  <div class="header-inner gutter">
+    <a href="/" class="logo-mark" style="text-decoration:none;">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <defs><linearGradient id="navLogoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#C9A968"/><stop offset="100%" stop-color="#8A6A2C"/>
+        </linearGradient></defs>
+        <circle cx="24" cy="24" r="21.5" fill="none" stroke="#9C7A34" stroke-width="0.9"/>
+        <path d="M15 32 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 32" fill="none" stroke="url(#navLogoGrad)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="#C9A968"/>
+      </svg>
+      <span class="logo-text">Word <em>&amp;</em> Faith Network</span>
+    </a>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <a class="back-link" id="backLink" href="/library/">&larr; Back to the Library</a>
+    </div>
+  </div>
+</header>
+<button class="scroll-top-btn" id="scrollTopBtn" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="read-progress-track"><div class="read-progress-bar" id="readProgressBar"></div></div>
+
+<main>
+  <div class="resume-banner gutter" id="resumeBanner">
+    <p class="resume-text">You left off at <strong id="resumeLabel"></strong></p>
+    <div class="resume-actions">
+      <a href="#" class="resume-btn" id="resumeBtn">Continue reading →</a>
+      <button class="resume-dismiss" id="resumeDismiss" type="button" aria-label="Dismiss">✕</button>
+    </div>
+  </div>
+  <div class="book-hero gutter">
+    <div class="cover-wrap">
+      <img src="../assets/library/sufficient-unto-the-day-cover.jpg" width="1200" height="1800" alt="Sufficient Unto the Day — Word and Faith Network, by Oladapo Olaleye. Book cover: a deep dawn-blue to midnight background with a single small bird perched on a bare branch inside a circle, a soft gold sunrise on the horizon behind it; the bold title Sufficient Unto the Day, the subtitle Faith for the Mind That Can't Stop Running Ahead, a tagline, and the author's name.">
+    </div>
+    <p class="kicker">Book Nine &middot; The Library</p>
+    <h1 class="book-title">Sufficient Unto the Day</h1>
+    <p class="book-sub">Faith for the Mind That Can't Stop Running Ahead</p>
+    <div class="book-meta">
+      <span>By Oladapo Olaleye</span>
+      <span>&middot;</span>
+      <span>Word and Faith Network</span>
+      <span>&middot;</span>
+      <span>8 Chapters</span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn" href="#toc">Begin Reading →</a>
+      <a class="btn btn-outline" href="../assets/library/sufficient-unto-the-day.pdf" download>Download PDF</a>
+      <a class="btn btn-outline" href="/library/">All Books</a>
+    </div>
+    <div id="wfnAudiobook" data-slug="sufficient-unto-the-day"></div>
+    <p class="copyright-line">&copy; 2026 Oladapo Olaleye &amp; Word and Faith Network. All rights reserved.</p>
+  </div>
+
+  <div class="legal-block gutter">
+    <p><strong style="color:var(--ink-2);">Sufficient Unto the Day: Faith for the Mind That Can't Stop Running Ahead</strong></p>
+    <p>Copyright &copy; 2026 by Oladapo Olaleye. Published by Word and Faith Network.</p>
+    <p>All rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means &mdash; including photocopying, recording, or other electronic or mechanical methods &mdash; without prior written permission from the publisher, except for brief quotations in reviews and other noncommercial uses permitted by copyright law.</p>
+    <p>Unless otherwise noted, scripture quotations are taken from the King James Version (KJV), public domain.</p>
+  </div>
+
+  <div class="book-section gutter">
+    <p>It is three o'clock in the morning, and you are awake again. Nothing has happened yet. The phone has not rung. The letter has not come. The meeting is not until Thursday. The results will not be ready until next week. But your mind has already been there. It has already sat in the meeting and heard the bad news. It has already read the results and planned the funeral. It has already lost the house, moved the children, and explained everything to the family back home. You have lived through a disaster that has not happened, and you are exhausted from it.</p>
+    <p>That is what worry does. It borrows tomorrow's trouble and pays for it with today's strength. It makes you suffer the same catastrophe ten times in your head, when in real life it may never come at all. And if it does come, worry will not have prepared you for it. It will only have worn you out before you got there.</p>
+    <p>This book is for the mind that cannot stop running ahead. For the planner who has a Plan B, a Plan C and a Plan D and still cannot sleep. For the one who checks the phone before their eyes are fully open. For the parent, the provider, the eldest child, the immigrant who carries a whole family's hopes in one monthly transfer. For the believer who loves God and quotes the promises and still lies awake doing sums in the dark.</p>
+    <p>Its title comes from the mouth of Jesus. He looked at a crowd of ordinary people worried about bread and clothes and the future, and He drew a line around the day: "Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof" (Matthew 6:34). In plain words: today has enough trouble of its own. Carry today's. Leave tomorrow's where it is, in the hands of the God who is already there.</p>
+    <p>Book Two of this Library, <em>Look Back, Look Forward</em>, taught us to remember what God has done and to trust Him with what is ahead. This book goes one step further, into the narrow place between the two: today. These eight chapters take you to the birds Jesus pointed at on a hillside, to the manna that rotted when it was hoarded, to Martha's busy kitchen, to Peter sinking in the fourth watch of the night, to Hezekiah's terrible letter, to Jehoshaphat's honest prayer, to Paul writing about peace from a prison, and finally back to the simplest prayer Jesus ever taught: "Give us this day our daily bread."</p>
+    <p>A word of care before we start. Some anxiety is more than a habit of thought. If your worry has become panic, if it steals your sleep for weeks, if it shakes your body and darkens your days, please talk to a doctor or a trained counsellor as well as your pastor. Seeking that help is not a lack of faith. The same God who gives peace also gives wisdom and healing, and He uses people to do it. This book is not a replacement for that care. It is a companion for the road.</p>
+    <p>As you read, you will walk with a young man I will call Michael. Let me be honest with you about him: Michael is not one person. He is a composite, drawn from many believers I have prayed with who carry their families on their shoulders and their futures in their heads. His details are imagined. His sleepless nights are real. You may find that some of them are yours.</p>
+    <p>At the end of each chapter you will find a Selah box. Selah is the pause in the Psalms, the place where the music stops so the words can sink in. It holds two questions to sit with on your own, and a Pass It On step: one thing to do for someone else that week. Anxiety grows in isolation. Peace grows in company. So do not keep what you learn to yourself.</p>
+    <p>Read this book one chapter at a time. Not all at once. That, after all, is the whole point. And may the God who is already in your tomorrow give you rest tonight.</p>
+  </div>
+
+  <div class="translate-bar gutter" id="chapterTranslateBar">
+    <span class="translate-label">Read this book in:</span>
+    <select class="translate-select" id="chapterTranslate" aria-label="Translate this book"></select>
+  </div>
+  <p class="translate-note" id="chapterTranslateNote" hidden></p>
+
+  <nav class="toc-card" id="toc">
+    <p class="toc-title">Contents</p>
+    <ol class="toc-list">
+      <li><a href="#ch1"><span class="toc-num">I</span> Behold the Fowls of the Air</a></li>
+      <li><a href="#ch2"><span class="toc-num">II</span> Gather a Certain Rate Every Day</a></li>
+      <li><a href="#ch3"><span class="toc-num">III</span> Careful and Troubled About Many Things</a></li>
+      <li><a href="#ch4"><span class="toc-num">IV</span> When He Saw the Wind</a></li>
+      <li><a href="#ch5"><span class="toc-num">V</span> Spread It Before the LORD</a></li>
+      <li><a href="#ch6"><span class="toc-num">VI</span> Neither Know We What to Do</a></li>
+      <li><a href="#ch7"><span class="toc-num">VII</span> Be Careful for Nothing</a></li>
+      <li><a href="#ch8"><span class="toc-num">VIII</span> Give Us This Day</a></li>
+      <li><a href="#leaders"><span class="toc-num">&#10022;</span> For Those Who Lead</a></li>
+    </ol>
+  </nav>
+
+  <article class="chapter" id="ch1">
+    <p class="chapter-eyebrow">Chapter One</p>
+    <h2 class="chapter-title">Behold the Fowls of the Air</h2>
+    <div class="scripture">
+      <div class="scripture-text">"Therefore I say unto you, Take no thought for your life, what ye shall eat, or what ye shall drink; nor yet for your body, what ye shall put on. Is not the life more than meat, and the body than raiment? Behold the fowls of the air: for they sow not, neither do they reap, nor gather into barns; yet your heavenly Father feedeth them. Are ye not much better than they?"</div>
+      <div class="scripture-ref">Matthew 6:25-26 &mdash; KJV</div>
+    </div>
+    <p>Picture the hillside. It is not a cathedral. It is grass and stones and a crowd sitting wherever they can find space. Fishermen who did not catch enough last week. Farmers watching the sky for rain. Mothers doing sums in their heads: how much flour is left, how many days until the next coin comes in. Day labourers who will only eat tomorrow if somebody hires them tomorrow. These are not people with savings accounts. These are people who live one bad harvest away from hunger.</p>
+    <p>And Jesus sits down in front of them and says the most outrageous thing they have ever heard. "Take no thought for your life, what ye shall eat."</p>
+    <p>I imagine somebody in that crowd almost laughed. Easy for You to say. You have not seen my storeroom. You do not know what the tax collector took last month. Take no thought? Thinking is the only thing keeping my family alive.</p>
+    <p>And then, I imagine, a bird flew past. Maybe a sparrow dropped onto the grass near the front, pecked at something, and flew off again. And Jesus pointed at it. "Behold the fowls of the air."</p>
+    <p>Look at that bird. Go on, look at it. It has never planted a seed in its life. It has never harvested a field. It does not own a barn. It has no pension, no insurance, no emergency fund, no Plan B. And it is alive this morning. It has eaten today. Who fed it? "Your heavenly Father feedeth them."</p>
+    <div class="pull-verse">"Are not two sparrows sold for a farthing? and one of them shall not fall on the ground without your Father."<cite>Matthew 10:29, KJV</cite></div>
+    <p>Hear me carefully, because this passage is often misread. Jesus is not telling you to stop working. The birds work. Watch them for five minutes and you will see a creature that never stops moving: searching, gathering, building nests, feeding their young. The bird is not lazy. The bird is just not anxious. It does its part for today and it does not lie awake over tomorrow.</p>
+    <p>That is the difference. Work is a gift. Planning is wisdom. The Bible praises the ant that "provideth her meat in the summer" (Proverbs 6:8). But there is a line between planning and worrying, and most of us crossed it years ago without noticing. Planning says, "Here is what I can do today." Worry says, "Here is everything that could go wrong forever." Planning ends with a decision. Worry never ends at all. It just goes round and round, like a car with its wheels stuck in mud, burning fuel and going nowhere.</p>
+    <p>Jesus asks a question that should stop every worrier in their tracks: "Which of you by taking thought can add one cubit unto his stature?" (Matthew 6:27). Which of you, by worrying, has ever added one inch to your height, or one hour to your life? Name one thing worry has ever fixed. One bill it has paid. One scan it has changed. One heart it has softened. You cannot, because worry has never produced anything. It is all cost and no return.</p>
+    <p>But notice what Jesus does not say. He does not say, "Your problems are not real." He does not say, "Food does not matter." He says the opposite: "Your heavenly Father knoweth that ye have need of all these things" (Matthew 6:32). Your needs are real. Your Father knows about them. That is the whole argument. The cure for worry is not pretending you have no needs. The cure for worry is remembering that you have a Father.</p>
+    <p>That word changes everything. The bird does not have a Father. The bird has a Creator who feeds it, and that is wonderful. But you, you are a son. You are a daughter. "Are ye not much better than they?" If God keeps the sparrow, the cheapest bird in the market, the one they sold two for a penny, how much more will He keep the child He sent His own Son to die for?</p>
+    <p>So here is your first assignment, and it sounds almost too simple. Look at a bird today. Really look. And every time you see one, let it preach to you. That little thing has no barn, and it is still here. And so are you.</p>
+    <div class="story-block">
+      <p class="story-label">Michael's Story</p>
+      <p>The clock on Michael's phone says 3:07 a.m. He has been awake since 2:40. Outside his window in Toronto, it is minus nineteen, and the snow under the streetlight has that blue, frozen look that makes the whole city seem to be holding its breath.</p>
+      <p>On the laptop on his knees there is a spreadsheet called <em>PLANS</em>. It has four tabs. Plan A is his job: data analyst at an insurance company downtown, three years in, good reviews. Plan B is what he does if the restructuring everybody is whispering about takes his team. Plan C is what he does if Plan B fails. Plan D he will not even name out loud. It has a column for rent, a column for the money he sends home every month, and a column that just says <em>Mum</em>.</p>
+      <p>Two weeks ago his mother in Ibadan felt a lump. Last Thursday she had a scan. The results come next week. On the family WhatsApp group his sister Anna keeps posting prayer points in capital letters, and his uncle keeps posting voice notes that are twelve minutes long. Michael reads every message twice and replies to none of them. He has opened the hospital's website so many times that his browser suggests it when he types the letter U.</p>
+      <p>He is thirty-one. He loves God. He runs the livestream camera at church on Sundays and he knows Matthew 6 by heart. He could quote it to you right now. That is part of the problem. He knows exactly what Jesus said, and he still cannot make his mind lie down.</p>
+      <p>At 3:30 he goes to the kitchen for water. On the bare branch outside the kitchen window, lit by the streetlight, sits one small bird, puffed up into a ball against the cold. A chickadee, he thinks. He did not know they stayed for the winter. He thought every bird with any sense flew south.</p>
+      <p>It is minus nineteen, and that tiny thing is still here, asleep on a branch with no barn.</p>
+      <p>Michael stands there with his glass of water for a long time. He does not feel peace yet. But for the first time in a week, he feels watched over.</p>
+    </div>
+    <p>You will not stop worrying because someone tells you to stop. Worry is not switched off like a light. It is replaced, slowly, by a bigger picture of your Father. That is what Jesus is doing on that hillside. He is not scolding anxious people. He is introducing them to their Father, one bird at a time.</p>
+    <p>So the next time your mind starts running ahead at three in the morning, ask it Jesus' question. Is not the life more than meat? Is there not more to you than this bill, this scan, this meeting? And then go to the window. Somewhere out there, something small is being kept alive tonight by Someone who has not forgotten it. He has not forgotten you either.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Where in your life have you crossed the line from planning into worrying? What would "doing your part for today" look like there?</li>
+        <li>Name one thing your worry has actually fixed. If you cannot, what has it cost you?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Think of one person you know who is waiting on news this week: a result, a decision, a payment. Send them Matthew 6:26 with one line of your own: "I'm praying for you today."</p>
+    </div>
+    <p class="chapter-prayer">Father, You feed the birds that never plant a seed, and You know what I need before I ask. Forgive me for living as if I had no Father. Teach me to work without worrying and to plan without panicking. Every time I see a bird today, remind me that I am Yours. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch2">
+    <p class="chapter-eyebrow">Chapter Two</p>
+    <h2 class="chapter-title">Gather a Certain Rate Every Day</h2>
+    <div class="scripture">
+      <div class="scripture-text">"Then said the LORD unto Moses, Behold, I will rain bread from heaven for you; and the people shall go out and gather a certain rate every day, that I may prove them, whether they will walk in my law, or no... And Moses said, Let no man leave of it till the morning. Notwithstanding they hearkened not unto Moses; but some of them left of it until the morning, and it bred worms, and stank: and Moses was wroth with them."</div>
+      <div class="scripture-ref">Exodus 16:4, 19-20 &mdash; KJV</div>
+    </div>
+    <p>Six weeks out of Egypt, the food runs out. The wilderness of Sin stretches in every direction, sand and rock and heat, and somewhere in that camp more than a million people are realising that freedom does not come with a supermarket. The children are hungry. The old men are complaining. And the complaint goes up like smoke: "Would to God we had died by the hand of the LORD in the land of Egypt, when we sat by the flesh pots, and when we did eat bread to the full" (Exodus 16:3).</p>
+    <p>Listen to how fear rewrites history. Egypt was slavery. Egypt was whips and bricks and dead baby boys in the river. But when you are afraid of tomorrow, even your chains start to look like security. That is what anxiety does. It makes the bondage you escaped look better than the God you are following.</p>
+    <p>God does not strike them down. He feeds them. And the way He feeds them is a lesson that took forty years to learn.</p>
+    <p>Picture the first morning. The dew lifts, and the ground is covered with something small and white, "a small round thing, as small as the hoar frost on the ground" (Exodus 16:14). The people come out of their tents and stare at it. "It is manna: for they wist not what it was" (Exodus 16:15). The very name is a question. They called their miracle "What is it?" Sometimes God's provision arrives in a form you do not recognise.</p>
+    <p>And with the bread came instructions. Gather a certain rate every day. Enough for today. Not for next week. Not for next month. And do not keep any of it until the morning.</p>
+    <p>Of course, some of them did. Put yourself in their sandals. You have been hungry. You have watched your children cry. And now there is bread on the ground, and a man tells you not to save any? Every instinct in you says, gather extra. Hide some in the tent. Just in case. What if it does not come tomorrow?</p>
+    <p>So they hid some. And in the morning, "it bred worms, and stank."</p>
+    <div class="pull-verse">"And when they did mete it with an omer, he that gathered much had nothing over, and he that gathered little had no lack; they gathered every man according to his eating."<cite>Exodus 16:18, KJV</cite></div>
+    <p>Here is the first thing the manna teaches: tomorrow's provision cannot be stored in today's tent. God's grace does not come in bulk. It comes daily. The grace you need for next Thursday's meeting is not given to you on Monday night. So when you lie awake on Monday trying to feel strong enough for Thursday, you will fail every time. Not because God is absent, but because Thursday's manna has not fallen yet. You are trying to eat bread that is still in heaven.</p>
+    <p>That is why worry always feels like weakness. You are trying to face tomorrow with today's ration. Of course it is not enough. It was never meant to be. "As thy days, so shall thy strength be" (Deuteronomy 33:25). Not as your weeks. Not as your years. As your days.</p>
+    <p>Here is the second thing: hoarding is a statement about God. When those Israelites hid manna in their tents, they were not only being careful. They were saying something. They were saying, "I do not believe He will do it again." Every stockpile of worry is a quiet vote of no confidence in the faithfulness of God.</p>
+    <p>And here is what that hoarded manna did: it rotted. It bred worms. It stank up the tent. Hoarded worry does exactly the same thing. It does not stay neat and private. It goes bad inside you, and everybody near you can smell it. It turns into short temper with your spouse, impatience with your children, sharpness with your friends, a coldness in your prayers. The worry you thought you were storing for safety is quietly spoiling the life you have today.</p>
+    <p>Moses said God gave the manna this way "that I may prove them" (Exodus 16:4). It was a test. Not a test of their strength, but a test of their trust. Will you go to bed tonight with an empty tent, believing there will be bread in the morning?</p>
+    <p>And here is the third thing, the most beautiful of all: it came every morning. For forty years. "And the children of Israel did eat manna forty years, until they came to a land inhabited" (Exodus 16:35). Through every complaint, every rebellion, every golden calf, every faithless report. Morning after morning, year after year, and not one day without bread. Jeremiah would later stand in the ruins of Jerusalem and say it in five words: "They are new every morning" (Lamentations 3:23).</p>
+    <p>His mercies are like manna. They do not keep overnight. And they do not need to. Because tomorrow morning, there will be new ones.</p>
+    <div class="story-block">
+      <p class="story-label">Michael's Story</p>
+      <p>The rumour has a name now. At the Monday town hall, the vice president used the word "realignment" four times and said that "decisions about team structure" would be shared "in the first quarter." Nobody asked a question. Everybody went back to their desks and updated their CVs.</p>
+      <p>Michael has gone into full gathering mode. He has applied to eleven jobs in six days. He has signed up for two online certifications. He has opened a second savings account and moved money into it, and he has worked out, to the dollar, how many months he could survive if everything goes wrong. He reads the anonymous company forum every night until midnight, refreshing it like a man checking the sky for rain.</p>
+      <p>He has also stopped calling his mother. He tells himself it is because he does not want to frighten her. The truth is that he cannot hear her voice without hearing the word <em>results</em>.</p>
+      <p>On Wednesday he snaps at Ben, his flatmate, over a pot left in the sink. It is not about the pot. On Thursday he misses choir rehearsal for the first time in a year. On Saturday Anna sends a message on the family group asking why he has gone so quiet, and he types three different replies and deletes them all.</p>
+      <p>On Sunday night his phone rings. It is his cousin Joy, calling from Manchester, the one in the family who seems to carry everybody. She is coming off a twelve-hour shift and she sounds tired, but she has heard from Anna.</p>
+      <p>"Michael," she says, "how many months have you planned for?"</p>
+      <p>"Eight," he says. "Nine if I cut the gym."</p>
+      <p>She laughs, not unkindly. "You are gathering manna for nine months, and you have not eaten today."</p>
+      <p>He opens his mouth to argue and realises she is right. He has not eaten since lunch. He has not prayed since Tuesday. He has not called his mother in five days. He has nine months of plans in a spreadsheet and nothing at all in his hands for tonight.</p>
+      <p>After the call he does not delete the spreadsheet. He is not there yet. But he closes the laptop, makes a plate of rice, and calls home. His mother answers on the second ring. "Ah, Michael," she says. "I was just thinking of you." They talk for twenty minutes about nothing. It is the best meal he has had all week.</p>
+    </div>
+    <p>So what does it look like to gather a certain rate every day? It looks like asking, every morning, one simple question: "Lord, what is today's bread?" What is the one thing You have put in front of me today? The one task, the one phone call, the one step, the one act of love? Gather that. Eat that. Do that. And leave the rest in the sky until tomorrow.</p>
+    <p>You will be tempted to hoard. You will be tempted to stay up planning for every possible disaster, as if your vigilance could keep the sky from falling. But the God who rained bread on a complaining nation for forty years has not changed. Go to bed with an empty tent tonight. There will be manna in the morning.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What are you "storing up" right now, trying to feel ready today for something that has not happened yet?</li>
+        <li>Has hoarded worry started to "stink" in your relationships? Who has been on the receiving end of it?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> If your worry has spilled onto someone this week, go back to them and say so. A simple "I've been carrying a lot and I took it out on you. I'm sorry" can clear the air in a whole house.</p>
+    </div>
+    <p class="chapter-prayer">Lord, You rained bread from heaven every morning for forty years, and You have never once run out. I confess that I have tried to store up tomorrow's strength today. Give me today's bread, and help me trust You for tomorrow's. Let me go to bed tonight with an empty tent and a full heart. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch3">
+    <p class="chapter-eyebrow">Chapter Three</p>
+    <h2 class="chapter-title">Careful and Troubled About Many Things</h2>
+    <div class="scripture">
+      <div class="scripture-text">"Now it came to pass, as they went, that he entered into a certain village: and a certain woman named Martha received him into her house. And she had a sister called Mary, which also sat at Jesus' feet, and heard his word. But Martha was cumbered about much serving, and came to him, and said, Lord, dost thou not care that my sister hath left me to serve alone? bid her therefore that she help me. And Jesus answered and said unto her, Martha, Martha, thou art careful and troubled about many things: But one thing is needful: and Mary hath chosen that good part, which shall not be taken away from her."</div>
+      <div class="scripture-ref">Luke 10:38-42 &mdash; KJV</div>
+    </div>
+    <p>Jesus is coming to Bethany, and Martha has opened her house. Not to one guest. To a rabbi and His disciples, and probably more people following behind, all of them hot and dusty from the road and hungry. Somebody has to fetch the water. Somebody has to grind the grain and knead the bread and watch the fire and find enough cups. In that village, in that house, that somebody is Martha.</p>
+    <p>Picture her kitchen. Smoke from the cooking fire. Flour on her arms. A pot about to boil over. Somebody's sandals in the doorway. And through the doorway, the sound of Jesus' voice, teaching, and the room going quiet the way rooms always went quiet when He spoke.</p>
+    <p>And there, on the floor at His feet, is her sister Mary. Not carrying anything. Not stirring anything. Just listening.</p>
+    <p>You can feel the heat rising in Martha, and it is not only from the fire. Every plate she sets down is a little louder than the last. Finally she cannot hold it in. She walks right into the middle of the teaching and says to Jesus, in front of everybody, "Lord, dost thou not care that my sister hath left me to serve alone?"</p>
+    <p>Before we judge her, let us be honest. Martha is the one doing the right thing by every standard of her culture. Hospitality was holy. Serving guests was honourable. She is not lazy and she is not selfish. She is working hard for Jesus. And that is exactly why this story matters. Martha's problem was not that she did not love the Lord. Martha's problem was that she was too busy for Him while serving Him.</p>
+    <div class="pull-verse">"And he was in the hinder part of the ship, asleep on a pillow: and they awake him, and say unto him, Master, carest thou not that we perish?"<cite>Mark 4:38, KJV</cite></div>
+    <p>Look at what anxiety does to her prayer. "Lord, dost thou not care?" That is the voice of every worried heart. It is the same thing the disciples shouted at Jesus in the storm: "Carest thou not that we perish?" Worry always ends up accusing God of not caring. It looks at the mess, the pressure, the pile of things that must be done, and it concludes that if God really cared, He would do something. Preferably, what I tell Him to do. "Bid her therefore that she help me." Martha did not only bring Jesus her problem. She brought Him the solution and asked Him to sign it.</p>
+    <p>And Jesus answers. Notice how. "Martha, Martha." He says her name twice. In Scripture, when God says a name twice, it is never cold. "Abraham, Abraham" on the mountain. "Moses, Moses" at the bush. "Simon, Simon" before the denial. "Saul, Saul" on the Damascus road. It is the sound of someone stopping you in your tracks out of love. Jesus is not shouting at Martha. He is reaching for her.</p>
+    <p>"Thou art careful and troubled about many things." In the old English, "careful" means full of care: anxious, worried, pulled in every direction. The word "cumbered" in verse forty paints the same picture: Martha being dragged around by her duties. That is what anxiety feels like. Not one big fear, but many things. A hundred small threads, each one pulling, until you are spread so thin there is nothing left of you in the middle.</p>
+    <p>"But one thing is needful."</p>
+    <p>One thing. Out of the many, one. Not the bread, not the cups, not the seating plan. Him. Mary had found the one thing that would still matter long after the meal was eaten and the dishes were washed: sitting with Jesus and hearing His word. And Jesus says it "shall not be taken away from her."</p>
+    <p>Hear me. Everything Martha was anxious about would be taken away. The meal would be eaten in an hour. The bread would be gone by evening. The house would be swept and dirty again by tomorrow. All her worry was invested in things that do not last. Mary's portion was the only thing in that house that could not be taken.</p>
+    <p>Now here is the good news for every Martha reading this. The story does not end in that kitchen. Turn over to John 11. Lazarus, Martha's brother, has died. And when Jesus finally comes, who is it that runs out of the house to meet Him? Martha. And who makes one of the greatest confessions of faith in all the Gospels? Martha: "Yea, Lord: I believe that thou art the Christ, the Son of God, which should come into the world" (John 11:27). And then in John 12, at another dinner in Bethany, we read four quiet words: "and Martha served" (John 12:2). No complaint this time. No accusation. Just serving.</p>
+    <p>Jesus did not ask Martha to stop being Martha. He did not ask her to stop serving. He asked her to stop serving anxiously. To put the one thing first, and let the many things fall into their place behind it.</p>
+    <div class="story-block">
+      <p class="story-label">Michael's Story</p>
+      <p>The results come on a Tuesday, in a voice note from Anna that starts with her clearing her throat. There is a mass. It needs a biopsy. The doctor at the hospital back home says it is "too early to say anything" and that they should "not jump to conclusions."</p>
+      <p>Michael jumps to every conclusion available.</p>
+      <p>By Wednesday he has become the project manager of his mother's illness. He has a shared document with the names of three specialists, two of them in the capital. He has called a cousin's friend who is a doctor in Houston. He has compared the cost of a biopsy at two private hospitals and worked out exchange rates on three different days. He has sent money. He has sent more money. He has drafted a message to his manager about possibly needing leave, then deleted it, because he cannot afford to look like a weak link while the realignment is coming.</p>
+      <p>On Sunday he is behind the livestream camera at church, as always. The pastor is preaching. Michael does not hear a single sentence. His phone is balanced on the tripod, and between shots he is answering messages from the family group, searching survival rates, and checking his work email in case the announcement comes early. When the service ends, someone thanks him for the stream. He realises he could not tell them what the sermon was about.</p>
+      <p>That night he calls his mother with a list. Twelve questions. Has she booked the biopsy? Did she ask about the second opinion? Is she eating? Has she told Uncle Frank? Is she taking the vitamins he sent? She answers the first four patiently. Then she stops him.</p>
+      <p>"Michael. Michael." She says it twice, the way she did when he was small and running around the compound. "Sit down. You are making my head spin."</p>
+      <p>He laughs, and then, to his surprise, his eyes fill. "Mum, I am just trying to help."</p>
+      <p>"I know," she says. "But I don't need a manager. I need my son. Pray with me. Just pray with me."</p>
+      <p>So he does. Not a strategic prayer. Not a list. Just a son and his mother, an ocean apart, on a crackling line, asking God to be near. It lasts two minutes. When it is over, the list is still there. But for two minutes, he was sitting at Jesus' feet.</p>
+    </div>
+    <p>Some of you have been serving God anxiously for years. Serving your family anxiously. Serving your church anxiously. You are doing good things, holy things, necessary things, and you are doing them with a knot in your stomach and an accusation in your heart: Lord, don't You care? Why am I left to do it all alone?</p>
+    <p>Hear Him say your name twice tonight. Not to scold you. To stop you. There is one thing needful, and it is not the next task on your list. Sit down. Sit at His feet. Hear His word. The many things will still be there in the morning. But you will meet them as someone who has been with Jesus, and that changes how you carry everything.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What are the "many things" pulling at you this week? Can you write them down and then name the "one thing" underneath them all?</li>
+        <li>Has your worry turned into an accusation, "Lord, don't You care?" What would it sound like to bring Him the problem without the solution?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Find a Martha in your church, the one who always serves, always sets up, always stays late, and take one of their jobs this week so they can sit down and listen.</p>
+    </div>
+    <p class="chapter-prayer">Lord Jesus, You have called my name twice tonight. I confess that I have been careful and troubled about many things, and I have even accused You of not caring. I choose the one thing needful. I sit down at Your feet. Teach me to serve You without anxiety, and let the good part I find with You never be taken away. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch4">
+    <p class="chapter-eyebrow">Chapter Four</p>
+    <h2 class="chapter-title">When He Saw the Wind</h2>
+    <div class="scripture">
+      <div class="scripture-text">"And Peter answered him and said, Lord, if it be thou, bid me come unto thee on the water. And he said, Come. And when Peter was come down out of the ship, he walked on the water, to go to Jesus. But when he saw the wind boisterous, he was afraid; and beginning to sink, he cried, saying, Lord, save me. And immediately Jesus stretched forth his hand, and caught him, and said unto him, O thou of little faith, wherefore didst thou doubt?"</div>
+      <div class="scripture-ref">Matthew 14:28-31 &mdash; KJV</div>
+    </div>
+    <p>It is the fourth watch of the night. In the Roman reckoning, that is somewhere between three and six o'clock in the morning. The darkest, coldest, loneliest hours. The hours when the mind plays tricks and every fear seems twice its size. Some of you know that watch very well. You keep it most nights.</p>
+    <p>The disciples have been rowing for hours. Jesus Himself sent them out. Matthew says He "constrained his disciples to get into a ship, and to go before him unto the other side" (Matthew 14:22). Remember that. They are not in this storm because they disobeyed. They are in this storm because they obeyed. Sometimes the wind is against you precisely because you are going where God told you to go.</p>
+    <p>The boat is "tossed with waves: for the wind was contrary" (Matthew 14:24). They are soaked, exhausted, getting nowhere. And then one of them looks up and screams. There is a figure on the water. Walking. Coming toward them over the waves. "It is a spirit," they cry out, and they are terrified.</p>
+    <p>And across the noise of the wind comes a voice they know: "Be of good cheer; it is I; be not afraid" (Matthew 14:27).</p>
+    <p>Then Peter does the most Peter thing in the Bible. "Lord, if it be thou, bid me come unto thee on the water." And Jesus says one word. "Come."</p>
+    <p>I want you to see this. Peter swings one leg over the side of the boat. Then the other. He lets go of the wood. And his feet hold. The water that should swallow him becomes a floor. For a few steps, an ordinary fisherman from Capernaum does what no human being has ever done. He walks on the sea. Every step is a miracle, and every step is happening for one reason: his eyes are on Jesus.</p>
+    <p>"But when he saw the wind boisterous, he was afraid."</p>
+    <p>Think about that phrase. You cannot actually see wind. You can only see what it does. The spray in your face. The waves rearing up. The water heaving under your feet. Peter did not see the wind itself. He saw its effects, and he started measuring them. How high is that wave? How strong is that gust? How far is it back to the boat? And the moment he started calculating the storm, he stopped looking at the Saviour. And he began to sink.</p>
+    <div class="pull-verse">"Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee."<cite>Isaiah 26:3, KJV</cite></div>
+    <p>That is exactly how anxiety works. The storm did not change. The wind was just as boisterous when Peter climbed out of the boat as when he started to sink. What changed was where he was looking. Faith was not the absence of wind. Faith was a man walking on water in the middle of the wind with his eyes fixed on Jesus. Worry was the same man in the same wind, staring at the waves.</p>
+    <p>Most of us are expert wave-watchers. We study the storm. We read every article, run every scenario, refresh every forum, measure every wave. We think that if we understand the storm well enough, we will be safe. But you have never once been kept afloat by understanding the waves. You are kept afloat by the One who walks on them.</p>
+    <p>And now look at what happens next, because this is the most important part. Peter is going down. The water is at his waist, his chest, his chin. And he does not pray a long prayer. He does not quote scripture. He does not organise his thoughts. He shouts three words: "Lord, save me."</p>
+    <p>That is enough. You do not need eloquence when you are drowning. Some of the most powerful prayers in the Bible are the shortest. Lord, save me. Lord, help. Jesus. If that is all you can manage tonight, it is a full prayer.</p>
+    <p>"And immediately Jesus stretched forth his hand, and caught him." Not eventually. Not after a lesson. Immediately. The rebuke comes later, and even the rebuke is gentle: "O thou of little faith, wherefore didst thou doubt?" Little faith, Jesus says. Not no faith. Peter had enough faith to get out of the boat. He just did not have enough to keep looking. And the word Jesus uses for doubt carries the idea of being pulled two ways at once: one eye on Him, one eye on the waves.</p>
+    <p>Then they climb into the boat together, and the wind stops. And the men who had been screaming "It is a spirit" fall down and worship: "Of a truth thou art the Son of God" (Matthew 14:33). The storm that terrified them became the place where they saw who He really was.</p>
+    <div class="story-block">
+      <p class="story-label">Michael's Story</p>
+      <p>For three weeks, something remarkable happens. Michael starts walking on water. Not perfectly, but he is doing it. He prays with his mother every evening. He stops reading the company forum. The biopsy is booked. He sleeps through the night twice. On the second Sunday, he actually hears the sermon.</p>
+      <p>Then, on a grey Wednesday, a calendar invitation appears at 8:52 a.m. "Quick sync." Fifteen minutes. With his manager and someone from Human Resources he has never met.</p>
+      <p>He knows before he joins the call. The HR woman has a script and a kind voice and she uses the word "realignment" again. His role has been "impacted." There is a package. His access will end at noon. Someone will be in touch about returning the laptop. His manager, who has always liked him, looks at the bottom corner of the screen and says, "I'm really sorry, Michael. This wasn't about performance."</p>
+      <p>At 12:01 his work email stops working. At 12:15 he is sitting on the edge of his bed, still in the shirt he put on for the meeting.</p>
+      <p>He does not get up for two days.</p>
+      <p>He is not sleeping. He is sinking. He replays the call. He calculates the severance in weeks, then days. He thinks about the biopsy, the money he promised to send, the rent, the look on Anna's face, the way the uncles will talk. Every wave he sees, he measures. And with every measurement he goes down a little further.</p>
+      <p>On the second night, around 3:20 a.m., the fourth watch, he turns his face into the pillow and says out loud the only prayer he has left. "Lord, save me." That's all. He says it maybe twenty times.</p>
+      <p>Nothing visible happens. No voice. No vision. But the next morning there is a knock. It is Ben, his flatmate, holding a plate of rice and stew and wearing his coat. "I'm walking you to the park," Ben says. "Then you're eating this. Then you can go back to bed if you want."</p>
+      <p>Michael does not believe Ben is Jesus. But he believes, as they crunch through the snow in silence, that Jesus heard a prayer at 3:20 a.m. and stretched out His hand. Sometimes the hand that catches you comes with a plate of rice.</p>
+    </div>
+    <p>Some of you are sinking right now. You were doing so well. You were walking. And then the email came, the diagnosis came, the phone call came, and you looked down at the waves. You are angry with yourself for looking. You are ashamed that your faith seemed so strong yesterday and so small today.</p>
+    <p>Hear me. Jesus is not standing on the water with His arms folded, waiting to see if you can swim. His hand is already moving. Cry out. Three words are enough. And then let Him lift your eyes from the waves back to His face. The wind may still be blowing. But you were never kept up by calm water. You were kept up by Him.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What "waves" have you been measuring lately? What happens in your body and your thoughts when you start calculating the storm?</li>
+        <li>When was the last time you prayed a three-word prayer from the bottom of the water? Did you notice how He answered?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Be someone's outstretched hand this week. Knock on a door, bring a meal, or send a message to someone you know is going under. You do not need the right words. Just show up.</p>
+    </div>
+    <p class="chapter-prayer">Lord Jesus, You walk on the waves that terrify me. I confess that I have been looking at the wind and measuring every wave. I am crying out to You now: Lord, save me. Catch me with Your hand, lift my eyes to Your face, and let me worship You in the very storm that frightened me. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch5">
+    <p class="chapter-eyebrow">Chapter Five</p>
+    <h2 class="chapter-title">Spread It Before the LORD</h2>
+    <div class="scripture">
+      <div class="scripture-text">"And Hezekiah received the letter of the hand of the messengers, and read it: and Hezekiah went up into the house of the LORD, and spread it before the LORD. And Hezekiah prayed before the LORD, and said, O LORD God of Israel, which dwellest between the cherubims, thou art the God, even thou alone, of all the kingdoms of the earth; thou hast made heaven and earth."</div>
+      <div class="scripture-ref">2 Kings 19:14-15 &mdash; KJV</div>
+    </div>
+    <p>The most powerful army on earth is camped outside Jerusalem. Assyria. The empire that has swallowed nation after nation. Sennacherib has already taken "all the fenced cities of Judah" (2 Kings 18:13). One by one, the towns have fallen. Now only the capital is left, and its people can see the enemy's tents from the walls.</p>
+    <p>First came the speeches. The king's spokesman, the Rabshakeh, stood outside the wall and shouted up at the people in their own language, so that every soldier and every mother could understand. Do not let Hezekiah fool you. Do not trust your God. Which god of any nation has ever saved his people from the king of Assyria?</p>
+    <p>And then came the letter. Picture it arriving. A messenger at the palace gate. A sealed document. Hezekiah breaks the seal and reads, and the words are designed to do one thing: to make him afraid. "Let not thy God in whom thou trustest deceive thee, saying, Jerusalem shall not be delivered into the hand of the king of Assyria. Behold, thou hast heard what the kings of Assyria have done to all lands, by destroying them utterly: and shalt thou be delivered?" (2 Kings 19:10-11).</p>
+    <p>Every one of us has received that letter in some form. It does not always come on paper with a royal seal. Sometimes it is a hospital report. A redundancy notice. A message from a lawyer. An overdue bill in red ink. A text that begins, "We need to talk." And the message underneath is always the same: Look at what has happened to others. Do you really think your God will save you?</p>
+    <p>Here is what Hezekiah did next. He did not fold the letter and put it in his pocket. He did not read it again and again in his room. He did not call his advisers to analyse it line by line. He took it up to the house of the LORD, and he unrolled it, and "spread it before the LORD."</p>
+    <div class="pull-verse">"Casting all your care upon him; for he careth for you."<cite>1 Peter 5:7, KJV</cite></div>
+    <p>I love that picture. A king on his knees in the temple, a threatening letter laid open on the floor in front of him, as if to say: Lord, read this. Look at what they are saying. Look at what they are saying about You.</p>
+    <p>This is the difference between worry and prayer. Worry keeps the letter folded in your pocket. It takes it out at three in the morning and reads it again. And again. It memorises every word. It carries the letter everywhere, and the letter gets heavier every time. Prayer takes the same letter and spreads it out before God. Same letter. Same facts. Different place.</p>
+    <p>Now listen to the prayer, because it is a pattern for every anxious believer.</p>
+    <p>First, he starts with who God is, not with what the letter says. "O LORD God of Israel, which dwellest between the cherubims, thou art the God, even thou alone, of all the kingdoms of the earth; thou hast made heaven and earth." Before he mentions Assyria, he reminds himself who is actually in charge of the kingdoms of the earth. Anxiety starts with the problem and shrinks God. Prayer starts with God and resizes the problem.</p>
+    <p>Second, he asks God to look. "LORD, bow down thine ear, and hear: open, LORD, thine eyes, and see" (2 Kings 19:16). That is not doubt. That is a son pointing at the trouble and asking his Father to see it with him.</p>
+    <p>Third, and this surprises people, he tells the truth about the danger. "Of a truth, LORD, the kings of Assyria have destroyed the nations and their lands" (2 Kings 19:17). Hezekiah does not pretend. He does not say, "This letter is a lie, nothing bad has happened." Faith is not denial. The Assyrians really had destroyed those nations. The danger was real. Hezekiah simply put the real danger in front of a greater God.</p>
+    <p>Fourth, he asks for help for the sake of God's name: "that all the kingdoms of the earth may know that thou art the LORD God, even thou only" (2 Kings 19:19).</p>
+    <p>And God answered. Through the prophet Isaiah came the word: "That which thou hast prayed to me against Sennacherib king of Assyria I have heard" (2 Kings 19:20). And that night, the angel of the LORD went through the Assyrian camp. When the morning came, the army that had terrified a nation was gone. Sennacherib "departed, and went and returned, and dwelt at Nineveh" (2 Kings 19:36).</p>
+    <p>Not every letter you spread before the Lord will be answered with an angel in the night. I would not lie to you about that. But every letter spread before Him is lighter than the letter you carry alone. Because the moment you put it on His floor, you are no longer the only one reading it.</p>
+    <div class="story-block">
+      <p class="story-label">Michael's Story</p>
+      <p>The second letter comes nine days after the first.</p>
+      <p>The first was the severance letter: four pages of polite paragraphs and numbers that add up to sixteen weeks. The second is the biopsy report, sent by Anna as a photograph of a sheet of paper on a hospital desk back home. Michael enlarges it until the letters blur. He knows enough to understand the word <em>malignant</em>. Later that day a doctor explains the rest on a video call: it was found early enough to treat. Surgery first. Then chemotherapy. "It is a long road," the doctor says, "but it is a road."</p>
+      <p>That night Michael does something he has never done. He prints both letters at the library down the street. He brings them home, clears a space on his bedroom floor, and lays them side by side. The severance letter. The biopsy report. Then he kneels in front of them, feeling slightly foolish, the way you feel the first time you pray out loud.</p>
+      <p>He does not know what to say, so he borrows Hezekiah's words. "Lord, You are God. You alone. You made heaven and earth." Then he points. He actually points at the papers. "Look at this one. And look at this one. Open Your eyes and see."</p>
+      <p>Then he tells the truth. "Lord, I am afraid. These are real. My mother is really sick. I have really lost my job. I don't know how this works out." He does not feel brave saying it. He feels honest, which turns out to be better.</p>
+      <p>There is no angel. No phone call with a job offer. No new report saying it was all a mistake. In the morning, the letters are still on the floor and the words on them have not changed.</p>
+      <p>But here is what Michael notices, and he will tell people about it for years: that night, for the first time in a month, he slept until seven. Psalm 4:8 is written on a sticky note above his bed now, in his own handwriting. "I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety."</p>
+      <p>He leaves the letters on the floor for a week. Every time he walks past them, he says the same thing. "They're Yours now."</p>
+    </div>
+    <p>What letter is in your pocket tonight? What message have you read so many times that you know it by heart? Do not read it again. Take it to God. Spread it out. Literally, if it helps. Print it, lay it on the floor, kneel in front of it, and say, Lord, You are God, and You alone. Look at this. See it with me.</p>
+    <p>And then leave it there. It was always too heavy for you to carry. It has never been too heavy for Him.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What "letter" are you carrying folded in your pocket? How many times have you reread it this week?</li>
+        <li>Hezekiah began his prayer with who God is. If you started your next prayer that way, what would you say before you mentioned your problem?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Offer to "spread a letter" with someone. Sit with a friend who has received bad news, read it with them if they want you to, and then pray over it together, out loud.</p>
+    </div>
+    <p class="chapter-prayer">O LORD, You are God, even You alone, and You made heaven and earth. I bring You the letter I have been carrying, and I spread it before You. Bow down Your ear and hear. Open Your eyes and see. I will not carry it alone anymore. Give me Your peace, and give me sleep tonight. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch6">
+    <p class="chapter-eyebrow">Chapter Six</p>
+    <h2 class="chapter-title">Neither Know We What to Do</h2>
+    <div class="scripture">
+      <div class="scripture-text">"O our God, wilt thou not judge them? for we have no might against this great company that cometh against us; neither know we what to do: but our eyes are upon thee. And all Judah stood before the LORD, with their little ones, their wives, and their children."</div>
+      <div class="scripture-ref">2 Chronicles 20:12-13 &mdash; KJV</div>
+    </div>
+    <p>The messenger is out of breath. "There cometh a great multitude against thee from beyond the sea on this side Syria" (2 Chronicles 20:2). Moab. Ammon. The people of Mount Seir. Three armies joined together, and they are not far away. They are already at En-gedi, by the Dead Sea, a short march from Jerusalem.</p>
+    <p>And the Bible tells us, without embarrassment, exactly how King Jehoshaphat felt. "And Jehoshaphat feared" (2 Chronicles 20:3).</p>
+    <p>I am so grateful that verse is in the Bible. The king was afraid. A godly king, a king who had torn down idols and sent teachers through the land with the book of the law, and when the bad news came, his heart dropped like yours does. Fear is not a sin. Fear is a signal. What matters is what you do in the next moment.</p>
+    <p>Here is what Jehoshaphat did: he "feared, and set himself to seek the LORD, and proclaimed a fast throughout all Judah." Same verse. Fear, and then immediately, seeking. He did not let fear set the direction. He let it send him to God.</p>
+    <p>The people came from every city in Judah and gathered at the temple. And the king stood up in front of them all and prayed. He began like Hezekiah, with who God is: "O LORD God of our fathers, art not thou God in heaven? and rulest not thou over all the kingdoms of the heathen? and in thine hand is there not power and might, so that none is able to withstand thee?" (2 Chronicles 20:6). He reminded God, and himself, of the history: You gave us this land. You promised to hear us when we cry.</p>
+    <p>And then, in front of the whole nation, the king said four words that most leaders would never say in public. "Neither know we what to do."</p>
+    <div class="pull-verse">"What time I am afraid, I will trust in thee."<cite>Psalm 56:3, KJV</cite></div>
+    <p>Do you know how freeing that sentence is? Much of our anxiety comes from believing we must have an answer. We must know what to do. We must have a plan for every possible outcome. And when we do not, we feel like failures, so we lie awake trying to manufacture a plan out of thin air.</p>
+    <p>Jehoshaphat simply admitted it. We do not have the strength. We do not have the plan. We do not know what to do. "But our eyes are upon thee."</p>
+    <p>That is not the prayer of a weak man. That is the prayer of a man who has realised that his not-knowing is not the end of the story. He does not know what to do. But he knows where to look.</p>
+    <p>And look at verse thirteen. "And all Judah stood before the LORD, with their little ones, their wives, and their children." Picture the courtyard. Not just soldiers and priests, but grandmothers and toddlers on their fathers' shoulders. The whole nation standing still, together, before God, not knowing what to do. Some burdens are too big to carry alone. They need the whole family standing together.</p>
+    <p>Then God answers, through a Levite named Jahaziel, who stands up in the middle of the crowd: "Be not afraid nor dismayed by reason of this great multitude; for the battle is not yours, but God's" (2 Chronicles 20:15). And then: "Ye shall not need to fight in this battle: set yourselves, stand ye still, and see the salvation of the LORD with you" (2 Chronicles 20:17).</p>
+    <p>But notice what else God says in that verse: "to morrow go out against them." God did not tell them to stay home. They still had to get up the next morning and walk toward the enemy. And notice when He gave them the instruction: the day before, not a month before. God told them what to do just in time. Tomorrow's orders were given for tomorrow.</p>
+    <p>The next morning Jehoshaphat did something no military strategist would recommend. He put the choir in front of the army. "He appointed singers unto the LORD, and that should praise the beauty of holiness, as they went out before the army, and to say, Praise the LORD; for his mercy endureth for ever" (2 Chronicles 20:21). And "when they began to sing and to praise, the LORD set ambushments" against their enemies (2 Chronicles 20:22). The three armies turned on each other. By the time Judah reached the watchtower, the battle was already over.</p>
+    <p>They spent three days gathering the spoil. And on the fourth day, they gathered in a valley and named it Berachah, which means blessing (2 Chronicles 20:26). The valley they feared became the valley where they blessed God.</p>
+    <div class="story-block">
+      <p class="story-label">Michael's Story</p>
+      <p>The surgery is set for three weeks' time back home. And now the family WhatsApp group has become a war room.</p>
+      <p>Anna wants Michael to come home. "Mum needs her son there." Uncle Frank says that is foolish: "You have just lost your job. Stay in Canada and find another one. What will you live on?" An aunt in London sends a voice note saying he should do both. Nobody explains how. Michael reads every message, and every one sounds right, and none of them agree.</p>
+      <p>He makes a new tab in his spreadsheet. Two columns: <em>Go</em> and <em>Stay</em>. Under each, the costs, the risks, the guilt. He looks at it for an hour. It does not tell him anything he does not know. Both columns are full of fear.</p>
+      <p>So he calls Joy, again, at an hour she should be sleeping. She listens to the whole thing. Then she says, "Have you told God you don't know?"</p>
+      <p>"I've been praying for direction for a week."</p>
+      <p>"No," she says. "That's not what I asked. Have you told Him you don't know? Have you stopped pretending you should?"</p>
+      <p>That night, he does. "Lord, I don't know what to do. I really don't. But my eyes are on You." It is the first prayer in weeks that does not end with a list of options for God to choose from.</p>
+      <p>The next morning, before he opens a single job site, he puts on worship music. He tells himself it is just this once. Then he does it again the next morning. And the next. Singers before the army. He starts calling it that, half joking, to Ben.</p>
+      <p>The answer does not come as a voice. It comes as a sentence from his mother on Sunday afternoon: "Michael, come for two weeks. Not more. Then go back and look for your work." It is so simple and so clear that he laughs out loud. One step. Just the next one.</p>
+      <p>He books the flight. It costs more than he wants to spend. He still has no job. He still does not know what happens after the two weeks. But he knows what to do tomorrow, and for now, that is enough.</p>
+    </div>
+    <p>Maybe you are standing in your own courtyard tonight, with three armies on the horizon and no idea what to do. Say it. Say it out loud: I do not know what to do. It is not a confession of failure. It is the beginning of a prayer God loves to answer. Then lift your eyes. Gather the people who love you and stand together before Him. Put the singers in front. And trust Him to tell you what to do tomorrow, when tomorrow comes.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Is there a decision in front of you where you have been pretending you should know the answer? What would change if you admitted to God, "I don't know"?</li>
+        <li>What would it look like for you to "put the singers in front" this week, to start with worship before you start with the problem?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Gather a few people to stand with someone facing a hard decision. Do not give them advice. Just pray together, "We don't know what to do, but our eyes are on You."</p>
+    </div>
+    <p class="chapter-prayer">O LORD God of our fathers, You rule over all the kingdoms of the earth. I have no might against what is coming, and I do not know what to do. But my eyes are upon You. I will put praise in front of my fear. Give me tomorrow's instructions when tomorrow comes, and turn this valley into a place of blessing. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch7">
+    <p class="chapter-eyebrow">Chapter Seven</p>
+    <h2 class="chapter-title">Be Careful for Nothing</h2>
+    <div class="scripture">
+      <div class="scripture-text">"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus."</div>
+      <div class="scripture-ref">Philippians 4:6-7 &mdash; KJV</div>
+    </div>
+    <p>Before you read these words as a nice verse for a fridge magnet, look at where they were written. Paul is in chains. He calls them "my bonds" (Philippians 1:13). He is a prisoner of Rome, guarded by soldiers, waiting for a verdict that could end in his execution. Some are even preaching Christ "of envy and strife," hoping to add affliction to his bonds (Philippians 1:15-16). He does not know if he will live or die. He says so: "whether it be by life, or by death" (Philippians 1:20).</p>
+    <p>That is the man who writes, "Be careful for nothing."</p>
+    <p>And look at who he is writing to. The church in Philippi. Paul had history with that city. Years earlier, he and Silas had been beaten with rods there and thrown into the inner prison with their feet in the stocks. "And at midnight Paul and Silas prayed, and sang praises unto God: and the prisoners heard them" (Acts 16:25). An earthquake shook the doors open, and the jailer who had locked them up fell at their feet and asked how to be saved. That jailer and his household may well have been among the first readers of this letter. These people knew that Paul was not writing theory. They had seen him sing in a dungeon.</p>
+    <p>"Be careful for nothing." Remember, "careful" in the old English means full of care, anxious. Be anxious for nothing. Not for the verdict. Not for the bills. Not for the scan. Nothing.</p>
+    <p>If Paul had stopped there, it would be an impossible command. You cannot just decide to stop worrying. But Paul does not leave an empty space where the worry used to be. He fills it. "But in every thing by prayer and supplication with thanksgiving let your requests be made known unto God."</p>
+    <p>Look at the balance of that sentence. Careful for nothing. Prayerful in everything. Every single thing you could worry about becomes a thing you pray about instead. The energy you were spending on anxiety now gets spent in the presence of God.</p>
+    <p>And notice the ingredient most of us leave out: "with thanksgiving." Thanksgiving is not an optional garnish on prayer. It is what keeps prayer from turning back into worry. You can pray anxiously. You can bring God your list of fears and leave more frightened than you came. Thanksgiving breaks that cycle. It forces your mind to look back at the manna. It remembers the birds that were fed, the letters that were answered, the storms He walked on. Thanksgiving is memory turned into praise, and nothing starves worry faster.</p>
+    <div class="pull-verse">"In the multitude of my thoughts within me thy comforts delight my soul."<cite>Psalm 94:19, KJV</cite></div>
+    <p>Then comes the promise: "And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus."</p>
+    <p>Two things about this peace. First, it "passeth all understanding." It does not wait until you understand your situation. Most of us think peace will come when we finally know how it will end. When the job comes through. When the results are clear. When the decision is made. But the peace of God is not the peace of having answers. It is a peace that arrives before the answers, and sometimes without them. People will look at you and not understand how you are calm. Neither will you, fully. That is the point.</p>
+    <p>Second, this peace "shall keep" your heart and mind. The word Paul uses is a military word: to guard, like a garrison guarding a city. Philippi was a Roman colony full of retired soldiers. Paul himself was chained to Roman guards as he wrote. Everyone reading this letter knew what it looked like to be guarded. And Paul says: God's peace will stand sentry over your heart and your mind. When the anxious thoughts come marching at three in the morning, they will find a guard at the gate.</p>
+    <p>And then Paul tells them what to feed their minds: "whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report; if there be any virtue, and if there be any praise, think on these things" (Philippians 4:8). Worry thinks on what might be. Paul says think on what is true. Not what could happen. What is.</p>
+    <p>Hear me with love on one more thing. Some of you have tried all of this, and your anxiety has not lifted. Your heart races for no reason. Panic grips you in the supermarket. You have not slept properly in months. Please hear me: that may be your body asking for help, and there is no shame in getting it. See a doctor. Talk to a counsellor. Take the medicine if you need it. That is not the opposite of trusting God. Luke, who wrote two books of your New Testament, was a physician. God's peace can come through prayer and through a prescription, and He is the Author of both.</p>
+    <div class="story-block">
+      <p class="story-label">Michael's Story</p>
+      <p>The corridor outside the surgical ward back home is long and bright and smells of disinfectant. A generator hums somewhere below. Michael has been sitting on the same bench for four hours. His mother went in at nine.</p>
+      <p>Her friends from church have been coming in shifts all morning. Sister Ellen brought a dish of her baked chicken. Two women from the choir sat with him for an hour and sang under their breath. Anna has gone to argue with the pharmacy about a prescription. For the first time in his life, Michael is the one being carried, and he does not know where to put his hands.</p>
+      <p>He takes out his phone to check the job sites, out of habit. Then he stops. He opens his notes instead and types a title: <em>Things that are true.</em></p>
+      <p>He starts slowly. <em>Mum is in surgery and they found it early.</em> <em>I am here, not in Toronto refreshing my phone.</em> <em>Ben is watering my plants.</em> <em>Joy has called every day.</em> <em>Sixteen weeks of pay is sixteen weeks.</em> <em>The birds outside the window have been singing since six.</em> <em>God has fed me every single day of this year.</em></p>
+      <p>By the time he gets to twenty, his chest has loosened. Nothing has changed. The surgery is still going on. The job is still gone. But the guard is at the gate.</p>
+      <p>At 1:40 the surgeon comes out, pulling down his mask. It went well. They got what they needed to get. The road ahead is chemotherapy, months of it, and she will be tired and sick, and there are no promises. "But it went well," he says again, and Michael shakes his hand far too long.</p>
+      <p>That night, beside his mother's bed, he reads the list to her. When he gets to the birds, she smiles with her eyes closed. "You always noticed birds," she says. "Even when you were small."</p>
+      <p>He had forgotten that. Somewhere in the years of worrying, he had forgotten that he was the kind of boy who noticed birds.</p>
+    </div>
+    <p>So here is the exchange God offers you. Bring Him everything, and I mean everything, with thanksgiving. Not just the big fears, but the small ones too. Make your requests known. Then let His peace take up its post at the gate of your heart. You may not understand how it works. You do not have to. A guard does not need to explain himself to the city. He just stands there, all night, so the people inside can sleep.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Write your own list of "things that are true" today. What happens to your worry when you put it next to that list?</li>
+        <li>Is there any part of your anxiety that might need a doctor or a counsellor as well as prayer? What is stopping you from asking for that help?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Send a short thank-you to someone who carried you during a hard season, even if it was years ago. Tell them specifically what they did and what it meant.</p>
+    </div>
+    <p class="chapter-prayer">Father, I bring You everything tonight, every fear, every request, and I bring it with thanksgiving, because You have been faithful every day of my life. Let Your peace, which passes all understanding, stand guard over my heart and my mind. Teach me to think on what is true. And where I need help, give me the humility to ask for it. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch8">
+    <p class="chapter-eyebrow">Chapter Eight</p>
+    <h2 class="chapter-title">Give Us This Day</h2>
+    <div class="scripture">
+      <div class="scripture-text">"After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name. Thy kingdom come. Thy will be done in earth, as it is in heaven. Give us this day our daily bread."</div>
+      <div class="scripture-ref">Matthew 6:9-11 &mdash; KJV</div>
+    </div>
+    <p>We end where we began, on the same hillside, in the same sermon. Before Jesus ever pointed at the birds, He taught the crowd to pray. And right in the middle of that prayer, between the kingdom of heaven and the forgiveness of sins, He put a request so small and so ordinary that we say it without hearing it: "Give us this day our daily bread."</p>
+    <p>Think about who Jesus taught this prayer to. Not to people with full storerooms. To people who really did not know where tomorrow's bread was coming from. And He did not teach them to pray for a year's supply. He did not teach them to ask for security, or savings, or a guaranteed future. He taught them to ask for one day's bread. Today's.</p>
+    <p>That one word, "day," is the theme of this whole book. "Give us this day." "Sufficient unto the day." "Gather a certain rate every day." Jesus is teaching us to live our lives in portions the size of a single day. Not because tomorrow does not matter, but because tomorrow belongs to God, and He has not handed it to us yet.</p>
+    <p>And notice how the prayer begins. "Our Father." Before you ask for bread, you remember whose table you are eating at. The God who feeds the birds is not your landlord, collecting rent. He is not your employer, deciding whether you have earned it. He is your Father. And fathers do not make their children beg for every meal with trembling hands. They set the table because they love them.</p>
+    <p>"Give <em>us</em>." Not "give me." The prayer is plural. You are not supposed to carry this alone. When you pray for your daily bread, you are also praying for your brother's, your neighbour's, the family down the street who is struggling more than you. And sometimes God answers your prayer for bread by putting bread in your hands for somebody else.</p>
+    <div class="pull-verse">"Feed me with food convenient for me: Lest I be full, and deny thee, and say, Who is the LORD? or lest I be poor, and steal, and take the name of my God in vain."<cite>Proverbs 30:8-9, KJV</cite></div>
+    <p>Now, someone will ask: "Pastor, are you telling me not to save? Not to plan? Not to have a pension?" No. Go back to the manna one more time. On the sixth day, God told Israel to gather twice as much and keep half for the Sabbath. And that bread, kept at God's command, "did not stink, neither was there any worm therein" (Exodus 16:24). God is not against storing. He is against hoarding out of fear. Saving in faith keeps. Saving in fear rots. The difference is not in the barn. It is in the heart.</p>
+    <p>James puts it like this. "Go to now, ye that say, To day or to morrow we will go into such a city, and continue there a year, and buy and sell, and get gain: Whereas ye know not what shall be on the morrow... For that ye ought to say, If the Lord will, we shall live, and do this, or that" (James 4:13-15). Make your plans. Then hold them in an open hand. "If the Lord will." That is the posture of a person who has stopped trying to live in tomorrow.</p>
+    <p>And here is the last secret of the daily bread. Jesus Himself said, "I am the bread of life: he that cometh to me shall never hunger" (John 6:35). The manna in the wilderness was only a picture. The real bread came down from heaven and walked among us. So when you pray "give us this day our daily bread," you are not only asking for food. You are asking for Him. Today. Fresh. Enough for this day's trouble. And He has never once failed to come.</p>
+    <p>"This is the day which the LORD hath made; we will rejoice and be glad in it" (Psalm 118:24). Not the day you are dreading. Not the day you are dreaming of. This one. The only one you have been given. It is enough. It was always enough.</p>
+    <div class="story-block">
+      <p class="story-label">Michael's Story</p>
+      <p>It is April in Toronto, and the snow has finally gone grey and given up.</p>
+      <p>Michael is back in his apartment. He does not have his old job, or one like it. Three weeks ago he took a six-month contract with a logistics company in Mississauga. It pays less. The commute is long. It is not the job he would have chosen, and he has no idea what happens when the six months end.</p>
+      <p>In Ibadan, his mother is in her third round of chemotherapy. Some days she is strong enough to send voice notes full of instructions for Anna. Some days she only sends a thumbs-up. The doctors are hopeful, carefully. It is still a long road. Nobody is calling it finished.</p>
+      <p>And Michael is not cured of worry. He would be lying if he said he was. Some nights he still wakes at three. But he has learned what to do in the fourth watch. He goes to the kitchen window, where the chickadee used to sit in January, and he prays one line: "Give us this day our daily bread." Then he goes back to bed. Most nights, he sleeps.</p>
+      <p>Ben suggested he speak to a counsellor through the church's care team, and after arguing for a week, he went. He has been four times. He did not expect it to help. It helps.</p>
+      <p>Last weekend he finally opened the spreadsheet called <em>PLANS</em>. He looked at Plan D for a long time. Then he deleted the whole file. In its place, on a yellow sticky note on the edge of his laptop screen, he wrote three words: <em>Today's bread only.</em></p>
+      <p>Every morning now, before he opens his email, he asks himself one question: "What is today's bread?" Some days it is a hard conversation at work. Some days it is a long call home. Some days it is just showing up. And he has started a small group on WhatsApp with Ben and two friends from church. It is called <em>Daily Bread</em>. Every morning, each of them sends one line: what they are trusting God for today. Not this year. Today.</p>
+      <p>This morning, as he waited for the bus, a chickadee landed on the bare hedge beside the stop. It was singing. Michael did not know they sang in spring. He stood there and listened until the bus came, and he nearly missed it.</p>
+      <p>He does not know what the summer holds. He has stopped needing to know in order to get on the bus.</p>
+    </div>
+    <p>So here is where this book leaves you. Your tomorrow is real, and so are its troubles. But they are not yours to carry yet. Tonight, put the spreadsheet away. Fold the letter and give it to God. Stop measuring the waves. And tomorrow morning, when you open your eyes, do not reach for your fears. Reach for your Father. Ask Him for today's bread. Gather it. Eat it. Share it. And trust that the One who fed you today will be waiting with fresh mercy in the morning.</p>
+    <p>Sufficient unto the day is the evil thereof. And sufficient unto the day is the grace thereof too.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What would it mean for you to ask every morning, "What is today's bread?" What would you do differently tomorrow?</li>
+        <li>Where in your life are you saving in faith, and where are you hoarding in fear? How can you tell the difference?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Start your own "Daily Bread" circle. Invite two or three people to share one line each morning: what they are trusting God for today. Pray for one another by name.</p>
+    </div>
+    <p>Pray this with me:</p>
+    <p><em>Our Father which art in heaven, hallowed be Your name. You feed the birds of the air, and You have fed me every day of my life. I confess that I have tried to live in tomorrow. I have hoarded worry, measured waves, carried letters You never asked me to carry, and lain awake doing sums You have already solved. Tonight I give You my tomorrow. Take the plans, the fears, the what-ifs, and hold them in Your hands where they belong. Give me today's bread, and help me gather it with a grateful heart. Let Your peace stand guard over my mind. And when the fourth watch comes, let me hear You say, "Be of good cheer; it is I; be not afraid." In the name of Jesus Christ, the Bread of Life, Amen.</em></p>
+  </article>
+
+  <section class="leaders-card gutter" id="leaders">
+    <h3>For Those Who Lead</h3>
+    <p class="leaders-sub">Using this book with a small group, house fellowship, or prayer circle</p>
+    <p>Anxiety tells people they are alone. A group tells them they are not. This book works well over eight weeks, one chapter a week, in a home, a church room, or a WhatsApp or video circle. Ask everyone to read the chapter before you meet, then spend your time on the questions, the Pass It On step, and prayer.</p>
+    <ol>
+      <li><strong>Week 1 &mdash; Behold the Fowls of the Air:</strong> Read Matthew 6:25-34 aloud together. Ask: "Where have you crossed from planning into worrying?" Shared action: each person notices one bird this week and tells the group about it next time.</li>
+      <li><strong>Week 2 &mdash; Gather a Certain Rate Every Day:</strong> Read Exodus 16. Ask: "What are you trying to store up for tomorrow?" Shared action: pray each morning, "Lord, what is today's bread?" and share one answer next week.</li>
+      <li><strong>Week 3 &mdash; Careful and Troubled About Many Things:</strong> Read Luke 10:38-42. Ask: "What are your 'many things,' and what is the one thing?" Shared action: as a group, relieve one faithful "Martha" in your church of a task.</li>
+      <li><strong>Week 4 &mdash; When He Saw the Wind:</strong> Read Matthew 14:22-33. Ask: "What waves are you measuring?" Shared action: each person checks in on one person who is going under.</li>
+      <li><strong>Week 5 &mdash; Spread It Before the LORD:</strong> Read 2 Kings 19:8-20. Invite anyone who wishes to name (not necessarily explain) a "letter" they are carrying, and pray over them together, starting with who God is.</li>
+      <li><strong>Week 6 &mdash; Neither Know We What to Do:</strong> Read 2 Chronicles 20:1-22. Ask: "Where do you need to admit you don't know?" Begin and end the meeting with worship: put the singers in front.</li>
+      <li><strong>Week 7 &mdash; Be Careful for Nothing:</strong> Read Philippians 4:4-9. Have each person write a list of "things that are true" and share three. Talk gently about getting help from doctors and counsellors when anxiety is heavy.</li>
+      <li><strong>Week 8 &mdash; Give Us This Day:</strong> Read Matthew 6:9-13. Pray the Lord's Prayer slowly together. Shared action: start a "Daily Bread" message circle that continues after the book ends.</li>
+    </ol>
+    <p>A few words of care. Never press anyone to share more than they want to; silence is welcome. Keep what is said in the group within the group. Do not try to fix one another's problems with quick answers; pray instead. And if someone's anxiety seems severe, or they mention thoughts of harming themselves, gently connect them with your pastor and with professional help straight away. You are not their counsellor. You are their companion on the road, and that is a holy thing to be.</p>
+  </section>
+
+  <div class="closing-card">
+    <h3>Carry This With You</h3>
+    <p>Follow Word and Faith Network for the next book in the Library, plus daily scripture and sermons as they're published.</p>
+    <div class="closing-actions">
+      <a class="btn" href="https://x.com/wfnglobal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true" style="flex-shrink:0;"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>Follow @wfnglobal &rarr;</a>
+      <a class="btn btn-outline" href="/library/">Back to the Library</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner gutter">
+    <div class="footer-links">
+      <a href="/#about">About</a>
+      <a href="/#word">The Word</a>
+      <a href="/articles/">Sermons</a>
+      <a href="/library/">Library</a>
+      <a href="https://x.com/wfnglobal" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:5px;"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true" style="flex-shrink:0;"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>Follow on X</a>
+      <a href="/whats-new.html">What's New</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+    </div>
+    <div class="footer-copy">&copy; 2026 Word and Faith Network &middot; wfnglobal.org</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  try{
+    var STORE_KEY = 'wfn-library-sufficient-unto-the-day-progress';
+    var chapters = Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+    var titles = {};
+    chapters.forEach(function(ch){
+      var h = ch.querySelector('.chapter-title');
+      var eyebrow = ch.querySelector('.chapter-eyebrow');
+      titles[ch.id] = (eyebrow ? eyebrow.textContent + ': ' : '') + (h ? h.textContent : ch.id);
+    });
+
+    var bar = document.getElementById('readProgressBar');
+    var banner = document.getElementById('resumeBanner');
+    var label = document.getElementById('resumeLabel');
+    var btn = document.getElementById('resumeBtn');
+    var dismiss = document.getElementById('resumeDismiss');
+
+    var saved = null;
+    try{ saved = JSON.parse(localStorage.getItem(STORE_KEY) || 'null'); }catch(e){}
+    if (saved && saved.chapterId && titles[saved.chapterId] && window.scrollY < 400) {
+      label.textContent = titles[saved.chapterId];
+      btn.href = '#' + saved.chapterId;
+      banner.classList.add('is-visible');
+    }
+    function hideBanner(){ banner.classList.remove('is-visible'); }
+    if (dismiss) dismiss.addEventListener('click', hideBanner);
+    if (btn) btn.addEventListener('click', hideBanner);
+
+    var content = document.querySelector('main');
+    var currentChapter = null;
+    var ticking = false;
+
+    function update(){
+      ticking = false;
+      var total = content.scrollHeight - window.innerHeight;
+      var scrolled = Math.min(Math.max(window.scrollY - content.offsetTop, 0), total);
+      var pct = total > 0 ? (scrolled / total) * 100 : 0;
+      if (bar) bar.style.width = pct.toFixed(1) + '%';
+
+      var viewLine = window.scrollY + 140;
+      var active = null;
+      chapters.forEach(function(ch){
+        if (ch.offsetTop <= viewLine) active = ch;
+      });
+      if (active && active.id !== currentChapter) {
+        currentChapter = active.id;
+        try{
+          localStorage.setItem(STORE_KEY, JSON.stringify({ chapterId: currentChapter, savedAt: Date.now() }));
+        }catch(e){}
+      }
+    }
+    function onScroll(){
+      if (!ticking) { window.requestAnimationFrame(update); ticking = true; }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    update();
+  }catch(e){ /* progress tracking is a nicety, never block the page */ }
+})();
+</script>
+
+<script src="/assets/js/wfn-translate.js"></script>
+<script src="/assets/js/wfn-audiobook.js" defer></script>
+<script>
+  if (window.WFNTranslate) {
+    window.WFNTranslate.mount(
+      document.getElementById('chapterTranslate'),
+      document.getElementById('chapterTranslateNote'),
+      document.querySelector('main'),
+      '.chapter-eyebrow, .chapter-title, .scripture-text, .book-section p, article.chapter > p, .story-block p, .selah-block li, .selah-block p'
+    );
+  }
+</script>
+<script src="/app/js/wfn-tts.js"></script>
+<script src="/app/js/wfn-lookup.js"></script>
+
+<script>
+(function () {
+  var btn = document.getElementById("scrollTopBtn");
+  if (!btn) return;
+  function onScroll() {
+    if (window.scrollY > 420) btn.classList.add("visible");
+    else btn.classList.remove("visible");
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  btn.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  // If this page was opened from inside the app (the app hands off to
+  // these full article/book pages for reading), send "back" into the
+  // app's own list screen instead of the plain website listing — so
+  // there's exactly one back control, and it goes where you came from.
+  try {
+    if (document.referrer && document.referrer.indexOf("/app/") !== -1) {
+      var link = document.getElementById("backLink");
+      if (link) link.setAttribute("href", "/app/#/library/list");
+    }
+  } catch (e) {}
+})();
+</script>
+

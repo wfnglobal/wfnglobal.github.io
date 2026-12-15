@@ -4199,6 +4199,33 @@
 
   var LIBRARY_BOOKS = [
     {
+      badge: "Book Ten", slug: "made-again",
+      top: "MADE", bottom: "AGAIN",
+      bg0: "#43190F", bg1: "#1F0D0A", bg2: "#080507",
+      gold0: "#FFE3C4", gold1: "#E0703C",
+      cover: "assets/library/made-again-cover.jpg",
+      title: "Made Again",
+      desc: "For the believer whose wound is self-inflicted — eight chapters from the potter's house to the years the locust ate, with Richard's story, on the God who makes broken vessels again."
+    },
+    {
+      badge: "Book Nine", slug: "sufficient-unto-the-day",
+      top: "SUFFICIENT", bottom: "UNTO THE DAY",
+      bg0: "#10293A", bg1: "#0A1824", bg2: "#04070D",
+      gold0: "#FFE9B8", gold1: "#E8B25C",
+      cover: "assets/library/sufficient-unto-the-day-cover.jpg",
+      title: "Sufficient Unto the Day",
+      desc: "For the mind that lies awake rehearsing tomorrow — eight chapters from the birds of the air to daily bread, with Michael's story, on carrying only what today hands you."
+    },
+    {
+      badge: "Book Eight", slug: "hold-up-his-hands",
+      top: "HOLD UP", bottom: "HIS HANDS",
+      bg0: "#3D2210", bg1: "#1D0F08", bg2: "#07050A",
+      gold0: "#FFE7B8", gold1: "#F2A23E",
+      cover: "assets/library/hold-up-his-hands-cover.jpg",
+      title: "Hold Up His Hands",
+      desc: "For the strong one everybody leans on — eight chapters from Moses' heavy hands to \"bear ye one another's burdens,\" with Joy's story, on letting God and others hold up your arms."
+    },
+    {
       badge: "Book Seven", slug: "but-if-not",
       top: "BUT IF", bottom: "NOT",
       bg0: "#3A1410", bg1: "#1C0A0B", bg2: "#08040A",

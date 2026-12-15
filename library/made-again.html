@@ -1,0 +1,758 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Made Again — The Library</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CWM8XH3FTC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CWM8XH3FTC');
+</script>
+<meta name="description" content="Made Again: God's Word for Those Who Ruined It Themselves. Free to read in the WFN Library.">
+<link rel="canonical" href="https://wfnglobal.org/library/made-again.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Word and Faith Network">
+<meta property="og:title" content="Made Again — Word and Faith Network">
+<meta property="og:description" content="Made Again: God's Word for Those Who Ruined It Themselves. Free to read in the WFN Library.">
+<meta property="og:url" content="https://wfnglobal.org/library/made-again.html">
+<meta property="og:image" content="https://wfnglobal.org/assets/og/library/made-again.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Made Again — Word and Faith Network">
+<meta name="twitter:description" content="Made Again: God's Word for Those Who Ruined It Themselves. Free to read in the WFN Library.">
+<meta name="twitter:image" content="https://wfnglobal.org/assets/og/library/made-again.png">
+<link rel="icon" href="/app/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/app/icons/apple-touch-icon.png">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap">
+
+<style>
+:root{
+  --bg:#FBF8F1; --surface:#FFFFFF; --surface-2:#F4EEE0; --surface-3:#EEE5D2;
+  --ink:#231F18; --ink-2:#564E3E; --ink-3:#8C8370;
+  --gold:#9C7A34; --gold-light:#C9A968; --gold-wash:#E9D9AE; --blue:#5E7C94;
+  --border:rgba(35,31,24,0.11); --shadow:rgba(80,64,24,0.09);
+  --font-display:'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body:'Inter', -apple-system, system-ui, sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box; margin:0;}
+html,body{background:var(--bg);}
+body{color:var(--ink); font-family:var(--font-body); font-size:16px; line-height:1.7; -webkit-font-smoothing:antialiased;}
+img,svg{max-width:100%;} [hidden]{display:none!important;} a{color:inherit;}
+h1,h2,h3{font-family:var(--font-display); text-wrap:balance; font-weight:600;}
+.gutter{padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px));}
+
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:101; background:rgba(251,248,241,0.92);}
+.site-header{position:sticky; top:env(safe-area-inset-top,0px); z-index:100; background:rgba(251,248,241,0.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--border);}
+.read-progress-track{position:sticky; top:calc(env(safe-area-inset-top,0px) + 53px); z-index:99; height:3px; background:var(--border);}
+.read-progress-bar{height:100%; width:0%; background:linear-gradient(90deg, var(--gold-light), var(--gold)); transition:width .08s linear;}
+.header-inner.gutter{max-width:760px; margin:0 auto; padding-block:14px; display:flex; align-items:center; justify-content:space-between; gap:16px;}
+.logo-mark{display:flex; align-items:center; gap:9px; min-width:0;}
+.logo-mark svg{width:24px; height:24px; flex-shrink:0;}
+.logo-text{font-family:var(--font-display); font-size:1rem; font-weight:600; color:var(--ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.logo-text em{color:var(--gold); font-style:normal;}
+.back-link{font-size:15.5px; font-weight:700; color:var(--gold); text-decoration:none; display:flex; align-items:center; gap:6px; white-space:nowrap; padding:6px 2px;}
+
+/* ── cover / hero ─────────────────────────────── */
+.book-hero{padding-block:48px 40px;}
+.book-hero.gutter{max-width:760px; margin:0 auto;}
+.cover-wrap{max-width:240px; margin:0 auto 32px; border-radius:10px; overflow:hidden; box-shadow:0 18px 40px var(--shadow), 0 2px 8px var(--shadow);}
+.cover-wrap svg,.cover-wrap img{display:block; width:100%; height:auto;}
+.kicker{font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold); margin-bottom:14px; text-align:center;}
+.book-title{font-size:clamp(2.1rem,7vw,3rem); line-height:1.1; text-align:center; margin-bottom:14px;}
+.book-sub{font-family:var(--font-display); font-style:italic; font-size:1.15rem; color:var(--ink-2); text-align:center; max-width:480px; margin:0 auto 22px; line-height:1.5;}
+.book-meta{display:flex; justify-content:center; gap:14px; font-size:12.5px; color:var(--ink-3); margin-bottom:30px; font-weight:500; flex-wrap:wrap;}
+.hero-cta{display:flex; justify-content:center; gap:12px; flex-wrap:wrap;}
+.copyright-line{margin-top:18px; text-align:center; font-size:11.5px; color:var(--ink-3);}
+.btn{display:inline-flex; align-items:center; gap:7px; border-radius:100px; font-family:var(--font-body); font-size:13.5px; font-weight:600; padding:11px 24px; text-decoration:none; background:var(--gold); color:#FFFDF8; border:1px solid transparent;}
+.btn-outline{background:transparent; color:var(--gold); border-color:var(--gold);}
+
+/* ── resume banner ────────────────────────────── */
+.resume-banner{display:none; align-items:center; justify-content:space-between; gap:14px; max-width:680px; margin:24px auto 0; padding:14px 18px; background:var(--surface-3); border:1px solid var(--border); border-radius:12px; flex-wrap:wrap;}
+.resume-banner.is-visible{display:flex;}
+.resume-text{font-size:13.5px; color:var(--ink-2); line-height:1.5;}
+.resume-text strong{color:var(--ink); font-weight:600;}
+.resume-actions{display:flex; align-items:center; gap:14px; flex-shrink:0;}
+.resume-btn{font-size:12.5px; font-weight:700; color:var(--gold); text-decoration:none; white-space:nowrap;}
+.resume-dismiss{background:none; border:none; color:var(--ink-3); font-size:12px; cursor:pointer; padding:4px; line-height:1;}
+
+/* ── intro / toc ──────────────────────────────── */
+.book-section{max-width:680px; margin:0 auto; padding-block:8px 40px;}
+.book-section p{color:var(--ink-2); font-size:16.5px; line-height:1.85; margin-bottom:20px;}
+.toc-card{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:26px 28px; margin:36px auto; max-width:680px;}
+.toc-title{font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:16px;}
+.toc-list{list-style:none; display:flex; flex-direction:column; gap:2px;}
+.toc-list a{display:flex; align-items:baseline; gap:12px; padding:9px 2px; text-decoration:none; color:var(--ink); font-size:14.5px; font-weight:500; border-bottom:1px solid var(--border);}
+.toc-list li:last-child a{border-bottom:none;}
+
+.translate-bar{display:flex; align-items:center; gap:12px; flex-wrap:wrap; background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:14px 18px; margin:36px auto 0; max-width:680px;}
+.translate-label{font-size:13px; font-weight:600; color:var(--ink-2); white-space:nowrap;}
+.translate-select{font-family:var(--font-body); font-size:13.5px; font-weight:600; color:var(--ink); background:var(--surface-2); border:1px solid var(--border); border-radius:100px; padding:9px 16px; cursor:pointer;}
+.translate-note{max-width:680px; margin:10px auto 0; font-size:12px; color:var(--ink-3); font-style:italic; line-height:1.5; text-align:center;}
+.toc-num{font-family:var(--font-display); font-style:italic; color:var(--gold); font-size:14px; flex-shrink:0; width:18px;}
+
+.legal-block{max-width:520px; margin:0 auto 48px; text-align:center;}
+.legal-block p{font-size:11.5px; color:var(--ink-3); line-height:1.7; margin-bottom:8px;}
+
+/* ── chapters ─────────────────────────────────── */
+.chapter{max-width:712px; margin:0 auto; padding:56px max(16px, env(safe-area-inset-right,0px)) 56px max(16px, env(safe-area-inset-left,0px)); border-top:1px solid var(--border);}
+.chapter-eyebrow{font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:10px;}
+.chapter-title{font-size:clamp(1.6rem,5vw,2.1rem); margin-bottom:22px; line-height:1.2;}
+.scripture{background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--gold); border-radius:0 10px 10px 0; padding:18px 22px; margin:0 0 28px;}
+.scripture-text{font-family:var(--font-display); font-size:1.08rem; font-style:italic; color:var(--ink); line-height:1.55; margin-bottom:8px;}
+.scripture-ref{font-size:11.5px; color:var(--gold); font-weight:700; letter-spacing:0.1em; text-transform:uppercase;}
+.chapter p{color:var(--ink-2); font-size:16.5px; line-height:1.85; margin-bottom:22px;}
+.pull-verse{font-family:var(--font-display); font-style:italic; font-size:1.1rem; color:var(--ink); background:var(--surface-2); border-radius:10px; padding:18px 22px; margin:24px 0; line-height:1.55;}
+.pull-verse cite{display:block; font-family:var(--font-body); font-style:normal; font-size:11.5px; font-weight:700; letter-spacing:0.09em; text-transform:uppercase; color:var(--gold); margin-top:10px;}
+
+.story-block{margin:30px 0; padding:22px 22px 4px; background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--gold-light); border-radius:12px;}
+.story-block p{font-size:16px!important; line-height:1.8!important; margin-bottom:16px!important;}
+.story-block .story-label{font-size:11px!important; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold)!important; margin-bottom:10px!important;}
+.selah-block{margin:34px 0 26px; padding:22px 22px 8px; background:var(--surface-2); border-radius:12px;}
+.selah-block .selah-label{font-size:11px!important; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold)!important; margin-bottom:12px!important;}
+.selah-block ul{margin:0 0 16px; padding-left:20px; color:var(--ink-2);}
+.selah-block li{font-size:15.5px; line-height:1.7; margin-bottom:8px;}
+.selah-block .pass-it-on{font-size:15.5px!important; line-height:1.7!important; margin-bottom:16px!important;}
+.selah-block .pass-it-on strong{color:var(--ink);}
+.chapter-prayer{font-family:var(--font-display); font-style:italic; font-size:1.05rem!important; color:var(--ink)!important; border-top:1px solid var(--border); padding-top:20px; line-height:1.7!important;}
+.leaders-card{max-width:680px; margin:16px auto 40px; padding:30px 28px; background:var(--surface); border:1px solid var(--border); border-radius:14px;}
+.leaders-card h3{font-size:1.35rem; margin-bottom:6px;}
+.leaders-card .leaders-sub{font-size:14px; color:var(--ink-3); margin-bottom:18px;}
+.leaders-card p,.leaders-card li{font-size:15px; color:var(--ink-2); line-height:1.75;}
+.leaders-card ol{padding-left:20px; margin:12px 0 18px;}
+.leaders-card li{margin-bottom:10px;}
+/* ── closing ──────────────────────────────────── */
+.closing-card{background:var(--surface-3); border:1px solid var(--border); border-radius:14px; padding:34px 28px; text-align:center; margin:16px auto 64px; max-width:680px;}
+.closing-card h3{font-size:1.4rem; margin-bottom:12px;}
+.closing-card p{color:var(--ink-2); font-size:14.5px; margin-bottom:22px; line-height:1.65; max-width:460px; margin-inline:auto;}
+.closing-actions{display:flex; justify-content:center; gap:10px; flex-wrap:wrap;}
+
+.site-footer{padding-block:40px; border-top:1px solid var(--border);}
+.footer-inner.gutter{max-width:760px; margin:0 auto; text-align:center;}
+.footer-links{display:flex; justify-content:center; gap:20px; margin-bottom:18px; flex-wrap:wrap;}
+.footer-links a{font-size:12.5px; color:var(--ink-2); text-decoration:none; font-weight:500;}
+.footer-links a:hover{color:var(--gold);}
+.footer-copy{font-size:11.5px; color:var(--ink-3);}
+
+.scroll-top-btn{position:fixed; right:max(18px, env(safe-area-inset-right,0px)); bottom:max(18px, env(safe-area-inset-bottom,0px)); z-index:150; display:flex; align-items:center; justify-content:center; width:46px; height:46px; background:var(--ink); color:#FFFDF8; border:1px solid rgba(255,253,248,0.12); border-radius:100px; box-shadow:0 10px 28px -8px rgba(0,0,0,0.4); cursor:pointer; opacity:0; pointer-events:none; transform:translateY(8px); transition:opacity .2s ease, transform .2s ease;}
+.scroll-top-btn.visible{opacity:1; pointer-events:auto; transform:translateY(0);}
+.scroll-top-btn svg{width:20px; height:20px; flex-shrink:0;}
+.scroll-top-btn:active{transform:scale(0.94);}
+
+@media print{
+  .site-header, .fab-back-app, .read-progress-track, .resume-banner, .translate-bar, .translate-note, .hero-cta,
+  #wfnVoiceStack, #voiceStack, #wfnShareBar, #wfnShareToast, #wfnPraySheet{display:none!important;}
+  .book-hero{padding-top:24px;}
+  .chapter{border-top:none; page-break-before:always; padding-top:12px;}
+  .chapter:first-of-type{page-break-before:auto;}
+  .closing-card{page-break-before:always;}
+  body{font-size:12.5px;}
+  .selah-block, .leaders-card{page-break-inside:avoid;}
+}
+</style>
+
+<header class="site-header">
+  <div class="header-inner gutter">
+    <a href="/" class="logo-mark" style="text-decoration:none;">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <defs><linearGradient id="navLogoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#C9A968"/><stop offset="100%" stop-color="#8A6A2C"/>
+        </linearGradient></defs>
+        <circle cx="24" cy="24" r="21.5" fill="none" stroke="#9C7A34" stroke-width="0.9"/>
+        <path d="M15 32 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 32" fill="none" stroke="url(#navLogoGrad)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="#C9A968"/>
+      </svg>
+      <span class="logo-text">Word <em>&amp;</em> Faith Network</span>
+    </a>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <a class="back-link" id="backLink" href="/library/">&larr; Back to the Library</a>
+    </div>
+  </div>
+</header>
+<button class="scroll-top-btn" id="scrollTopBtn" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="read-progress-track"><div class="read-progress-bar" id="readProgressBar"></div></div>
+
+
+<main>
+  <div class="resume-banner gutter" id="resumeBanner">
+    <p class="resume-text">You left off at <strong id="resumeLabel"></strong></p>
+    <div class="resume-actions">
+      <a href="#" class="resume-btn" id="resumeBtn">Continue reading →</a>
+      <button class="resume-dismiss" id="resumeDismiss" type="button" aria-label="Dismiss">✕</button>
+    </div>
+  </div>
+  <div class="book-hero gutter">
+    <div class="cover-wrap">
+      <img src="../assets/library/made-again-cover.jpg" width="1200" height="1800" alt="Made Again — Word and Faith Network, by Oladapo Olaleye. Book cover: a deep terracotta-to-midnight background with a potter's wheel inside a circle and a clay vessel rising from it, its cracks filled with lines of gold; the bold title Made Again, the subtitle God's Word for Those Who Ruined It Themselves, a tagline, and the author's name.">
+    </div>
+    <p class="kicker">Book Ten &middot; The Library</p>
+    <h1 class="book-title">Made Again</h1>
+    <p class="book-sub">God&rsquo;s Word for Those Who Ruined It Themselves</p>
+    <div class="book-meta">
+      <span>By Oladapo Olaleye</span>
+      <span>&middot;</span>
+      <span>Word and Faith Network</span>
+      <span>&middot;</span>
+      <span>8 Chapters</span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn" href="#toc">Begin Reading →</a>
+      <a class="btn btn-outline" href="../assets/library/made-again.pdf" download>Download PDF</a>
+      <a class="btn btn-outline" href="/library/">All Books</a>
+    </div>
+    <div id="wfnAudiobook" data-slug="made-again"></div>
+    <p class="copyright-line">&copy; 2026 Oladapo Olaleye &amp; Word and Faith Network. All rights reserved.</p>
+  </div>
+
+  <div class="legal-block gutter">
+    <p><strong style="color:var(--ink-2);">Made Again: God&rsquo;s Word for Those Who Ruined It Themselves</strong></p>
+    <p>Copyright &copy; 2026 by Oladapo Olaleye. Published by Word and Faith Network.</p>
+    <p>All rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means &mdash; including photocopying, recording, or other electronic or mechanical methods &mdash; without prior written permission from the publisher, except for brief quotations in reviews and other noncommercial uses permitted by copyright law.</p>
+    <p>Unless otherwise noted, scripture quotations are taken from the King James Version (KJV), public domain.</p>
+  </div>
+
+  <div class="book-section gutter">
+    <p>There is a pain that comes from what other people did to you. The Church knows how to preach to that pain. We know how to say, "What the enemy meant for evil, God meant for good." We know how to lay hands on the victim, the betrayed, the one who was wronged.</p>
+    <p>But there is another pain, and it is quieter, and it is heavier. It is the pain of the wound you gave yourself. Nobody pushed you. Nobody tricked you, or if they did, you walked in with your eyes open. You made the call. You signed the paper. You said the word you cannot unsay. You crossed the line you used to preach against. And now everybody knows, or you are terrified that everybody soon will.</p>
+    <p>That pain does not want sermons. It wants to hide. It slides into the back pew. It stops picking up calls. It scrolls past the church WhatsApp group without reading. It lies awake doing arithmetic: how much I lost, how much I owe, how many people I let down, how many years it will take. And under all the arithmetic, one sentence keeps playing like a radio nobody can turn off: <em>God is finished with you. You had your chance. You ruined it.</em></p>
+    <p>This book is for you. Not for the person who was wronged &mdash; there are other books for them, and some of them are in this Library. This one is for the person who did the wrong. The deacon who fell. The pastor who lied. The mother who said what she said. The young man who wasted the money. The believer who knew better and did it anyway. It is built on one sentence that a prophet heard in a dusty workshop in Jerusalem: "So he made it again" (Jeremiah 18:4).</p>
+    <p>Hear me before you begin. This is not a book that pretends sin is small. Grace that pretends sin is small is not grace; it is flattery. In these pages you will find consequences that stay, friendships that do not come back, and a road back that is longer than you would like. But you will also find something the devil has been trying to keep you from seeing: the Bible is full of people who ruined it themselves, and God made them again. A runaway prophet who got the same assignment a second time. A disciple who cursed and swore that he never knew Jesus, and then heard his own name in the resurrection message. A king who stole a man's wife and killed him to hide it, and still wrote the prayer we pray when we have fallen. A young man who quit on the mission field and was later called "profitable." A strongman blinded by his own appetites, whose hair began to grow again. And a whole nation that wasted its harvest, to whom God said, "I will restore to you the years."</p>
+    <p>As you read, you will also walk with a man I will call Richard. Let me be honest with you about him: Richard is not one person. He is a composite, drawn from many believers I have prayed with who were not victims of their story but the authors of their worst chapter. His details are imagined. His shame is real. You may find that some of it is yours. And if you have read <em>But If Not</em>, you may recognise a woman he meets along the way.</p>
+    <p>At the end of each chapter you will find a <strong>Selah</strong> box, two questions to sit with before you move on, and a <strong>Pass It On</strong> step, one thing to do for someone else this week. Do not skip them. People who have been forgiven much are meant to become people who forgive, restore, and go after others who are hiding in the back pew. This burden is lifted best in company.</p>
+    <p>Read it slowly. Read it on the night the shame is loudest. And when you finish, I pray you will know in your bones what Jeremiah saw on the potter's wheel: the crack happened in His hands, and His hands are not finished with you.</p>
+  </div>
+
+  <div class="translate-bar gutter" id="chapterTranslateBar">
+    <span class="translate-label">Read this book in:</span>
+    <select class="translate-select" id="chapterTranslate" aria-label="Translate this book"></select>
+  </div>
+  <p class="translate-note" id="chapterTranslateNote" hidden></p>
+
+  <nav class="toc-card" id="toc">
+    <p class="toc-title">Contents</p>
+    <ol class="toc-list">
+      <li><a href="#ch1"><span class="toc-num">I</span> Marred in the Hand of the Potter</a></li>
+      <li><a href="#ch2"><span class="toc-num">II</span> The Word Came the Second Time</a></li>
+      <li><a href="#ch3"><span class="toc-num">III</span> And Peter</a></li>
+      <li><a href="#ch4"><span class="toc-num">IV</span> Lovest Thou Me?</a></li>
+      <li><a href="#ch5"><span class="toc-num">V</span> Thou Art the Man</a></li>
+      <li><a href="#ch6"><span class="toc-num">VI</span> Profitable to Me for the Ministry</a></li>
+      <li><a href="#ch7"><span class="toc-num">VII</span> The Hair Began to Grow Again</a></li>
+      <li><a href="#ch8"><span class="toc-num">VIII</span> The Years That the Locust Hath Eaten</a></li>
+      <li><a href="#leaders"><span class="toc-num">&#10022;</span> For Those Who Lead</a></li>
+    </ol>
+  </nav>
+
+  <article class="chapter" id="ch1">
+    <p class="chapter-eyebrow">Chapter One</p>
+    <h2 class="chapter-title">Marred in the Hand of the Potter</h2>
+    <div class="scripture">
+      <div class="scripture-text">"Then I went down to the potter's house, and, behold, he wrought a work on the wheels. And the vessel that he made of clay was marred in the hand of the potter: so he made it again another vessel, as seemed good to the potter to make it."</div>
+      <div class="scripture-ref">Jeremiah 18:3-4 &mdash; KJV</div>
+    </div>
+    <p>God sent Jeremiah to a workshop to preach him a sermon without words.</p>
+    <p>Picture it. A low room on the edge of Jerusalem, open to the street. Shelves of jars drying in the heat. Shards swept into a corner. The smell of wet earth. And in the middle of it all, a potter bent over two stone wheels, one turning under his feet, one turning under his hands. Jeremiah stands in the doorway and watches a lump of grey clay rise into a vessel between the potter's fingers. The walls climb. The neck narrows. It is going to be beautiful.</p>
+    <p>And then it goes wrong.</p>
+    <p>Maybe there was a stone in the clay. Maybe the wall went thin on one side. Maybe it simply slumped. Scripture does not tell us what happened. It only tells us where it happened: "the vessel that he made of clay was marred <em>in the hand of the potter</em>."</p>
+    <p>Do not rush past that phrase. The vessel did not crack on the shelf after the potter had walked away. It did not fall off a cart in the market. It was ruined while it was still on the wheel, still under his fingers, still in his hands.</p>
+    <p>Some of you need to hear that before you hear anything else in this book. You did not fall outside of God's reach. You fell while you were still in His hand. You may have been in church when it happened. You may have been a deacon, a choir leader, a youth pastor, a tither, a prayer warrior. That is part of why it hurts so much. You are not a stranger who never knew better. You are clay that cracked on the wheel. And the wheel is still turning.</p>
+    <p>Now watch the potter. Jeremiah is watching. What does he do with the marred vessel?</p>
+    <p>He does not throw it out. He does not set it on a shelf marked "damaged goods." He does not keep it around as an example of what not to become. Scripture says, "so he made it again another vessel, as seemed good to the potter to make it."</p>
+    <p>He pressed it back down. All that height, all that shape, all that progress &mdash; down into a lump again. That part does not feel like grace. When God begins to remake you, it often feels like everything you built is being flattened. The title goes. The platform goes. The reputation goes. You are back to clay. But hear me: clay is not garbage. Clay is raw material. Clay in the potter's hand is a vessel that has not been finished yet.</p>
+    <div class="pull-verse">"But now, O LORD, thou art our father; we are the clay, and thou our potter; and we all are the work of thy hand."<cite>Isaiah 64:8, KJV</cite></div>
+    <p>Then God gives Jeremiah the interpretation. "O house of Israel, cannot I do with you as this potter? saith the LORD. Behold, as the clay is in the potter's hand, so are ye in mine hand, O house of Israel" (Jeremiah 18:6). Remember who God is talking to. This is not a sermon to innocent people. Israel had ruined it themselves. They had worshipped idols, oppressed the poor, ignored the prophets. And God's message to the guilty nation is not "you are finished." It is "you are still in My hand."</p>
+    <p>There is a lie that comes after every self-inflicted failure, and it goes like this: <em>When other people hurt you, God will help you. But when you hurt yourself, you are on your own. You made this bed; lie in it.</em> It sounds like justice. It sounds almost biblical. But it is not the gospel. The gospel is not good news for people who were only ever victims. The gospel is good news for sinners. "God commendeth his love toward us, in that, while we were yet sinners, Christ died for us" (Romans 5:8). Not while we were yet wronged. While we were yet sinners.</p>
+    <p>So let me tell you what this chapter exposes in us. Many of us have a theology for other people's failures that we refuse to apply to our own. We would tell anyone else, "God can restore you." We would pray with them, hug them, buy them lunch. But when the crack is ours, we become harder on ourselves than God has ever been. We call it humility. It is often pride turned inside out. It says, "My sin is too big for His grace." That is not humility. That is putting your failure on a bigger throne than His mercy.</p>
+    <p>And here is what God offers. Not a pretend past. Not a vessel with no history. He offers to make you again &mdash; "another vessel, as seemed good to the potter." You may not come out the same shape you were before. The deacon may become a doorkeeper. The leader may become a learner. But the new shape will be one that seems good to Him. And what seems good to the Potter is always better than what seemed good to the clay.</p>
+    <div class="story-block">
+      <p class="story-label">Richard's Story</p>
+      <p>Richard is forty-four, a logistics supervisor in Houston, and until this spring he was the head usher and a deacon at his church. He is the man who knows where every extra chair is kept. He is the man who greets the new families and remembers their children's names.</p>
+      <p>Two years ago a friend from his old university days introduced him to an "investment platform." Eight percent a month. Trading in currencies, the friend said, run by professionals in Dubai. Richard put in five thousand dollars. The returns came, every month, right on time. So he put in more. And because he is a generous man who wants good things for his people, he told his people.</p>
+      <p>He told the men's fellowship. He told Brother Kevin, who was saving for his daughter's university fees. He told Sister Evelyn, a widow who had just retired after twenty-six years of cleaning offices downtown. He helped eleven people set up their accounts on his own phone, after service, in the church car park. He did not tell them that the platform paid him a bonus for every person he brought in. He told himself it did not matter. He was helping.</p>
+      <p>In March the app stopped loading. Then the website disappeared. Then the friend stopped answering. Altogether, the eleven had put in a little over a hundred and forty thousand dollars.</p>
+      <p>The Sunday after he understood, Richard still stood at the back of the sanctuary with the offering basket. He watched Sister Evelyn put in her envelope. He could not look at her. That afternoon he wrote a one-line message to his pastor: <em>I am stepping down from the deacon board. Please don't ask me why yet.</em></p>
+      <p>That night, in the garage, with the light off, he said out loud the thing he had been thinking all day: "I was in church the whole time. I was serving God the whole time. How did I do this inside His house?"</p>
+      <p>He does not know it yet, but a prophet once stood in a workshop and asked a question like that. The answer was in the potter's hands.</p>
+    </div>
+    <p>So if you are reading this with your own marred vessel in front of you, do not leave the wheel. Do not jump off the shelf before the Potter has finished. You were in His hand when it cracked. You are in His hand now. Let Him press you down if He must. He is not destroying you. He is making you again.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Where did your vessel crack? Name it plainly to God, without excuses and without exaggeration.</li>
+        <li>Do you hold yourself to a harsher standard of mercy than you would hold anyone else? Why?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Think of one person who has gone quiet since a public failure. Send them a message this week that says only, "I have been thinking of you. You are still welcome." Ask for nothing.</p>
+    </div>
+    <p class="chapter-prayer">Lord, You are the Potter and I am the clay. I cracked in Your hand, and I am ashamed. But I will not jump off the wheel. Press me down if You must, and make me again, another vessel, as seems good to You. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch2">
+    <p class="chapter-eyebrow">Chapter Two</p>
+    <h2 class="chapter-title">The Word Came the Second Time</h2>
+    <div class="scripture">
+      <div class="scripture-text">"And the word of the LORD came unto Jonah the second time, saying, Arise, go unto Nineveh, that great city, and preach unto it the preaching that I bid thee. So Jonah arose, and went unto Nineveh, according to the word of the LORD."</div>
+      <div class="scripture-ref">Jonah 3:1-3 &mdash; KJV</div>
+    </div>
+    <p>Jonah's story is the story of a man going down.</p>
+    <p>God says, "Arise, go to Nineveh." And Jonah rises &mdash; in the wrong direction. "But Jonah rose up to flee unto Tarshish from the presence of the LORD, and went <em>down</em> to Joppa; and he found a ship going to Tarshish: so he paid the fare thereof, and went <em>down</em> into it" (Jonah 1:3). Then the storm comes, and the sailors are screaming to their gods, and where is the prophet? "Jonah was gone <em>down</em> into the sides of the ship; and he lay, and was fast asleep" (Jonah 1:5). Then he goes down into the sea. Then he goes down into the belly of a fish. In chapter two, he says he went "down to the bottoms of the mountains" (Jonah 2:6).</p>
+    <p>Down to Joppa. Down into the ship. Down into the hold. Down into the sea. Down into the fish. That is what running from God always looks like. It never feels like falling at first. It feels like a plan. Jonah had a destination, a ticket, and a cabin. He even paid the fare. Hear me: running from God always costs you something, and you always pay it yourself.</p>
+    <p>Notice too that Jonah slept through the storm he caused. Shame does that. Some people deal with failure by running loud &mdash; they throw themselves into work, parties, new projects, anything to stay busy. Others run quiet. They sleep. They scroll. They go numb in the bottom of the boat while everything around them is breaking. The sailors had to wake the prophet up and ask him to pray.</p>
+    <p>And then, from the darkest place in the whole Old Testament &mdash; the inside of a fish, at the bottom of the sea, a man who ran from God and has no one to blame but himself &mdash; we read this: "Then Jonah prayed unto the LORD his God out of the fish's belly" (Jonah 2:1).</p>
+    <div class="pull-verse">"When my soul fainted within me I remembered the LORD: and my prayer came in unto thee, into thine holy temple."<cite>Jonah 2:7, KJV</cite></div>
+    <p>Do you see it? <em>The LORD his God.</em> Not "the God I used to serve." Not "the God I disappointed." Even in the belly of his own bad decision, Jonah could still call Him "my God." Some of you have stopped praying because you think you lost the right. You did not. Prayer is not a privilege for people who have kept their record clean. Prayer is the way back for people who have not. Jonah's prayer did not start in a temple. It started in a fish. Yours can start in a garage, a car park, a hospital corridor, a prison cell. Wherever you went down to, you can pray from there.</p>
+    <p>Then God speaks to the fish, "and it vomited out Jonah upon the dry land" (Jonah 2:10). That is not a beautiful picture. Restoration rarely is at the beginning. Jonah did not walk out of the fish in a pressed suit. He was thrown up on a beach, covered in whatever was inside that fish, with seaweed in his hair. But he was on dry land. He was alive. And he was facing the right direction.</p>
+    <p>And now the verse that is the whole point of this chapter: "And the word of the LORD came unto Jonah <em>the second time</em>."</p>
+    <p>Look at what God says the second time. "Arise, go unto Nineveh, that great city, and preach unto it the preaching that I bid thee." It is the same assignment. God did not downgrade Jonah to a smaller city. He did not say, "Since you ran, you can preach to a village instead." He did not hand Nineveh to a more reliable prophet. The call was still Jonah's. "For the gifts and calling of God are without repentance" (Romans 11:29). God does not take back what He has called you to just because you ran from it.</p>
+    <p>Here is what this exposes in us. We think failure cancels calling. We think that because we ran once, the door is closed forever. And so we sit on the beach with the seaweed in our hair and wait for God to send someone else. But the God of Jonah is the God of the second time. He has more second words than you have first failures.</p>
+    <p>And here is what He offers. The word came the second time to a man who did not deserve a second word. It was not because Jonah had earned it in the fish. It was because God was not finished with Nineveh and not finished with Jonah. When Jonah finally preached, one of the most wicked cities in the world repented in sackcloth from the king down. The runaway's sermon saved a city. Your second time may produce more fruit than your first time ever did.</p>
+    <p>One more honest word. Jonah's story does not end neatly. In chapter four he is sulking under a vine, angry that God was merciful to Nineveh. He was restored to his assignment, but his heart still had work to do. That is not a reason to despair; it is a reason to keep reading. God did not give up on him in chapter four either. The book ends with God still talking to him, still teaching him. Restoration is not a moment. It is a conversation that God refuses to end.</p>
+    <div class="story-block">
+      <p class="story-label">Richard's Story</p>
+      <p>Richard ran quietly. He did not leave his wife or his job. He simply went down.</p>
+      <p>First he moved from the ushers' post at the back to an actual seat in the back row. Then he started arriving after the opening prayer and leaving during the closing hymn, before anyone could reach him. Then he took a Sunday shift at the warehouse that nobody wanted, and told Linda it was overtime they needed. It was true. It was also Tarshish.</p>
+      <p>He left the men's fellowship WhatsApp group at two in the morning so nobody would see it happen. He turned off read receipts. He let his pastor's calls ring out and replied, days later, with <em>Sorry sir, busy period at work. Will call back.</em> He never called back.</p>
+      <p>Linda watched all of it. One evening she found him in the car in their own driveway, engine off, scrolling nothing. She knocked on the window. "You know you can't run to Tarshish in Houston traffic," she said. He almost laughed. Then he put his head on the steering wheel and could not stop shaking.</p>
+      <p>That was the first night he prayed since March. It was not a good prayer. It was mostly the word "sorry," over and over, and the names of the eleven people, one by one. But it was prayer. It came from the belly of the fish.</p>
+      <p>Two weeks later there was a voicemail from Pastor Wright. Richard listened to it standing in the warehouse loading bay with his hard hat under his arm. "Richard. I know. Some of the people have told me. I'm not calling to shout at you. I'm calling because God hasn't changed His mind about you. Come and see me. Please."</p>
+      <p>He saved the voicemail. He did not call back that day. But he did not delete it either.</p>
+    </div>
+    <p>If you have been going down, this is your word for today: the word of the Lord comes a second time. You may be on the beach, smelling of the fish. You may still be in the belly. Pray from there. And when the second word comes &mdash; and it will &mdash; get up and go the right way this time.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What is your Tarshish? What are the quiet ways you have been going down &mdash; the calls unanswered, the seats moved further back?</li>
+        <li>Is there a "first word" from God you ran from that you suspect He is now speaking a second time?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Be a "sailor" for someone this week. If you know someone asleep in the bottom of the boat, go and wake them gently. Invite them to pray with you, even for two minutes.</p>
+    </div>
+    <p class="chapter-prayer">Father, I ran, and I paid the fare myself. I went down further than I meant to go. From the belly of what I did, I call You my God. Speak to me the second time, and this time give me grace to arise and go. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch3">
+    <p class="chapter-eyebrow">Chapter Three</p>
+    <h2 class="chapter-title">And Peter</h2>
+    <div class="scripture">
+      <div class="scripture-text">"And when they looked, they saw that the stone was rolled away: for it was very great. And entering into the sepulchre, they saw a young man sitting on the right side, clothed in a long white garment; and they were affrighted. And he saith unto them, Be not affrighted: Ye seek Jesus of Nazareth, which was crucified: he is risen; he is not here: behold the place where they laid him. But go your way, tell his disciples and Peter that he goeth before you into Galilee: there shall ye see him, as he said unto you."</div>
+      <div class="scripture-ref">Mark 16:4-7 &mdash; KJV</div>
+    </div>
+    <p>To understand two words in Mark 16, you have to go back three nights to a courtyard fire.</p>
+    <p>It is cold in Jerusalem. Jesus has been arrested in the garden and dragged to the high priest's house. Most of the disciples have scattered. But Peter follows &mdash; "afar off," Scripture says (Luke 22:54) &mdash; and slips into the courtyard and stands with the servants by the fire, warming his hands, trying to look like nobody.</p>
+    <p>A servant girl studies his face in the firelight. "This man was also with him." Peter says, "Woman, I know him not." A little later someone else: "Thou art also of them." Peter: "Man, I am not." An hour later, another man, more confident now: "Of a truth this fellow also was with him: for he is a Galilaean." And Peter, the rock, the one who walked on water, the one who said "Though I should die with thee, yet will I not deny thee" (Matthew 26:35), begins "to curse and to swear, saying, I know not the man" (Matthew 26:74).</p>
+    <p>And then two things happen at once. The rooster crows. And Luke tells us something the other gospels do not: "And the Lord turned, and looked upon Peter" (Luke 22:61).</p>
+    <p>Imagine that look. Across a courtyard, through the smoke, from a man in chains who had just been struck in the face. Jesus did not shout. He did not need to. He turned and looked. "And Peter remembered the word of the Lord... And Peter went out, and wept bitterly" (Luke 22:61-62).</p>
+    <p>For the next three days, that look is the last thing Peter has from Jesus. Friday, Jesus dies. Saturday, the tomb is sealed. Peter is somewhere in Jerusalem with the worst failure of his life replaying on a loop, and no way to fix it. You cannot apologise to a dead man. You cannot make it right with a sealed tomb.</p>
+    <p>Some of you know that Saturday. The thing is done, the damage is done, and there seems no way back. You replay the moment. You replay the look on their faces. You think, <em>If I could just go back to the courtyard, I would say yes, I know Him.</em> But you cannot go back. And so you sit in Saturday.</p>
+    <div class="pull-verse">"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness."<cite>1 John 1:9, KJV</cite></div>
+    <p>Now come to Sunday morning. The women come to the tomb with spices. The stone is rolled away. An angel is sitting where the body should be. And he gives them the greatest news in human history: "He is risen; he is not here." Then he gives them a message to deliver: "But go your way, tell his disciples <em>and Peter</em>."</p>
+    <p>And Peter.</p>
+    <p>Why single him out? Peter was one of the disciples. The angel could have said "tell his disciples" and Peter would have been included. But heaven knew something. Heaven knew that if the message only said "the disciples," Peter would have assumed it no longer meant him. He would have thought, <em>That's for John, who stood at the cross. That's for the ones who didn't deny Him. I forfeited my place in that word.</em></p>
+    <p>So heaven put his name in it. On purpose. In the resurrection announcement. And many believe Mark's gospel was written from Peter's own preaching, which means Peter himself told this story for years afterward, and every time he told it, he included the part about his own name.</p>
+    <p>Here is what that exposes. Failure makes us believe that the promises are now for other people. We read "God is faithful" and think <em>to them</em>. We hear "He is risen" and think <em>for them</em>. We sit in the back and let the good news wash over everyone else's head. We have edited our own names out of the message.</p>
+    <p>And here is what God offers. Before Peter could make it right, before he could apologise, before he could prove anything, Jesus had already sent his name ahead. Paul tells us that the risen Christ "was seen of Cephas, then of the twelve" (1 Corinthians 15:5) &mdash; Peter first, before the group. Luke records the disciples saying, "The Lord is risen indeed, and hath appeared to Simon" (Luke 24:34). We are not told what was said in that private meeting. Some conversations between a sinner and his Saviour are not for publishing. But we know it happened. Jesus went looking for the one who denied Him.</p>
+    <p>And do not miss this: Jesus had already prayed for this moment before the denial ever happened. "Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren" (Luke 22:31-32). Not <em>if</em> thou art converted. <em>When.</em> Jesus saw the failure coming and prayed for the restoration in advance. He was already planning Peter's future while Peter was still planning to be brave.</p>
+    <div class="story-block">
+      <p class="story-label">Richard's Story</p>
+      <p>It was Linda who finally took him to the prayer room. A colleague of hers from the hospital, a children's nurse named Grace, held a small meeting on Thursday evenings in a room at the end of her hallway. "It's not your church," Linda said. "Nobody there knows you. Just come and sit."</p>
+      <p>There were eight people in that small room. Folding chairs. A framed sheet of paper on the wall with handwriting on it that Richard could not read from where he sat. Grace did not ask him why he had come. She made him tea and told him, "We pray by name here. You don't have to say anything. But we will say your name."</p>
+      <p>When they prayed, they went around the room. A woman prayed for her sister's scan results. An old man prayed for his son in prison far away. And then a young woman Richard had never met, who knew nothing about him but his first name, said: "And Lord, for Richard. Whatever it is. Let him know You haven't forgotten his name."</p>
+      <p>He did not cry in the room. He held it together until he reached the car. Then he sat in Grace's driveway with Linda beside him and wept the way Peter must have wept outside the courtyard &mdash; except that this time, the tears were not only for what he had done. They were for the fact that someone had said his name to God, kindly, without knowing the worst about him. And he had a strange, unwanted feeling that God had known the worst about him and had sent the name anyway.</p>
+      <p>On the drive home he took out his phone and listened to Pastor Wright's voicemail for the fourth time. Then he typed: <em>Sir, can I come and see you on Saturday?</em></p>
+    </div>
+    <p>So if you have been sitting in Saturday, hear the angel. The message is for the disciples. And for you. Put your own name where Peter's was. The risen Christ has gone ahead of you into Galilee, and He has already said that you will see Him there.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Which promises of God have you quietly decided are "for other people" since your failure?</li>
+        <li>Read Mark 16:7 aloud and put your own name in place of Peter's. What do you feel when you say it?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Pray for someone by name this week who has failed publicly &mdash; someone you know, not a celebrity. Then tell them you did.</p>
+    </div>
+    <p class="chapter-prayer">Lord Jesus, You turned and looked at me, and I remembered. I have wept, and I have sat in Saturday. Thank You for sending my name ahead of me. Let me hear it in Your good news today, and meet me in Galilee. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch4">
+    <p class="chapter-eyebrow">Chapter Four</p>
+    <h2 class="chapter-title">Lovest Thou Me?</h2>
+    <div class="scripture">
+      <div class="scripture-text">"So when they had dined, Jesus saith to Simon Peter, Simon, son of Jonas, lovest thou me more than these? He saith unto him, Yea, Lord; thou knowest that I love thee. He saith unto him, Feed my lambs... He saith unto him the third time, Simon, son of Jonas, lovest thou me? Peter was grieved because he said unto him the third time, Lovest thou me? And he said unto him, Lord, thou knowest all things; thou knowest that I love thee. Jesus saith unto him, Feed my sheep."</div>
+      <div class="scripture-ref">John 21:15, 17 &mdash; KJV</div>
+    </div>
+    <p>After the resurrection, Peter went back to what he knew. "Simon Peter saith unto them, I go a fishing" (John 21:3).</p>
+    <p>I do not think that was a holiday. I think it was a resignation. Peter had seen the risen Christ. He knew Jesus was alive. But somewhere in his heart he had decided: <em>He is alive, but I am finished. I cannot lead anybody. Not after the courtyard. Let me go back to the boats, where at least I know what I am doing.</em></p>
+    <p>And six other disciples went with him, because that is what happens when a leader quits. Your failure never stays private. It always takes somebody else back to the boats with you.</p>
+    <p>They fished all night and caught nothing. At dawn a figure on the shore called out, "Children, have ye any meat?" No. "Cast the net on the right side of the ship, and ye shall find." And the net filled until they could not draw it in. John said, "It is the Lord." And Peter &mdash; impulsive, wet, beautiful Peter &mdash; threw on his coat and jumped into the sea.</p>
+    <p>Now look at what was waiting on the beach. "As soon then as they were come to land, they saw a fire of coals there, and fish laid thereon, and bread" (John 21:9).</p>
+    <p>A fire of coals. The Greek word John uses here appears in only one other place in the whole New Testament. It is in John 18:18, in the high priest's courtyard: "the servants and officers stood there, who had made a fire of coals; for it was cold: and they warmed themselves: and Peter stood with them, and warmed himself."</p>
+    <p>The last time Peter stood beside a charcoal fire, he denied the Lord three times. Now Jesus has built another one. The smell of the smoke must have taken Peter straight back to that night. Jesus was not being cruel. He was being a surgeon. He was taking Peter back to the place of the wound, not to reopen it, but to heal it properly.</p>
+    <div class="pull-verse">"He healeth the broken in heart, and bindeth up their wounds."<cite>Psalm 147:3, KJV</cite></div>
+    <p>And notice: first they ate. "Come and dine," Jesus said (John 21:12). Before the hard conversation, breakfast. Before the questions, bread and fish cooked by the hands that had been nailed to a cross. That is the order of grace. God feeds you before He deals with you.</p>
+    <p>Then, "when they had dined," the questions came. Three of them. Three questions for three denials. "Simon, son of Jonas, lovest thou me?"</p>
+    <p>Notice the name. Not "Peter" &mdash; the rock, the name Jesus gave him. "Simon, son of Jonas" &mdash; his old name, the name he had before he met Jesus. Jesus was going back to the beginning with him. And notice the first question: "Lovest thou me <em>more than these</em>?" Peter had once boasted, "Though all men shall be offended because of thee, yet will I never be offended" (Matthew 26:33). In other words, I love You more than these other disciples do. Jesus was gently asking: is that still your claim?</p>
+    <p>Peter's answer had changed. No more comparisons. No more "more than these." Just: "Yea, Lord; thou knowest that I love thee." By the third question, he was grieved, and his answer had gone lower still: "Lord, thou knowest all things." In other words: I have nothing left to prove to You. You saw the courtyard. You know the worst. And You know that underneath it all, I still love You.</p>
+    <p>That is what failure is meant to produce in us. Not self-hatred. Not a lifetime of punishing ourselves. But the death of the boast. The man who said "I will never" became the man who said "You know all things." Brokenness did what bravado never could.</p>
+    <p>And after each answer, a commission. "Feed my lambs." "Feed my sheep." Jesus did not say, "Good, now go and sit at the back for a few years." He put Peter back to work. Not on the boats. On the people. The man who had denied Him in front of servants would, within weeks, stand up on the day of Pentecost and preach Christ to thousands in the same city where he had cursed and sworn.</p>
+    <p>Here is what this exposes in us. When we fail, we either run back to the boats or we try to make it right with a performance. Both are ways of avoiding the fire of coals. God's way back does not go around the place of the wound. It goes through it. And it goes through it in private first, around a fire, over breakfast, before it ever goes public.</p>
+    <p>Here is what God offers: a personal conversation. Not a lecture. Not a disciplinary hearing. Three questions, asked by Someone who already knows the answers, so that you can hear yourself say them. And then work to do, the right kind of work, on the shore and not on the boats.</p>
+    <div class="story-block">
+      <p class="story-label">Richard's Story</p>
+      <p>Pastor Wright did not meet him at the church office. He texted an address: a barbecue place on the south side, the kind with plastic chairs outside and a man turning meat over open coals. "My treat," the text said. "Come hungry."</p>
+      <p>Richard arrived early and sat watching the smoke rise from the grill. He had prepared a speech. He had prepared explanations, about the friend from university, about the returns that came for eighteen months, about how even the bank had not flagged it. He had prepared to be told off.</p>
+      <p>Pastor Wright arrived, hugged him longer than he expected, and ordered enough brisket and grilled corn for four people. "Eat first," he said. They ate. They talked about the Texans and about Pastor Wright's knee and about Richard's son Josh, who was sixteen now and taller than both of them. Only when the plates were empty did Pastor Wright lean back.</p>
+      <p>"Richard. Do you still love God?"</p>
+      <p>Richard started his speech. Pastor Wright raised a hand. "That's not what I asked."</p>
+      <p>"Yes, sir. I do."</p>
+      <p>"Do you love Him more than the deacon's seat?"</p>
+      <p>That one took longer. Richard looked at the coals. "I didn't know until I lost it," he said. "But yes."</p>
+      <p>"Do you love Him enough to do this the long way? Not the quick apology from the pulpit. The long way. Every person, face to face. Every dollar you can manage, for as long as it takes."</p>
+      <p>Richard was quiet for a long time. Then he said, "You know I don't have the money. You know I can't pay back a hundred and forty thousand."</p>
+      <p>"I know. God knows. That's not what I asked."</p>
+      <p>"Yes," Richard said. "I'll do it the long way."</p>
+      <p>Pastor Wright nodded. "Then here is your first sheep to feed. Your son. He hasn't been to church since you stopped coming. He thinks you're the one who got scammed. Start by telling him the truth."</p>
+    </div>
+    <p>So come to the fire. Let Him feed you first. Then let Him ask you the questions. You will not need to make a speech. He knows all things. And when you have answered, listen for the commission. It will not be "Go back to the boats." It will be "Feed My sheep."</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What are your "boats" &mdash; the old, safe places you run back to when you feel disqualified?</li>
+        <li>If Jesus asked you today, "Lovest thou me more than these?", what would "these" be in your life?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Feed someone before you correct them. If you have a hard conversation coming with someone who failed, invite them to a meal first, and let kindness come before the questions.</p>
+    </div>
+    <p class="chapter-prayer">Lord Jesus, You know all things. You saw my courtyard, and You still built me a fire and fed me. I have no boast left. I only have this: You know that I love You. Show me which of Your sheep to feed, and let me start where it is hardest. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch5">
+    <p class="chapter-eyebrow">Chapter Five</p>
+    <h2 class="chapter-title">Thou Art the Man</h2>
+    <div class="scripture">
+      <div class="scripture-text">"And Nathan said to David, Thou art the man... And David said unto Nathan, I have sinned against the LORD. And Nathan said unto David, The LORD also hath put away thy sin; thou shalt not die."</div>
+      <div class="scripture-ref">2 Samuel 12:7, 13 &mdash; KJV</div>
+    </div>
+    <p>David's fall did not begin with a woman on a rooftop. It began with a man who stayed home.</p>
+    <p>"And it came to pass, after the year was expired, at the time when kings go forth to battle, that David sent Joab, and his servants with him, and all Israel... But David tarried still at Jerusalem" (2 Samuel 11:1). The king was where he was not supposed to be. He rose from his bed in the evening, walked on the roof, saw Bathsheba, sent for her, and lay with her. Then came the message that would have exposed everything: "I am with child" (2 Samuel 11:5).</p>
+    <p>Watch what David does next, because it is the pattern of every cover-up since. He tries to fix it quietly. He brings Uriah home from the war, hoping he will sleep with his wife and the pregnancy will look like his. Uriah refuses &mdash; he is too honourable to enjoy his house while his fellow soldiers sleep in tents. So David gets him drunk. Uriah still will not go home. So David writes a letter to Joab, and makes Uriah carry his own death warrant back to the front: "Set ye Uriah in the forefront of the hottest battle, and retire ye from him, that he may be smitten, and die" (2 Samuel 11:15).</p>
+    <p>Adultery became deception. Deception became murder. That is what covering does. Every lie needs a bigger lie to protect it. And then David married Bathsheba, and for months life went on. The baby was born. The court went about its business. The king led worship. It looked like he had got away with it.</p>
+    <p>"But the thing that David had done displeased the LORD" (2 Samuel 11:27).</p>
+    <p>So God sent Nathan. And Nathan did something wise. He did not walk in and accuse. He told a story. A rich man with many flocks. A poor man with one little ewe lamb, which "grew up together with him, and with his children; it did eat of his own meat, and drank of his own cup, and lay in his bosom" (2 Samuel 12:3). A traveller comes, and the rich man, instead of taking from his own flocks, takes the poor man's lamb and cooks it.</p>
+    <p>David is furious. "As the LORD liveth, the man that hath done this thing shall surely die" (2 Samuel 12:5). And Nathan looks at the king and says four words that have echoed down three thousand years: "Thou art the man."</p>
+    <p>Here is what that exposes in us. We are often most furious about the sins in other people's stories that most resemble our own. David could see injustice clearly in a parable; he could not see it in a mirror. And most of us, when we have caused damage, tell the story in a way that leaves us out of the centre. "Mistakes were made." "We were all deceived." "The company collapsed." "Things happened." We become narrators of our own failure instead of confessors of it. We would rather be a victim than a sinner, because victims get sympathy and sinners have to repent.</p>
+    <div class="pull-verse">"He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy."<cite>Proverbs 28:13, KJV</cite></div>
+    <p>Now hear what David did with Nathan's four words. He could have had Nathan killed &mdash; he had just killed a better man than Nathan for less. Instead he said: "I have sinned against the LORD." No excuses. No explanation about the pressures of leadership, or Bathsheba bathing where he could see, or the stress of the war. Six words in English. And Nathan answered immediately: "The LORD also hath put away thy sin; thou shalt not die."</p>
+    <p>That is how near mercy was. It was one honest sentence away the whole time. For months David had carried that sin. Later he described those months: "When I kept silence, my bones waxed old through my roaring all the day long. For day and night thy hand was heavy upon me" (Psalm 32:3-4). The silence was killing him. The confession set him free.</p>
+    <p>But I must be honest with you, because Scripture is. Forgiveness did not mean no consequences. Nathan went on to tell David that the sword would never depart from his house, and the child born to Bathsheba died. David's family was marked by violence for the rest of his life. God put away the sin; He did not undo the harvest. That is a hard word, and I will not soften it. But hear this too: David, forgiven and carrying consequences, "arose from the earth, and washed, and anointed himself, and changed his apparel, and came into the house of the LORD, and worshipped" (2 Samuel 12:20). Consequences did not cancel worship. And out of that season came Psalm 51, the prayer that every fallen believer since has prayed:</p>
+    <p><em>"Have mercy upon me, O God, according to thy lovingkindness: according unto the multitude of thy tender mercies blot out my transgressions... Create in me a clean heart, O God; and renew a right spirit within me... Restore unto me the joy of thy salvation"</em> (Psalm 51:1, 10, 12).</p>
+    <p>And then this line, which is the hinge of this whole book: "Then will I teach transgressors thy ways; and sinners shall be converted unto thee" (Psalm 51:13). David understood that the man who has been forgiven much has something to teach that the man who never fell cannot teach. His confession would become somebody else's road home.</p>
+    <p>One more picture, from the New Testament. When Zacchaeus met Jesus, he did not only say sorry. He stood up and said, "if I have taken any thing from any man by false accusation, I restore him fourfold" (Luke 19:8). Real confession reaches for the people it hurt. It does not stop at "I'm sorry, God." It goes on to "And what can I put right?"</p>
+    <div class="story-block">
+      <p class="story-label">Richard's Story</p>
+      <p>Telling Josh went badly at first. Richard told the story the way he had been telling it to himself for months: the friend, the professionals in Dubai, the returns, the collapse, the scammers. "We were all victims," he said.</p>
+      <p>Josh listened, then went to his room. Later that evening Linda sat down across from her husband at the kitchen table. She had been married to him for nineteen years. She loved him. And she was his Nathan.</p>
+      <p>"Richard. Tell him about the bonuses."</p>
+      <p>He started to say that the bonuses were small. She waited. He started to say that everyone did it. She waited. Then she said, quietly, "You set up Sister Evelyn's account on your own phone. In the car park. Because she didn't know how. And you got two hundred dollars for it. You are not the man in this story who lost a lamb, Richard. You know which man you are."</p>
+      <p>He did not sleep that night. At five in the morning he knocked on Josh's door and told him everything again, and this time he put himself in the centre of the story. Josh said nothing for a long time. Then he said, "Thank you for telling me the real one."</p>
+      <p>Three weeks later, with Pastor Wright present, Richard stood in the small church hall in front of nine of the eleven. Two had refused to come. He did not use the word "scam." He did not say "we." He said: "I brought you into this. I took money for bringing you in, and I didn't tell you. I was proud of being the man who knew things. I was wrong, and I have sinned against God and against you."</p>
+      <p>Then he handed each person a typed sheet: the amount they had lost, and his plan to repay it, a little every month, starting with the two who could least afford the loss. He did not know how long it would take. He said so.</p>
+      <p>Sister Evelyn got up from her chair, walked across the hall, and held his face in both her hands the way his mother used to. She did not say she forgave him. She said, "Now you are a man again." Brother Kevin folded his sheet without reading it and walked out.</p>
+    </div>
+    <p>If you are still narrating your failure from the edges, let Nathan find you today. Step into the centre of your own story. Say the six words. Mercy is one honest sentence away. And when you have said it to God, ask Him whom else you need to say it to, and what you can put right.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>When you tell the story of your failure, where do you put yourself &mdash; in the centre, or on the edges?</li>
+        <li>Who has God sent to be your Nathan? Have you been listening to them, or avoiding them?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> If you owe someone a confession or a repayment, take one concrete step toward it this week: write the letter, make the call, or set up the first payment, however small.</p>
+    </div>
+    <p class="chapter-prayer">Have mercy upon me, O God. I have told my story without myself in the middle of it. You are the God who sees, and I am the man. I have sinned against You. Create in me a clean heart, give me courage to put right what I can, and then let me teach transgressors Your ways. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch6">
+    <p class="chapter-eyebrow">Chapter Six</p>
+    <h2 class="chapter-title">Profitable to Me for the Ministry</h2>
+    <div class="scripture">
+      <div class="scripture-text">"And Barnabas determined to take with them John, whose surname was Mark. But Paul thought not good to take him with them, who departed from them from Pamphylia, and went not with them to the work. And the contention was so sharp between them, that they departed asunder one from the other."</div>
+      <div class="scripture-ref">Acts 15:37-39 &mdash; KJV</div>
+    </div>
+    <p>His name was John Mark, and he quit.</p>
+    <p>He was young. His mother's house in Jerusalem was where the church gathered to pray the night Peter was freed from prison (Acts 12:12). His relative Barnabas was one of the most respected men in the early church. When Paul and Barnabas set out on the first great missionary journey, they took John Mark with them as their helper. It was the opportunity of a lifetime.</p>
+    <p>And somewhere on the coast of Pamphylia, after the sea crossing from Cyprus, with the hard road into the mountains still ahead, John Mark went home. "And John departing from them returned to Jerusalem" (Acts 13:13). Scripture does not tell us why. Homesick? Afraid? Offended? Unsure about the direction of the mission? We do not know. We only know he left in the middle of the work.</p>
+    <p>Years later, when Paul and Barnabas were planning their second journey, Barnabas wanted to give Mark another chance. Paul said no. Not "not yet." No. Paul "thought not good to take him with them, who departed from them." And the two great apostles, who had faced mobs and stonings together, had such a sharp argument over this young man that they split up and went separate ways.</p>
+    <p>Sit with that for a moment, because some of you are living it. Your failure did not only damage you. It caused division among people you love. Some people believe in you; others do not. Some say, "Give him another chance"; others say, "Never again." And you are standing in the middle of the argument, knowing that you caused it.</p>
+    <p>I want to say something that may surprise you: Paul was not wrong to be cautious. Leadership is a trust, and trust broken is not restored by a speech. There is a kind of cheap grace that rushes fallen people straight back onto the platform before their character has been rebuilt, and it hurts them and everyone they lead. Paul's "no" was not cruelty. It was responsibility.</p>
+    <p>But Barnabas was not wrong either. His name means "son of consolation" (Acts 4:36), and he lived up to it. He was the one who had vouched for Paul himself when the church in Jerusalem was afraid of the former persecutor (Acts 9:26-27). Barnabas had a ministry of second chances. So he took Mark and sailed back to Cyprus, the place where it had last gone well before Mark quit, and he invested in him there.</p>
+    <div class="pull-verse">"Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted."<cite>Galatians 6:1, KJV</cite></div>
+    <p>Then Scripture goes quiet about Mark for years. No headlines. No great sermons. Just a young man being rebuilt, out of sight, by a mentor who believed in him.</p>
+    <p>And then, near the end of Paul's life, in his last letter, written from a Roman prison, with execution coming, Paul writes this: "Only Luke is with me. Take Mark, and bring him with thee: for he is profitable to me for the ministry" (2 Timothy 4:11).</p>
+    <p>Profitable. The man Paul refused to take is now the man Paul asks for by name. In other letters, Paul lists Mark among his "fellowlabourers" (Philemon 24) and tells the church at Colosse, "if he come unto you, receive him" (Colossians 4:10). Somewhere between Pamphylia and Rome, the quitter became indispensable. And this same John Mark, the one who went home in the middle of the mission, is the one tradition credits with writing the Gospel of Mark &mdash; the gospel that includes the words "and Peter." The restored man wrote down the story of another restored man.</p>
+    <p>Here is what this exposes in us. We want restoration on our schedule. We want to go straight from confession back to the old position. And when someone says "not yet" or "not again," we call it unforgiveness. Sometimes it is. But sometimes it is wisdom, and the Lord is using a Paul to protect us from going back too fast, while He uses a Barnabas to rebuild us quietly in Cyprus.</p>
+    <p>And here is what God offers. He offers you a Barnabas. Somebody who will take you back to where it last went well and walk with you there. And He offers you a future in which even the people who said "no" may one day say "bring him; he is profitable." Not guaranteed. Not on your timetable. But possible. Very possible. Paul and Mark prove it.</p>
+    <p>Your part is to accept the Cyprus season without bitterness. Do not demand the platform back. Do not slander the Pauls. Serve where you are put. Become profitable again, one quiet faithfulness at a time.</p>
+    <div class="story-block">
+      <p class="story-label">Richard's Story</p>
+      <p>The deacon board met in June. Pastor Wright told Richard the decision himself, over the phone, before anyone else could: he would not be returning to the board, or to the ushers' post, for at least two years. "Some of the brothers feel strongly," Pastor Wright said. "I won't pretend I disagree with all of them."</p>
+      <p>Richard had known it was coming. It still hurt. He spent the evening composing a long message to the board about how he had repented, and how grace was supposed to work, and how some of them had their own secrets. Linda read it over his shoulder and said, "Delete it." He deleted it.</p>
+      <p>His Barnabas turned out to be Brother Walter, a seventy-one-year-old retired electrician who had run the church's facilities team for longer than anyone could remember. He found Richard in the car park after service. "They tell me you know where every chair in this building is," he said. "Good. I need someone on Saturday mornings. Seven o'clock. Wear old clothes."</p>
+      <p>So on Saturday mornings Richard fixed broken chairs, replaced fluorescent tubes, unblocked the toilet in the children's wing, and repainted the fellowship hall. Nobody saw him do it. Brother Walter talked the whole time &mdash; about electrical wiring, about his late wife, about the year in the 1980s when he lost his job through his own foolishness and had to start again. "God does His best work in the basement," Brother Walter said once, holding a ladder. "Not on the stage."</p>
+      <p>One Saturday, Brother Kevin came in to collect something from the office and found Richard on his knees, scrubbing paint off the hall floor. Kevin stood in the doorway for a moment. Richard stood up and said, "Good morning, brother." Kevin nodded once, collected his folder, and left without a word.</p>
+      <p>It was not reconciliation. But it was the first time in four months that Kevin had looked at him at all.</p>
+    </div>
+    <p>So if you are in a Cyprus season, do not despise it. Let the Barnabas in your life rebuild you. Let the Pauls keep their caution without your resentment. Keep showing up, early, in old clothes. Profitable people are made in the basement long before anyone calls them up to the stage.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Who in your life is playing Paul, and who is playing Barnabas? Can you thank God for both?</li>
+        <li>Are you demanding restoration on your own schedule? What would faithfulness in a "Cyprus season" look like for you?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Be someone's Barnabas. Find one person who has stepped back after a failure and invite them to serve alongside you in something quiet and practical.</p>
+    </div>
+    <p class="chapter-prayer">Lord, I left in the middle of the work, and I understand why some do not trust me. Give me grace not to resent the Pauls. Thank You for the Barnabas You have sent. Rebuild me in the basement, and make me profitable to You again, in Your time. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch7">
+    <p class="chapter-eyebrow">Chapter Seven</p>
+    <h2 class="chapter-title">The Hair Began to Grow Again</h2>
+    <div class="scripture">
+      <div class="scripture-text">"But the Philistines took him, and put out his eyes, and brought him down to Gaza, and bound him with fetters of brass; and he did grind in the prison house. Howbeit the hair of his head began to grow again after he was shaven."</div>
+      <div class="scripture-ref">Judges 16:21-22 &mdash; KJV</div>
+    </div>
+    <p>Samson is the most frustrating hero in the Bible.</p>
+    <p>An angel announced his birth. He was set apart from the womb as a Nazarite: no wine, no unclean food, and no razor on his head. "The Spirit of the LORD began to move him at times" (Judges 13:25). He tore a lion apart with his bare hands. He killed a thousand Philistines with the jawbone of a donkey. He carried the gates of a city up a hill on his shoulders. He was the strongest man who ever lived.</p>
+    <p>And he could not say no to himself.</p>
+    <p>Every chapter of his life is a story of appetite. He wanted a Philistine wife, against his parents' pleading, and said, "Get her for me; for she pleaseth me well" (Judges 14:3). He ate honey out of a lion's carcass, breaking his vow. He went to a prostitute in Gaza. And then he met Delilah.</p>
+    <p>Three times Delilah tried to find the secret of his strength so she could sell him to the Philistines. Three times he lied to her, and three times she tried exactly what he told her, and he woke up to find the enemy in the room. You would think a man would notice the pattern. But appetite makes you stupid. "And it came to pass, when she pressed him daily with her words, and urged him, so that his soul was vexed unto death; That he told her all his heart" (Judges 16:16-17).</p>
+    <p>She shaved him while he slept. "And she said, The Philistines be upon thee, Samson. And he awoke out of his sleep, and said, I will go out as at other times before, and shake myself. And he wist not that the LORD was departed from him" (Judges 16:20).</p>
+    <p>That is one of the most frightening verses in the Bible. <em>He wist not.</em> He did not know. He thought he would get away with it again, as he always had. Self-inflicted ruin often looks like that: you get away with it so many times that you stop believing there is a cost. And then one day there is.</p>
+    <p>Now look at where Samson ends up. Eyes put out. Chained in bronze. Grinding grain in a prison in Gaza, doing the work of a donkey, in the very city whose gates he once carried away. The judge of Israel has become the entertainment of the Philistines. Every consequence is real. Nothing about this is softened in Scripture. "Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap" (Galatians 6:7).</p>
+    <p>And then, in the middle of all that darkness, one small verse. You could read past it. "Howbeit the hair of his head began to grow again after he was shaven."</p>
+    <div class="pull-verse">"Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me."<cite>Micah 7:8, KJV</cite></div>
+    <p><em>Howbeit.</em> Nevertheless. In spite of everything. The Philistines did not notice. They were busy celebrating. They never thought to shave him again. But in the prison house, in the dark, at the grinding wheel, day by day, without anybody seeing, something that was lost was quietly coming back.</p>
+    <p>Hear me carefully. His eyes did not grow back. Some consequences are permanent. Some things you lose through your own folly you will not get back in this life, and it is no use pretending otherwise. But the hair grew. The sign of his consecration to God, the thing that had been cut off through his own foolishness, began to grow again. God's grace is not the undoing of every consequence. It is the regrowth of what matters most in the middle of the consequences.</p>
+    <p>And then, at the end, a prayer. The blind man, led by a boy to the pillars of the Philistine temple, prays the humblest prayer of his whole life: "O Lord GOD, remember me, I pray thee, and strengthen me, I pray thee, only this once, O God" (Judges 16:28). No more swagger. No more "I will go out as at other times." Just: remember me. Only this once.</p>
+    <p>God answered. And Scripture says, "the dead which he slew at his death were more than they which he slew in his life" (Judges 16:30). The broken Samson did more for God than the strong Samson ever had.</p>
+    <p>And would you believe where Samson's name appears next? In Hebrews 11, the hall of faith: "Gedeon, and of Barak, and of Samson, and of Jephthae; of David also" (Hebrews 11:32). The man of appetite, the man who wasted his gift, the man who ended in a prison house &mdash; listed among the heroes of faith. Not because his life was clean. Because, at the end, in the dark, he turned to God again.</p>
+    <p>Here is what this exposes in us. We think restoration means getting everything back. And when it doesn't come back &mdash; when the eyes stay blind, when the debt is still there, when the marriage is still over &mdash; we decide that God has not forgiven us. But forgiveness and consequences are two different accounts. God can clear one completely while the other is still being paid.</p>
+    <p>And here is what God offers: regrowth in the prison house. He does not wait until you are out of the consequences to begin restoring you. He starts in the grinding place. Your prayer life can grow back while you are still paying. Your integrity can grow back while the creditors are still calling. Your consecration can grow back while you are still in Gaza. Nobody may notice. It may grow slowly, a little each day. But it grows.</p>
+    <div class="story-block">
+      <p class="story-label">Richard's Story</p>
+      <p>By the autumn, the consequences had settled into Richard's life like furniture. They sold the second car. He took a second job three nights a week, driving for a delivery app. They told Josh, with great pain, that the money they had been saving for his university would go into the repayment fund first; Josh said he would apply for every scholarship he could find. Richard's credit was ruined. Some days, he felt like he was grinding grain in Gaza.</p>
+      <p>He kept going to Grace's prayer room on Thursdays. It was the one place where nobody needed anything from him. One week he told Grace that he did not know how to pray any more. "I used to pray big prayers," he said. "Open doors, overflow, all of that. Now I can't."</p>
+      <p>Grace thought about it. "Then pray Samson's prayer," she said. "It's only three words long at the start. <em>Lord, remember me.</em> Pray it every day for a month. Don't add anything."</p>
+      <p>He did. In the warehouse. In the delivery car between drops. On Saturday mornings with Brother Walter. <em>Lord, remember me.</em> It felt like nothing. It felt like hair growing.</p>
+      <p>In November, his old university friend &mdash; the one who had introduced him to the platform &mdash; called for the first time since March. He was excited. He had a new opportunity, he said, a better one, real estate tokens, very secure, and there was a way for Richard to make back everything he had lost in a year. "You know people," the friend said. "Your church people trust you."</p>
+      <p>Richard was quiet. A year earlier he would have said yes before the man finished. Now he heard the old appetite stir in him, the hunger to be the man who knew things, the man who fixed everything at once.</p>
+      <p>"No," he said. "And please don't call me about this again." He hung up, and his hands were shaking, and he sat down on the warehouse loading dock and prayed the three words out loud.</p>
+      <p>It was the first time in his life that saying no had felt like strength.</p>
+    </div>
+    <p>So if you are still in Gaza, still grinding, still paying, do not believe that grace has abandoned you. Look closer. Something is growing back. Pray the short prayer. <em>Lord, remember me.</em> He will. And the end of your story may yet do more for Him than the beginning ever did.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Which consequences in your life may be permanent, and which things is God quietly regrowing in the middle of them?</li>
+        <li>What old appetite is still most likely to lead you back into the same ruin? Have you named it out loud to someone you trust?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Notice the "hair growing" in someone else. Tell a person who is rebuilding after failure one specific change you have seen in them. People in the prison house rarely know it is growing.</p>
+    </div>
+    <p class="chapter-prayer">O Lord God, remember me. I sowed, and I am reaping, and I do not ask You to pretend I didn't. But let what matters most grow back in me, here, in the grinding place. Guard me from my old appetite, and strengthen me to say no. In Jesus' name, Amen.</p>
+  </article>
+
+  <article class="chapter" id="ch8">
+    <p class="chapter-eyebrow">Chapter Eight</p>
+    <h2 class="chapter-title">The Years That the Locust Hath Eaten</h2>
+    <div class="scripture">
+      <div class="scripture-text">"And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you. And ye shall eat in plenty, and be satisfied, and praise the name of the LORD your God, that hath dealt wondrously with you: and my people shall never be ashamed."</div>
+      <div class="scripture-ref">Joel 2:25-26 &mdash; KJV</div>
+    </div>
+    <p>The book of Joel opens with a disaster you can hear.</p>
+    <p>A sound like rain on a roof, but there is no rain. A darkness at noon, but there are no clouds. Then the farmers see it: a moving cloud of locusts, so thick it blots out the sun, and wherever it settles, green turns to bare ground in minutes. "That which the palmerworm hath left hath the locust eaten; and that which the locust hath left hath the cankerworm eaten; and that which the cankerworm hath left hath the caterpiller eaten" (Joel 1:4). Wave after wave. Whatever one swarm missed, the next one finished.</p>
+    <p>The vines are stripped. The fig trees are barked white. The grain offerings at the temple have stopped because there is no grain. "The field is wasted, the land mourneth" (Joel 1:10). This is not one bad season. This is years of harvest gone.</p>
+    <p>And here is the part people often skip when they quote Joel 2:25 on a greeting card: God calls those locusts "my great army which I sent among you." The devastation was not random. It was discipline. Israel had turned from God, and the locusts were His wake-up call. This is a promise of restoration given to people whose loss was, in a real sense, their own fault.</p>
+    <p>That is exactly why it belongs at the end of this book.</p>
+    <p>Because before God says "I will restore," He says something else. "Therefore also now, saith the LORD, turn ye even to me with all your heart, and with fasting, and with weeping, and with mourning: And rend your heart, and not your garments, and turn unto the LORD your God: for he is gracious and merciful, slow to anger, and of great kindness, and repenteth him of the evil" (Joel 2:12-13).</p>
+    <p><em>Rend your heart, and not your garments.</em> In those days people tore their clothes to show grief. It was a public performance of sorrow. God says: I do not want the performance. I want the heart. Not the dramatic apology. Not the tearful testimony that gets you back on the platform. A heart torn open before Me, in private, where only I can see.</p>
+    <p>And then the promise. "I will restore to you the years."</p>
+    <p>Not the crops. The <em>years.</em> That is an impossible sentence. You cannot give someone back time. A year that has been wasted is gone. Ask anyone who has spent five years in an addiction, ten years in a wrong relationship, twenty years building a life on a lie. You cannot get the years back.</p>
+    <p>Unless God does it.</p>
+    <div class="pull-verse">"And we know that all things work together for good to them that love God, to them who are the called according to his purpose."<cite>Romans 8:28, KJV</cite></div>
+    <p>How does God restore years? Not by turning back the clock. He restores them by redeeming what they produced. The years Peter spent bragging became the background to his humility. The years Mark spent hiding became the soil of a gospel. The years David spent in silence produced Psalm 32 and Psalm 51, which have led millions of sinners home. The locust years are not erased; they are made fruitful. God harvests from fields the locusts ate.</p>
+    <p>And then this last line, which I want you to take with you: "and my people shall never be ashamed" (Joel 2:26). The people who caused their own disaster, the people who were disciplined by locusts, are the people God promises will never be ashamed. Not because they never did anything shameful. Because God Himself has dealt with their shame.</p>
+    <p>Let me tie this book together. You cracked in the Potter's hand, and He is making you again. You ran, and the word came a second time. You denied Him, and He put your name in the resurrection message. He built you a fire and asked if you love Him. He sent a Nathan, and you stepped into the centre of your own story. You have had a Cyprus season with a Barnabas. You have prayed in the prison house while your hair grew back. And now God looks at the years the locust ate and says: I will restore them.</p>
+    <p>That does not mean your life will look exactly as it would have if you had never fallen. It means your life will not be wasted. Not one year of it. "There is therefore now no condemnation to them which are in Christ Jesus" (Romans 8:1).</p>
+    <div class="story-block">
+      <p class="story-label">Richard's Story</p>
+      <p>It has been two years now.</p>
+      <p>Richard has repaid a little over half of what the eleven lost. Sister Evelyn was the first to be repaid in full, and the week the last transfer went through, she brought a tray of homemade cornbread to the Saturday maintenance team and would not tell anyone why. Five others have been repaid in part. One man told him to stop paying; he said he had forgiven the debt. Richard thanked him and kept paying anyway, into a church fund for families in financial crisis.</p>
+      <p>Brother Kevin has moved to another church across the city. They have not spoken. Every month, Richard still sends his payment with the same short note: <em>Still paying. Still sorry. Still praying for Amy's studies.</em> Kevin has never replied. Richard has stopped expecting him to. Some friendships do not come back in this life, and he has learned to carry that without letting it crush him.</p>
+      <p>He is not a deacon. He may never be one again, and some days he minds. But on Thursday evenings he now leads a small group in the fellowship hall he once repainted. It started with three men who had made bad financial decisions they could not tell their wives about. Now there are eleven of them. Richard noticed the number and smiled. He does not teach them get-rich schemes. He teaches them how to confess, how to make a repayment plan, and how to pray three words in a warehouse.</p>
+      <p>Josh is at a state university on a partial scholarship, working part-time. Last term, he wrote an essay for his application about the year his father told him the truth. He sent it to Richard before submitting it. The last line said: <em>My dad lost a lot of money. But he found out who he was, and so did I.</em></p>
+      <p>Richard still sets out the chairs on Sunday mornings with Brother Walter, who is slower now and lets Richard climb the ladder. Some Sundays, from the back of the hall, he catches Pastor Wright's eye during the sermon, and Pastor Wright gives him the smallest nod.</p>
+      <p>It is not the life he planned. It is a different vessel. But it seems good to the Potter, and more and more, it seems good to Richard too.</p>
+    </div>
+    <p>So here is where this book leaves you. You did it yourself; there is no use pretending otherwise. But the God who sent the locusts is the God who restores the years. Rend your heart. Make right what you can. Accept the consequences you cannot change. Let a Barnabas rebuild you. Let your hair grow back in the dark. And then turn around and go after the next person sitting in the back pew, because the people who have been made again are the ones God sends to tell others that He can do it.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Which "locust years" in your life are you still mourning? Ask God to show you one thing He has already grown in that eaten field.</li>
+        <li>Who is the next person in the back pew that God may be sending you to?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Share your story, wisely and briefly, with one person who is where you were. Not the whole story. Just enough for them to know that God made you again, and He can do it for them.</p>
+    </div>
+    <p>Pray this with me:</p>
+    <p><em>Father, I ruined it myself. I will not blame anyone else. I bring You the cracked vessel, the wasted years, the names of the people I hurt. Thank You that I fell inside Your hand and not outside it. Thank You for the second word, for my name in Your good news, for the fire of coals and the questions I needed to answer. Give me courage to confess what I have covered and to put right what I can. Give me grace to carry the consequences I cannot change, without bitterness. Let my hair grow again in the dark places. Restore the years the locust has eaten. And when You have made me again, send me after someone else who is hiding in the back. In the name of Jesus Christ, Amen.</em></p>
+  </article>
+
+  <section class="leaders-card gutter" id="leaders">
+    <h3>For Those Who Lead</h3>
+    <p class="leaders-sub">Using this book with a small group, house fellowship, or prayer circle</p>
+    <p>This book deals with failure, shame, and repentance, so the group must be a safe place. Agree together at the start that what is shared in the group stays in the group. No one should feel pressed to confess anything publicly. The goal is not to expose people; it is to bring them home. Read one chapter each week before you meet, and give each meeting about an hour.</p>
+    <ol>
+      <li><strong>Week 1 &mdash; Marred in the Hand of the Potter:</strong> Discuss: Why is it often harder to receive God's mercy for our own failures than to offer it to others? Shared action: Each person writes Jeremiah 18:4 somewhere they will see it daily.</li>
+      <li><strong>Week 2 &mdash; The Word Came the Second Time:</strong> Discuss: What are the quiet ways people "go down" to Tarshish? Shared action: Agree as a group to contact one person who has drifted away from fellowship.</li>
+      <li><strong>Week 3 &mdash; And Peter:</strong> Discuss: Which promises do we exclude ourselves from after failure? Shared action: Pray for one another by name, the way Grace's prayer room does.</li>
+      <li><strong>Week 4 &mdash; Lovest Thou Me?:</strong> Discuss: Why do you think Jesus fed Peter before He questioned him? Shared action: Share a meal together this week, with no agenda.</li>
+      <li><strong>Week 5 &mdash; Thou Art the Man:</strong> Discuss: What is the difference between narrating our failure and confessing it? Shared action: Each person privately identifies one thing they need to make right, and asks one trusted member to check in with them.</li>
+      <li><strong>Week 6 &mdash; Profitable to Me for the Ministry:</strong> Discuss: When is caution wise, and when is it unforgiveness? Shared action: Identify a quiet, practical way the group can serve together.</li>
+      <li><strong>Week 7 &mdash; The Hair Began to Grow Again:</strong> Discuss: How can we tell the difference between forgiveness and consequences? Shared action: Each person pray Samson's three-word prayer daily this week.</li>
+      <li><strong>Week 8 &mdash; The Years That the Locust Hath Eaten:</strong> Discuss: What has God grown in our "eaten fields"? Shared action: Close with a time of thanksgiving, and pray the closing prayer of the book aloud together.</li>
+    </ol>
+    <p>A word of care: some failures involve harm to others that needs more than a small group can offer. Where there are legal matters, abuse, addiction, or serious debt, gently point people to their pastor and to qualified professional help. Grace never asks anyone to skip the hard road; it walks it with them.</p>
+  </section>
+
+  <div class="closing-card">
+    <h3>Carry This With You</h3>
+    <p>Follow Word and Faith Network for the next book in the Library, plus daily scripture and sermons as they're published.</p>
+    <div class="closing-actions">
+      <a class="btn" href="https://x.com/wfnglobal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true" style="flex-shrink:0;"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>Follow @wfnglobal &rarr;</a>
+      <a class="btn btn-outline" href="/library/">Back to the Library</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner gutter">
+    <div class="footer-links">
+      <a href="/#about">About</a>
+      <a href="/#word">The Word</a>
+      <a href="/articles/">Sermons</a>
+      <a href="/library/">Library</a>
+      <a href="https://x.com/wfnglobal" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:5px;"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true" style="flex-shrink:0;"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>Follow on X</a>
+      <a href="/whats-new.html">What's New</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+    </div>
+    <div class="footer-copy">&copy; 2026 Word and Faith Network &middot; wfnglobal.org</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  try{
+    var STORE_KEY = 'wfn-library-made-again-progress';
+    var chapters = Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+    var titles = {};
+    chapters.forEach(function(ch){
+      var h = ch.querySelector('.chapter-title');
+      var eyebrow = ch.querySelector('.chapter-eyebrow');
+      titles[ch.id] = (eyebrow ? eyebrow.textContent + ': ' : '') + (h ? h.textContent : ch.id);
+    });
+
+    var bar = document.getElementById('readProgressBar');
+    var banner = document.getElementById('resumeBanner');
+    var label = document.getElementById('resumeLabel');
+    var btn = document.getElementById('resumeBtn');
+    var dismiss = document.getElementById('resumeDismiss');
+
+    var saved = null;
+    try{ saved = JSON.parse(localStorage.getItem(STORE_KEY) || 'null'); }catch(e){}
+    if (saved && saved.chapterId && titles[saved.chapterId] && window.scrollY < 400) {
+      label.textContent = titles[saved.chapterId];
+      btn.href = '#' + saved.chapterId;
+      banner.classList.add('is-visible');
+    }
+    function hideBanner(){ banner.classList.remove('is-visible'); }
+    if (dismiss) dismiss.addEventListener('click', hideBanner);
+    if (btn) btn.addEventListener('click', hideBanner);
+
+    var content = document.querySelector('main');
+    var currentChapter = null;
+    var ticking = false;
+
+    function update(){
+      ticking = false;
+      var total = content.scrollHeight - window.innerHeight;
+      var scrolled = Math.min(Math.max(window.scrollY - content.offsetTop, 0), total);
+      var pct = total > 0 ? (scrolled / total) * 100 : 0;
+      if (bar) bar.style.width = pct.toFixed(1) + '%';
+
+      var viewLine = window.scrollY + 140;
+      var active = null;
+      chapters.forEach(function(ch){
+        if (ch.offsetTop <= viewLine) active = ch;
+      });
+      if (active && active.id !== currentChapter) {
+        currentChapter = active.id;
+        try{
+          localStorage.setItem(STORE_KEY, JSON.stringify({ chapterId: currentChapter, savedAt: Date.now() }));
+        }catch(e){}
+      }
+    }
+    function onScroll(){
+      if (!ticking) { window.requestAnimationFrame(update); ticking = true; }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    update();
+  }catch(e){ /* progress tracking is a nicety, never block the page */ }
+})();
+</script>
+
+<script src="/assets/js/wfn-translate.js"></script>
+<script src="/assets/js/wfn-audiobook.js" defer></script>
+<script>
+  if (window.WFNTranslate) {
+    window.WFNTranslate.mount(
+      document.getElementById('chapterTranslate'),
+      document.getElementById('chapterTranslateNote'),
+      document.querySelector('main'),
+      '.chapter-eyebrow, .chapter-title, .scripture-text, .book-section p, article.chapter > p, .story-block p, .selah-block li, .selah-block p'
+    );
+  }
+</script>
+<script src="/app/js/wfn-tts.js"></script>
+<script src="/app/js/wfn-lookup.js"></script>
+
+<script>
+(function () {
+  var btn = document.getElementById("scrollTopBtn");
+  if (!btn) return;
+  function onScroll() {
+    if (window.scrollY > 420) btn.classList.add("visible");
+    else btn.classList.remove("visible");
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  btn.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  // If this page was opened from inside the app (the app hands off to
+  // these full article/book pages for reading), send "back" into the
+  // app's own list screen instead of the plain website listing — so
+  // there's exactly one back control, and it goes where you came from.
+  try {
+    if (document.referrer && document.referrer.indexOf("/app/") !== -1) {
+      var link = document.getElementById("backLink");
+      if (link) link.setAttribute("href", "/app/#/library/list");
+    }
+  } catch (e) {}
+})();
+</script>
+

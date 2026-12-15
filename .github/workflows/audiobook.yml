@@ -1,0 +1,73 @@
+name: Generate Library audiobook
+
+# Reads one or more Library books aloud with Azure's Andrew HD voice (the
+# same human voice used in WFN videos) and commits the MP3s + manifest to
+# assets/library/audio/<slug>/, where the "Listen to this book" player on
+# each book page (assets/js/wfn-audiobook.js) picks them up.
+#
+# Run by hand (Actions → Generate Library audiobook → Run workflow) or via
+#   gh api -X POST repos/wfnglobal/wfnglobal.github.io/actions/workflows/audiobook.yml/dispatches \
+#     -f ref=main -f 'inputs[slugs]=hold-up-his-hands'
+#
+# Azure Speech free tier: 500,000 characters/month, shared with the video
+# voiceovers. A book is ~25,000-70,000 characters. Listening costs nothing:
+# the audio is made once and served as static files.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: "Book slug(s), space-separated (e.g. hold-up-his-hands made-again)"
+        required: true
+
+jobs:
+  audiobook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    concurrency:
+      group: audiobook
+      cancel-in-progress: false
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Generate audio
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+          SLUGS: ${{ github.event.inputs.slugs }}
+        run: |
+          set -euo pipefail
+          for s in $SLUGS; do
+            case "$s" in *[!a-z0-9-]*) echo "Bad slug: $s"; exit 1;; esac
+            test -f "library/$s.html" || { echo "No such book: library/$s.html"; exit 1; }
+          done
+          node tools/audiobook.js $SLUGS
+
+      - name: Commit and push audio
+        env:
+          SLUGS: ${{ github.event.inputs.slugs }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/library/audio
+          if git diff --cached --quiet; then
+            echo "No audio changes to commit."
+            exit 0
+          fi
+          git commit -m "$(printf 'Generate audiobook: %s\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>' "$SLUGS")"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && break
+            echo "Push failed (attempt $i), retrying..."
+            sleep $((i * 5))
+          done

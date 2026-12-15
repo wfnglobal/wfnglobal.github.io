@@ -1070,6 +1070,55 @@ fifteen are confirmed instead from well-established standard KJV text. Full post
 | 11 | Living abroad: At your desk because the PTO ran out, watching today's family photos stack up | Psalm 42:4 |
 | 12 | Exams/applications: Refreshing the portal like checking again will load the result faster | Genesis 18:14 |
 
+## December 15, 2026
+
+16 posts today (3 anchors + 13 more), a Tuesday (today's sermon is Matthew 6:33-34,
+Sufficient Unto the Day, with Isaiah 26:3 in the declaration; this morning's
+Command-the-Morning post used Psalm 121:4; tonight's Fire Prayer uses Isaiah 49:16;
+no Bible study has posted yet today; yesterday's sermon used John 11:39-40 and
+yesterday's study used Matthew 17:1-8, 14-20 / 2 Peter 1:16-18), continuing the Dec 13
+declarative-voice default (scene → KJV verse → short prayer/encouragement in the
+reader's own voice or straight to them → one-tap invitation only where it comes
+naturally) and the daily volume standard ("I insisted on at least 10 content posts a
+day") with a genuine spread across waiting on God, celebration, acknowledgement of
+Jesus, loneliness, exhaustion (pure shoulder), grief, divorce/heartbreak, sickness,
+promotion/work, family, marriage, singleness, friendship, money/provision, fear/
+anxiety and living abroad — sixteen distinct categories, none repeating back to back,
+and nothing echoing today's or yesterday's sermon/study/morning/fire-prayer verses
+(Matthew 6:33-34, Isaiah 26:3, Psalm 121:4, Isaiah 49:16, John 11:39-40, Matthew
+17:1-8, 2 Peter 1:16-18) or the Exodus 16:4 / Lamentations 3:22-23 used in today's
+sermon article. Every verse below was checked with `grep -rlF` against app/, social/,
+articles/ and library/ and had zero prior hits; several first-choice verses turned up
+already published elsewhere on the site (Psalm 130:5, Zephaniah 3:17, Hebrews 13:8,
+Psalm 61:2, Psalm 147:3, Isaiah 54:4, Isaiah 53:5, Psalm 68:6, Proverbs 10:22, Psalm
+56:3, Jeremiah 29:7, Revelation 1:8, Isaiah 40:29, John 11:35, James 5:15, Psalm
+118:6, Colossians 1:17, Psalm 23:3, Psalm 4:8, John 10:10, Hebrews 4:15, Isaiah 30:15,
+1 Peter 5:7, Psalm 91:5, 1 John 3:1, Psalm 103:14, Psalm 3:5, Mark 4:39, Isaiah 46:4,
+Galatians 6:2, 2 Kings 6:16, Nehemiah 8:10, Psalm 46:10 — all rejected and swapped)
+and were replaced before writing. Live KJV wording verification was not attempted in
+this unattended run; all sixteen cited verses are standard, well-attested KJV text,
+the same fallback used on prior scheduled runs. Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic, with opening line | Verse |
+| --- | --- | --- |
+| Morning | Waiting on God: Another morning, same unanswered thing | Psalm 62:5 |
+| Midday | Celebration: The screen refreshed fifty times finally says yes | Luke 1:49 |
+| Evening | Acknowledgement of Jesus: The day closes in, and He's still who He said He is | John 8:12 |
+| 1 | Loneliness: Left the party early, surrounded by people and still empty | 1 Kings 19:18 |
+| 2 | Exhaustion (pure shoulder, no CTA): Haven't cried, haven't snapped, just kept going | Psalm 142:3 |
+| 3 | Sadness/grief: A song came on in the car, had to pull over | 2 Corinthians 7:6 |
+| 4 | Divorce/heartbreak: Built a life with someone, learning to build one without them | Psalm 71:20 |
+| 5 | Sickness: Rehearsed how to say it, still hasn't told anyone who loves you | Matthew 4:23 |
+| 6 | Promotion/work: Doing excellent work, someone else gets the applause | Proverbs 16:3 |
+| 7 | Family: Taught them the bedtime prayer your mother taught you | Deuteronomy 6:7 |
+| 8 | Marriage: No grand gesture tonight, just the dishes done and the last slice saved | Proverbs 31:11 |
+| 9 | Singleness: Caught the bouquet and immediately regretted it | 1 Corinthians 7:8 |
+| 10 | Friendship: She texted "thinking of you" with nothing else attached | Romans 1:12 |
+| 11 | Money/provision: Kept giving in a month the math didn't add up | Proverbs 28:27 |
+| 12 | Fear/anxiety: The notification badge you haven't opened yet | Joshua 1:5 |
+| 13 | Living abroad: Nobody here says your name the way home does | Psalm 139:7 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
 is Oladapo's approved style — one or two short lines naming what the reader is living or

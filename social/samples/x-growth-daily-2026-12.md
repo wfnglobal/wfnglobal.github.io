@@ -2331,3 +2331,171 @@ You keep refreshing the portal like the result will load faster if you check it 
 
 Whatever this result says, You already know it. Help me trust the One who isn't surprised by anything on that page.
 ```
+
+## December 15
+
+### Morning: Waiting on God: Another morning, same unanswered thing
+
+```
+Another morning, same unanswered thing. Nothing's changed but the date on your phone.
+
+"My soul, wait thou only upon God; for my expectation is from him." — Psalm 62:5
+
+Lord, keep my hope hung on You, not on today's silence. My waiting isn't wasted — You're still working underneath it.
+
+Reply "still waiting" if this is one of those mornings for you too.
+```
+
+### Midday: Celebration: The screen refreshed fifty times finally says yes
+
+```
+Somewhere right now, someone is staring at a screen they've refreshed fifty times — and it finally says yes.
+
+"For he that is mighty hath done to me great things; and holy is his name." — Luke 1:49
+
+If that's you, stop downplaying it. Say it out loud: God did this. Let your joy be loud today.
+
+Tag the friend whose good news deserves a real celebration, not just a like.
+```
+
+### Evening: Acknowledgement of Jesus: The day closes in, and He's still who He said He is
+
+```
+The day is closing in on you again — bills, bad news, a body that won't cooperate. And still, Jesus is who He said He is.
+
+"I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life." — John 8:12
+
+Jesus, thank You for staying the light when everything else about today went dim. I'm following, even in the dark parts.
+```
+
+### 1. Loneliness: Left the party early, surrounded by people and still empty
+
+```
+You left the party early. Not because you weren't invited to stay — being surrounded by people just made the empty part louder.
+
+"Yet I have left me seven thousand in Israel, all the knees which have not bowed unto Baal." — 1 Kings 19:18
+
+You're not as alone as the silence makes you feel. God sees people holding on quietly, just like you. You're one of them.
+```
+
+### 2. Exhaustion (pure shoulder, no CTA): Haven't cried, haven't snapped, just kept going
+
+```
+You haven't cried, you haven't snapped, you've just kept going. That's its own kind of tired.
+
+"When my spirit was overwhelmed within me, then thou knewest my path." — Psalm 142:3
+
+Lord, You know the way through this even when I can't see three steps ahead. Carry what I can't carry right now.
+```
+
+### 3. Sadness/grief: A song came on in the car, had to pull over
+
+```
+A song came on in the car and you had to pull over. Grief doesn't check your calendar before it shows up.
+
+"God, that comforteth those that are cast down, comforted us..." — 2 Corinthians 7:6
+
+He's not asking you to explain the tears. He's just near while you cry them.
+```
+
+### 4. Divorce/heartbreak: Built a life with someone, learning to build one without them
+
+```
+You built a life with someone. Now you're learning to build one without them, and some days it feels impossible.
+
+"Thou, which hast shewed me great and sore troubles, shalt quicken me again, and shalt bring me up again from the depths of the earth." — Psalm 71:20
+
+Lord, what broke didn't break You. Bring me up from this the way You promised — slowly, but surely.
+```
+
+### 5. Sickness: Rehearsed how to say it, still hasn't told anyone who loves you
+
+```
+You've rehearsed how you'll say it at your next appointment, but still haven't told anyone who loves you.
+
+"Jesus went about all Galilee... healing all manner of sickness and all manner of disease among the people." — Matthew 4:23
+
+He's still that same Jesus, still moving toward sickness, not away from it. Meet me at my appointment, Lord, and meet me in the meantime too.
+```
+
+### 6. Promotion/work: Doing excellent work, someone else gets the applause
+
+```
+You keep doing excellent work and watching someone else get the applause for it.
+
+"Commit thy works unto the LORD, and thy thoughts shall be established." — Proverbs 16:3
+
+Lord, I hand You the work and the waiting. Establish what's mine to carry, even when it's unseen by everyone but You.
+```
+
+### 7. Family: Taught them the bedtime prayer your mother taught you
+
+```
+You taught them the bedtime prayer your mother taught you. Tonight they said it back before you even started.
+
+"Thou shalt teach them diligently unto thy children... when thou sittest in thine house, and when thou walkest by the way." — Deuteronomy 6:7
+
+Lord, thank You for these small, ordinary moments raising a child who knows You. It's working more than I realize.
+```
+
+### 8. Marriage: No grand gesture tonight, just the dishes done and the last slice saved
+
+```
+No grand gesture tonight — just the dishes done without being asked, and the last slice saved for you without a word.
+
+"The heart of her husband doth safely trust in her, so that he shall have no need of spoil." — Proverbs 31:11
+
+Lord, let our marriage keep being built in these small, unnoticed kindnesses. That's the love that lasts.
+```
+
+### 9. Singleness: Caught the bouquet and immediately regretted it
+
+```
+You caught the bouquet at the wedding and immediately regretted it — the whole room looked at you like it meant something.
+
+"I say therefore to the unmarried and widows, It is good for them if they abide even as I." — 1 Corinthians 7:8
+
+Lord, let me actually believe this season is good, not just endured. Whatever's next, I trust You with the timing.
+```
+
+### 10. Friendship: She texted "thinking of you" with nothing else attached
+
+```
+She texted "thinking of you" with nothing else attached. No update needed, no reason required.
+
+"That is, that I may be comforted together with you by the mutual faith both of you and me." — Romans 1:12
+
+Thank You, Lord, for friends who show up without being summoned. Let me be that for someone else today.
+
+Tag the friend who checks on you for no reason.
+```
+
+### 11. Money/provision: Kept giving in a month the math didn't add up
+
+```
+You kept giving even in a month where the math didn't fully add up.
+
+"He that giveth unto the poor shall not lack: but he that hideth his eyes shall have many a curse." — Proverbs 28:27
+
+Lord, what I gave in faith, cover in return. Provide for what I can't yet see coming.
+```
+
+### 12. Fear/anxiety: The notification badge you haven't opened yet
+
+```
+The notification badge is sitting there and you haven't opened it. Whatever it says, you're scared to find out.
+
+"As I was with Moses, so I will be with thee: I will not fail thee, nor forsake thee." — Joshua 1:5
+
+Lord, go ahead of me into whatever that message says. You won't leave me to face it alone.
+```
+
+### 13. Living abroad: Nobody here says your name the way home does
+
+```
+Nobody here says your name the way home does. Some days that's the loneliest kind of far.
+
+"Whither shall I go from thy spirit? or whither shall I flee from thy presence?" — Psalm 139:7
+
+Thank You, Lord, that distance from home is never distance from You. You followed me across the ocean.
+```

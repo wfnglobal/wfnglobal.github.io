@@ -140,7 +140,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for staying at the wheel with me today, the way the potter in Jeremiah's story never walked away from a vessel that went wrong in his own hands. Tonight I hand You the place where I came out marred again, the old shame of believing one more crack means I am finished and not merely unfinished, and the fear that You might set me aside the way I am tempted to set myself aside — You are patient enough to settle all three before I sleep. Let me wake tomorrow still on the wheel, pressed back into shape by hands that never let go, another vessel, as seems good to You.",
+    text: "Father, thank You for standing at the mouth of what I thought was sealed for good today, the way You stood outside a four-day grave and refused to agree it was too late for Lazarus. Tonight I hand You the stone I rolled in front of my own hope, the old shame of believing that whatever has lain still this long must be beyond reaching, and the fear that calling it by name again will only prove it cannot come forth — nothing is too hard for You, and You are able to settle all three before I sleep. Let me wake tomorrow with the stone already moved, listening for my own name spoken the way Lazarus heard his.",
     amen: "In Jesus' name, amen."
   };
 

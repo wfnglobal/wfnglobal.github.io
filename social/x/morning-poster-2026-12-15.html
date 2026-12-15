@@ -1,0 +1,152 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning, December 15, 2026: "The Morning Cometh" (watchman on the wall at dawn). -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#140A10;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#140A10;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(30,14,18,0.55); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:842px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#F2BE72;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:70px; line-height:1; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; margin-top:4px; font-size:96px; line-height:1.02; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFF6DF 0%,#FFE0A0 34%,#F6B65A 66%,#E5853A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,214,140,0.38)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFE09A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:24px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F2BE72;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C1426"/><stop offset="0.16" stop-color="#1D2A4E"/><stop offset="0.3" stop-color="#4A3F72"/><stop offset="0.42" stop-color="#B8687A"/><stop offset="0.5" stop-color="#F29B72"/><stop offset="0.56" stop-color="#FFD8A0"/><stop offset="0.6" stop-color="#FFF1CF"/></linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFDF2"/><stop offset="0.18" stop-color="#FFEBB8"/><stop offset="0.45" stop-color="#FFC07A" stop-opacity="0.5"/><stop offset="1" stop-color="#F08A5C" stop-opacity="0"/></radialGradient>
+    <linearGradient id="wallLit" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9895A"/><stop offset="0.45" stop-color="#8A5440"/><stop offset="1" stop-color="#4E2E2C"/></linearGradient>
+    <linearGradient id="wallTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8A86E"/><stop offset="1" stop-color="#7A4636"/></linearGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D8975F"/><stop offset="0.35" stop-color="#9A5E44"/><stop offset="1" stop-color="#4A2B2C"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A1020" stop-opacity="0"/><stop offset="0.35" stop-color="#1A1020" stop-opacity="0.85"/><stop offset="1" stop-color="#140C18"/></linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF4D2" stop-opacity="0.9"/><stop offset="1" stop-color="#FFD08A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="trump" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF3C8"/><stop offset="1" stop-color="#E9B556"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="#140C18"/>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <!-- the morning star, last light of the night -->
+  <g transform="translate(860 170)" opacity="0.95"><circle r="5" fill="#FFF8E6"/><path d="M0 -26 L3 -3 L26 0 L3 3 L0 26 L-3 3 L-26 0 L-3 -3Z" fill="#FFF3D6" opacity="0.8"/><circle r="18" fill="url(#halo)" opacity="0.6"/></g>
+  <g id="rays"></g>
+  <circle cx="300" cy="700" r="460" fill="url(#sun)"/>
+  <circle cx="300" cy="700" r="96" fill="#FFF6DA"/>
+  <!-- far hills catching the dawn -->
+  <path d="M0 690 C140 660 260 676 380 690 C520 706 640 668 780 676 C900 684 1000 664 1080 670 L1080 760 L0 760Z" fill="#B66E66" opacity="0.55"/>
+  <path d="M0 720 C160 700 300 712 460 722 C620 732 780 704 1080 714 L1080 900 L0 900Z" fill="#7E4752"/>
+  <!-- city roofs behind the wall -->
+  <g fill="#5C3440" opacity="0.85">
+    <rect x="40" y="690" width="70" height="60"/><path d="M34 692 L75 664 L116 692Z"/>
+    <rect x="150" y="676" width="54" height="80"/><rect x="230" y="700" width="90" height="50"/>
+    <rect x="420" y="684" width="64" height="70"/><path d="M414 686 L452 660 L490 686Z"/>
+    <rect x="520" y="704" width="80" height="50"/><rect x="620" y="690" width="46" height="66"/>
+    <circle cx="560" cy="704" r="26"/>
+  </g>
+  <!-- the city wall, lit from the sunrise side -->
+  <path id="wall" d="M0 742 L700 742 L700 900 L0 900Z" fill="url(#wallLit)"/>
+  <g id="merlons"></g>
+  <g stroke="#3E2226" stroke-width="1.2" opacity="0.35" id="bricks"></g>
+  <path d="M0 742 L700 742" stroke="#FFD49A" stroke-width="2" opacity="0.7"/>
+  <!-- the watchtower -->
+  <path d="M700 470 L900 470 L914 900 L686 900Z" fill="url(#tower)"/>
+  <path d="M690 452 L910 452 L910 476 L690 476Z" fill="url(#wallTop)"/>
+  <g fill="url(#wallTop)"><rect x="690" y="420" width="34" height="34"/><rect x="752" y="420" width="34" height="34"/><rect x="814" y="420" width="34" height="34"/><rect x="876" y="420" width="34" height="34"/></g>
+  <path d="M700 470 L700 860" stroke="#FFD49A" stroke-width="2" opacity="0.6"/>
+  <!-- tower window glowing -->
+  <path d="M780 600 L780 560 Q800 538 820 560 L820 600Z" fill="#FFD890" opacity="0.9"/>
+  <path d="M790 700 L790 672 Q800 660 810 672 L810 700Z" fill="#FFD890" opacity="0.6"/>
+  <!-- light from the sun falling across the tower face -->
+  <path d="M300 700 L700 452 L700 830Z" fill="#FFE2B0" opacity="0.06"/>
+  <!-- the watchman, robed in morning light, lifting a trumpet toward the sun -->
+  <g transform="translate(800 420)">
+    <circle cx="0" cy="-62" r="70" fill="url(#halo)" opacity="0.55"/>
+    <!-- robe -->
+    <path d="M-20 0 L-14 -64 Q0 -74 14 -64 L22 0Z" fill="#F4DDB0"/>
+    <path d="M-14 -64 Q-6 -40 -10 0 L-20 0Z" fill="#FFF3DA" opacity="0.8"/>
+    <path d="M6 -66 Q16 -40 22 0 L12 0 Q10 -36 2 -62Z" fill="#C9A06E" opacity="0.7"/>
+    <!-- head -->
+    <circle cx="-2" cy="-80" r="11" fill="#E9C99A"/>
+    <path d="M-13 -82 Q-2 -98 10 -84 L10 -76 Q-2 -88 -13 -74Z" fill="#FFF3DA"/>
+    <!-- arm and trumpet raised toward the sunrise (left) -->
+    <path d="M-8 -62 L-34 -86" stroke="#F4DDB0" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-14 -80 L-78 -112 L-86 -126 L-90 -100 L-74 -104 L-12 -74Z" fill="url(#trump)"/>
+    <!-- the sound going out -->
+    <g fill="none" stroke="#FFF0C4" stroke-linecap="round">
+      <path d="M-104 -128 Q-114 -112 -104 -94" stroke-width="3" opacity="0.8"/>
+      <path d="M-124 -140 Q-140 -112 -124 -82" stroke-width="2.5" opacity="0.55"/>
+      <path d="M-146 -152 Q-168 -112 -146 -70" stroke-width="2" opacity="0.32"/>
+    </g>
+  </g>
+  <!-- birds rising into the morning -->
+  <g fill="none" stroke="#3A2440" stroke-width="2.2" stroke-linecap="round" opacity="0.7">
+    <path d="M470 430 q10 -9 20 0 q10 -9 20 0"/><path d="M528 400 q7 -6 14 0 q7 -6 14 0"/><path d="M430 470 q6 -5 12 0 q6 -5 12 0"/>
+  </g>
+    <rect y="700" width="1080" height="200" fill="url(#fade)"/>
+  <rect y="890" width="1080" height="460" fill="#140C18"/>
+</svg>
+
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">Isaiah 21:12 &middot; The Watchman&rsquo;s Answer</div>
+  <h1>Watchman, what of the night?<em>The morning cometh.</em></h1>
+  <p class="sub">Fifteen points for Tuesday: secret plots exposed, your house kept night and day, good tidings running toward you. <b>Pray it out loud.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;Behold, he that keepeth Israel shall neither slumber nor sleep.&rdquo;<span>Psalm 121:4</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1215; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 60; i++) { const x = 380 + r() * 700, y = r() * 300; el("circle", { cx: x, cy: y, r: (r() * 1.2 + 0.3).toFixed(2), fill: "#F3ECFF", opacity: ((0.08 + r() * 0.4) * Math.min(1, (x - 380) / 400)).toFixed(2) }, st); }
+  const ra = document.getElementById("rays");
+  for (let i = 0; i < 30; i++) { const a = Math.PI * 1.02 + (i + 0.5) / 30 * Math.PI * 0.98;
+    el("path", { d: `M300 700 L${(300 + Math.cos(a) * 1100).toFixed(0)} ${(700 + Math.sin(a) * 1100).toFixed(0)}`, stroke: "#FFE7BC", "stroke-width": (1.2 + r() * 4).toFixed(1), opacity: (0.04 + r() * 0.11).toFixed(2), fill: "none" }, ra); }
+  const m = document.getElementById("merlons");
+  for (let x = 0; x < 690; x += 46) el("rect", { x: x, y: 716, width: 28, height: 28, fill: "url(#wallTop)" }, m);
+  const b = document.getElementById("bricks");
+  for (let row = 0; row < 4; row++) { const y = 762 + row * 18; el("line", { x1: 0, y1: y, x2: 700, y2: y }, b);
+    for (let x = (row % 2) * 30; x < 700; x += 60) el("line", { x1: x, y1: y - 18, x2: x, y2: y }, b); }
+</script>
+</div></body></html>

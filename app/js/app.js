@@ -141,7 +141,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for standing at the mouth of what I thought was sealed for good today, the way You stood outside a four-day grave and refused to agree it was too late for Lazarus. Tonight I hand You the stone I rolled in front of my own hope, the old shame of believing that whatever has lain still this long must be beyond reaching, and the fear that calling it by name again will only prove it cannot come forth — nothing is too hard for You, and You are able to settle all three before I sleep. Let me wake tomorrow with the stone already moved, listening for my own name spoken the way Lazarus heard his.",
+    text: "Father, thank You for feeding the birds of the air today though they neither sowed nor reaped, Your quiet proof that You carry what I was never built to carry alone. Tonight I hand You the tomorrow I kept borrowing trouble from before it arrived, the fear that today's strength will not stretch far enough to cover what is still coming, and the worry that seeking You first might cost me ground to everyone chasing harder than I am — You are faithful enough to settle all three before I sleep. Let me wake tomorrow carrying only what the day hands me, certain that sufficient grace was already measured out for it before my eyes ever opened.",
     amen: "In Jesus' name, amen."
   };
 

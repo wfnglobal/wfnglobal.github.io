@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "And of Benjamin he said, The beloved of the LORD shall dwell in safety by him; and the LORD shall cover him all the day long, and he shall dwell between his shoulders.", ref: "Deuteronomy 33:12" },
     { text: "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.", ref: "Isaiah 26:3" },
     { text: "Behold, I am the LORD, the God of all flesh: is there any thing too hard for me?", ref: "Jeremiah 32:27" },
     { text: "For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.", ref: "Ephesians 2:10" },
@@ -119,21 +120,22 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I seek You first, before anything else!",
-      "You feed the birds of the air, and I am Your child!",
-      "All these things shall be added unto me!",
+      "Father, I declare today that unto me a Child is born and unto me a Son is given!",
+      "The government is upon His shoulder, and not on mine!",
+      "The yoke of my burden is broken, and the rod of my oppressor is snapped!",
       "",
-      "I will not carry tomorrow on today's strength!",
-      "I receive this day my daily bread, and it is enough!",
-      "Your mercies are new every morning, and they have found me today!",
+      "Jesus is my Wonderful Counsellor, and I will not walk in confusion!",
+      "He is my mighty God, and nothing in front of me is too big for Him!",
+      "He is my everlasting Father, and I am not an orphan!",
+      "He is my Prince of Peace, and my mind is at rest today!",
       "",
-      "Worry has no seat at my table, and fear has no say in my house!",
-      "My mind is stayed on You, and You keep me in perfect peace!",
-      "My tomorrow belongs to the God who is already standing in it!",
+      "I am the beloved of the LORD, carried between His shoulders and covered all the day long!",
+      "His government and peace only increase in my life, and they shall have no end!",
+      "The zeal of the LORD of hosts will perform what He has promised me!",
       "",
-      "Save this. Speak it over your house today. Tomorrow can wait, today has a Father! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. The weight has moved to His shoulder! In Jesus' mighty name, amen!"
     ],
-    ref: "Matthew 6:33-34; Isaiah 26:3; Lamentations 3:22-23"
+    ref: "Isaiah 9:4, 6-7; Deuteronomy 33:12"
   };
 
 
@@ -205,6 +207,7 @@
 
 
   const SERMONS = [
+    { slug: "upon-his-shoulder", title: "Upon His Shoulder", ref: "Isaiah 9:6-7", date: "December 16, 2026", excerpt: "Galilee was the first region Assyria crushed, a people walking in darkness with a yoke on their shoulder. Then Isaiah saw a child born and a son given, and wrote: the government shall be upon his shoulder. The weight moved. Whatever you have carried alone this year was always meant to rest on the Wonderful Counsellor, the mighty God, the Prince of Peace." },
     { slug: "sufficient-unto-the-day", title: "Sufficient Unto the Day", ref: "Matthew 6:33-34", date: "December 15, 2026", excerpt: "Jesus looked at a crowd worried about bread, clothes and tomorrow, and told them to look at the birds. Then He drew a line around the day: Take no thought for the morrow. Sufficient unto the day is the evil thereof. Worry borrows tomorrow's trouble and spends today's strength on it. Seek Him first, and carry only what today hands you." },
     { slug: "take-ye-away-the-stone", title: "Take Ye Away the Stone", ref: "John 11:39-40", date: "December 14, 2026", excerpt: "Lazarus had been dead four days, and Martha said what everybody was thinking: Lord, by this time he stinketh. Jesus didn't argue with the smell. He gave an order: Take ye away the stone. Before the dead man walked out, somebody had to move what they had sealed shut. What you buried is not too far gone for the Resurrection and the Life." },
     { slug: "he-made-it-again", title: "He Made It Again", ref: "Jeremiah 18:3-4", date: "December 13, 2026", excerpt: "Jeremiah went down to the potter's house and watched a vessel go wrong right in the potter's hands. The potter didn't throw it away. He didn't set it aside. He pressed it back into clay and made it again, another vessel, as seemed good to him. Your crack didn't happen outside God's grip, and it doesn't get the final word." },

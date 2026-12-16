@@ -2502,6 +2502,11 @@ Thank You, Lord, that distance from home is never distance from You. You followe
 
 ## December 16
 
+Corrected same day (see growth-content-log.md, "December 16, 2026 — correction") to match the
+Dec 13 ad-hoc-batch register: a prayer line spoken straight to the Lord, and a closing one-tap
+invitation on nearly every post. Same 16 scenes/topics/verses as originally checked against the
+site; only the prayer and CTA lines changed.
+
 ### Morning: Rest — Nine days to Christmas and your list grew by five things overnight
 
 ```
@@ -2511,7 +2516,9 @@ Your body already voted for a day off.
 
 "The sleep of a labouring man is sweet, whether he eat little or much." — Ecclesiastes 5:12
 
-Lord, let me rest like I trust You with the list, not like I'm trying to outwork it. One thing can wait.
+Lord, let me rest like I trust You with the list, not like I'm trying to outwork it.
+
+Type "resting in Him" if you're putting one thing down today.
 ```
 
 ### Midday: Celebration — The scan came back clear
@@ -2521,7 +2528,9 @@ The scan came back clear. You've told maybe two people, and you're still sitting
 
 "Then was our mouth filled with laughter, and our tongue with singing." — Psalm 126:2
 
-This is yours to celebrate loud. Go tell somebody today.
+Lord, thank You — I'm not downplaying this one.
+
+Tag someone who needs good news today, then tell them yours.
 ```
 
 ### Evening: Acknowledgement of Jesus — Nine days from now we'll sing about a baby in a feeding trough
@@ -2529,9 +2538,11 @@ This is yours to celebrate loud. Go tell somebody today.
 ```
 Nine days from now we'll sing about a baby in a feeding trough. Don't let the manger make you forget what He gave up to lie in it.
 
-"He made himself of no reputation, and took upon him the form of a servant, and was made in the likeness of men." — Philippians 2:7
+"...he made himself of no reputation, and took upon him the form of a servant, and was made in the likeness of men." — Philippians 2:7
 
-Jesus, tonight I remember what Christmas actually cost You.
+Jesus, thank You for emptying Yourself so I wouldn't have to carry this life alone.
+
+Say it with me: thank You, Jesus, for coming all the way down.
 ```
 
 ### 1. Waiting on God: The same request so many times it's started to feel routine
@@ -2541,7 +2552,9 @@ You've prayed the same request so many times it's started to feel routine. Not l
 
 "I will wait upon the LORD, that hideth his face... and I will look for him." — Isaiah 8:17
 
-His silence isn't His absence. I'll keep looking until I see Him move.
+Lord, Your silence isn't Your absence. I'll keep looking until I see You move.
+
+Reply "still looking" if you're still waiting on something only He can do.
 ```
 
 ### 2. Loneliness: Everyone in your contacts is somebody's plus-one this December
@@ -2551,7 +2564,9 @@ Everyone in your contacts is somebody's plus-one this December. You're the one k
 
 "Lover and friend hast thou put far from me, and mine acquaintance into darkness." — Psalm 88:18
 
-Even the psalmist said this straight to God's face. Say it too. He hasn't put the distance there — and He's still listening.
+Lord, even the psalmist said this straight to Your face and wasn't struck down for it. Be the company in the quiet tonight.
+
+Reply with one word for how you're really doing tonight.
 ```
 
 ### 3. Exhaustion (pure shoulder, gentle verse): You haven't cried, you also haven't really slept
@@ -2561,7 +2576,7 @@ You haven't cried. You also haven't really slept. You've just kept moving.
 
 "I am weary with my groaning; all the night make I my bed to swim; I water my couch with my tears." — Psalm 6:6
 
-You don't have to perform fine for me. Whatever's keeping you up, He saw it before you did.
+Lord, You saw what's keeping me up before I even named it. I don't have to perform fine for You.
 ```
 
 ### 4. Sadness/grief: The song from that day came on by accident
@@ -2571,7 +2586,9 @@ The song that was playing in the car that day came on by accident, and now you'r
 
 "My friends scorn me: but mine eye poureth out tears unto God." — Job 16:20
 
-Let the tears go where his went. Straight to God. He counts every one.
+Lord, let the tears go where his went — straight to You. Thank You for counting every one.
+
+Reply with the name of someone you're still grieving this season.
 ```
 
 ### 5. Divorce/heartbreak: You built a whole life with someone
@@ -2579,9 +2596,11 @@ Let the tears go where his went. Straight to God. He counts every one.
 ```
 You built a whole life with someone. Now you're learning to build a smaller one without them, one decision at a time.
 
-"I will allure her, and bring her into the wilderness, and speak comfortably unto her." — Hosea 2:14
+"...I will allure her, and bring her into the wilderness, and speak comfortably unto her." — Hosea 2:14
 
-This wilderness isn't punishment. It's where He's speaking comfort nobody else could give you.
+Lord, this wilderness isn't punishment. Speak the comfort over me that nobody else could give.
+
+Type "rebuilding" if you're starting over, one decision at a time.
 ```
 
 ### 6. Sickness: You've been calling it "not that bad" for three weeks
@@ -2591,7 +2610,9 @@ You've been calling it "not that bad" for three weeks now, so nobody worries.
 
 "Is there no balm in Gilead; is there no physician there?" — Jeremiah 8:22
 
-There is a Balm, and His name is Jesus. Please still book the appointment — let Him meet you there too.
+Lord, there is a Balm, and His name is Jesus. Meet me at the appointment I keep rescheduling.
+
+Reply "booking it" if today's the day you finally make the call.
 ```
 
 ### 7. Promotion/work: You trained the person who got the role you quietly wanted
@@ -2601,7 +2622,9 @@ You trained the person who got the role you quietly wanted.
 
 "He becometh poor that dealeth with a slack hand: but the hand of the diligent maketh rich." — Proverbs 10:4
 
-Your diligence isn't invisible to God, even on the day it felt invisible to everyone else.
+Lord, my diligence isn't invisible to You, even on the day it felt invisible to everyone else.
+
+Type "seen by God" if you're doing excellent work nobody's clapped for yet.
 ```
 
 ### 8. Family: The table's about to be full again this December
@@ -2611,7 +2634,9 @@ The table's about to be full again this December. Some faces new, some missing, 
 
 "Thy wife shall be as a fruitful vine by the sides of thine house: thy children like olive plants round about thy table." — Psalm 128:3
 
-Lord, bless every seat — the ones filled, and the ones we're still praying toward.
+Lord, bless every seat at that table — the ones filled, and the ones we're still praying toward.
+
+Tag the family you're believing God for this season.
 ```
 
 ### 9. Marriage: Nobody claps for the kind of love that just does the dishes
@@ -2621,7 +2646,9 @@ Nobody claps for the kind of love that just does the dishes so the other one can
 
 "Her children arise up, and call her blessed; her husband also, and he praiseth her." — Proverbs 31:28
 
-Say it out loud to them tonight. Don't wait for an occasion to praise the one quietly loving you.
+Lord, teach us to praise the quiet, unclapped-for love in our own house tonight.
+
+Say it with me: I see you, and I'm not taking you for granted.
 ```
 
 ### 10. Singleness: You stopped forcing it after the third almost-relationship this year
@@ -2631,7 +2658,9 @@ You stopped forcing it after the third almost-relationship this year. Turns out 
 
 "...that ye stir not up, nor awake my love, till he please." — Song of Solomon 2:7
 
-Let love wake up on its own time. Yours isn't late. It's not due yet.
+Lord, let love wake up on Your time, not mine. I trust You with the timeline.
+
+Type "not due yet" if you're done forcing what hasn't come.
 ```
 
 ### 11. Friendship: She drove two hours in the snow for a conversation that could've been a call
@@ -2639,9 +2668,11 @@ Let love wake up on its own time. Yours isn't late. It's not due yet.
 ```
 She drove two hours in the snow for a conversation that could've been a phone call, because she knew you needed the room, not just the words.
 
-"Thy love to me was wonderful, passing the love of women." — 2 Samuel 1:26
+"...thy love to me was wonderful, passing the love of women." — 2 Samuel 1:26
 
-Thank God for the friend who shows up like that. Tell her today. Don't let it go unsaid.
+Lord, thank You for friends who show up like that. Let me be that for somebody else.
+
+Tag the friend who shows up, not just the one who says they would.
 ```
 
 ### 12. Money/provision: December's invoices landed before December's income did
@@ -2651,7 +2682,9 @@ December's invoices landed before December's income did, and you've been doing q
 
 "He hath given meat unto them that fear him: he will ever be mindful of his covenant." — Psalm 111:5
 
-He hasn't forgotten the math either. He's mindful of you before the numbers even settle.
+Lord, You haven't forgotten the math either. Be mindful of me before the numbers even settle.
+
+Reply "covered" if you're trusting Him with this month's numbers.
 ```
 
 ### 13. Fear/anxiety: You've read that text three times and still haven't answered it
@@ -2659,7 +2692,9 @@ He hasn't forgotten the math either. He's mindful of you before the numbers even
 ```
 You've read that text three times and still haven't answered it, bracing for what it might mean.
 
-"The Lord is my helper, and I will not fear what man shall do unto me." — Hebrews 13:6
+"...The Lord is my helper, and I will not fear what man shall do unto me." — Hebrews 13:6
 
-Open it with Him standing next to you. Whatever it says, you're not reading it alone.
+Lord, stand next to me while I open it. Whatever it says, I'm not reading it alone.
+
+Type "not alone" if you're opening something scary today.
 ```

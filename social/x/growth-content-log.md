@@ -1164,6 +1164,20 @@ fallback used on prior scheduled runs. Full post text also in
 | 12 | Money/provision: December's invoices landed before December's income did | Psalm 111:5 |
 | 13 | Fear/anxiety: You've read that text three times and still haven't answered it | Hebrews 13:6 |
 
+### December 16, 2026 — correction (same day, caught on review)
+
+Oladapo said this missed what he actually approved on Dec 13: not the clipped, un-addressed
+"encouragement to the reader" shape above, but the fuller register of the Dec 13 ad-hoc batch
+(`social/samples/x-growth-daily-2026-12.md`, "December 13 — ad hoc batch") — the short prayer
+line spoken directly to the Lord ("Lord, ..." / "Jesus, ..."), not a line *about* God addressed
+to the reader, and a closing one-tap invitation (Type/Tag/Reply/Say it with me) on nearly every
+post, not mostly omitted. Fixed in place: same 16 scenes, topics and verses as the batch above
+(all already checked clean against the site), restyled with a Lord-addressed prayer line and an
+explicit CTA closing line on every post except the pure-shoulder exhaustion one (CTA-free by
+design, matching the Dec 14/15 precedent for that slot). No new verses, topics or research —
+this is a voice correction only. Corrected text is in
+`social/samples/x-growth-daily-2026-12.md` and the WFN X Growth Content Calendar doc.
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
 is Oladapo's approved style — one or two short lines naming what the reader is living or

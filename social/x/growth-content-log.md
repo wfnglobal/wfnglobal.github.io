@@ -1119,6 +1119,51 @@ the same fallback used on prior scheduled runs. Full post text also in
 | 12 | Fear/anxiety: The notification badge you haven't opened yet | Joshua 1:5 |
 | 13 | Living abroad: Nobody here says your name the way home does | Psalm 139:7 |
 
+## December 16, 2026
+
+16 posts today (3 anchors + 13 more), a Wednesday, nine days to Christmas (today's sermon is
+Isaiah 9:6-7, Upon His Shoulder; this morning's Command-the-Morning post used Proverbs 4:18
+and Deuteronomy 2:3; tonight's Fire Prayer uses Romans 8:1; no Bible study has posted yet
+today; yesterday's sermon used Matthew 6:33-34/Isaiah 26:3 and yesterday's study used Luke
+1:26-38, 46-55/Galatians 4:4-5), continuing the Dec 13 declarative-voice default (scene → KJV
+verse → short prayer/encouragement in the reader's own voice or straight to them → one-tap
+invitation only where it comes naturally) and the daily volume standard ("I insisted on at
+least 10 content posts a day") with a genuine spread across rest, celebration, acknowledgement
+of Jesus, waiting on God, loneliness, exhaustion (pure shoulder), sadness/grief, divorce/
+heartbreak, sickness, promotion/work, family, marriage, singleness, friendship, money/
+provision and fear/anxiety — none repeating back to back — and nothing echoing today's or
+yesterday's sermon/study/morning/fire-prayer verses (Isaiah 9:6-7, Isaiah 9:4, Proverbs 4:18,
+Deuteronomy 2:3, Romans 8:1, Matthew 6:33-34, Isaiah 26:3, Luke 1:26-38, Luke 1:46-55,
+Galatians 4:4-5). Every verse below was checked with `grep -rlF` against app/, social/,
+articles/ and library/ and had zero prior hits; several first-choice verses turned up already
+published elsewhere on the site (Psalm 127:2, Psalm 25:16, Jeremiah 17:14, Psalm 1:3, Isaiah
+49:25, Ecclesiastes 9:9 [adjacent to the already-used Ecclesiastes 9:10], Deuteronomy 8:18,
+Isaiah 41:10, Lamentations 3:25, Mark 6:31, Colossians 3:23, Proverbs 22:6, Jeremiah 29:13,
+Genesis 2:2-3, Psalm 23:2, 1 Chronicles 4:10, Nehemiah 2:20, Hebrews 1:3 — all rejected and
+swapped) and were replaced before writing. Live KJV wording verification was not attempted in
+this unattended run; all sixteen cited verses are standard, well-attested KJV text, the same
+fallback used on prior scheduled runs. Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic, with opening line | Verse |
+| --- | --- | --- |
+| Morning | Rest: Nine days to Christmas and your list grew by five things overnight | Ecclesiastes 5:12 |
+| Midday | Celebration: The scan came back clear, you've told maybe two people | Psalm 126:2 |
+| Evening | Acknowledgement of Jesus: Nine days from now we'll sing about a baby in a feeding trough | Philippians 2:7 |
+| 1 | Waiting on God: The same request so many times it's started to feel routine | Isaiah 8:17 |
+| 2 | Loneliness: Everyone in your contacts is somebody's plus-one this December | Psalm 88:18 |
+| 3 | Exhaustion (pure shoulder, gentle verse): You haven't cried, you also haven't really slept | Psalm 6:6 |
+| 4 | Sadness/grief: The song from that day came on by accident, now you're parked on the roadside | Job 16:20 |
+| 5 | Divorce/heartbreak: You built a whole life with someone, now learning to build a smaller one | Hosea 2:14 |
+| 6 | Sickness: You've been calling it "not that bad" for three weeks so nobody worries | Jeremiah 8:22 |
+| 7 | Promotion/work: You trained the person who got the role you quietly wanted | Proverbs 10:4 |
+| 8 | Family: The table's about to be full again this December, some faces new, some missing | Psalm 128:3 |
+| 9 | Marriage: Nobody claps for the kind of love that just does the dishes so the other can rest | Proverbs 31:28 |
+| 10 | Singleness: You stopped forcing it after the third almost-relationship this year | Song of Solomon 2:7 |
+| 11 | Friendship: She drove two hours in the snow for a conversation that could've been a call | 2 Samuel 1:26 |
+| 12 | Money/provision: December's invoices landed before December's income did | Psalm 111:5 |
+| 13 | Fear/anxiety: You've read that text three times and still haven't answered it | Hebrews 13:6 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
 is Oladapo's approved style — one or two short lines naming what the reader is living or

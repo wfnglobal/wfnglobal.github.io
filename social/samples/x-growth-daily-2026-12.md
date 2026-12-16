@@ -2499,3 +2499,167 @@ Nobody here says your name the way home does. Some days that's the loneliest kin
 
 Thank You, Lord, that distance from home is never distance from You. You followed me across the ocean.
 ```
+
+## December 16
+
+### Morning: Rest — Nine days to Christmas and your list grew by five things overnight
+
+```
+Nine days to Christmas, and your list grew by five things overnight.
+
+Your body already voted for a day off.
+
+"The sleep of a labouring man is sweet, whether he eat little or much." — Ecclesiastes 5:12
+
+Lord, let me rest like I trust You with the list, not like I'm trying to outwork it. One thing can wait.
+```
+
+### Midday: Celebration — The scan came back clear
+
+```
+The scan came back clear. You've told maybe two people, and you're still sitting with it, almost afraid to believe it.
+
+"Then was our mouth filled with laughter, and our tongue with singing." — Psalm 126:2
+
+This is yours to celebrate loud. Go tell somebody today.
+```
+
+### Evening: Acknowledgement of Jesus — Nine days from now we'll sing about a baby in a feeding trough
+
+```
+Nine days from now we'll sing about a baby in a feeding trough. Don't let the manger make you forget what He gave up to lie in it.
+
+"He made himself of no reputation, and took upon him the form of a servant, and was made in the likeness of men." — Philippians 2:7
+
+Jesus, tonight I remember what Christmas actually cost You.
+```
+
+### 1. Waiting on God: The same request so many times it's started to feel routine
+
+```
+You've prayed the same request so many times it's started to feel routine. Not less sincere. Just old.
+
+"I will wait upon the LORD, that hideth his face... and I will look for him." — Isaiah 8:17
+
+His silence isn't His absence. I'll keep looking until I see Him move.
+```
+
+### 2. Loneliness: Everyone in your contacts is somebody's plus-one this December
+
+```
+Everyone in your contacts is somebody's plus-one this December. You're the one keeping the group chat alive by yourself.
+
+"Lover and friend hast thou put far from me, and mine acquaintance into darkness." — Psalm 88:18
+
+Even the psalmist said this straight to God's face. Say it too. He hasn't put the distance there — and He's still listening.
+```
+
+### 3. Exhaustion (pure shoulder, gentle verse): You haven't cried, you also haven't really slept
+
+```
+You haven't cried. You also haven't really slept. You've just kept moving.
+
+"I am weary with my groaning; all the night make I my bed to swim; I water my couch with my tears." — Psalm 6:6
+
+You don't have to perform fine for me. Whatever's keeping you up, He saw it before you did.
+```
+
+### 4. Sadness/grief: The song from that day came on by accident
+
+```
+The song that was playing in the car that day came on by accident, and now you're parked on the side of the road.
+
+"My friends scorn me: but mine eye poureth out tears unto God." — Job 16:20
+
+Let the tears go where his went. Straight to God. He counts every one.
+```
+
+### 5. Divorce/heartbreak: You built a whole life with someone
+
+```
+You built a whole life with someone. Now you're learning to build a smaller one without them, one decision at a time.
+
+"I will allure her, and bring her into the wilderness, and speak comfortably unto her." — Hosea 2:14
+
+This wilderness isn't punishment. It's where He's speaking comfort nobody else could give you.
+```
+
+### 6. Sickness: You've been calling it "not that bad" for three weeks
+
+```
+You've been calling it "not that bad" for three weeks now, so nobody worries.
+
+"Is there no balm in Gilead; is there no physician there?" — Jeremiah 8:22
+
+There is a Balm, and His name is Jesus. Please still book the appointment — let Him meet you there too.
+```
+
+### 7. Promotion/work: You trained the person who got the role you quietly wanted
+
+```
+You trained the person who got the role you quietly wanted.
+
+"He becometh poor that dealeth with a slack hand: but the hand of the diligent maketh rich." — Proverbs 10:4
+
+Your diligence isn't invisible to God, even on the day it felt invisible to everyone else.
+```
+
+### 8. Family: The table's about to be full again this December
+
+```
+The table's about to be full again this December. Some faces new, some missing, every one of them yours to love.
+
+"Thy wife shall be as a fruitful vine by the sides of thine house: thy children like olive plants round about thy table." — Psalm 128:3
+
+Lord, bless every seat — the ones filled, and the ones we're still praying toward.
+```
+
+### 9. Marriage: Nobody claps for the kind of love that just does the dishes
+
+```
+Nobody claps for the kind of love that just does the dishes so the other one can rest.
+
+"Her children arise up, and call her blessed; her husband also, and he praiseth her." — Proverbs 31:28
+
+Say it out loud to them tonight. Don't wait for an occasion to praise the one quietly loving you.
+```
+
+### 10. Singleness: You stopped forcing it after the third almost-relationship this year
+
+```
+You stopped forcing it after the third almost-relationship this year. Turns out that wasn't giving up. It was learning the difference.
+
+"...that ye stir not up, nor awake my love, till he please." — Song of Solomon 2:7
+
+Let love wake up on its own time. Yours isn't late. It's not due yet.
+```
+
+### 11. Friendship: She drove two hours in the snow for a conversation that could've been a call
+
+```
+She drove two hours in the snow for a conversation that could've been a phone call, because she knew you needed the room, not just the words.
+
+"Thy love to me was wonderful, passing the love of women." — 2 Samuel 1:26
+
+Thank God for the friend who shows up like that. Tell her today. Don't let it go unsaid.
+```
+
+### 12. Money/provision: December's invoices landed before December's income did
+
+```
+December's invoices landed before December's income did, and you've been doing quiet math at every red light.
+
+"He hath given meat unto them that fear him: he will ever be mindful of his covenant." — Psalm 111:5
+
+He hasn't forgotten the math either. He's mindful of you before the numbers even settle.
+```
+
+### 13. Fear/anxiety: You've read that text three times and still haven't answered it
+
+```
+You've read that text three times and still haven't answered it, bracing for what it might mean.
+
+"The Lord is my helper, and I will not fear what man shall do unto me." — Hebrews 13:6
+
+Open it with Him standing next to you. Whatever it says, you're not reading it alone.
+```

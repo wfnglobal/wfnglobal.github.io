@@ -1,0 +1,62 @@
+{
+  "slug": "made-again",
+  "title": "Made Again",
+  "voice": "Andrew",
+  "generated": "2026-12-16T01:05:42.069Z",
+  "tracks": [
+    {
+      "n": 0,
+      "title": "Introduction",
+      "file": "00.mp3",
+      "duration": 240.6
+    },
+    {
+      "n": 1,
+      "title": "Chapter One: Marred in the Hand of the Potter",
+      "file": "01.mp3",
+      "duration": 500.5
+    },
+    {
+      "n": 2,
+      "title": "Chapter Two: The Word Came the Second Time",
+      "file": "02.mp3",
+      "duration": 500.7
+    },
+    {
+      "n": 3,
+      "title": "Chapter Three: And Peter",
+      "file": "03.mp3",
+      "duration": 508.6
+    },
+    {
+      "n": 4,
+      "title": "Chapter Four: Lovest Thou Me?",
+      "file": "04.mp3",
+      "duration": 535.8
+    },
+    {
+      "n": 5,
+      "title": "Chapter Five: Thou Art the Man",
+      "file": "05.mp3",
+      "duration": 586.2
+    },
+    {
+      "n": 6,
+      "title": "Chapter Six: Profitable to Me for the Ministry",
+      "file": "06.mp3",
+      "duration": 502.2
+    },
+    {
+      "n": 7,
+      "title": "Chapter Seven: The Hair Began to Grow Again",
+      "file": "07.mp3",
+      "duration": 564.6
+    },
+    {
+      "n": 8,
+      "title": "Chapter Eight: The Years That the Locust Hath Eaten",
+      "file": "08.mp3",
+      "duration": 537.5
+    }
+  ]
+}

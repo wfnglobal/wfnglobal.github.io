@@ -1,0 +1,236 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  WFN X poster, 1080x1350 (4:5), for "Overruled, Not Condemned" (Dec 16,
+  2026): a dark midnight tribunal's gavel shatters as a column of light
+  breaks through the ceiling of the court and the believer stands upright,
+  unafraid, while the accusers' bench collapses into embers. New palette
+  (deep indigo/blue + white-gold, no orange/purple/green/teal repeat from
+  recent nights), new scene (a courtroom, not a bed), new headline.
+-->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#02030A;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden;
+    background:linear-gradient(180deg,#02030A 0%,#05071C 22%,#081036 42%,#0D1A4C 58%,#15265E 74%,#0A1030 88%,#030410 100%);}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.72);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FFD9A0; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(255,170,90,0.45); background:rgba(255,120,40,0.1); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FF8A3A; box-shadow:0 0 12px 3px rgba(255,120,40,0.8);}
+  .copy{position:absolute; left:0; right:0; top:752px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(200,214,255,0.85);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:122px; line-height:0.94; letter-spacing:-0.035em; color:#F4F2FF; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em;
+    background:linear-gradient(180deg,#FFFBE8 0%,#FFE39A 30%,#E8C25A 58%,#8FA6FF 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(180,200,255,0.4)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:830px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(226,230,250,0.86);}
+  .sub b{color:#FFE39A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(234,238,250,0.9); max-width:520px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8C77E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#0E1230; background:linear-gradient(180deg,#FFE9B0,#E8C25A); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(200,170,90,0.6);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#F4F2FF;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBEF" stop-opacity="0.95"/><stop offset="0.55" stop-color="#FFE9B0" stop-opacity="0.45"/><stop offset="1" stop-color="#FFE9B0" stop-opacity="0"/></linearGradient>
+    <radialGradient id="beamGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF6DC" stop-opacity="0.65"/><stop offset="0.5" stop-color="#C9D6FF" stop-opacity="0.18"/><stop offset="1" stop-color="#C9D6FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="figureGlow" cx="0.5" cy="0.45" r="0.6"><stop offset="0" stop-color="#FFFBEF" stop-opacity="0.85"/><stop offset="1" stop-color="#FFE9B0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ringGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFB45A" stop-opacity="0.5"/><stop offset="0.5" stop-color="#FF6A2A" stop-opacity="0.16"/><stop offset="1" stop-color="#FF6A2A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C7280F"/><stop offset="0.35" stop-color="#FF6A1F"/><stop offset="0.7" stop-color="#FFB347"/><stop offset="1" stop-color="#FFF1B8"/></linearGradient>
+    <linearGradient id="flameCore" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFB347"/><stop offset="1" stop-color="#FFFBE6"/></linearGradient>
+    <linearGradient id="pillar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0E26"/><stop offset="1" stop-color="#030410"/></linearGradient>
+    <linearGradient id="bench" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171B3A"/><stop offset="1" stop-color="#05061A"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101536"/><stop offset="1" stop-color="#030410"/></linearGradient>
+    <linearGradient id="robe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6E9CC"/><stop offset="1" stop-color="#D8BE8C"/></linearGradient>
+    <linearGradient id="shadow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#02020A" stop-opacity="0.95"/><stop offset="1" stop-color="#0A0C26" stop-opacity="0"/></linearGradient>
+    <filter id="blur10"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="blur4"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="smoke" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="60"/><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+
+  <g id="stars"></g>
+
+  <!-- the ceiling of the dark court, cracked open by the light -->
+  <path d="M-20 240 L300 190 L420 232 L560 150 L700 228 L840 182 L1100 236 L1100 -20 L-20 -20Z" fill="url(#pillar)"/>
+  <path d="M560 150 L540 236 L600 236 Z" fill="#030410"/>
+  <!-- the crack, filled with light behind the broken ceiling -->
+  <path d="M560 150 L552 196 L572 202 L558 260" stroke="#FFF4D6" stroke-width="5" fill="none" opacity="0.9" filter="url(#blur4)"/>
+  <path d="M560 150 L552 196 L572 202 L558 260" stroke="#FFFBEF" stroke-width="2" fill="none" opacity="0.95"/>
+
+  <!-- distant dark pillars of the tribunal hall, receding -->
+  <rect x="70" y="230" width="34" height="420" fill="url(#pillar)" opacity="0.85"/>
+  <rect x="976" y="230" width="34" height="420" fill="url(#pillar)" opacity="0.85"/>
+  <rect x="200" y="280" width="24" height="360" fill="url(#pillar)" opacity="0.6"/>
+  <rect x="856" y="280" width="24" height="360" fill="url(#pillar)" opacity="0.6"/>
+
+  <!-- the great beam breaking through, centered -->
+  <polygon points="470,0 610,0 700,740 380,740" fill="url(#beam)"/>
+  <ellipse cx="540" cy="200" rx="340" ry="260" fill="url(#beamGlow)"/>
+
+  <!-- shadow powers recoiling to the far edges, dissolving -->
+  <g filter="url(#smoke)" opacity="0.92">
+    <path d="M-40 420 C90 440 190 480 270 540 C312 572 322 594 306 608 C280 594 248 584 220 590 C248 616 256 638 238 654 C208 628 170 620 138 628 C160 654 158 680 136 698 C92 664 28 654 -40 664Z" fill="url(#shadow)"/>
+    <path d="M1120 450 C992 460 884 504 808 560 C770 588 760 610 776 622 C804 608 838 600 864 606 C838 630 832 652 850 668 C878 644 914 638 946 644 C924 670 926 696 948 714 C994 680 1048 672 1120 678Z" fill="#02020A" opacity="0.85"/>
+  </g>
+  <g opacity="0.5"><circle cx="150" cy="520" r="3.2" fill="#FF3B2F"/><circle cx="168" cy="518" r="3.2" fill="#FF3B2F"/><circle cx="930" cy="552" r="3" fill="#FF3B2F"/><circle cx="947" cy="550" r="3" fill="#FF3B2F"/></g>
+
+  <!-- ground / court floor, a dark tonal shift the copy sits on -->
+  <path d="M0 705 C300 690 780 690 1080 705 L1080 1350 L0 1350Z" fill="url(#ground)"/>
+
+  <!-- the dark bench of the tribunal, collapsed, back-left -->
+  <g transform="translate(180 672) rotate(-8) scale(0.82)">
+    <rect x="-150" y="-20" width="300" height="40" rx="6" fill="url(#bench)"/>
+    <rect x="-130" y="18" width="18" height="46" fill="url(#bench)"/>
+    <rect x="112" y="18" width="18" height="46" fill="url(#bench)"/>
+  </g>
+  <!-- broken gavel, pieces scattered on the bench -->
+  <g transform="translate(180 650) rotate(18) scale(0.82)" opacity="0.92">
+    <rect x="-46" y="-9" width="52" height="18" rx="4" fill="#0B0B16"/>
+    <rect x="10" y="-26" width="9" height="52" rx="3" fill="#0B0B16"/>
+  </g>
+  <g transform="translate(246 656) rotate(-34) scale(0.82)" opacity="0.85">
+    <rect x="-20" y="-7" width="26" height="14" rx="3" fill="#0B0B16"/>
+  </g>
+  <!-- a scattered, burning case file, opposite side -->
+  <g transform="translate(900 666) rotate(8) scale(0.82)">
+    <rect x="-34" y="-24" width="58" height="42" rx="2" fill="#E9DCC4" opacity="0.9"/>
+    <rect x="-28" y="-16" width="40" height="3" fill="#8A7A52" opacity="0.6"/>
+    <rect x="-28" y="-7" width="40" height="3" fill="#8A7A52" opacity="0.6"/>
+    <path d="M16 -24 C8 -34 10 -44 18 -52 C18 -44 26 -40 25 -32 C29 -36 30 -42 28 -48 C36 -40 34 -28 24 -22 C21 -20 18 -21 16 -24Z" fill="url(#flame)" opacity="0.95"/>
+    <path d="M18 -26 C14 -32 15 -38 19 -42 C19 -37 23 -35 22 -30 C25 -33 25 -37 24 -40 C28 -35 27 -27 21 -24 C20 -23 19 -24 18 -26Z" fill="url(#flameCore)" opacity="0.95"/>
+  </g>
+
+  <!-- the believer, standing upright in the light, unafraid, feet at the ground line -->
+  <g transform="translate(540 705)">
+    <ellipse cx="0" cy="4" rx="150" ry="18" fill="#000" opacity="0.35" filter="url(#blur10)"/>
+    <circle cy="-110" r="185" fill="url(#figureGlow)"/>
+    <!-- ring of fire at the feet -->
+    <ellipse cx="0" cy="2" rx="210" ry="32" fill="url(#ringGlow)"/>
+    <g id="fire"></g>
+    <!-- robe -->
+    <path d="M-62 -4 C-78 -64 -70 -132 -40 -182 L40 -182 C70 -132 78 -64 62 -4 C34 8 -34 8 -62 -4Z" fill="url(#robe)"/>
+    <path d="M-18 -178 L-6 -4 M18 -178 L8 -4" stroke="#B89A66" stroke-width="2" opacity="0.4"/>
+    <!-- arms lifted -->
+    <path d="M-40 -170 C-78 -184 -104 -170 -118 -130" stroke="url(#robe)" stroke-width="22" stroke-linecap="round" fill="none"/>
+    <path d="M40 -170 C78 -184 104 -170 118 -130" stroke="url(#robe)" stroke-width="22" stroke-linecap="round" fill="none"/>
+    <!-- head -->
+    <circle cy="-202" r="26" fill="#6B3F2A"/>
+    <path d="M-22 -210 C-20 -230 20 -230 22 -210 C14 -216 -14 -216 -22 -210Z" fill="#2A1710"/>
+  </g>
+  <g id="embers"></g>
+
+  <!-- small cross at the apex of the beam -->
+  <g transform="translate(540 210)" opacity="0.95">
+    <circle r="30" fill="url(#figureGlow)"/>
+    <rect x="-2.6" y="-20" width="5.2" height="40" rx="2" fill="#FFF8E6"/>
+    <rect x="-13" y="-9" width="26" height="5.2" rx="2" fill="#FFF8E6"/>
+  </g>
+</svg>
+
+<div class="top">
+  <div class="lock">
+    <svg viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#g)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#g)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#g)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#g)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg>
+    <div class="rule"></div>
+    <div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div>
+  </div>
+  <div class="chip"><i></i>Fire Prayer · Tonight</div>
+</div>
+
+<div class="copy">
+  <div class="kicker">Before any gavel falls tonight</div>
+  <h1>Overruled.<em>Not condemned.</em></h1>
+  <p class="sub">Every tribunal, every accuser, every verdict signed in the dark &mdash; <b>overruled by the blood of the Lamb before you wake.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;There is therefore now no condemnation to them which are in Christ Jesus.&rdquo;<span>Romans 8:1</span></div>
+  <div class="btn"><span class="l1">Pray it before bed &rarr;</span><span class="l2">wfnglobal.org/dreams</span></div>
+</div>
+</div>
+<script>
+  // deterministic RNG
+  let s = 23; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 170; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const y = r() * 600;
+    c.setAttribute("cx", r() * 1080); c.setAttribute("cy", y);
+    c.setAttribute("r", (r() * 1.4 + 0.35).toFixed(2));
+    c.setAttribute("fill", r() > 0.85 ? "#FFE4B5" : "#D9E2FF");
+    c.setAttribute("opacity", (0.25 + r() * 0.7 * (1 - y / 800)).toFixed(2));
+    stars.appendChild(c);
+  }
+  // ring of flame at the believer's feet (local coords inside the figure's
+  // own translated group, which is anchored at absolute 540,705)
+  const fire = document.getElementById("fire");
+  const cx = 0, cy = 2, rx = 210, ry = 30;
+  const items = [];
+  for (let i = 0; i < 48; i++) {
+    const t = (i / 48) * Math.PI * 2 + r() * 0.05;
+    const x = cx + Math.cos(t) * rx, y = cy + Math.sin(t) * ry;
+    const h = 40 * (0.7 + r() * 0.6) * (1 - 0.2 * Math.abs(Math.cos(t)));
+    const w = 16 * (0.75 + r() * 0.5);
+    items.push({ x, y, h, w, lean: (r() - 0.5) * 0.5 });
+  }
+  items.sort((a, b) => a.y - b.y);
+  function flamePath(x, y, w, h, lean) {
+    const tx = x + lean * h, ty = y - h;
+    return `M${x - w / 2} ${y} C${x - w * 0.75} ${y - h * 0.45} ${tx - w * 0.25} ${y - h * 0.7} ${tx} ${ty} C${tx + w * 0.15} ${y - h * 0.62} ${x + w * 0.8} ${y - h * 0.45} ${x + w / 2} ${y} Z`;
+  }
+  const halo = document.createElementNS(NS, "g"); halo.setAttribute("filter", "url(#blur10)"); halo.setAttribute("opacity", "0.85"); fire.appendChild(halo);
+  items.forEach(f => {
+    const p = document.createElementNS(NS, "path");
+    p.setAttribute("d", flamePath(f.x, f.y, f.w * 1.6, f.h * 1.15, f.lean)); p.setAttribute("fill", "#FF6A1F"); halo.appendChild(p);
+  });
+  items.forEach(f => {
+    const p = document.createElementNS(NS, "path");
+    p.setAttribute("d", flamePath(f.x, f.y, f.w, f.h, f.lean)); p.setAttribute("fill", "url(#flame)");
+    fire.appendChild(p);
+    const c = document.createElementNS(NS, "path");
+    c.setAttribute("d", flamePath(f.x + f.lean * 4, f.y, f.w * 0.42, f.h * 0.55, f.lean)); c.setAttribute("fill", "url(#flameCore)");
+    c.setAttribute("opacity", 0.9); fire.appendChild(c);
+  });
+  // embers rising from the shattered gavel and case file, staying above
+  // the copy zone (y < 740)
+  const em = document.getElementById("embers");
+  for (let i = 0; i < 50; i++) {
+    const c = document.createElementNS(NS, "circle");
+    c.setAttribute("cx", 140 + r() * 180);
+    c.setAttribute("cy", 660 - r() * 400);
+    c.setAttribute("r", (r() * 2.2 + 0.6).toFixed(2));
+    c.setAttribute("fill", r() > 0.5 ? "#FFE9B0" : "#FFC266");
+    c.setAttribute("opacity", (0.35 + r() * 0.6).toFixed(2));
+    em.appendChild(c);
+  }
+  for (let i = 0; i < 40; i++) {
+    const c = document.createElementNS(NS, "circle");
+    c.setAttribute("cx", 860 + r() * 150);
+    c.setAttribute("cy", 660 - r() * 400);
+    c.setAttribute("r", (r() * 1.8 + 0.5).toFixed(2));
+    c.setAttribute("fill", r() > 0.5 ? "#FFF6DC" : "#FFE9B0");
+    c.setAttribute("opacity", (0.3 + r() * 0.55).toFixed(2));
+    em.appendChild(c);
+  }
+</script>
+</body></html>

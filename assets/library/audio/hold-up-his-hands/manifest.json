@@ -1,0 +1,62 @@
+{
+  "slug": "hold-up-his-hands",
+  "title": "Hold Up His Hands",
+  "voice": "Andrew",
+  "generated": "2026-12-16T00:27:27.616Z",
+  "tracks": [
+    {
+      "n": 0,
+      "title": "Introduction",
+      "file": "00.mp3",
+      "duration": 242.6
+    },
+    {
+      "n": 1,
+      "title": "Chapter One: Moses' Hands Were Heavy",
+      "file": "01.mp3",
+      "duration": 485.6
+    },
+    {
+      "n": 2,
+      "title": "Chapter Two: The Thing That Thou Doest Is Not Good",
+      "file": "02.mp3",
+      "duration": 551.6
+    },
+    {
+      "n": 3,
+      "title": "Chapter Three: Tarry Ye Here and Watch With Me",
+      "file": "03.mp3",
+      "duration": 501.4
+    },
+    {
+      "n": 4,
+      "title": "Chapter Four: They Uncovered the Roof",
+      "file": "04.mp3",
+      "duration": 467
+    },
+    {
+      "n": 5,
+      "title": "Chapter Five: Whither Thou Goest",
+      "file": "05.mp3",
+      "duration": 456.7
+    },
+    {
+      "n": 6,
+      "title": "Chapter Six: Only Luke Is With Me",
+      "file": "06.mp3",
+      "duration": 503.9
+    },
+    {
+      "n": 7,
+      "title": "Chapter Seven: Compelled to Bear His Cross",
+      "file": "07.mp3",
+      "duration": 457.3
+    },
+    {
+      "n": 8,
+      "title": "Chapter Eight: Bear Ye One Another's Burdens",
+      "file": "08.mp3",
+      "duration": 522.2
+    }
+  ]
+}

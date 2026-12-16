@@ -1,0 +1,131 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning, December 16, 2026: "Shining More and More" (an oil lamp lit on a rock ledge, its light rising in widening rings toward a sunrise climbing over terraced hills; teal-to-apricot dawn). -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0A1C22;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0A1C22;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(30,14,18,0.55); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:842px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#F2BE72;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:70px; line-height:1; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; margin-top:4px; font-size:96px; line-height:1.02; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFF6DF 0%,#FFE0A0 34%,#F6B65A 66%,#E5853A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,214,140,0.38)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFE09A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:24px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F2BE72;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06181F"/><stop offset="0.14" stop-color="#0E3440"/><stop offset="0.28" stop-color="#1F5E66"/><stop offset="0.38" stop-color="#5E9C93"/><stop offset="0.45" stop-color="#C9C79A"/><stop offset="0.5" stop-color="#FFD9A0"/><stop offset="0.55" stop-color="#FFF0D2"/></linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFEF6"/><stop offset="0.16" stop-color="#FFF0C8"/><stop offset="0.42" stop-color="#FFCF8A" stop-opacity="0.5"/><stop offset="1" stop-color="#FFB36A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="flameGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF7DC" stop-opacity="0.95"/><stop offset="0.3" stop-color="#FFD58A" stop-opacity="0.55"/><stop offset="1" stop-color="#FF9F4A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBEA"/><stop offset="0.5" stop-color="#FFE29A"/><stop offset="1" stop-color="#F59A3C"/></linearGradient>
+    <linearGradient id="lamp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9B27A"/><stop offset="0.45" stop-color="#B9764A"/><stop offset="1" stop-color="#6A3B2A"/></linearGradient>
+    <linearGradient id="lampTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD6A0"/><stop offset="1" stop-color="#B9764A"/></linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3C5A58"/><stop offset="0.5" stop-color="#22383A"/><stop offset="1" stop-color="#11211F"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1C22" stop-opacity="0"/><stop offset="0.45" stop-color="#0A1C22" stop-opacity="0.85"/><stop offset="1" stop-color="#0A1C22"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="#0A1C22"/>
+  <rect width="1080" height="900" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <g id="rays"></g>
+  <circle cx="700" cy="640" r="520" fill="url(#sun)"/>
+  <circle cx="700" cy="640" r="84" fill="#FFF8E4"/>
+  <!-- terraced hills stepping down toward the viewer, each lit a little brighter at its rim -->
+  <path d="M0 650 C120 630 240 640 360 652 C470 662 560 640 640 634 C760 626 900 640 1080 628 L1080 900 L0 900Z" fill="#9DB09A" opacity="0.55"/>
+  <path d="M640 634 C760 626 900 640 1080 628" stroke="#FFF2CF" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M0 682 C150 668 300 676 450 688 C600 700 760 676 900 672 C980 670 1040 676 1080 672 L1080 900 L0 900Z" fill="#5F8A80"/>
+  <path d="M450 688 C600 700 760 676 900 672 C980 670 1040 676 1080 672" stroke="#FFE7B4" stroke-width="2.4" fill="none" opacity="0.7"/>
+  <path d="M0 724 C180 708 360 716 520 730 C680 744 860 714 1080 718 L1080 900 L0 900Z" fill="#3B6560"/>
+  <path d="M520 730 C680 744 860 714 1080 718" stroke="#FFDDA0" stroke-width="2.6" fill="none" opacity="0.6"/>
+  <path d="M0 770 C200 756 420 764 620 776 C800 788 940 766 1080 764 L1080 900 L0 900Z" fill="#244643"/>
+  <!-- light sown on the hills -->
+  <g id="seeds"></g>
+  <!-- the beam: the lamp's light rising to meet the sunrise -->
+  <path d="M440 720 L640 600 L760 690 Z" fill="#FFE9B8" opacity="0.10"/>
+  <g id="rings" fill="none"></g>
+  <!-- rock ledge in the foreground -->
+  <path d="M40 900 L90 836 Q170 806 280 810 L440 804 Q540 810 600 850 L640 900Z" fill="url(#rock)"/>
+  <path d="M90 836 Q170 806 280 810 L440 804 Q540 810 600 850" stroke="#FFD9A0" stroke-width="2" fill="none" opacity="0.55"/>
+  <!-- the oil lamp -->
+  <g transform="translate(300 828) scale(1.45)">
+    <ellipse cx="0" cy="-2" rx="96" ry="10" fill="#0B1716" opacity="0.5"/>
+    <path d="M-80 -30 Q-82 -4 -40 -2 L50 -2 Q92 -6 112 -38 L96 -40 Q70 -26 40 -32 L-60 -34Z" fill="url(#lamp)"/>
+    <ellipse cx="-10" cy="-34" rx="72" ry="16" fill="url(#lampTop)"/>
+    <ellipse cx="-14" cy="-36" rx="18" ry="5" fill="#5A321F"/>
+    <path d="M-80 -30 Q-104 -34 -110 -18 Q-104 -10 -84 -16" stroke="#B9764A" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M92 -38 Q104 -44 114 -40" stroke="#FFE0A8" stroke-width="3" fill="none"/>
+    <!-- flame on the spout -->
+    <circle cx="106" cy="-78" r="150" fill="url(#flameGlow)"/>
+    <path d="M106 -122 C92 -98 90 -74 98 -56 Q106 -46 114 -56 C122 -74 118 -98 106 -122Z" fill="url(#flame)"/>
+    <path d="M106 -96 C100 -84 100 -70 104 -62 Q107 -58 110 -62 C113 -70 112 -84 106 -96Z" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+  <rect y="800" width="1080" height="100" fill="url(#fade)"/>
+  <rect y="895" width="1080" height="460" fill="#0A1C22"/>
+</svg>
+
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">Proverbs 4:18 &middot; The Light That Climbs</div>
+  <h1>Your light won&rsquo;t fade by noon.<em>More and more.</em></h1>
+  <p class="sub">Fifteen points for Wednesday: the circle broken, every evil lamp put out, strength to strength at work and school. <b>Pray it out loud.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;For thou wilt light my candle: the LORD my God will enlighten my darkness.&rdquo;<span>Psalm 18:28</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1216; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 55; i++) { const x = r() * 1080, y = r() * 280; el("circle", { cx: x, cy: y, r: (r() * 1.2 + 0.3).toFixed(2), fill: "#E6FFF8", opacity: ((0.1 + r() * 0.4) * (1 - y / 320)).toFixed(2) }, st); }
+  const ra = document.getElementById("rays");
+  for (let i = 0; i < 34; i++) { const a = Math.PI * 1.0 + (i + 0.5) / 34 * Math.PI;
+    el("path", { d: `M700 640 L${(700 + Math.cos(a) * 1200).toFixed(0)} ${(640 + Math.sin(a) * 1200).toFixed(0)}`, stroke: "#FFF0C8", "stroke-width": (1.2 + r() * 4).toFixed(1), opacity: (0.04 + r() * 0.1).toFixed(2), fill: "none" }, ra); }
+  // widening rings of light from the flame, brighter as they climb ("more and more")
+  const rg = document.getElementById("rings");
+  // a staircase of lights climbing from the lamp up the hills to the sun
+  const pts = [[520,740],[580,716],[630,694],[668,676],[694,664]];
+  pts.forEach(([x,y],i) => { el("circle", { cx: x, cy: y, r: 30 + i*10, fill: "url(#flameGlow)", opacity: (0.35 + i*0.12).toFixed(2) }, rg); el("circle", { cx: x, cy: y, r: (3 + i*1.2).toFixed(1), fill: "#FFF8E0" }, rg); });
+  const sd = document.getElementById("seeds");
+  for (let i = 0; i < 70; i++) { const x = r() * 1080, y = 640 + r() * 140; el("circle", { cx: x, cy: y, r: (r() * 1.8 + 0.6).toFixed(2), fill: "#FFF1C6", opacity: (0.25 + r() * 0.55).toFixed(2) }, sd); }
+</script>
+</div></body></html>

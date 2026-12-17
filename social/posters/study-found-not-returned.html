@@ -1,0 +1,185 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN Bible study poster - Found, Not Returned (Luke 15:8-10), Dec 17, 2026 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0F0810;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0F0810;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FFE2C2; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(255,196,140,0.45); background:rgba(40,16,24,0.45); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFC87A; box-shadow:0 0 12px 3px #FFC87A;}
+  .copy{position:absolute; left:0; right:0; top:800px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(255,214,180,0.88);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:112px; line-height:0.95; letter-spacing:-0.035em; color:#FBF0E4; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFE9C2 0%,#F2B169 38%,#D4793B 72%,#8C4420 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(230,150,80,0.4)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:800px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,230,222,0.88);}
+  .sub b{color:#FFCF9E; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:22px; line-height:1.32; color:rgba(246,234,222,0.92); max-width:560px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8C77E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#2A1405; background:linear-gradient(180deg,#FFE7B6,#E99A4F); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,154,79,0.6);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1C0F18"/><stop offset="0.35" stop-color="#241320"/><stop offset="0.62" stop-color="#2E1620"/><stop offset="0.82" stop-color="#361A1E"/><stop offset="1" stop-color="#2A1214"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#150B10"/><stop offset="1" stop-color="#0A0509"/></linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF3D2"/><stop offset="0.22" stop-color="#FFD27A" stop-opacity="0.95"/><stop offset="0.55" stop-color="#E8923E" stop-opacity="0.4"/><stop offset="1" stop-color="#E8923E" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lampSoft" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFC87A" stop-opacity="0.5"/><stop offset="1" stop-color="#FFC87A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="coinGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE9A8" stop-opacity="0.95"/><stop offset="1" stop-color="#FFB347" stop-opacity="0"/></radialGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFEFC2"/><stop offset="0.5" stop-color="#E8B35E"/><stop offset="1" stop-color="#A6702E"/></linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#B8530E"/><stop offset="0.35" stop-color="#FF8A1F"/><stop offset="0.7" stop-color="#FFC247"/><stop offset="1" stop-color="#FFF1C2"/></linearGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2230" stop-opacity="0.9"/><stop offset="1" stop-color="#0C1018" stop-opacity="0.95"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F0810" stop-opacity="0"/><stop offset="1" stop-color="#0F0810"/></linearGradient>
+    <filter id="b4"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="b10"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="b22"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+
+  <rect width="1080" height="800" fill="url(#wall)"/>
+
+  <!-- small high slit window, dark even at this hour -->
+  <rect x="110" y="96" width="62" height="128" rx="6" fill="url(#window)" stroke="#3A2420" stroke-width="3"/>
+  <rect x="138" y="96" width="4" height="128" fill="#3A2420"/>
+  <rect x="110" y="156" width="62" height="4" fill="#3A2420"/>
+
+  <!-- shelf with a clay jar, lower left, grounds the empty wall -->
+  <rect x="86" y="300" width="130" height="8" rx="3" fill="#2A1620"/>
+  <path d="M120 300 C108 282 110 254 134 248 C158 254 162 282 150 300 Z" fill="#1C0E16"/>
+  <ellipse cx="134" cy="248" rx="14" ry="5" fill="#2A1620"/>
+
+  <!-- a bundle of dried herbs hanging from a peg, breaks up the empty upper wall -->
+  <g transform="translate(460 90)">
+    <rect x="-2" y="0" width="4" height="18" fill="#3A2420"/>
+    <path d="M0 16 C-14 30 -16 56 -6 78 C0 90 8 90 14 78 C22 56 16 30 0 16Z" fill="#241620"/>
+    <path d="M-10 36 L10 44 M-12 54 L12 60 M-8 70 L10 74" stroke="#4A3024" stroke-width="2" opacity="0.6"/>
+  </g>
+  <!-- faint stone-block seams, short and irregular, not full-width -->
+  <g stroke="#0C070A" stroke-width="2" opacity="0.4" fill="none">
+    <path d="M300 60 L470 56"/><path d="M620 60 L740 66"/>
+    <path d="M250 340 L410 346"/><path d="M560 350 L690 344"/>
+    <path d="M740 420 L920 414"/>
+  </g>
+
+  <!-- the peg on the wall with the headband: nine coins strung close, one gap where the tenth should be -->
+  <g transform="translate(790 150)">
+    <ellipse cx="0" cy="38" rx="128" ry="30" fill="#0A0509" opacity="0.5" filter="url(#b10)"/>
+    <rect x="-4" y="-14" width="8" height="20" rx="3" fill="#3A2420"/>
+    <path d="M-110 44 C-66 64 66 64 110 44" fill="none" stroke="#6B4A2E" stroke-width="7" stroke-linecap="round"/>
+    <g fill="url(#coin)" stroke="#5A3A1E" stroke-width="1.5">
+      <circle cx="-110" cy="44" r="14"/><circle cx="-83" cy="55" r="14"/><circle cx="-56" cy="62" r="14"/><circle cx="-29" cy="66" r="14"/>
+      <!-- gap here: the missing tenth coin -->
+      <circle cx="29" cy="66" r="14"/><circle cx="56" cy="62" r="14"/><circle cx="83" cy="55" r="14"/><circle cx="110" cy="44" r="14"/>
+    </g>
+    <path d="M-6 68 C-6 56 6 56 6 68" stroke="#E8923E" stroke-width="2.5" fill="none" opacity="0.55" stroke-dasharray="2 5"/>
+  </g>
+
+  <!-- floor -->
+  <path d="M0 540 C220 515 420 530 600 520 C800 510 960 525 1080 512 L1080 800 L0 800Z" fill="url(#floor)"/>
+  <g stroke="#1E1016" stroke-width="2" opacity="0.4" fill="none">
+    <path d="M40 690 C260 672 420 680 700 664"/>
+    <path d="M520 760 C680 746 820 752 1040 736"/>
+  </g>
+
+  <!-- warm pool of lamp light spilling down across the floor -->
+  <ellipse cx="580" cy="560" rx="430" ry="220" fill="url(#lampSoft)" opacity="0.6" filter="url(#b22)"/>
+
+  <!-- scattered straw and swept dust, fanning out from where she is searching -->
+  <g stroke="#8A6038" stroke-width="2.5" stroke-linecap="round" opacity="0.6">
+    <path d="M300 630 l30 -10"/><path d="M340 646 l26 -16"/><path d="M250 654 l24 -6"/>
+    <path d="M460 620 l-28 -8"/><path d="M500 642 l-24 -14"/>
+  </g>
+
+  <!-- the woman, kneeling low over the floor, lamp lifted high in one hand, other hand low at the coin -->
+  <g transform="translate(600 590)">
+    <!-- robe / kneeling silhouette -->
+    <path d="M-150 86 C-168 20 -150 -70 -82 -118 C-40 -148 2 -150 32 -126 C58 -104 56 -70 70 -40 C90 4 110 44 96 84 C80 118 20 128 -50 126 C-100 124 -138 116 -150 86 Z" fill="#120910"/>
+    <!-- head, bowed forward, veiled -->
+    <circle cx="-48" cy="-150" r="32" fill="#120910"/>
+    <path d="M-80 -150 C-86 -176 -66 -200 -36 -202 C-8 -204 10 -186 8 -160 C6 -140 -10 -128 -34 -126 C-58 -124 -76 -132 -80 -150Z" fill="#0C070A"/>
+    <path d="M-10 -160 C6 -140 10 -108 -6 -86" stroke="#0C070A" stroke-width="16" stroke-linecap="round" fill="none"/>
+    <!-- raised arm holding the lamp -->
+    <path d="M18 -132 C64 -162 104 -192 140 -214" stroke="#120910" stroke-width="22" stroke-linecap="round" fill="none"/>
+    <circle cx="150" cy="-220" r="14" fill="#120910"/>
+    <!-- oil lamp in her raised hand -->
+    <g transform="translate(156 -206)">
+      <circle cx="46" cy="-42" r="46" fill="url(#lamp)"/>
+      <ellipse cx="0" cy="16" rx="28" ry="11" fill="#2A1A10"/>
+      <path d="M-22 11 C-26 -4 -8 -16 12 -13 C28 -10 32 3 24 13 Z" fill="#3A2412"/>
+      <path d="M20 -4 C36 -10 46 -20 48 -32" stroke="#2A1A10" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <path d="M44 -30 C40 -42 46 -54 52 -62 C60 -52 66 -40 60 -28 C56 -18 48 -18 44 -30Z" fill="url(#flame)"/>
+    </g>
+    <!-- lower arm reaching into the dark corner, fingers almost on the coin -->
+    <path d="M-110 10 C-160 36 -196 62 -214 92" stroke="#120910" stroke-width="24" stroke-linecap="round" fill="none"/>
+    <path d="M-108 6 C-156 32 -190 56 -208 84" stroke="#E8923E" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.4"/>
+    <circle cx="-218" cy="96" r="13" fill="#120910"/>
+  </g>
+
+  <!-- the single lost coin, caught in the lamplight, just past her reaching fingers -->
+  <circle cx="372" cy="690" r="32" fill="url(#coinGlow)" opacity="0.75"/>
+  <circle cx="372" cy="690" r="17" fill="url(#coin)" stroke="#5A3A1E" stroke-width="1.8"/>
+  <circle cx="367" cy="685" r="5" fill="#FFF8E4" opacity="0.95"/>
+  <path d="M372 650 L372 636 M410 690 L424 690 M400 720 L410 730 M344 690 L330 690" stroke="#FFE2A8" stroke-width="2.2" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- broom leaning against the wall, foreground left -->
+  <g transform="translate(150 560) rotate(14)">
+    <rect x="-5" y="-190" width="10" height="200" rx="4" fill="#3A2412"/>
+    <path d="M-34 12 C-28 36 -16 52 0 56 C16 52 28 36 34 12 C20 2 -20 2 -34 12Z" fill="#6B4A2E"/>
+  </g>
+
+  <!-- dust motes drifting up through the lamp light -->
+  <g id="motes" fill="#FFE2A8"></g>
+
+  <rect y="730" width="1080" height="70" fill="url(#fade)"/>
+  <rect y="800" width="1080" height="550" fill="#0F0810"/>
+
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Daily Bible Study</div>
+</div>
+<div class="copy">
+  <div class="kicker">Luke 15:8&ndash;10 &middot; The lost coin</div>
+  <h1>Found,<em>not returned.</em></h1>
+  <p class="sub">The sheep wandered. The son ran. This one did <b>absolutely nothing</b> &mdash; and heaven swept the house anyway.</p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;There is joy in the presence of the angels of God over one sinner that repenteth.&rdquo;<span>Luke 15:10</span></div>
+  <div class="btn"><span class="l1">Study it today &rarr;</span><span class="l2">wfnglobal.org/study</span></div>
+</div>
+</div>
+<script>
+  let s = 11; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || document.querySelector("svg.art")).appendChild(e); return e; }
+  const motes = document.getElementById("motes");
+  for (let i = 0; i < 46; i++) {
+    const x = 340 + r() * 420; const y = 420 + r() * 260;
+    el("circle", { cx: x, cy: y, r: (r() * 1.6 + 0.4).toFixed(2), opacity: (0.15 + r() * 0.45).toFixed(2) }, motes);
+  }
+</script>
+</body></html>

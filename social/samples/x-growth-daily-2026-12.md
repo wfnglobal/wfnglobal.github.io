@@ -2698,3 +2698,201 @@ Lord, stand next to me while I open it. Whatever it says, I'm not reading it alo
 
 Type "not alone" if you're opening something scary today.
 ```
+
+## December 17
+
+### Morning: Identity — Some mornings you wake up and you're just the job title, the ex, the diagnosis
+
+```
+Some mornings you wake up and you're just the job title, the ex, the diagnosis, the one who didn't make it. That's not your name.
+
+"I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me..." — Galatians 2:20
+
+Lord, strip off every name this world gave me that isn't Yours. I am who You say I am, nothing less, nothing added.
+```
+
+### Midday: Celebration — Somebody's test came back clear, somebody's visa got stamped
+
+```
+Somebody's test came back clear. Somebody's visa got stamped. Somebody's phone buzzed with the word they'd stopped expecting.
+
+"They rejoiced with great joy... so that the joy of Jerusalem was heard even afar off." — Nehemiah 12:43
+
+If this is you — shout about it. Heaven already celebrated before you got the news.
+
+Type "THIS IS ME" and tell us what finally happened.
+```
+
+### Evening: Acknowledgement of Jesus — Eight days from now the whole world sings about a baby in a manger
+
+```
+Eight days from now the whole world sings about a baby in a manger. Before the manger, there was a reason.
+
+"In this was manifested the love of God toward us, because that God sent his only begotten Son into the world, that we might live through him." — 1 John 4:9
+
+Jesus, thank You. Not for what You give me — for who You are.
+```
+
+### 1. Waiting on God: The same prayer, the same silence, another night
+
+```
+The same prayer, the same silence, another night.
+
+"It is good that a man should both hope and quietly wait for the salvation of the LORD." — Lamentations 3:26
+
+Lord, teach me to wait without growing bitter. Your delay has never once been Your absence.
+```
+
+### 2. Loneliness: Your contacts list is long, nobody in it is calling tonight
+
+```
+Your contacts list is long. Nobody in it is calling tonight.
+
+"Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee." — Isaiah 49:15
+
+You are not forgotten. Not by Him. Not tonight.
+```
+
+### 3. Exhaustion (pure shoulder): You haven't rested in so long you forgot what it feels like to not be tired
+
+```
+You haven't rested in so long you forgot what it feels like to not be tired.
+
+"...he wakeneth morning by morning, he wakeneth mine ear to hear as the learned." — Isaiah 50:4
+
+Jesus started His mornings the same way — filled before He poured out. Let today be that for you too.
+```
+
+### 4. Sadness/grief: You laughed today, then felt guilty for laughing
+
+```
+You laughed today. Then felt guilty for laughing, like it was a betrayal.
+
+"For the hurt of the daughter of my people am I hurt; I am black; astonishment hath taken hold on me." — Jeremiah 8:21
+
+God grieves with you, not instead of you. You're allowed to feel both at once.
+```
+
+### 5. Divorce/heartbreak: The marriage is over, but you're still learning how to stop flinching at his name
+
+```
+The marriage is over, but you're still learning how to stop flinching at his name.
+
+"Like as a father pitieth his children, so the LORD pitieth them that fear him." — Psalm 103:13
+
+Father, hold what's left of my heart gently. Teach me that healing isn't betrayal of what I lost.
+```
+
+### 6. Sickness: You've rehearsed how you'll say it, still haven't told half the people who love you
+
+```
+You've rehearsed how you'll say it, and still haven't told half the people who love you.
+
+"...healing every sickness and every disease among the people." — Matthew 9:35
+
+Jesus, go before every appointment, every result, every hard conversation still to come. See your doctor — and let Him meet you there too.
+```
+
+### 7. Promotion/work: You did the work, somebody else got the applause
+
+```
+You did the work. Somebody else got the applause.
+
+"For it is God which worketh in you both to will and to do of his good pleasure." — Philippians 2:13
+
+Lord, what You started in me, You'll finish — with or without their notice.
+```
+
+### 8. Family/children: You taught them to pray before you taught them anything else
+
+```
+You taught them to pray before you taught them anything else.
+
+"I have no greater joy than to hear that my children walk in truth." — 3 John 1:4
+
+Lord, keep their hearts tender even when the world gets loud. Nothing I prayed over them is wasted.
+```
+
+### 9. Marriage: Twelve years in, he still saves you the last piece without being asked
+
+```
+Twelve years in, and he still saves you the last piece without being asked.
+
+"Let thy fountain be blessed: and rejoice with the wife of thy youth." — Proverbs 5:18
+
+Thank You, God, for a love that doesn't need an audience to be real.
+```
+
+### 10. Singleness: You stopped scrolling past the engagement posts with a straight face
+
+```
+You stopped scrolling past the engagement posts with a straight face months ago. Tonight you actually meant it.
+
+"One thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life..." — Psalm 27:4
+
+Lord, let wanting You matter more than waiting on someone else.
+```
+
+### 11. Friendship: She didn't wait for an invitation, she just showed up
+
+```
+She didn't wait for an invitation. She just showed up.
+
+"Then Jonathan and David made a covenant, because he loved him as his own soul." — 1 Samuel 18:3
+
+Thank You for the ones who choose you on purpose, over and over.
+
+Tag the friend who shows up without being asked.
+```
+
+### 12. Money/provision: The account is lower than the list of things it needs to cover
+
+```
+The account is lower than the list of things it needs to cover.
+
+"The barrel of meal shall not waste, neither shall the cruse of oil fail, until the day that the LORD sendeth rain upon the earth." — 1 Kings 17:14
+
+Lord, stretch what's left in my hands until Your supply catches up to my need.
+```
+
+### 13. Fear/anxiety: You've read the message three times, still haven't opened it
+
+```
+You've read the message three times. You still haven't opened it.
+
+"Ye shall not fear them: for the LORD your God he shall fight for you." — Deuteronomy 3:22
+
+God is already standing in whatever this turns out to be. Open it with Him, not alone.
+```
+
+### 14. Shame/starting over: You keep bringing up who you used to be
+
+```
+You keep bringing up who you used to be, like God hasn't moved on from it already.
+
+"As far as the east is from the west, so far hath he removed our transgressions from us." — Psalm 103:12
+
+He's not keeping score. Stop reading from a page He already tore out.
+```
+
+### 15. Living abroad: Everyone back home is together tonight, you're doing the math on a flight you can't take
+
+```
+Everyone back home is together tonight. You're doing the math on a flight you can't take.
+
+"...I have been a stranger in a strange land." — Exodus 2:22
+
+Lord, be near in the place that still doesn't feel like home yet. You know what it is to leave a place behind for a purpose.
+```
+
+### 16. Exams/applications: You've refreshed the portal more times than you've prayed about it today
+
+```
+You've refreshed the portal more times than you've prayed about it today.
+
+"God gave them knowledge and skill in all learning and wisdom..." — Daniel 1:17
+
+Lord, give me what Daniel had — not just the result, but the understanding that gets me there.
+
+Say "STILL BELIEVING" if you're waiting on a result too.
+```

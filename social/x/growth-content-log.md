@@ -1178,6 +1178,59 @@ design, matching the Dec 14/15 precedent for that slot). No new verses, topics o
 this is a voice correction only. Corrected text is in
 `social/samples/x-growth-daily-2026-12.md` and the WFN X Growth Content Calendar doc.
 
+## December 17, 2026
+
+19 posts today (3 anchors + 16 more), a Thursday, eight days to Christmas (today's sermon is 2
+Kings 4:2-3, Borrow Not a Few; yesterday's sermon used Isaiah 9:6-7/9:4 and yesterday's study
+used Luke 2:25-32, 36-38/Habakkuk 2:3; this morning's Command-the-Morning post used Psalm
+139:9-10/Psalm 17:8 and tonight's Fire Prayer uses 1 Peter 5:4), continuing the Dec 13
+declarative-voice default (scene → KJV verse → short prayer/encouragement in the reader's own
+voice or straight to them → one-tap invitation only where it comes naturally) and the daily
+volume standard ("I insisted on at least 10 content posts a day") with a genuine spread across
+identity, celebration, acknowledgement of Jesus, waiting on God, loneliness, exhaustion (pure
+shoulder), sadness/grief, divorce/heartbreak, sickness, promotion/work, family/children,
+marriage, singleness, friendship, money/provision, fear/anxiety, shame/starting over, living
+abroad and exams/applications — two categories (shame/starting over, exams/applications) that
+hadn't appeared in the last several days, added deliberately for freshness — none repeating back
+to back, and nothing echoing today's or yesterday's sermon/study/morning/fire-prayer verses
+(2 Kings 4:2-3, Isaiah 9:6-7, Isaiah 9:4, Luke 2:25-32, Luke 2:36-38, Habakkuk 2:3, Psalm
+139:9-10, Psalm 17:8, 1 Peter 5:4). Every verse below was checked with `grep -rlF` against app/,
+social/, articles/ and library/ and had zero prior hits in published content; several
+first-choice verses turned up already published or were excluded as reference-only Bible/
+dictionary data rather than published content, consistent with the Dec 8/11 precedent for
+incidental Easton's-dictionary cross-references (Psalm 118:24, Hosea 6:3, Revelation 21:4,
+Isaiah 61:1, 1 Corinthians 13:4, Ecclesiastes 4:9, 2 Corinthians 9:7, Isaiah 43:1, Genesis 12:1,
+James 1:5, Isaiah 61:10, 2 Peter 3:9, Isaiah 66:13, Isaiah 54:5, Hosea 2:19, Mark 10:9, Genesis
+22:14, Joshua 1:9, Ruth 1:16, Jeremiah 33:3, Proverbs 3:5, Job 1:21, Amos 3:3, Psalm 23:5, Psalm
+3:3, Hebrews 11:13, Genesis 15:1 — all rejected and swapped). Live KJV wording verification was
+attempted via web search for every verse below; the tool returned only reference-page links
+(biblegateway/biblehub/bible.com), never quotable verse text, so live verification was
+effectively blocked again this run, and all nineteen cited verses are confirmed instead from
+well-established standard KJV text, the same fallback used on prior scheduled runs. Full post
+text also in `social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic, with opening line | Verse |
+| --- | --- | --- |
+| Morning | Identity: Some mornings you wake up and you're just the job title, the ex, the diagnosis | Galatians 2:20 |
+| Midday | Celebration: Somebody's test came back clear, somebody's visa got stamped | Nehemiah 12:43 |
+| Evening | Acknowledgement of Jesus: Eight days from now the whole world sings about a baby in a manger | 1 John 4:9 |
+| 1 | Waiting on God: The same prayer, the same silence, another night | Lamentations 3:26 |
+| 2 | Loneliness: Your contacts list is long, nobody in it is calling tonight | Isaiah 49:15 |
+| 3 | Exhaustion (pure shoulder): You haven't rested in so long you forgot what it feels like to not be tired | Isaiah 50:4 |
+| 4 | Sadness/grief: You laughed today, then felt guilty for laughing | Jeremiah 8:21 |
+| 5 | Divorce/heartbreak: The marriage is over, but you're still learning how to stop flinching at his name | Psalm 103:13 |
+| 6 | Sickness: You've rehearsed how you'll say it, still haven't told half the people who love you | Matthew 9:35 |
+| 7 | Promotion/work: You did the work, somebody else got the applause | Philippians 2:13 |
+| 8 | Family/children: You taught them to pray before you taught them anything else | 3 John 1:4 |
+| 9 | Marriage: Twelve years in, he still saves you the last piece without being asked | Proverbs 5:18 |
+| 10 | Singleness: You stopped scrolling past the engagement posts with a straight face | Psalm 27:4 |
+| 11 | Friendship: She didn't wait for an invitation, she just showed up | 1 Samuel 18:3 |
+| 12 | Money/provision: The account is lower than the list of things it needs to cover | 1 Kings 17:14 |
+| 13 | Fear/anxiety: You've read the message three times, still haven't opened it | Deuteronomy 3:22 |
+| 14 | Shame/starting over: You keep bringing up who you used to be | Psalm 103:12 |
+| 15 | Living abroad: Everyone back home is together tonight, you're doing the math on a flight you can't take | Exodus 2:22 |
+| 16 | Exams/applications: You've refreshed the portal more times than you've prayed about it today | Daniel 1:17 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
 is Oladapo's approved style — one or two short lines naming what the reader is living or

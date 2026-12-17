@@ -143,7 +143,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for feeding the birds of the air today though they neither sowed nor reaped, Your quiet proof that You carry what I was never built to carry alone. Tonight I hand You the tomorrow I kept borrowing trouble from before it arrived, the fear that today's strength will not stretch far enough to cover what is still coming, and the worry that seeking You first might cost me ground to everyone chasing harder than I am — You are faithful enough to settle all three before I sleep. Let me wake tomorrow carrying only what the day hands me, certain that sufficient grace was already measured out for it before my eyes ever opened.",
+    text: "Father, thank You for letting the weight of today rest on Your shoulder instead of mine, the government of every anxious thing I carried quietly settled by a King who never grows tired. Tonight I hand You the responsibility I kept gripping long after I had already prayed about it, the ache of believing I had to hold everything together by sheer effort, and the quiet fear that letting go would mean nothing gets done — You are able enough to settle all three before I sleep. Let me rest tonight exactly where I was always meant to, covered all the day long and carried between Your shoulders, and wake tomorrow still convinced the weight was never mine to keep.",
     amen: "In Jesus' name, amen."
   };
 

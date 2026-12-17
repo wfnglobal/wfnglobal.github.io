@@ -1,0 +1,135 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning, December 17, 2026: "The Wings of the Morning" (great wings of light spreading from the sunrise over the open sea, a small sailboat carried on the shining path toward the sun; plum-to-rose-to-pearl dawn). -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#170E22;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#170E22;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(28,16,40,0.5); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:840px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#F4B9A0;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:86px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFF8EE 0%,#FFE2C4 30%,#F7AE8C 62%,#E07C8E 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,190,170,0.38)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFD7B8; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:24px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F2BE72;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D1233"/><stop offset="0.16" stop-color="#3F2A5C"/><stop offset="0.29" stop-color="#8E5A86"/><stop offset="0.40" stop-color="#E39A9A"/><stop offset="0.47" stop-color="#FFD9B8"/><stop offset="0.498" stop-color="#FFF1DE"/><stop offset="0.503" stop-color="#6E4A72"/><stop offset="0.66" stop-color="#2E1D44"/><stop offset="1" stop-color="#170E22"/></linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFDF6"/><stop offset="0.16" stop-color="#FFEBD2"/><stop offset="0.42" stop-color="#FFB9A0" stop-opacity="0.5"/><stop offset="1" stop-color="#E07C8E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="feather" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF8EC" stop-opacity="0.95"/><stop offset="0.55" stop-color="#FFE0CC" stop-opacity="0.55"/><stop offset="1" stop-color="#F6B3B0" stop-opacity="0.05"/></linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4E4" stop-opacity="0.9"/><stop offset="1" stop-color="#FFC9B0" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#170E22" stop-opacity="0"/><stop offset="1" stop-color="#170E22"/></linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <g transform="translate(0 -90)">
+  <circle cx="540" cy="768" r="460" fill="url(#sun)"/>
+  <!-- the wings of the morning, spreading from the rising sun -->
+  <g id="wings"></g>
+  <circle cx="540" cy="768" r="84" fill="#FFF8EA"/>
+  <!-- the sea -->
+  <rect x="0" y="768" width="1080" height="700" fill="#3A2652"/>
+  <g id="waves"></g>
+  <!-- the shining path on the water -->
+  <path d="M520 770 L560 770 L630 930 L450 930Z" fill="url(#path)" opacity="0.5"/>
+  <g id="glints"></g>
+  <line x1="0" y1="768.5" x2="1080" y2="768.5" stroke="#FFF1DE" stroke-width="1.5" opacity="0.8"/>
+  <!-- the little boat, carried toward the sun -->
+  <g transform="translate(606 818) scale(0.78)">
+    <path d="M0 -112 L0 0 L-56 0 Z" fill="#FFF6EA" opacity="0.96"/>
+    <path d="M6 -98 L6 -6 L48 -6 Z" fill="#FFE3D0" opacity="0.9"/>
+    <line x1="2" y1="-118" x2="2" y2="4" stroke="#2A1A3A" stroke-width="3"/>
+    <path d="M-66 6 L70 6 L54 24 L-52 24 Z" fill="#2A1A3A"/>
+    <path d="M-66 6 L70 6" stroke="#FFD2B8" stroke-width="2"/>
+    <path d="M-90 30 C-40 24 40 24 96 30" stroke="#FFE6D2" stroke-width="2" fill="none" opacity="0.6"/>
+  </g>
+  </g>
+  <rect y="740" width="1080" height="610" fill="url(#fade)"/>
+</svg>
+
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">Psalm 139:9-10 &middot; The Wings of the Morning</div>
+  <h1>Wherever you go today,<em>His hand is there.</em></h1>
+  <p class="sub">Fifteen points for Thursday: every ambush on the road scattered, every evil eye blinded, your family gathered under His wings. <b>Pray it out loud.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;I the LORD thy God will hold thy right hand, saying unto thee, Fear not; I will help thee.&rdquo;<span>Isaiah 41:13</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1217; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 60; i++) el("circle", { cx: r() * 1080, cy: r() * 260, r: (r() * 1.2 + 0.3).toFixed(2), fill: "#F7EAF0", opacity: (0.1 + r() * 0.45).toFixed(2) }, st);
+  // wings: three rows of feathers per side, fanning up and out from the sun
+  const W = document.getElementById("wings");
+  const cx = 540, cy = 768;
+  const rows = [ {n: 11, len: [580, 400], w: 34, a0: 8, a1: 64, off: 70, op: 0.55},
+                 {n: 10, len: [400, 280], w: 30, a0: 12, a1: 62, off: 60, op: 0.7},
+                 {n: 9,  len: [235, 170], w: 26, a0: 16, a1: 60, off: 50, op: 0.85} ];
+  for (const side of [-1, 1]) {
+    const g = el("g", {}, W);
+    for (const row of rows) {
+      for (let i = 0; i < row.n; i++) {
+        const t = i / (row.n - 1);
+        const deg = row.a0 + (row.a1 - row.a0) * t;           // elevation above horizon
+        const L = row.len[0] + (row.len[1] - row.len[0]) * t;  // outer (low) feathers longest
+        const rot = side < 0 ? 180 + deg : -deg;
+        const fg = el("g", { transform: `translate(${cx} ${cy - 8}) rotate(${rot})` }, g);
+        const w = row.w;
+        el("path", { d: `M${row.off} 0 C${row.off + L * 0.25} ${-w} ${row.off + L * 0.8} ${-w * 0.7} ${row.off + L} 0 C${row.off + L * 0.8} ${w * 0.35} ${row.off + L * 0.25} ${w * 0.5} ${row.off} 0 Z`,
+          fill: "url(#feather)", opacity: row.op, stroke: "#FFF3E6", "stroke-width": 1, "stroke-opacity": 0.35 }, fg);
+        el("path", { d: `M${row.off} 0 L${row.off + L * 0.92} ${-w * 0.08}`, stroke: "#FFFFFF", "stroke-width": 1.2, opacity: 0.35, fill: "none" }, fg);
+      }
+    }
+  }
+  const wv = document.getElementById("waves");
+  for (let i = 0; i < 26; i++) { const y = 780 + Math.pow(i / 25, 1.6) * 120; const x = r() * 1080; const len = 40 + (y - 770) * 0.6 * r();
+    el("path", { d: `M${(x - len).toFixed(0)} ${y.toFixed(0)} q${(len / 2).toFixed(0)} -5 ${len.toFixed(0)} 0`, stroke: "#C9A3C6", "stroke-width": 1.4, opacity: (0.15 + r() * 0.25).toFixed(2), fill: "none" }, wv); }
+  const gl = document.getElementById("glints");
+  for (let i = 0; i < 46; i++) { const t = r(); const y = 774 + t * t * 115; const half = 20 + (y - 770) * 0.5;
+    el("rect", { x: (540 + (r() - 0.5) * 2 * half).toFixed(0), y: y.toFixed(0), width: (8 + r() * 30).toFixed(0), height: 2, rx: 1, fill: "#FFF4E4", opacity: (0.3 + r() * 0.6).toFixed(2) }, gl); }
+</script>
+</div></body></html>

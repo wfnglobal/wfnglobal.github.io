@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "I am the LORD thy God, which brought thee out of the land of Egypt: open thy mouth wide, and I will fill it.", ref: "Psalm 81:10" },
     { text: "And of Benjamin he said, The beloved of the LORD shall dwell in safety by him; and the LORD shall cover him all the day long, and he shall dwell between his shoulders.", ref: "Deuteronomy 33:12" },
     { text: "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.", ref: "Isaiah 26:3" },
     { text: "Behold, I am the LORD, the God of all flesh: is there any thing too hard for me?", ref: "Jeremiah 32:27" },
@@ -120,22 +121,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that unto me a Child is born and unto me a Son is given!",
-      "The government is upon His shoulder, and not on mine!",
-      "The yoke of my burden is broken, and the rod of my oppressor is snapped!",
+      "Father, I declare today that the creditor will not take what You have given me!",
+      "My house is not empty, for there is oil in the house!",
+      "What I have is small, but the God I serve is not!",
       "",
-      "Jesus is my Wonderful Counsellor, and I will not walk in confusion!",
-      "He is my mighty God, and nothing in front of me is too big for Him!",
-      "He is my everlasting Father, and I am not an orphan!",
-      "He is my Prince of Peace, and my mind is at rest today!",
+      "I will not borrow a few; I make room for more than enough!",
+      "I bring every empty vessel, and You fill every one!",
+      "I shut the door, I pour in faith, and the oil keeps flowing!",
       "",
-      "I am the beloved of the LORD, carried between His shoulders and covered all the day long!",
-      "His government and peace only increase in my life, and they shall have no end!",
-      "The zeal of the LORD of hosts will perform what He has promised me!",
+      "I open my mouth wide, and the LORD my God fills it!",
+      "My God supplies all my need according to His riches in glory by Christ Jesus!",
+      "My debt is paid, and my house lives on the rest!",
       "",
-      "Save this. Speak it over your house today. The weight has moved to His shoulder! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. The oil only stops when the vessels run out! In Jesus' mighty name, amen!"
     ],
-    ref: "Isaiah 9:4, 6-7; Deuteronomy 33:12"
+    ref: "2 Kings 4:2-7; Psalm 81:10"
   };
 
 
@@ -210,6 +210,7 @@
 
 
   const SERMONS = [
+    { slug: "borrow-not-a-few", title: "Borrow Not a Few", ref: "2 Kings 4:2-3", date: "December 17, 2026", excerpt: "A prophet's widow had a creditor at the door and two sons about to be taken as slaves. All she had left was one pot of oil. Elisha told her to borrow empty vessels from every neighbour, borrow not a few, shut the door and pour. The oil kept flowing until there was not a vessel more. Heaven never ran out. She ran out of room." },
     { slug: "upon-his-shoulder", title: "Upon His Shoulder", ref: "Isaiah 9:6-7", date: "December 16, 2026", excerpt: "Galilee was the first region Assyria crushed, a people walking in darkness with a yoke on their shoulder. Then Isaiah saw a child born and a son given, and wrote: the government shall be upon his shoulder. The weight moved. Whatever you have carried alone this year was always meant to rest on the Wonderful Counsellor, the mighty God, the Prince of Peace." },
     { slug: "sufficient-unto-the-day", title: "Sufficient Unto the Day", ref: "Matthew 6:33-34", date: "December 15, 2026", excerpt: "Jesus looked at a crowd worried about bread, clothes and tomorrow, and told them to look at the birds. Then He drew a line around the day: Take no thought for the morrow. Sufficient unto the day is the evil thereof. Worry borrows tomorrow's trouble and spends today's strength on it. Seek Him first, and carry only what today hands you." },
     { slug: "take-ye-away-the-stone", title: "Take Ye Away the Stone", ref: "John 11:39-40", date: "December 14, 2026", excerpt: "Lazarus had been dead four days, and Martha said what everybody was thinking: Lord, by this time he stinketh. Jesus didn't argue with the smell. He gave an order: Take ye away the stone. Before the dead man walked out, somebody had to move what they had sealed shut. What you buried is not too far gone for the Resurrection and the Life." },

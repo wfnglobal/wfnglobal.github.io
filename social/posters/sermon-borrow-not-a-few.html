@@ -1,0 +1,155 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN sermon poster - Borrow Not a Few (2 Kings 4:2-3), Dec 17, 2026 -->
+<style>
+  
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#120806;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#120806;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(247,190,100,0), rgba(247,190,100,0.85), rgba(247,190,100,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#FBF3E6;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,222,200,0.82);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FBF3E6; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(247,190,100,0.55); background:rgba(6,11,24,0.62); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFF8E6; box-shadow:0 0 12px 3px #F2B85C;}
+  .copy{position:absolute; left:0; right:0; top:846px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#F2B85C;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:88px; line-height:0.98; letter-spacing:-0.035em; color:#FBF3E6; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFF8E8 0%,#FFE0A0 30%,#F6B45A 62%,#E0763A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(247,190,100,0.35)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:850px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(242,226,206,0.92); text-wrap:balance;}
+  .sub b{white-space:nowrap; color:#FFD9A0; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,190,120,0.07); border:1px solid rgba(247,190,100,0.3); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(250,240,228,0.95); max-width:560px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F2B85C;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#241406; background:linear-gradient(180deg,#FFF6E2,#F2B85C); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(247,190,100,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E6;}
+</style>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="wall" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="860"><stop offset="0" stop-color="#0E0605"/><stop offset="0.45" stop-color="#2A130C"/><stop offset="0.8" stop-color="#4A2414"/><stop offset="1" stop-color="#2B140C"/></linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE9B8" stop-opacity="0.75"/><stop offset="0.3" stop-color="#F7A94E" stop-opacity="0.35"/><stop offset="1" stop-color="#7A3418" stop-opacity="0"/></radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3C1E10"/><stop offset="1" stop-color="#170A06"/></linearGradient>
+    <linearGradient id="clay" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A3532A"/><stop offset="0.45" stop-color="#6A3018"/><stop offset="1" stop-color="#2A120A"/></linearGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E0F09"/><stop offset="1" stop-color="#3A1D10"/></linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6D2"/><stop offset="0.5" stop-color="#FFD271"/><stop offset="1" stop-color="#F2A93C"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120806" stop-opacity="0"/><stop offset="1" stop-color="#120806"/></linearGradient>
+    <filter id="b3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="b30" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#wall)"/>
+  <g id="stones"></g>
+  <circle cx="360" cy="380" r="420" fill="url(#lamp)"/>
+  <circle cx="620" cy="640" r="260" fill="url(#lamp)" opacity="0.8"/>
+  <!-- floor -->
+  <path d="M0 700 L1080 700 L1080 900 L0 900Z" fill="url(#floor)"/>
+  <path d="M0 700 L1080 700" stroke="#F2A95C" stroke-width="2" opacity="0.25"/>
+  <g id="doorg"></g>
+  <g id="shelf"></g>
+  <g id="lampg"></g>
+  <g id="back"></g>
+  <g id="woman"></g>
+  <g id="front"></g>
+  <g id="motes"></g>
+  <rect x="0" y="760" width="1080" height="90" fill="url(#fade)"/><rect x="0" y="848" width="1080" height="502" fill="#120806"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.4)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Today's Sermon</div>
+</div>
+<div class="copy">
+  <div class="kicker">2 Kings 4:2-3 &middot; Room for the Oil</div>
+  <h1>Heaven never ran out.<em>She ran out of room.</em></h1>
+  <p class="sub">God filled every empty vessel she brought Him. <b>Bring Him more room.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;Go, borrow thee vessels abroad of all thy neighbours, even empty vessels; borrow not a few.&rdquo;<span>2 Kings 4:3</span></div>
+  <div class="btn"><span class="l1">Read the sermon &rarr;</span><span class="l2">wfnglobal.org</span></div>
+</div>
+</div>
+<script>
+  let s = 41723; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  // stone wall courses
+  const ST = document.getElementById("stones");
+  for (let y = 20; y < 700; y += 46) { let x = -((y / 46) % 2) * 60;
+    while (x < 1080) { const w = 90 + r() * 70; const d = Math.hypot(x + w / 2 - 360, y - 380);
+      el("rect", { x: x.toFixed(0), y, width: (w - 5).toFixed(0), height: 41, rx: 6, fill: "#5A2C18", opacity: Math.max(0.04, 0.32 - d / 2200).toFixed(2), stroke: "#F2A95C", "stroke-opacity": Math.max(0, 0.16 - d / 5000).toFixed(3) }, ST); x += w; } }
+  // the shut door, barred from inside
+  const D = document.getElementById("doorg");
+  el("path", { d: "M70 700 L70 330 Q160 250 250 330 L250 700Z", fill: "#0C0503" }, D);
+  el("path", { d: "M82 700 L82 336 Q160 266 238 336 L238 700Z", fill: "url(#door)" }, D);
+  [121, 160, 199].forEach(x => el("path", { d: `M${x} ${x === 160 ? 300 : 312} L${x} 700`, stroke: "#120804", "stroke-width": 3 }, D));
+  [400, 600].forEach(y => el("rect", { x: 86, y, width: 148, height: 12, rx: 2, fill: "#1A0D07", stroke: "#B26A34", "stroke-opacity": 0.35 }, D));
+  el("rect", { x: 66, y: 500, width: 196, height: 20, rx: 4, fill: "#2E170C", stroke: "#F2B85C", "stroke-opacity": 0.55, "stroke-width": 1.5 }, D);
+  el("rect", { x: 56, y: 492, width: 16, height: 36, rx: 3, fill: "#1A0D07" }, D); el("rect", { x: 256, y: 492, width: 16, height: 36, rx: 3, fill: "#1A0D07" }, D);
+  el("path", { d: "M238 336 L238 700", stroke: "#F7B868", "stroke-width": 2.5, opacity: 0.5 }, D);
+  // clay vessel helper
+  function jar(g, x, b, w, h, full, kind) {
+    const t = b - h, nw = w * (kind === "bowl" ? 0.92 : 0.38), nk = h * (kind === "bowl" ? 0.04 : 0.2);
+    el("ellipse", { cx: x + 6, cy: b + 2, rx: w * 0.5, ry: 6, fill: "#000", opacity: 0.45, filter: "url(#b3)" }, g);
+    const d = kind === "bowl"
+      ? `M${x - w / 2} ${t} Q${x - w * 0.46} ${b} ${x} ${b} Q${x + w * 0.46} ${b} ${x + w / 2} ${t}Z`
+      : `M${x - nw / 2} ${t} L${x - nw / 2} ${t + nk} C${x - w * 0.64} ${t + nk + h * 0.12} ${x - w * 0.56} ${b - h * 0.14} ${x - w * 0.22} ${b} L${x + w * 0.22} ${b} C${x + w * 0.56} ${b - h * 0.14} ${x + w * 0.64} ${t + nk + h * 0.12} ${x + nw / 2} ${t + nk} L${x + nw / 2} ${t}Z`;
+    el("path", { d, fill: "url(#clay)" }, g);
+    el("path", { d, fill: "none", stroke: "#F7B868", "stroke-width": 1.6, opacity: 0.35 }, g);
+    if (kind !== "bowl") el("path", { d: `M${x - w * 0.42} ${t + nk + h * 0.22} Q${x - w * 0.5} ${b - h * 0.4} ${x - w * 0.28} ${b - h * 0.1}`, stroke: "#E88F4C", "stroke-width": 3, fill: "none", opacity: 0.55, "stroke-linecap": "round" }, g);
+    el("ellipse", { cx: x, cy: t, rx: nw / 2 + 2, ry: Math.max(3, nw * 0.16), fill: full ? "#FFD06A" : "#1A0A05", stroke: "#C97A40", "stroke-width": 2 }, g);
+    if (full) { el("ellipse", { cx: x, cy: t - 4, rx: nw * 1.1, ry: nw * 0.5, fill: "#FFD06A", opacity: 0.35, filter: "url(#b8)" }, g); }
+  }
+  // shelf of borrowed jars on the back wall
+  const SH = document.getElementById("shelf");
+  el("rect", { x: 640, y: 432, width: 400, height: 14, rx: 3, fill: "#2A140A", stroke: "#F2A95C", "stroke-opacity": 0.3 }, SH);
+  [[668, 432, 40, 70, 1], [718, 432, 52, 92, 1], [770, 432, 36, 58, 1, "bowl"], [818, 432, 46, 84, 0], [868, 432, 34, 56, 1], [916, 432, 54, 100, 1], [970, 432, 40, 66, 0], [1012, 432, 30, 52, 1]].forEach(a => jar(SH, a[0], a[1], a[2], a[3], a[4], a[5]));
+  // oil lamp in a wall niche
+  const L = document.getElementById("lampg");
+  el("path", { d: "M300 430 L300 360 Q340 320 380 360 L380 430Z", fill: "#170905" }, L);
+  el("circle", { cx: 340, cy: 398, r: 60, fill: "#FFC46A", opacity: 0.45, filter: "url(#b30)" }, L);
+  el("path", { d: "M312 424 Q340 440 368 424 L360 414 L320 414Z", fill: "#8A4422" }, L);
+  el("path", { d: "M352 414 Q356 396 350 382 Q362 398 358 414Z", fill: "#FFE6A6" }, L);
+  el("path", { d: "M353 412 Q356 402 352 392 Q359 402 356 412Z", fill: "#FFFFFF" }, L);
+  // back row of vessels on the floor
+  const B = document.getElementById("back");
+  [[300, 712, 56, 104, 1], [360, 714, 44, 80, 1], [420, 712, 64, 120, 1], [480, 716, 40, 70, 1, "bowl"], [870, 712, 60, 112, 1], [930, 714, 46, 84, 1], [990, 712, 58, 108, 1], [1046, 716, 40, 74, 0]].forEach(a => jar(B, a[0], a[1], a[2], a[3], a[4], a[5]));
+  // the widow kneeling, pouring from her little jar
+  const W = document.getElementById("woman");
+  el("ellipse", { cx: 760, cy: 760, rx: 110, ry: 10, fill: "#000", opacity: 0.5, filter: "url(#b8)" }, W);
+  el("path", { d: "M728 486 Q770 470 800 500 Q832 560 846 640 Q858 710 872 758 L700 758 Q694 700 704 640 Q712 590 706 540 Q704 502 728 486Z", fill: "#1C0C08" }, W);
+  el("path", { d: "M706 540 Q712 590 704 640 Q694 700 700 758", stroke: "#F7B868", "stroke-width": 3, fill: "none", opacity: 0.7 }, W);
+  el("path", { d: "M728 486 Q770 470 800 500", stroke: "#F7B868", "stroke-width": 3, fill: "none", opacity: 0.55 }, W);
+  el("path", { d: "M712 512 Q700 526 708 546 Q722 552 730 540", fill: "#5C2E1A" }, W);
+  el("path", { d: "M720 566 Q690 586 652 596", stroke: "#1C0C08", "stroke-width": 24, fill: "none", "stroke-linecap": "round" }, W);
+  el("path", { d: "M718 556 Q688 576 650 586", stroke: "#F7B868", "stroke-width": 2.5, fill: "none", opacity: 0.6, "stroke-linecap": "round" }, W);
+  const J = el("g", { transform: "translate(630,592) rotate(-58)" }, W);
+  el("path", { d: "M-14 -22 L-8 -22 L-6 -14 Q12 -10 12 8 Q10 24 0 26 Q-10 24 -12 8 Q-12 -10 -10 -14Z", fill: "#B2602E", stroke: "#FFD08A", "stroke-width": 1.5 }, J);
+  el("circle", { cx: 640, cy: 586, r: 30, fill: "#FFD06A", opacity: 0.3, filter: "url(#b8)" }, W);
+  // the pouring stream into the next vessel
+  const F = document.getElementById("front");
+  el("path", { d: "M612 598 Q598 636 600 690", stroke: "#FFD06A", "stroke-width": 16, fill: "none", opacity: 0.4, filter: "url(#b8)" }, F);
+  el("path", { d: "M612 598 Q598 636 600 690", stroke: "url(#oil)", "stroke-width": 6, fill: "none", "stroke-linecap": "round" }, F);
+  jar(F, 600, 760, 84, 74, 1);
+  el("circle", { cx: 600, cy: 688, r: 46, fill: "#FFD06A", opacity: 0.35, filter: "url(#b30)" }, F);
+  [[500, 770, 60, 108, 1], [430, 778, 72, 70, 1, "bowl"], [690, 778, 50, 60, 0, "bowl"], [362, 772, 46, 92, 1], [944, 776, 72, 118, 1], [1020, 780, 52, 90, 1], [300, 782, 64, 66, 1, "bowl"]].forEach(a => jar(F, a[0], a[1], a[2], a[3], a[4], a[5]));
+  // warm motes in the lamplight
+  const M = document.getElementById("motes");
+  for (let i = 0; i < 70; i++) { const x = 220 + r() * 600, y = 220 + r() * 480; el("circle", { cx: x.toFixed(0), cy: y.toFixed(0), r: (0.8 + r() * 1.8).toFixed(1), fill: "#FFE2A8", opacity: (0.15 + r() * 0.45).toFixed(2) }, M); }
+</script>
+</body></html>

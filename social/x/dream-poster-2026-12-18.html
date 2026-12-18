@@ -1,0 +1,211 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  WFN X poster, 1080x1350 (4:5): "No More Circles" (Dec 18, 2026), for
+  tonight's Fire Prayer "Every Circle Is Broken Tonight". New scene: a
+  broken halo-track in a deep emerald night sky, its gap bursting with
+  gold fire-light and a trail of footprints turning from a closed loop
+  into a straight ascending path. Rendered with social/render-poster.js.
+-->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#03100D;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden;
+    background:linear-gradient(180deg,#021210 0%,#04231C 30%,#0A3C2C 52%,#0E4A32 66%,#082C21 82%,#030F0C 100%);}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.72);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FFE2A0; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(255,196,110,0.45); background:rgba(255,170,50,0.1); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFC247; box-shadow:0 0 12px 3px rgba(255,190,60,0.8);}
+  .copy{position:absolute; left:0; right:0; top:742px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(255,224,160,0.85);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:118px; line-height:0.96; letter-spacing:-0.035em; color:#F2FBF4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em;
+    background:linear-gradient(180deg,#FFF3C6 0%,#FFCB6B 38%,#FFA23A 72%,#E4821C 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,170,50,0.45)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:800px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(226,240,230,0.88);}
+  .sub b{color:#FFDB95; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(234,246,236,0.92); max-width:520px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8C77E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#1A1105; background:linear-gradient(180deg,#FFD488,#FF9A45); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(255,150,40,0.7);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#F2FBF4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <radialGradient id="ringGlowFar" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8CF0C8" stop-opacity="0.18"/><stop offset="1" stop-color="#8CF0C8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="burst" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF3C6" stop-opacity="0.95"/><stop offset="0.35" stop-color="#FFB64A" stop-opacity="0.55"/><stop offset="1" stop-color="#FFB64A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFE3A0" stop-opacity="0.85"/><stop offset="1" stop-color="#FFE3A0" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFB45A" stop-opacity="0.45"/><stop offset="0.45" stop-color="#1F8F63" stop-opacity="0.14"/><stop offset="1" stop-color="#1F8F63" stop-opacity="0"/></radialGradient>
+    <linearGradient id="shadow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#02100C" stop-opacity="0.95"/><stop offset="1" stop-color="#0A2A1E" stop-opacity="0"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E3A2A"/><stop offset="1" stop-color="#030F0C"/></linearGradient>
+    <linearGradient id="blanket" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6E6C8"/><stop offset="1" stop-color="#C9A877"/></linearGradient>
+    <filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="blur14"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="smoke" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="60"/><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+
+  <g id="stars"></g>
+
+  <!-- distant hills -->
+  <path d="M0 700 C140 668 260 680 380 658 C520 634 620 666 760 650 C880 636 980 660 1080 646 L1080 800 L0 800Z" fill="#06241A" opacity="0.9"/>
+  <path d="M0 740 C180 714 300 730 460 710 C620 690 760 722 900 706 C980 698 1040 704 1080 700 L1080 820 L0 820Z" fill="#0A3225"/>
+
+  <!-- shadow powers retreating from the edges -->
+  <g filter="url(#smoke)" opacity="0.9">
+    <path d="M-40 330 C80 350 170 400 250 470 C290 505 300 530 285 545 C260 530 230 518 205 526 C230 555 238 580 222 598 C195 570 160 560 130 570 C150 600 150 630 130 650 C90 610 30 600 -40 610Z" fill="url(#shadow)"/>
+    <path d="M1120 360 C1000 370 900 420 830 480 C795 512 785 536 800 550 C825 535 856 526 880 534 C856 560 850 584 866 600 C892 574 926 566 956 574 C936 602 938 630 958 650 C1000 612 1050 602 1120 610Z" fill="#010C09" opacity="0.85"/>
+  </g>
+  <g opacity="0.5"><circle cx="112" cy="440" r="3.1" fill="#FF3B2F"/><circle cx="130" cy="438" r="3.1" fill="#FF3B2F"/><circle cx="958" cy="475" r="3" fill="#FF3B2F"/><circle cx="975" cy="473" r="3" fill="#FF3B2F"/></g>
+
+  <!-- the broken ring: a closed loop shattered open, gold fire pouring through the gap -->
+  <g transform="translate(0 -6)">
+    <circle cx="540" cy="470" r="250" fill="url(#ringGlowFar)"/>
+    <!-- the unbroken track, dim, going round and round -->
+    <path d="M671.9 281.6 A230 230 0 1 1 408.1 281.6" fill="none" stroke="#6FE3B0" stroke-width="3" stroke-linecap="round" stroke-dasharray="1.5 15" opacity="0.55"/>
+    <path d="M671.9 281.6 A230 230 0 1 1 408.1 281.6" fill="none" stroke="#1FEFA8" stroke-width="10" stroke-linecap="round" stroke-dasharray="1.5 15" opacity="0.12" filter="url(#blur8)"/>
+    <!-- the break -->
+    <ellipse cx="540" cy="266" rx="150" ry="110" fill="url(#burst)" filter="url(#blur14)"/>
+    <circle cx="540" cy="266" r="30" fill="#FFF8E2"/>
+    <circle cx="540" cy="266" r="30" fill="url(#burst)"/>
+    <!-- the beam shooting up and out of the loop, off the top of the frame -->
+    <path d="M486 276 L414 -40 L666 -40 L594 276 Z" fill="url(#beam)" opacity="0.8"/>
+    <g id="motes"></g>
+  </g>
+
+  <!-- footprints circling, fading as they near the break, then straightening skyward -->
+  <g id="prints"></g>
+
+  <!-- ground -->
+  <path d="M0 735 C300 716 780 716 1080 735 L1080 1350 L0 1350Z" fill="url(#ground)"/>
+  <ellipse cx="540" cy="735" rx="460" ry="120" fill="url(#glow)"/>
+
+  <!-- the bed and the sleeper, at peace -->
+  <g transform="translate(540 700)">
+    <ellipse cx="0" cy="38" rx="230" ry="22" fill="#000" opacity="0.35" filter="url(#blur8)"/>
+    <rect x="-214" y="-104" width="14" height="136" rx="5" fill="#123427"/>
+    <rect x="-158" y="-104" width="14" height="136" rx="5" fill="#123427"/>
+    <rect x="-202" y="-92" width="46" height="70" rx="4" fill="#17422F"/>
+    <path d="M-196 -84 L-162 -84 M-196 -70 L-162 -70 M-196 -56 L-162 -56 M-196 -42 L-162 -42" stroke="#123427" stroke-width="2"/>
+    <circle cx="-207" cy="-108" r="7" fill="#1E4E38"/><circle cx="-151" cy="-108" r="7" fill="#1E4E38"/>
+    <rect x="-210" y="0" width="420" height="30" rx="8" fill="#163C2B"/>
+    <rect x="180" y="-34" width="26" height="64" rx="6" fill="#123427"/>
+    <rect x="-150" y="-26" width="335" height="30" rx="10" fill="#E9DCC4"/>
+    <path d="M-148 -30 C-150 -56 -128 -64 -96 -62 C-70 -60 -62 -48 -64 -32 C-90 -24 -125 -24 -148 -30Z" fill="#FFF8EA"/>
+    <circle cx="-98" cy="-56" r="21" fill="#6B3F2A"/>
+    <path d="M-119 -60 C-118 -78 -96 -84 -82 -74 C-88 -72 -100 -68 -108 -60Z" fill="#2A1710"/>
+    <path d="M-92 -54 C-88 -51 -84 -51 -81 -54" stroke="#2A1710" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M-84 -40 C-60 -70 10 -78 70 -62 C120 -50 160 -46 188 -40 L190 2 L-86 2Z" fill="url(#blanket)"/>
+    <path d="M-60 -50 C0 -66 60 -60 120 -46" stroke="#B48E5C" stroke-width="2" fill="none" opacity="0.6"/>
+    <path d="M-84 -40 L-86 2" stroke="#B48E5C" stroke-width="3"/>
+    <g transform="translate(-260 -6)">
+      <rect x="-28" y="0" width="56" height="38" rx="3" fill="#102A20"/>
+      <rect x="-24" y="-12" width="48" height="12" rx="2" fill="#2F6B4A"/>
+      <rect x="-24" y="-12" width="48" height="2.5" fill="#E8C77E"/>
+      <rect x="-1.2" y="-10" width="2.4" height="7" fill="#E8C77E"/>
+      <rect x="-3.5" y="-8" width="7" height="2.2" fill="#E8C77E"/>
+    </g>
+    <!-- a broken shackle lying spent at the foot of the bed -->
+    <g transform="translate(150 24)" opacity="0.85">
+      <path d="M-18 0 a10 10 0 1 1 0.1 0" fill="none" stroke="#7A8A80" stroke-width="5"/>
+      <path d="M8 -2 a10 10 0 1 1 0.1 0" fill="none" stroke="#7A8A80" stroke-width="5" transform="translate(14 10) rotate(18)"/>
+      <path d="M-4 -6 L6 2" stroke="#D9E6DC" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <g font-family="Fraunces, serif" font-style="italic" fill="#CFF5DE" opacity="0.8">
+      <text x="-70" y="-98" font-size="22">z</text><text x="-50" y="-122" font-size="28">z</text><text x="-24" y="-152" font-size="34">z</text>
+    </g>
+  </g>
+</svg>
+
+<div class="top">
+  <div class="lock">
+    <svg viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#g)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#g)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#g)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#g)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg>
+    <div class="rule"></div>
+    <div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div>
+  </div>
+  <div class="chip"><i></i>Fire Prayer · Tonight</div>
+</div>
+
+<div class="copy">
+  <div class="kicker">Before the same road repeats tonight</div>
+  <h1>No more circles.<em>Only forward.</em></h1>
+  <p class="sub">Every loop assigned to bring you back to where you started breaks open tonight &mdash; <b>you run, and this time you arrive.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;They shall run, and not be weary.&rdquo;<span>Isaiah 40:31</span></div>
+  <div class="btn"><span class="l1">Pray it before bed &rarr;</span><span class="l2">wfnglobal.org/dreams</span></div>
+</div>
+</div>
+<script>
+  let s = 29; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 150; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const y = r() * 620;
+    c.setAttribute("cx", r() * 1080); c.setAttribute("cy", y);
+    c.setAttribute("r", (r() * 1.3 + 0.3).toFixed(2));
+    c.setAttribute("fill", r() > 0.82 ? "#FFE4B5" : "#D7F5E4");
+    c.setAttribute("opacity", (0.2 + r() * 0.65 * (1 - y / 800)).toFixed(2));
+    stars.appendChild(c);
+  }
+
+  // footprint pairs circling the ring, fading as they approach the break (gap spans ~305deg..395deg == -55..35)
+  const prints = document.getElementById("prints");
+  const cx = 540, cy = 464, rad = 230;
+  const steps = 22;
+  for (let i = 0; i < steps; i++) {
+    // place around the long arc only (35deg to 325deg going clockwise the long way)
+    const t = 35 + (290 * i) / (steps - 1); // degrees, 35..325
+    const rad0 = (t * Math.PI) / 180;
+    const x = cx + Math.sin(rad0) * rad, y = cy - Math.cos(rad0) * rad;
+    // fade near both ends of the arc (near the break on either side)
+    const edge = Math.min(t - 35, 325 - t);
+    const fade = Math.max(0.08, Math.min(1, edge / 55));
+    const rot = t + 90;
+    const gfoot = document.createElementNS(NS, "g");
+    gfoot.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(1)})`);
+    gfoot.setAttribute("opacity", fade.toFixed(2));
+    const e1 = document.createElementNS(NS, "ellipse");
+    e1.setAttribute("cx", "-5"); e1.setAttribute("cy", "0"); e1.setAttribute("rx", "3.4"); e1.setAttribute("ry", "6.4");
+    e1.setAttribute("fill", "#BFF3D8");
+    const e2 = document.createElementNS(NS, "ellipse");
+    e2.setAttribute("cx", "5"); e2.setAttribute("cy", "4"); e2.setAttribute("rx", "3.4"); e2.setAttribute("ry", "6.4");
+    e2.setAttribute("fill", "#BFF3D8");
+    gfoot.appendChild(e1); gfoot.appendChild(e2);
+    prints.appendChild(gfoot);
+  }
+
+  // motes of light trailing up and out through the break, beyond the loop
+  const motes = document.getElementById("motes");
+  for (let i = 0; i < 26; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const t = r();
+    c.setAttribute("cx", (540 + (r() - 0.5) * 220 * (1 - t)).toFixed(1));
+    c.setAttribute("cy", (266 - t * 300).toFixed(1));
+    c.setAttribute("r", (r() * 2.4 + 0.6).toFixed(2));
+    c.setAttribute("fill", r() > 0.5 ? "#FFE3A0" : "#FFF6D6");
+    c.setAttribute("opacity", (0.35 + r() * 0.55).toFixed(2));
+    motes.appendChild(c);
+  }
+</script>
+</body></html>

@@ -1231,6 +1231,54 @@ text also in `social/samples/x-growth-daily-2026-12.md`.
 | 15 | Living abroad: Everyone back home is together tonight, you're doing the math on a flight you can't take | Exodus 2:22 |
 | 16 | Exams/applications: You've refreshed the portal more times than you've prayed about it today | Daniel 1:17 |
 
+## December 18, 2026
+
+16 posts today (3 anchors + 13 more), a Friday, one week before Christmas (today's sermon is
+Romans 12:1-2, Be Ye Transformed; yesterday's sermon used 2 Kings 4:2-3 and yesterday's study
+used Luke 15:8-10/Genesis 1:27/1 Peter 1:18-19), continuing the Dec 13 declarative-voice
+default (scene → KJV verse → short prayer/encouragement in the reader's own voice or straight
+to the Lord → one-tap invitation only where it comes naturally, pure-shoulder posts exempt per
+the Dec 16 correction) and the daily volume standard ("I insisted on at least 10 content posts
+a day") with a genuine spread across rest, celebration, acknowledgement of Jesus, loneliness,
+exhaustion (pure shoulder, no CTA), sadness/grief, divorce/heartbreak, sickness, promotion/
+work, family/children, marriage, singleness, friendship, money/provision, fear/anxiety and
+waiting on God — sixteen distinct categories, none repeating back to back, deliberately fresh
+scenes and openings even where a category (sickness, promotion, marriage, grief, divorce) ran
+on recent days, and nothing echoing today's or yesterday's sermon/study verses (Romans 12:1-2,
+2 Kings 4:2-3, Luke 15:8-10, Genesis 1:27, 1 Peter 1:18-19) or opening lines already logged
+(e.g. "rehearsed how you'll say it," "trained the person who got the role," "the account is
+lower than the list," "the same prayer, the same silence"). Every verse below was checked with
+`grep -rlIF` against app/, social/ and library/ (articles/ included; -I to skip the large
+binary poster assets under social/) and had zero real hits in published content; five
+first-choice verses were rejected and swapped after turning up already published or already
+logged (Isaiah 42:3, Psalm 30:5, Ruth 4:15, Genesis 26:12, 2 Chronicles 20:15 — the last one is
+today's own Command-the-Morning verse). Proverbs 24:3 and James 5:7 each had one incidental hit
+inside `app/data/bible-dictionary.json` — a false-positive substring ("24:31") and a
+cross-reference list entry ("Matt. 24:3... James 5:7, 8") respectively, not published Scripture
+content — so both are treated as unused, consistent with the Easton's-dictionary precedent set
+Dec 8 and Dec 11. Live KJV wording verification was not attempted in this unattended run; all
+sixteen cited verses are standard, well-attested KJV text, the same fallback used on prior
+scheduled runs. Full post text also in `social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic, with opening line | Verse |
+| --- | --- | --- |
+| Morning | Rest: One week until Christmas and your list grew again overnight | Matthew 11:29 |
+| Midday | Celebration: Somebody's offer letter came through today | Psalm 92:4 |
+| Evening | Acknowledgement of Jesus: Seven days from now, the whole world pauses for a baby born in the dark | Isaiah 7:14 |
+| 1 | Loneliness: You scrolled through every name in your phone tonight and still didn't call anyone | John 6:37 |
+| 2 | Exhaustion (pure shoulder): You haven't cried, you haven't snapped, you've just kept going | Isaiah 57:15 |
+| 3 | Sadness/grief: You laughed for real today, then felt guilty for forgetting | Isaiah 51:11 |
+| 4 | Divorce/heartbreak: The papers are signed, the ring's in a drawer, you still flinch at his name | Isaiah 54:10 |
+| 5 | Sickness: The results came back and the doctor said "manage" instead of "cure" | Numbers 21:8 |
+| 6 | Promotion/work: You hit every number on the scorecard and the promotion went to someone else | Genesis 41:41 |
+| 7 | Family/children: Your son called tonight just to talk | Genesis 18:19 |
+| 8 | Marriage: You two haven't agreed on one thing about Christmas this year | Proverbs 24:3 |
+| 9 | Singleness: Everyone in the family group chat is asking when it's your turn | Proverbs 19:14 |
+| 10 | Friendship: You've been the one everyone leans on all year | Proverbs 27:10 |
+| 11 | Money/provision: You said yes to one more gift even though the account already said no | 1 Chronicles 29:12 |
+| 12 | Fear/anxiety: Your hands were shaking before you even opened the email | Mark 4:40 |
+| 13 | Waiting on God: It's been two years since you first asked | James 5:7 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
 is Oladapo's approved style — one or two short lines naming what the reader is living or

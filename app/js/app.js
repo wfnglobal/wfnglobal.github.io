@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory, even as by the Spirit of the Lord.", ref: "2 Corinthians 3:18" },
     { text: "I am the LORD thy God, which brought thee out of the land of Egypt: open thy mouth wide, and I will fill it.", ref: "Psalm 81:10" },
     { text: "And of Benjamin he said, The beloved of the LORD shall dwell in safety by him; and the LORD shall cover him all the day long, and he shall dwell between his shoulders.", ref: "Deuteronomy 33:12" },
     { text: "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.", ref: "Isaiah 26:3" },
@@ -121,21 +122,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that the creditor will not take what You have given me!",
-      "My house is not empty, for there is oil in the house!",
-      "What I have is small, but the God I serve is not!",
+      "Father, I declare today that I will not be squeezed into the shape of this world!",
+      "I present my body to You as a living sacrifice, holy and acceptable!",
+      "Your mercy reached me before Your command did!",
       "",
-      "I will not borrow a few; I make room for more than enough!",
-      "I bring every empty vessel, and You fill every one!",
-      "I shut the door, I pour in faith, and the oil keeps flowing!",
+      "My mind is being renewed, and my life is being transformed!",
+      "Every thought that exalts itself against the knowledge of God is cast down!",
+      "Every old pattern, every inherited fear and every lie I rehearsed loses its grip today!",
       "",
-      "I open my mouth wide, and the LORD my God fills it!",
-      "My God supplies all my need according to His riches in glory by Christ Jesus!",
-      "My debt is paid, and my house lives on the rest!",
+      "I behold the glory of the Lord, and I am changed from glory to glory!",
+      "I am not who my past said I was; I am who the Spirit is making me!",
+      "I will prove that Your will for me is good, and acceptable, and perfect!",
       "",
-      "Save this. Speak it over your house today. The oil only stops when the vessels run out! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. The world can press you, but only God can change you! In Jesus' mighty name, amen!"
     ],
-    ref: "2 Kings 4:2-7; Psalm 81:10"
+    ref: "Romans 12:1-2; 2 Corinthians 3:18"
   };
 
 
@@ -210,6 +211,7 @@
 
 
   const SERMONS = [
+    { slug: "be-ye-transformed", title: "Be Ye Transformed", ref: "Romans 12:1-2", date: "December 18, 2026", excerpt: "Before Paul gave one command in Romans, he spent eleven chapters on mercy. Then he wrote: be not conformed to this world, but be ye transformed by the renewing of your mind. The world presses you into its mould from the outside. God changes you from the inside, with the same word used when Jesus was transfigured. You were never meant to fit the mould. You were meant to be changed." },
     { slug: "borrow-not-a-few", title: "Borrow Not a Few", ref: "2 Kings 4:2-3", date: "December 17, 2026", excerpt: "A prophet's widow had a creditor at the door and two sons about to be taken as slaves. All she had left was one pot of oil. Elisha told her to borrow empty vessels from every neighbour, borrow not a few, shut the door and pour. The oil kept flowing until there was not a vessel more. Heaven never ran out. She ran out of room." },
     { slug: "upon-his-shoulder", title: "Upon His Shoulder", ref: "Isaiah 9:6-7", date: "December 16, 2026", excerpt: "Galilee was the first region Assyria crushed, a people walking in darkness with a yoke on their shoulder. Then Isaiah saw a child born and a son given, and wrote: the government shall be upon his shoulder. The weight moved. Whatever you have carried alone this year was always meant to rest on the Wonderful Counsellor, the mighty God, the Prince of Peace." },
     { slug: "sufficient-unto-the-day", title: "Sufficient Unto the Day", ref: "Matthew 6:33-34", date: "December 15, 2026", excerpt: "Jesus looked at a crowd worried about bread, clothes and tomorrow, and told them to look at the birds. Then He drew a line around the day: Take no thought for the morrow. Sufficient unto the day is the evil thereof. Worry borrows tomorrow's trouble and spends today's strength on it. Seek Him first, and carry only what today hands you." },

@@ -144,7 +144,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for the oil that kept flowing today long after I expected my one small pot to run dry, proof that what You pour through me is measured by how wide I open, not by how little I started with. Tonight I hand You the fear that what remains in my hand will not stretch through what tomorrow asks of it, the old habit of borrowing only a few vessels because I never believed You for more, and the shame of a door I left cracked open to yesterday's lack instead of shutting it in faith — You are able enough to settle all three before I sleep. Let me wake tomorrow with my mouth open wide and my vessels still set out, certain the oil only stops when I stop making room for it.",
+    text: "Father, thank You for the mercy that kept meeting me today before any command ever reached me, the same mercy Paul leaned on when he begged the church to offer their bodies as a living sacrifice. Tonight I hand You every place I let this world press me into its mould instead of trusting You to change me from the inside, the old habit of measuring myself by how well I fit in rather than how much I am being renewed, and the quiet fear that real transformation is too slow to matter — You are able enough to settle all three before I sleep. Let me wake tomorrow with my mind being renewed again, beholding Your glory with open face and changed a little further from glory to glory.",
     amen: "In Jesus' name, amen."
   };
 

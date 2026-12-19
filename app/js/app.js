@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.", ref: "Psalm 4:8" },
     { text: "But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory, even as by the Spirit of the Lord.", ref: "2 Corinthians 3:18" },
     { text: "I am the LORD thy God, which brought thee out of the land of Egypt: open thy mouth wide, and I will fill it.", ref: "Psalm 81:10" },
     { text: "And of Benjamin he said, The beloved of the LORD shall dwell in safety by him; and the LORD shall cover him all the day long, and he shall dwell between his shoulders.", ref: "Deuteronomy 33:12" },
@@ -122,21 +123,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I will not be squeezed into the shape of this world!",
-      "I present my body to You as a living sacrifice, holy and acceptable!",
-      "Your mercy reached me before Your command did!",
+      "Father, I declare today that my help comes from the LORD, which made heaven and earth!",
+      "I lift up my eyes past every hill, every helper and every handout, to You!",
+      "I will not ask the hills for what only heaven can give!",
       "",
-      "My mind is being renewed, and my life is being transformed!",
-      "Every thought that exalts itself against the knowledge of God is cast down!",
-      "Every old pattern, every inherited fear and every lie I rehearsed loses its grip today!",
+      "My foot shall not be moved; I will not slip, I will not stumble, I will not fall!",
+      "The One who keeps me does not slumber, and He does not sleep!",
+      "Every plan made against me in the dark is seen by the eyes that never close!",
       "",
-      "I behold the glory of the Lord, and I am changed from glory to glory!",
-      "I am not who my past said I was; I am who the Spirit is making me!",
-      "I will prove that Your will for me is good, and acceptable, and perfect!",
+      "I will both lay me down in peace and sleep, for You alone make me dwell in safety!",
+      "I am not the night watchman of my own life; the LORD is my keeper!",
+      "I wake up sustained, I go out preserved, and I come home protected!",
       "",
-      "Save this. Speak it over your house today. The world can press you, but only God can change you! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. The hills cannot help you, but the God who made them never sleeps! In Jesus' mighty name, amen!"
     ],
-    ref: "Romans 12:1-2; 2 Corinthians 3:18"
+    ref: "Psalm 121:1-3; Psalm 4:8"
   };
 
 
@@ -211,6 +212,7 @@
 
 
   const SERMONS = [
+    { slug: "from-whence-cometh-my-help", title: "From Whence Cometh My Help", ref: "Psalm 121:1-3", date: "December 19, 2026", excerpt: "The pilgrims sang it on the road up to Jerusalem, staring at hills where robbers hid and false gods had their altars. Where does my help come from? Not from the hills. From the LORD who made them. He will not let your foot slip, and the One who keeps you never dozes off. Somebody has to stay awake over your life tonight. It doesn't have to be you." },
     { slug: "be-ye-transformed", title: "Be Ye Transformed", ref: "Romans 12:1-2", date: "December 18, 2026", excerpt: "Before Paul gave one command in Romans, he spent eleven chapters on mercy. Then he wrote: be not conformed to this world, but be ye transformed by the renewing of your mind. The world presses you into its mould from the outside. God changes you from the inside, with the same word used when Jesus was transfigured. You were never meant to fit the mould. You were meant to be changed." },
     { slug: "borrow-not-a-few", title: "Borrow Not a Few", ref: "2 Kings 4:2-3", date: "December 17, 2026", excerpt: "A prophet's widow had a creditor at the door and two sons about to be taken as slaves. All she had left was one pot of oil. Elisha told her to borrow empty vessels from every neighbour, borrow not a few, shut the door and pour. The oil kept flowing until there was not a vessel more. Heaven never ran out. She ran out of room." },
     { slug: "upon-his-shoulder", title: "Upon His Shoulder", ref: "Isaiah 9:6-7", date: "December 16, 2026", excerpt: "Galilee was the first region Assyria crushed, a people walking in darkness with a yoke on their shoulder. Then Isaiah saw a child born and a son given, and wrote: the government shall be upon his shoulder. The weight moved. Whatever you have carried alone this year was always meant to rest on the Wonderful Counsellor, the mighty God, the Prince of Peace." },

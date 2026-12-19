@@ -3089,3 +3089,171 @@ Lord, grow what I'm waiting on, even in the dark. I'm not giving up on the seed 
 
 Reply if you're still watering a seed nobody else can see yet.
 ```
+
+## December 19
+
+### Morning: Waiting on God — Six days to Christmas and the January prayer hasn't moved
+
+```
+Six days to Christmas, and the thing you asked God for in January is still exactly where it was in January.
+
+"Lead me in thy truth, and teach me: for thou art the God of my salvation; on thee do I wait all the day." — Psalm 25:5
+
+Lord, teach me to wait without growing bitter. You haven't forgotten what I asked. I'm not waiting on silence — I'm waiting on You.
+```
+
+### Midday: Celebration — Somebody's getting good news today and hasn't told anyone yet
+
+```
+Somebody's getting good news today and hasn't told anyone yet because they're still shaking from the shock of it.
+
+"Make a joyful noise unto the LORD, all the earth: make a loud noise, and rejoice, and sing praise." — Psalm 98:4
+
+If this is you — stop holding it in. Let it be loud. He did this, and He's not embarrassed to be thanked out loud for it.
+
+Tell someone today, even if it feels like bragging.
+```
+
+### Evening: Acknowledgement of Jesus — What the world is actually singing about in six days
+
+```
+In six days the whole world will sing about a baby. What they're actually singing about is God putting on skin.
+
+"God was manifest in the flesh, justified in the Spirit, seen of angels, preached unto the Gentiles, believed on in the world, received up into glory." — 1 Timothy 3:16
+
+Jesus, You didn't visit us. You became one of us. Tonight I remember why that still matters.
+```
+
+### 1. Loneliness: Everyone you'd normally call is busy with their own people tonight
+
+```
+Everyone you'd normally call is busy with their own people tonight.
+
+"At my first answer no man stood with me, but all men forsook me: I pray God that it may not be laid to their charge." — 2 Timothy 4:16
+
+Paul said that from a cell, and he still wasn't alone. Lord, be loud in the quiet tonight.
+
+Reply if tonight's one of those nights.
+```
+
+### 2. Exhaustion (pure shoulder): You've been fine in front of everyone today
+
+```
+You've been fine in front of everyone today. You haven't been fine.
+
+"In the day of my trouble I sought the Lord: my sore ran in the night, and ceased not: my soul refused to be comforted." — Psalm 77:2
+
+Even a man who wrote psalms had nights his soul just wouldn't be comforted. You don't have to perform okay for me. Rest tonight. That's enough.
+```
+
+### 3. Sadness/grief: There's a name you still say like it's a bruise you keep pressing
+
+```
+There's a name you still say like it's a bruise you keep pressing.
+
+"O my son Absalom, my son, my son Absalom! would God I had died for thee, O Absalom, my son, my son!" — 2 Samuel 18:33
+
+A king said that out loud in front of his whole army, and nobody told him to get over it. Grieve as loud as you need to. God isn't rushing you.
+```
+
+### 4. Divorce/heartbreak: The decree said it ended, not what to do with what you still feel
+
+```
+The decree said it ended. It didn't say what to do with everything you still feel.
+
+"For the LORD hath called thee as a woman forsaken and grieved in spirit, and a wife of youth, when thou wast refused, saith thy God." — Isaiah 54:6
+
+He's not just describing your pain — He's naming Himself the one who comes looking for you in it. Lord, meet me exactly where the papers left me.
+```
+
+### 5. Sickness: You've read the results more times than the doctor has
+
+```
+You've read the results more times than the doctor has.
+
+"Behold, for peace I had great bitterness: but thou hast in love to my soul delivered it from the pit of corruption: for thou hast cast all my sins behind thy back." — Isaiah 38:17
+
+Hezekiah got fifteen more years and a testimony out of the worst news of his life. Lord, let this end in a testimony too. Keep seeing your doctor, and keep praying.
+```
+
+### 6. Promotion/work: Someone with half your experience got the title you prayed for
+
+```
+You've watched someone with half your experience get the title you've been praying for.
+
+"He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes, and to make them inherit the throne of glory." — 1 Samuel 2:8
+
+He's not impressed by whoever got picked first. He's the one doing the picking. Lord, my seat isn't missing — it's Yours to give, and You haven't forgotten the address.
+```
+
+### 7. Family/children: You pray over them before they're even awake to know it
+
+```
+You pray over them before they're even awake to know it.
+
+"I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions." — Joel 2:28
+
+What you're planting on your knees tonight, they'll be living out loud one day. Lord, pour out on every child in this house, the ones here and the ones still prayed for.
+```
+
+### 8. Marriage: Nobody claps for love that just quietly keeps showing up
+
+```
+Nobody claps for the kind of love that just quietly keeps showing up, year after ordinary year.
+
+"And Isaac brought her into his mother Sarah's tent, and took Rebekah, and she became his wife; and he loved her: and Isaac was comforted after his mother's death." — Genesis 24:67
+
+Sometimes love isn't the fireworks, it's the comfort. Lord, let my marriage keep being the place where we comfort each other, long after the wedding day.
+```
+
+### 9. Singleness: Everyone keeps asking when it's finally your turn
+
+```
+Everyone keeps asking when it's finally your turn, like this season is just a waiting room.
+
+"The unmarried woman careth for the things of the Lord, that she may be holy both in body and in spirit." — 1 Corinthians 7:34
+
+This isn't the waiting room. It's the room. Lord, let me actually live here instead of just passing through it.
+```
+
+### 10. Friendship: She didn't ask what you needed, she just showed up with it
+
+```
+She didn't ask what you needed. She just showed up with it.
+
+"The Lord give mercy unto the house of Onesiphorus; for he oft refreshed me, and was not ashamed of my chain." — 2 Timothy 1:16
+
+Paul prayed a whole blessing over the one friend who wasn't embarrassed to be seen with him at his lowest. Lord, bless the ones who keep showing up for me.
+
+Tag the friend who's never been ashamed of your hard season.
+```
+
+### 11. Money/provision: You did the math three times before you believed the number
+
+```
+You did the math three times before you believed the number.
+
+"Every man also to whom God hath given riches and wealth, and hath given him power to eat thereof, and to take his portion, and to rejoice in his labour; this is the gift of God." — Ecclesiastes 5:19
+
+Even what's small enough to count is still a gift, not an accident. Lord, teach me to rejoice in what You've already given me while I'm still praying for more.
+```
+
+### 12. Fear/anxiety: Your thumb hovered over that notification for a full minute
+
+```
+Your thumb hovered over that notification for a full minute before you opened it.
+
+"Fear ye not, neither be afraid: have not I told thee from that time, and have declared it? ye are even my witnesses. Is there a God beside me? yea, there is no God; I know not any." — Isaiah 44:8
+
+He already knew what was in it before you did. Lord, let me open it with You instead of without You.
+```
+
+### 13. Living abroad: You've explained twice this month why you can't just "pop home"
+
+```
+You've explained twice this month why you can't just "pop home" for Christmas.
+
+"Dearly beloved, I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul." — 1 Peter 2:11
+
+Even the Bible calls this life a pilgrimage, not a punishment. Lord, make this far place feel like home until the real one calls me back.
+```

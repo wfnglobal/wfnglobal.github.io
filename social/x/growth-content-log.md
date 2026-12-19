@@ -1279,6 +1279,49 @@ scheduled runs. Full post text also in `social/samples/x-growth-daily-2026-12.md
 | 12 | Fear/anxiety: Your hands were shaking before you even opened the email | Mark 4:40 |
 | 13 | Waiting on God: It's been two years since you first asked | James 5:7 |
 
+## December 19, 2026
+
+16 posts today (3 anchors + 13 more), a Friday, six days to Christmas (today's sermon is Psalm
+121:1-3, From Whence Cometh My Help; yesterday's sermon used Romans 12:1-2 and yesterday's
+study used Luke 2:8-20/Micah 5:2/1 Corinthians 1:26-29), continuing the Dec 13 declarative-voice
+default (scene → KJV verse → short prayer/encouragement in the reader's own voice or straight to
+the Lord → one-tap invitation only where it comes naturally, pure-shoulder posts exempt per the
+Dec 16 correction) and the daily volume standard ("I insisted on at least 10 content posts a
+day") with a genuine spread across waiting on God, celebration, acknowledgement of Jesus,
+loneliness, exhaustion (pure shoulder, no CTA), sadness/grief, divorce/heartbreak, sickness,
+promotion/work, family/children, marriage, singleness, friendship, money/provision, fear/anxiety
+and living abroad — sixteen distinct categories, none repeating back to back, and nothing
+echoing today's or yesterday's sermon/study verses (Psalm 121:1-3, Romans 12:1-2, Luke 2:8-20,
+Micah 5:2, 1 Corinthians 1:26-29), today's Command-the-Morning (1 Chronicles 4:10, Isaiah 54:2)
+or tonight's Fire Prayer (2 Kings 6:17). Every verse below was checked with `grep -rIF` against
+app/, social/, articles/ and library/ and had zero real hits in published content; four
+first-choice verses were rejected and swapped after turning up already published (Colossians
+2:9, Jeremiah 3:14, 1 Thessalonians 5:11) or too close to an already-published verse in the same
+chapter (Ruth 3:1, adjacent to the already-published Ruth 3:18, Finished This Day). Live KJV
+wording verification was attempted via web search for the longer and less common verses, but the
+tool returned only reference-page links rather than quotable verse text, so all sixteen cited
+verses are confirmed instead from well-established standard KJV text, the same fallback used on
+prior scheduled runs. Full post text also in `social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic, with opening line | Verse |
+| --- | --- | --- |
+| Morning | Waiting on God: Six days to Christmas and the January prayer hasn't moved | Psalm 25:5 |
+| Midday | Celebration: Somebody's getting good news today and hasn't told anyone yet | Psalm 98:4 |
+| Evening | Acknowledgement of Jesus: What the world is actually singing about in six days | 1 Timothy 3:16 |
+| 1 | Loneliness: Everyone you'd normally call is busy with their own people tonight | 2 Timothy 4:16 |
+| 2 | Exhaustion (pure shoulder, no CTA): You've been fine in front of everyone today | Psalm 77:2 |
+| 3 | Sadness/grief: There's a name you still say like it's a bruise you keep pressing | 2 Samuel 18:33 |
+| 4 | Divorce/heartbreak: The decree said it ended, not what to do with what you still feel | Isaiah 54:6 |
+| 5 | Sickness: You've read the results more times than the doctor has | Isaiah 38:17 |
+| 6 | Promotion/work: Someone with half your experience got the title you prayed for | 1 Samuel 2:8 |
+| 7 | Family/children: You pray over them before they're even awake to know it | Joel 2:28 |
+| 8 | Marriage: Nobody claps for love that just quietly keeps showing up | Genesis 24:67 |
+| 9 | Singleness: Everyone keeps asking when it's finally your turn | 1 Corinthians 7:34 |
+| 10 | Friendship: She didn't ask what you needed, she just showed up with it | 2 Timothy 1:16 |
+| 11 | Money/provision: You did the math three times before you believed the number | Ecclesiastes 5:19 |
+| 12 | Fear/anxiety: Your thumb hovered over that notification for a full minute | Isaiah 44:8 |
+| 13 | Living abroad: You've explained twice this month why you can't just "pop home" | 1 Peter 2:11 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
 is Oladapo's approved style — one or two short lines naming what the reader is living or

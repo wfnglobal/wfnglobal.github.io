@@ -20,7 +20,7 @@ window.WFN_STORY = {
       "volume": "still-speaking",
       "number": 5,
       "title": "The Land of the Philistines",
-      "date": "December 17, 2026",
+      "date": "December 19, 2026",
       "mirror": "1 Samuel 27–28:2",
       "excerpt": "The worst advice you will ever take will arrive in your own voice, at about eleven at night, sounding perfectly reasonable.",
       "story": [

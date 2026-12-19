@@ -1,5 +1,14 @@
 [
   {
+    "id": "study-the-scarlet-line",
+    "date": "2026-12-19",
+    "title": "The Scarlet Line",
+    "description": "A short film on Joshua 2: a lit window in the night wall of Jericho with a scarlet cord hanging from its sill. The wall cracks and falls on either side, and Rahab's window stands as a crimson and gold dawn breaks behind it.",
+    "style": "film",
+    "videoUrl": "/social/posts/study-the-scarlet-line.mp4",
+    "posterUrl": "/social/posts/study-the-scarlet-line.cover.jpg"
+  },
+  {
     "id": "reel-2026-12-13",
     "date": "2026-12-13",
     "title": "He Made It Again",

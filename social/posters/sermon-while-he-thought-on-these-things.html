@@ -1,0 +1,156 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN sermon poster - While He Thought on These Things (Matthew 1:19-21), Dec 20, 2026 -->
+<style>
+  
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#140A12;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#140A12;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,190,150,0), rgba(240,190,150,0.85), rgba(240,190,150,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#FBF2EA;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(236,214,200,0.82);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FBF2EA; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,150,0.55); background:rgba(30,14,24,0.62); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFF8E6; box-shadow:0 0 12px 3px #FFB98A;}
+  .copy{position:absolute; left:0; right:0; top:846px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#F3BE6A;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:88px; line-height:0.98; letter-spacing:-0.035em; color:#FBF2EA; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(95deg,#FFE7A3 0%,#F2C46B 28%,#FFB98A 64%,#7FE3D8 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(240,190,150,0.35)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:850px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(238,220,210,0.92); text-wrap:balance;}
+  .sub b{white-space:nowrap; color:#FFD9A0; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,190,150,0.08); border:1px solid rgba(240,190,150,0.3); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(250,238,230,0.95); max-width:560px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F3BE6A;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#2A1220; background:linear-gradient(180deg,#FFF7E0,#F3BE6A); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(240,190,150,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF2EA;}
+</style>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E0E1C"/><stop offset="0.55" stop-color="#2E1626"/><stop offset="1" stop-color="#140A12"/></linearGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B0A22"/><stop offset="1" stop-color="#2A1B44"/></linearGradient>
+    <linearGradient id="shaft" x1="0.75" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#FFF4D6" stop-opacity="0.85"/><stop offset="0.5" stop-color="#FFC98A" stop-opacity="0.42"/><stop offset="1" stop-color="#F08A6E" stop-opacity="0.05"/></linearGradient>
+    <radialGradient id="pool" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE2A8" stop-opacity="0.75"/><stop offset="0.5" stop-color="#F3A26E" stop-opacity="0.25"/><stop offset="1" stop-color="#F3A26E" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glory" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFBEA"/><stop offset="0.3" stop-color="#FFE3A0" stop-opacity="0.8"/><stop offset="1" stop-color="#F3A26E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A1C2A"/><stop offset="1" stop-color="#140A12"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140A12" stop-opacity="0"/><stop offset="1" stop-color="#140A12"/></linearGradient>
+    <filter id="b3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="b30" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#wall)"/>
+  <g id="stones"></g>
+  <!-- arched window, upper right -->
+  <path d="M700 470 L700 270 C700 200 750 160 800 160 C850 160 900 200 900 270 L900 470Z" fill="url(#night)"/>
+  <g id="stars"></g>
+  <circle cx="800" cy="250" r="150" fill="url(#glory)" opacity="0.9"/>
+  <circle cx="800" cy="250" r="34" fill="#FFFBEA" filter="url(#b8)"/>
+  <path d="M700 470 L700 270 C700 200 750 160 800 160 C850 160 900 200 900 270 L900 470" fill="none" stroke="#5A3240" stroke-width="16"/>
+  <path d="M690 478 L910 478" stroke="#6A3A48" stroke-width="14" stroke-linecap="round"/>
+  <!-- light shaft pouring into the room -->
+  <!-- carpenter's tools on the wall, upper left -->
+  <g id="tools"></g>
+  <!-- floor -->
+  <path d="M0 640 L1080 640 L1080 860 L0 860Z" fill="url(#floor)"/>
+  <path d="M0 640 L1080 640" stroke="#5A2E3E" stroke-width="2" opacity="0.7"/>
+  <ellipse cx="390" cy="720" rx="330" ry="70" fill="url(#pool)"/>
+  <path d="M712 250 L888 250 L660 748 L130 748Z" fill="url(#shaft)" opacity="0.7"/>
+  <path d="M770 250 L830 250 L520 748 L330 748Z" fill="#FFF2D0" opacity="0.16" filter="url(#b8)"/>
+  <circle cx="800" cy="250" r="120" fill="url(#glory)" opacity="0.85"/>
+  <circle cx="800" cy="250" r="30" fill="#FFFBEA" filter="url(#b8)"/>
+  <g id="motes"></g>
+  <g id="man"></g>
+  <g id="lamp"></g>
+  <rect x="0" y="770" width="1080" height="80" fill="url(#fade)"/><rect x="0" y="848" width="1080" height="502" fill="#140A12"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.4)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Today's Sermon</div>
+</div>
+<div class="copy">
+  <div class="kicker">Matthew 1:19-21 &middot; When the Plan Breaks</div>
+  <h1>Before you walk away,<em>let God speak.</em></h1>
+  <p class="sub">Joseph&rsquo;s plan was decent. God&rsquo;s plan was a Saviour, <b>and it came while he was still overthinking.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream&hellip;&rdquo;<span>Matthew 1:20</span></div>
+  <div class="btn"><span class="l1">Read the sermon &rarr;</span><span class="l2">wfnglobal.org</span></div>
+</div>
+</div>
+<script>
+  let s = 1192021; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  // stone blocks in the wall
+  const SB = document.getElementById("stones");
+  for (let row = 0; row < 12; row++) { const y = 20 + row * 52; const off = row % 2 ? 0 : 60;
+    for (let x = -off; x < 1080; x += 120) { if (x > 670 && x < 920 && y > 140 && y < 490) continue;
+      el("rect", { x: x + 3, y: y + 3, width: 114, height: 46, rx: 6, fill: "none", stroke: "#4A2638", "stroke-width": 1.4, opacity: (0.35 + r() * 0.35).toFixed(2) }, SB); } }
+  // stars in the window
+  const SG = document.getElementById("stars");
+  for (let i = 0; i < 26; i++) { const x = 712 + r() * 176, y = 180 + r() * 280; if (Math.hypot(x - 800, y - 250) < 70) continue;
+    el("circle", { cx: x.toFixed(0), cy: y.toFixed(0), r: (0.6 + r() * 1.4).toFixed(1), fill: "#FFF0D6", opacity: (0.4 + r() * 0.5).toFixed(2) }, SG); }
+  // motes of light in the shaft
+  const M = document.getElementById("motes");
+  for (let i = 0; i < 110; i++) { const t = r(); const y = 290 + t * 450; const left = 706 - t * 576, right = 898 - t * 238; const x = left + r() * (right - left);
+    el("circle", { cx: x.toFixed(0), cy: y.toFixed(0), r: (0.7 + r() * 1.8).toFixed(1), fill: r() < 0.6 ? "#FFEBC2" : "#FFC4A0", opacity: (0.25 + r() * 0.55).toFixed(2) }, M); }
+  // tools: peg rail, saw, mallet, square, chisel
+  const T = document.getElementById("tools");
+  el("rect", { x: 90, y: 236, width: 470, height: 12, rx: 4, fill: "#5A3240" }, T);
+  [140, 270, 390, 500].forEach(x => el("circle", { cx: x, cy: 242, r: 6, fill: "#8A5A4A" }, T));
+  // saw
+  el("path", { d: "M128 250 L128 270 L150 270 L150 250Z", fill: "#7A4A3A" }, T);
+  el("path", { d: "M118 270 L160 270 L176 420 L104 420Z", fill: "#9A8A88", opacity: 0.75 }, T);
+  let teeth = "M104 420"; for (let i = 0; i < 12; i++) teeth += ` L${110 + i * 6} 428 L${116 + i * 6} 420`; el("path", { d: teeth, fill: "none", stroke: "#9A8A88", "stroke-width": 2, opacity: 0.75 }, T);
+  // mallet
+  el("path", { d: "M270 248 L270 380", stroke: "#8A5A3A", "stroke-width": 9, "stroke-linecap": "round" }, T);
+  el("rect", { x: 240, y: 370, width: 60, height: 40, rx: 6, fill: "#6A3C2C" }, T);
+  // square
+  el("path", { d: "M390 250 L390 400 L480 400", fill: "none", stroke: "#B49470", "stroke-width": 10, "stroke-linejoin": "round", opacity: 0.85 }, T);
+  // chisel
+  el("path", { d: "M500 250 L500 300", stroke: "#8A5A3A", "stroke-width": 10, "stroke-linecap": "round" }, T);
+  el("path", { d: "M496 300 L504 300 L506 360 L500 370 L494 360Z", fill: "#A89A98", opacity: 0.8 }, T);
+  // workbench shape on the right
+  el("rect", { x: 860, y: 560, width: 220, height: 16, rx: 3, fill: "#4A2434" }, T);
+  el("path", { d: "M880 576 L880 650 M1060 576 L1060 650", stroke: "#4A2434", "stroke-width": 12 }, T);
+  // the man: lying awake on a mat, head on a rolled cloth, one arm over his brow, face toward the light
+  const P = document.getElementById("man");
+  el("path", { d: "M150 724 L640 716 L660 742 L140 752Z", fill: "#6A2E3A", stroke: "#F3BE6A", "stroke-opacity": 0.35, "stroke-width": 2 }, P);
+  el("path", { d: "M160 736 L650 728", stroke: "#C26A5A", "stroke-width": 2, opacity: 0.5, "stroke-dasharray": "10 8" }, P);
+  el("ellipse", { cx: 400, cy: 744, rx: 270, ry: 14, fill: "#000", opacity: 0.4, filter: "url(#b3)" }, P);
+  // pillow
+  el("ellipse", { cx: 200, cy: 708, rx: 52, ry: 20, fill: "#D8B896", opacity: 0.85 }, P);
+  // body under blanket
+  el("path", { d: "M236 716 C260 680 330 672 400 678 C470 684 540 690 600 700 C628 706 640 716 628 726 L240 730Z", fill: "#3A1A30", stroke: "#FFDDA8", "stroke-opacity": 0.65, "stroke-width": 2.2 }, P);
+  el("path", { d: "M300 690 C360 700 460 704 560 706", fill: "none", stroke: "#FFDDA8", "stroke-opacity": 0.3, "stroke-width": 2 }, P);
+  // feet bump
+  el("path", { d: "M590 700 C604 680 626 684 630 706", fill: "#3A1A30", stroke: "#FFDDA8", "stroke-opacity": 0.6, "stroke-width": 2 }, P);
+  // head (profile, bearded, facing up)
+  el("circle", { cx: 214, cy: 684, r: 26, fill: "#2A1220", stroke: "#FFE2B0", "stroke-opacity": 0.85, "stroke-width": 2.2 }, P);
+  el("path", { d: "M228 700 C238 708 236 716 226 716 C216 716 208 710 206 704", fill: "#2A1220", stroke: "#FFE2B0", "stroke-opacity": 0.6, "stroke-width": 2 }, P);
+  // eye open (awake) catching light
+  el("circle", { cx: 228, cy: 678, r: 2.4, fill: "#FFF2D0" }, P);
+  // arm over brow
+  el("path", { d: "M262 700 C258 672 240 656 214 656 C200 656 192 662 192 668", fill: "none", stroke: "#2A1220", "stroke-width": 16, "stroke-linecap": "round" }, P);
+  el("path", { d: "M262 700 C258 672 240 656 214 656 C200 656 192 662 192 668", fill: "none", stroke: "#FFE2B0", "stroke-opacity": 0.55, "stroke-width": 2 }, P);
+  // glow on him from the shaft
+  el("ellipse", { cx: 330, cy: 690, rx: 160, ry: 40, fill: "#FFE2A8", opacity: 0.16, filter: "url(#b30)" }, P);
+
+</script>
+</body></html>

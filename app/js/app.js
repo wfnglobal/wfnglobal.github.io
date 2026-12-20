@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "A man's heart deviseth his way: but the LORD directeth his steps.", ref: "Proverbs 16:9" },
     { text: "I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.", ref: "Psalm 4:8" },
     { text: "But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory, even as by the Spirit of the Lord.", ref: "2 Corinthians 3:18" },
     { text: "I am the LORD thy God, which brought thee out of the land of Egypt: open thy mouth wide, and I will fill it.", ref: "Psalm 81:10" },
@@ -123,21 +124,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that my help comes from the LORD, which made heaven and earth!",
-      "I lift up my eyes past every hill, every helper and every handout, to You!",
-      "I will not ask the hills for what only heaven can give!",
+      "Father, I declare today that You direct my steps, and Your plans for me are higher than mine!",
+      "I will not put away privily what You are about to use for Your glory!",
+      "Where I see a scandal, You see a Saviour; where I see an ending, You see a beginning!",
       "",
-      "My foot shall not be moved; I will not slip, I will not stumble, I will not fall!",
-      "The One who keeps me does not slumber, and He does not sleep!",
-      "Every plan made against me in the dark is seen by the eyes that never close!",
+      "I am a child of the King; I will not be ruled by fear or by what people whisper!",
+      "You speak to me in the middle of my overthinking, and Your word settles my heart!",
+      "I hear You, and I will not argue with Your instruction!",
       "",
-      "I will both lay me down in peace and sleep, for You alone make me dwell in safety!",
-      "I am not the night watchman of my own life; the LORD is my keeper!",
-      "I wake up sustained, I go out preserved, and I come home protected!",
+      "When You say arise, I arise; when You say go, I go; when You say take it, I take it!",
+      "My obedience will be quick, quiet and complete!",
+      "The name of Jesus is over my house, and He saves us from our sins!",
       "",
-      "Save this. Speak it over your house today. The hills cannot help you, but the God who made them never sleeps! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. My plan broke, but God's plan is just beginning! In Jesus' mighty name, amen!"
     ],
-    ref: "Psalm 121:1-3; Psalm 4:8"
+    ref: "Matthew 1:19-21; Proverbs 16:9"
   };
 
 
@@ -211,6 +212,7 @@
 
 
   const SERMONS = [
+    { slug: "while-he-thought-on-these-things", title: "While He Thought on These Things", ref: "Matthew 1:19-21", date: "December 20, 2026", excerpt: "Joseph had a plan: a quiet, decent way to end things without shaming anyone, because the life he'd planned had just fallen apart. But while he thought on these things, God stepped into his overthinking and said, fear not. He woke up and obeyed, and the child he took in was named Jesus. Before you walk away from what broke your plan, let God speak. Your broken plan may be the doorway to His." },
     { slug: "from-whence-cometh-my-help", title: "From Whence Cometh My Help", ref: "Psalm 121:1-3", date: "December 19, 2026", excerpt: "The pilgrims sang it on the road up to Jerusalem, staring at hills where robbers hid and false gods had their altars. Where does my help come from? Not from the hills. From the LORD who made them. He will not let your foot slip, and the One who keeps you never dozes off. Somebody has to stay awake over your life tonight. It doesn't have to be you." },
     { slug: "be-ye-transformed", title: "Be Ye Transformed", ref: "Romans 12:1-2", date: "December 18, 2026", excerpt: "Before Paul gave one command in Romans, he spent eleven chapters on mercy. Then he wrote: be not conformed to this world, but be ye transformed by the renewing of your mind. The world presses you into its mould from the outside. God changes you from the inside, with the same word used when Jesus was transfigured. You were never meant to fit the mould. You were meant to be changed." },
     { slug: "borrow-not-a-few", title: "Borrow Not a Few", ref: "2 Kings 4:2-3", date: "December 17, 2026", excerpt: "A prophet's widow had a creditor at the door and two sons about to be taken as slaves. All she had left was one pot of oil. Elisha told her to borrow empty vessels from every neighbour, borrow not a few, shut the door and pour. The oil kept flowing until there was not a vessel more. Heaven never ran out. She ran out of room." },

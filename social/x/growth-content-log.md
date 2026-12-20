@@ -1322,6 +1322,52 @@ prior scheduled runs. Full post text also in `social/samples/x-growth-daily-2026
 | 12 | Fear/anxiety: Your thumb hovered over that notification for a full minute | Isaiah 44:8 |
 | 13 | Living abroad: You've explained twice this month why you can't just "pop home" | 1 Peter 2:11 |
 
+## December 20, 2026
+
+16 posts today (3 anchors + 13 more), a Saturday, five days to Christmas (today's sermon is
+Matthew 1:19-21, While He Thought on These Things; yesterday's sermon used Psalm 121:1-3 and
+yesterday's study used Mark 12:41-44/1 Kings 17:12-16/2 Corinthians 8:1-5, More Than They All),
+continuing the Dec 13 declarative-voice default (scene → KJV verse → short prayer/encouragement
+in the reader's own voice or straight to the Lord → one-tap invitation only where it comes
+naturally, pure-shoulder posts exempt per the Dec 16 correction) and the daily volume standard
+("I insisted on at least 10 content posts a day") with a genuine spread across rest, celebration,
+acknowledgement of Jesus, loneliness, exhaustion (pure shoulder, no CTA), sadness/grief, divorce/
+heartbreak, sickness, promotion/work, family/children, marriage, singleness, friendship, money/
+provision, fear/anxiety and shame/starting over — sixteen distinct categories, none repeating
+back to back, with shame/starting over brought back after not appearing since Dec 17, and
+nothing echoing today's or yesterday's sermon/study verses (Matthew 1:19-21, Matthew 1:20, Psalm
+121:1-3, Mark 12:41-44, 1 Kings 17:12-16, 2 Corinthians 8:1-5). The money/provision angle was
+deliberately kept away from a tithing/giving-first scene to avoid echoing yesterday's widow's-
+mite study, and the fear/anxiety angle was kept away from "a decision/plan" scene to avoid
+echoing today's sermon's own hook. Every verse below was checked with `grep -rIlF` against app/,
+social/, articles/ and library/ and had zero real hits in published content; seven first-choice
+verses were rejected and swapped after turning up already published or already logged (Psalm
+27:10, Isaiah 35:3, Lamentations 3:32 — already used Dec 2 for grief — Isaiah 54:1, Psalm 23:1,
+Philippians 3:13, and Song of Solomon 4:9 was set aside in favour of Matthew 19:6 as a plainer,
+shorter marriage verse). Live KJV wording verification was not attempted in this unattended run;
+all sixteen cited verses are confirmed from well-established standard KJV text, the same
+fallback used on prior scheduled runs. Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic, with opening line | Verse |
+| --- | --- | --- |
+| Morning | Rest: Five days to Christmas and the list grew overnight | Isaiah 32:17 |
+| Midday | Celebration: The good news you haven't told anyone yet | Psalm 98:1 |
+| Evening | Acknowledgement of Jesus: No room then, all the room now | Luke 2:7 |
+| 1 | Loneliness: The people who love you have kept their distance | Psalm 38:11 |
+| 2 | Exhaustion (pure shoulder, no CTA): Pouring out longer than anyone noticed | Psalm 143:4 |
+| 3 | Sadness/grief: Crying in places where you can't | Psalm 88:9 |
+| 4 | Divorce/heartbreak: A love that never got finished | Psalm 51:17 |
+| 5 | Sickness: "I'm managing," fast, so nobody asks twice | Mark 1:41 |
+| 6 | Promotion/work: Excellent work, still has "assistant" in the title | Psalm 113:7 |
+| 7 | Family/children: Praying for them before you check your phone | Psalm 103:17 |
+| 8 | Marriage: No card for the ones who just keep choosing each other | Matthew 19:6 |
+| 9 | Singleness: Stopped treating this season like a waiting room | 1 Corinthians 7:35 |
+| 10 | Friendship: She called to ask what you actually meant | Proverbs 27:19 |
+| 11 | Money/provision: One paycheck stretched across three emergencies | Psalm 37:3 |
+| 12 | Fear/anxiety: Rehearsed three ways it could go, all bad | 1 John 4:18 |
+| 13 | Shame/starting over: Introducing yourself with your worst year | Isaiah 1:18 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
 is Oladapo's approved style — one or two short lines naming what the reader is living or

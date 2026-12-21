@@ -146,7 +146,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for keeping watch over me today in all the places I forgot to ask for help, lifting my eyes past every hill I was tempted to lean on and fixing them instead on You, the Maker of heaven and earth. Tonight I hand You the habit of scanning the hills for answers before I ever look to You, the quiet fear that my foot might slip while no one notices, and the exhaustion of trying to stay awake over my own life as though I were the one keeping it safe — You are able enough to settle all three before I sleep. Let me lay me down in peace and sleep, certain that the One who keeps me neither slumbers nor sleeps, and wake tomorrow still held by hands that never once looked away.",
+    text: "Father, thank You for stepping into my overthinking today the way You stepped into Joseph's, meeting my quiet plan to handle it alone with a better word: fear not. Tonight I hand You the habit of working out an exit before I ever ask You for a way through, the shame of carrying what broke my plan like it was mine to fix in silence, and the doubt that a plan torn up could still turn into a doorway — You are able enough to settle all three before I sleep. Let me wake tomorrow as quick to rise and obey as Joseph was, certain that what felt like the end of my plan was only the start of Yours.",
     amen: "In Jesus' name, amen."
   };
 

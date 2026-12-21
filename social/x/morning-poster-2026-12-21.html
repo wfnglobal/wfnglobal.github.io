@@ -1,0 +1,143 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning, December 21, 2026: "The Darkness Is Past" (1 John 2:8 / Song of Solomon 2:11-12 / Exodus 10:23: the winter-solstice sunrise over a snowfield; the low sun throws long golden light across the snow, a bare winter tree on the right breaks into first blossom where the light touches it, a cottage with lit windows on the ridge; periwinkle-lavender to rose-gold winter dawn). -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#1B1A33;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#1B1A33;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(30,28,60,0.45); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:846px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#FFC9A8;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:78px; line-height:0.98; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFFDF2 0%,#FFE9B8 28%,#FFC58A 60%,#F08F86 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,180,90,0.4)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFD28A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:24px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F2BE72;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2E5E"/><stop offset="0.12" stop-color="#5A5F9C"/><stop offset="0.24" stop-color="#A49CCB"/><stop offset="0.33" stop-color="#E8B9C2"/><stop offset="0.40" stop-color="#FFD1A6"/><stop offset="0.45" stop-color="#FFF0D6"/><stop offset="1" stop-color="#FFF0D6"/></linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFEF4"/><stop offset="0.08" stop-color="#FFF0C8"/><stop offset="0.32" stop-color="#FFC9A0" stop-opacity="0.5"/><stop offset="1" stop-color="#F6A9A0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3DCE0"/><stop offset="1" stop-color="#D9C6DE"/></linearGradient>
+    <linearGradient id="s2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9D3E2"/><stop offset="1" stop-color="#B7AED6"/></linearGradient>
+    <linearGradient id="s3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C2B7DE"/><stop offset="1" stop-color="#7E7AB4"/></linearGradient>
+    <linearGradient id="s4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8C86BF"/><stop offset="0.5" stop-color="#4A4782"/><stop offset="1" stop-color="#1B1A33"/></linearGradient>
+    <linearGradient id="path" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFD9A8" stop-opacity="0.2"/><stop offset="0.55" stop-color="#FFE6C0" stop-opacity="0.85"/><stop offset="1" stop-color="#FFF8E8"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B1A33" stop-opacity="0"/><stop offset="1" stop-color="#1B1A33"/></linearGradient>
+    <linearGradient id="bark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3A3566"/><stop offset="0.75" stop-color="#4C4478"/><stop offset="1" stop-color="#F7C79A"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <g id="rays"></g>
+  <circle cx="420" cy="560" r="560" fill="url(#sun)"/>
+  <circle cx="420" cy="560" r="110" fill="#FFF3D8" opacity="0.45" filter="url(#glow)"/>
+  <circle cx="420" cy="560" r="58" fill="#FFFCF0"/>
+  <!-- far snow ridges -->
+  <path d="M0 560 C140 548 260 552 380 560 C460 566 520 566 600 560 C740 548 900 540 1080 552 L1080 660 L0 660Z" fill="url(#s1)"/>
+  <path d="M0 610 C120 592 240 596 360 608 C480 620 600 614 720 600 C860 584 980 590 1080 604 L1080 720 L0 720Z" fill="url(#s2)"/>
+  <!-- golden glints on the snow -->
+  <path d="M120 604 C240 594 330 600 420 606 C520 612 610 606 720 596" fill="none" stroke="#FFE2B0" stroke-width="3" opacity="0.8" filter="url(#soft)"/>
+  <!-- cottage on the ridge, windows lit: light in their dwellings -->
+  <g transform="translate(150 606)">
+    <ellipse cx="22" cy="2" rx="60" ry="8" fill="#FFE0A8" opacity="0.55" filter="url(#glow)"/>
+    <path d="M-14 0 L-14 -34 L22 -60 L58 -34 L58 0Z" fill="#6A6499"/>
+    <path d="M-22 -30 L22 -64 L66 -30" fill="none" stroke="#FFF6EE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="-62" width="9" height="16" fill="#6A6499"/><rect x="38.5" y="-65" width="12" height="4" rx="2" fill="#FFF6EE"/>
+    <rect x="-4" y="-26" width="14" height="14" rx="1.5" fill="#FFD27A"/><rect x="28" y="-26" width="14" height="14" rx="1.5" fill="#FFD27A"/>
+    <rect x="-4" y="-26" width="14" height="14" fill="#FFE7A8" filter="url(#glow)" opacity="0.9"/><rect x="28" y="-26" width="14" height="14" fill="#FFE7A8" filter="url(#glow)" opacity="0.9"/>
+  </g>
+  <path d="M0 680 C160 650 300 650 440 664 C560 676 680 672 820 656 C930 644 1010 648 1080 660 L1080 820 L0 820Z" fill="url(#s3)"/>
+  <!-- the near snowfield with a path of light running back to the sun -->
+  <path d="M0 760 C180 726 340 722 480 734 C620 746 780 740 1080 712 L1080 1420 L0 1420Z" fill="url(#s4)"/>
+  <filter id="wide" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="22"/></filter>
+  <path d="M400 660 L444 660 L640 800 L210 800Z" fill="#FFE2B8" opacity="0.38" filter="url(#wide)"/>
+  <ellipse cx="425" cy="668" rx="200" ry="14" fill="#FFF0D4" opacity="0.6" filter="url(#glow)"/>
+  <g id="sparkle"></g>
+  <!-- the winter tree breaking into blossom where the light touches it -->
+  <g id="tree" transform="translate(915 790)">
+    <path d="M-60 6 C-20 -2 20 -2 70 6" fill="none" stroke="#FFF2EA" stroke-width="10" stroke-linecap="round" opacity="0.5" filter="url(#soft)"/>
+    <path d="M-12 4 C-10 -60 -16 -120 -8 -180 C-4 -210 4 -232 2 -256 L12 -256 C14 -232 10 -208 12 -180 C18 -120 14 -60 16 4Z" fill="url(#bark)"/>
+    <g fill="none" stroke="url(#bark)" stroke-linecap="round">
+      <path d="M-6 -150 C-50 -180 -90 -200 -140 -250" stroke-width="9"/>
+      <path d="M-80 -196 C-100 -230 -104 -260 -98 -296" stroke-width="5"/>
+      <path d="M-120 -232 C-160 -240 -186 -236 -210 -226" stroke-width="4"/>
+      <path d="M-140 -250 C-150 -280 -146 -306 -136 -330" stroke-width="4"/>
+      <path d="M4 -200 C-20 -250 -30 -300 -24 -350" stroke-width="7"/>
+      <path d="M-22 -300 C-50 -330 -70 -350 -96 -364" stroke-width="4"/>
+      <path d="M-24 -350 C-20 -380 -10 -398 4 -414" stroke-width="3.5"/>
+      <path d="M8 -240 C40 -280 60 -320 62 -370" stroke-width="6"/>
+      <path d="M50 -320 C80 -340 106 -346 130 -344" stroke-width="3.5"/>
+      <path d="M12 -170 C50 -190 90 -196 140 -230" stroke-width="6"/>
+      <path d="M100 -205 C120 -240 124 -268 118 -296" stroke-width="3.5"/>
+    </g>
+    <g id="blossom"></g>
+  </g>
+  <rect y="800" width="1080" height="550" fill="url(#fade)"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+<div class="copy">
+  <div class="kicker">1 John 2:8 &middot; The Darkness Is Past</div>
+  <h1>The longest night is over.<em>The light only grows.</em></h1>
+  <p class="sub">Fifteen points for the shortest day: the winter past, every secret meeting exposed, and light in every dwelling. <b>Pray it out loud.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;For, lo, the winter is past, the rain is over and gone; The flowers appear on the earth&hellip;&rdquo;<span>Song of Solomon 2:11-12</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 2112; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 40; i++) el("circle", { cx: r() * 1080, cy: r() * 190, r: (r() * 1.1 + 0.3).toFixed(2), fill: "#F4F0FF", opacity: (0.1 + r() * 0.4).toFixed(2) }, st);
+  const R = document.getElementById("rays");
+  for (let i = 0; i < 26; i++) { const a = Math.PI + (i + 0.5) * Math.PI / 26; const L = 1300;
+    el("line", { x1: 420, y1: 560, x2: 420 + Math.cos(a) * L, y2: 560 + Math.sin(a) * L, stroke: "#FFF1DC", "stroke-width": (1 + r() * 2.2).toFixed(1), opacity: (0.08 + r() * 0.16).toFixed(2) }, R); }
+  const SP = document.getElementById("sparkle");
+  for (let i = 0; i < 110; i++) { const y = 660 + r() * 300; const x = r() * 1080; const near = Math.abs(x - 425) < 30 + (y - 660) * 1.4;
+    el("circle", { cx: x, cy: y, r: (r() * 1.8 + 0.6).toFixed(2), fill: near ? "#FFE9C0" : "#E6E0FF", opacity: (near ? 0.6 + r() * 0.4 : 0.15 + r() * 0.3).toFixed(2) }, SP); }
+  const B = document.getElementById("blossom");
+  const tips = [[-140,-250],[-98,-296],[-210,-226],[-136,-330],[-96,-364],[4,-414],[-24,-350],[62,-370],[130,-344],[140,-230],[118,-296],[-80,-196],[50,-320],[100,-205]];
+  for (const [tx, ty] of tips) for (let k = 0; k < 9; k++) { const x = tx + (r() - 0.5) * 46, y = ty + (r() - 0.5) * 40; const rr = 3 + r() * 4.5;
+    el("circle", { cx: x, cy: y, r: rr * 2.2, fill: "#FFD9B0", opacity: 0.25, filter: "url(#glow)" }, B);
+    el("circle", { cx: x, cy: y, r: rr, fill: r() < 0.5 ? "#FFE3E4" : "#FFC9C2", opacity: (0.75 + r() * 0.25).toFixed(2) }, B);
+    el("circle", { cx: x, cy: y, r: 1.2, fill: "#FFD27A" }, B); }
+</script>
+</div></body></html>

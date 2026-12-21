@@ -3419,3 +3419,195 @@ You keep introducing yourself with the worst year of your life, like it's still 
 
 Lord, I'm done negotiating with my own shame. Make it exactly as white as You said it could be.
 ```
+
+## December 21
+
+### Morning: Identity: Before coffee, today's already decided what to call you
+
+```
+Before you've even had coffee, today's already decided what to call you — behind, late, not enough.
+
+"We are his people, and the sheep of his pasture." — Psalm 100:3
+
+Lord, before anything else gets to define me today, remind me whose I am first.
+
+Say that before you open your first email.
+```
+
+### Midday: Celebration: The acceptance email you've read fifteen times already
+
+```
+The acceptance email landed in your inbox a few hours ago, and you've read it maybe fifteen times now.
+
+"He hath put a new song in my mouth, even praise unto our God." — Psalm 40:3
+
+Thank You, Jesus, for doing it when I'd almost stopped asking.
+
+If this is you today — tell somebody. Let them celebrate it with you.
+```
+
+### Evening: Acknowledgement of Jesus: What Christmas is actually about
+
+```
+Somewhere between the wrapping paper and the ham in the oven this week, it's easy to forget what Christmas is actually about.
+
+"...God was in Christ, reconciling the world unto himself, not imputing their trespasses unto them." — 2 Corinthians 5:19
+
+Jesus, You didn't watch from far off. You came all the way in. Thank You.
+
+Say thank You out loud before you turn off the lights tonight.
+```
+
+### 1. Loneliness: The group chat's been planning things for days
+
+```
+The group chat's been planning things for days, and somehow you're never in the plan.
+
+"Then shalt thou call, and the LORD shall answer; thou shalt cry, and he shall say, Here I am." — Isaiah 58:9
+
+Lord, when nobody else picks up, You do. Say that back to me tonight.
+
+Type "HERE I AM" if you need to hear it right now.
+```
+
+### 2. Exhaustion (pure shoulder, no CTA): Kept it together in every room today
+
+```
+You've shown up early, stayed late, and kept it together in every room today — nobody's asked what that's costing you.
+
+"I am weary of my crying: my throat is dried: mine eyes fail while I wait for my God." — Psalm 69:3
+
+He's not waiting for you to be strong before He shows up. Let yourself rest, even for ten minutes.
+```
+
+### 3. Sadness/grief: Put up an extra stocking out of habit
+
+```
+You put up an extra stocking out of habit, then remembered there's one less person to fill it for this year.
+
+"Oh that my head were waters, and mine eyes a fountain of tears, that I might weep day and night..." — Jeremiah 9:1
+
+Lord, You don't rush my tears. Sit with me in this one too.
+
+Send this to someone missing an extra stocking this Christmas.
+```
+
+### 4. Divorce/heartbreak: Still wear the ring sometimes, around the house
+
+```
+You still wear the ring sometimes, just around the house, when nobody's watching.
+
+"Comfort ye, comfort ye my people, saith your God." — Isaiah 40:1
+
+Lord, come near the parts of this I haven't let anyone else see yet.
+
+Type "STILL HEALING" if that's where you are tonight.
+```
+
+### 5. Sickness: Explained the same symptom to three different people this month
+
+```
+You've explained the same symptom to three different people this month, and it still doesn't add up to an answer.
+
+"Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped." — Isaiah 35:5
+
+Lord, touch what the doctors are still trying to name. Nothing is too unclear for You.
+
+Keep the appointment, and keep praying too — both matter.
+```
+
+### 6. Promotion/work: The new hire asked you how something works
+
+```
+You caught the new hire asking you how something works, three months after they got the promotion over you.
+
+"Whoso keepeth the fig tree shall eat the fruit thereof: so he that waiteth on his master shall be honoured." — Proverbs 27:18
+
+Lord, You see the faithful work nobody's clapping for. Let it not go unrewarded forever.
+
+Tag someone who's been quietly excellent all year and never heard it.
+```
+
+### 7. Family/children: Your child prayed for something you didn't know they were carrying
+
+```
+Your child prayed for something tonight you didn't even know they were carrying.
+
+"We will not hide them from their children, shewing to the generation to come the praises of the LORD." — Psalm 78:4
+
+Lord, let what I plant in them now outlive me.
+
+Say the name of a child you're believing for, right now.
+```
+
+### 8. Marriage: Twenty-two years in, he still warms your side of the bed first
+
+```
+Twenty-two years married, and he still warms your side of the bed before you get in.
+
+"Who can find a virtuous woman? for her price is far above rubies." — Proverbs 31:10
+
+Lord, thank You for a love that doesn't need a receipt to be worth something.
+
+Tag the one who's worth more than anything under your tree.
+```
+
+### 9. Singleness: Gotten good at answering "still single?" without flinching
+
+```
+You've gotten good at answering "still single?" without flinching this December.
+
+"...ye shall be my sons and daughters, saith the Lord Almighty." — 2 Corinthians 6:18
+
+Lord, before I'm anyone's spouse, I'm already Yours. That was never the consolation prize.
+
+Say that over yourself before the family dinner starts.
+```
+
+### 10. Friendship: He drove forty minutes after one text that said "rough day"
+
+```
+He drove forty minutes after one short text that just said "rough day."
+
+"And Jonathan...went to David into the wood, and strengthened his hand in God." — 1 Samuel 23:16
+
+Lord, thank You for the ones who strengthen us when we can't find the strength ourselves.
+
+Tag the friend who's been your Jonathan this year.
+```
+
+### 11. Money/provision: Added something to the food bank box this week
+
+```
+You added something to the food bank box this week, right after wondering if you'd have enough yourself.
+
+"Thou shalt surely give him, and thine heart shall not be grieved when thou givest unto him..." — Deuteronomy 15:10
+
+Lord, You've never once lost track of what it cost me to give that.
+
+If you gave when it didn't add up on paper — this one's for you.
+```
+
+### 12. Fear/anxiety: Hands went cold seeing the hospital's name on the caller ID
+
+```
+Your hands went cold the second you saw the hospital's name on the caller ID.
+
+"Fear ye not therefore, ye are of more value than many sparrows." — Matthew 10:31
+
+Lord, You already know what they're going to say. Steady me before I pick it up.
+
+Answer it. Whatever it is, you're not taking the call alone.
+```
+
+### 13. Exams/applications: Highlighted the same paragraph four times tonight
+
+```
+You've highlighted the same paragraph four times tonight and still can't tell if it's sinking in.
+
+"For the LORD giveth wisdom: out of his mouth cometh knowledge and understanding." — Proverbs 2:6
+
+Lord, give me a clear mind and steady hands for what's ahead of me.
+
+Say this before you close the book tonight: Lord, give me wisdom.
+```

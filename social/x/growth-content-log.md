@@ -1368,6 +1368,56 @@ fallback used on prior scheduled runs. Full post text also in
 | 12 | Fear/anxiety: Rehearsed three ways it could go, all bad | 1 John 4:18 |
 | 13 | Shame/starting over: Introducing yourself with your worst year | Isaiah 1:18 |
 
+## December 21, 2026
+
+16 posts today (3 anchors + 13 more), a Monday, four days before Christmas (today's sermon is
+Psalm 23:4-5, Thou Art With Me, on the longest night of the year; this morning's
+Command-the-Morning post used 1 John 2:8 with Song of Solomon 2:11-12 in the reply; tonight's
+Fire Prayer uses Isaiah 43:2; today's verse of the day is Psalm 139:12; yesterday's sermon used
+Matthew 1:19-21/1:20 and yesterday's study used Numbers 24:17/Matthew 2:1-12/Isaiah 60:1-3),
+continuing the Dec 13 declarative-voice default (scene → KJV verse → short prayer/encouragement
+in the reader's own voice or straight to the Lord → one-tap invitation only where it comes
+naturally, pure-shoulder posts exempt per the Dec 16 correction) and the daily volume standard
+("I insisted on at least 10 content posts a day") with a genuine spread across identity,
+celebration, acknowledgement of Jesus, loneliness, exhaustion (pure shoulder, no CTA), sadness/
+grief, divorce/heartbreak, sickness, promotion/work, family/children, marriage, singleness,
+friendship, money/provision, fear/anxiety and exams/applications — identity and exams/
+applications brought back after not appearing since Dec 17 — none repeating back to back, and
+nothing echoing today's or yesterday's sermon/study/morning/fire-prayer verses or opening hooks
+(Psalm 23:4-5, 1 John 2:8, Song of Solomon 2:11-12, Isaiah 43:2, Psalm 139:12, Matthew 1:19-21,
+Numbers 24:17, Matthew 2:1-12, Isaiah 60:1-3, "the longest night," "the shadow of a wolf"). Every
+verse below was checked with `grep -rIlF` against app/, social/, articles/ and library/; six
+first-choice verses were rejected and swapped after turning up already published or already
+logged (Isaiah 43:1, Psalm 126:5, Malachi 4:2, Psalm 6:2, Hebrews 10:24, 1 Peter 2:9, Isaiah
+64:8, Isaiah 61:7 — the last one's only hit was inside `app/data/dream-archive.json`, which is
+published Fire-Prayer declaration text, not reference data, so it counts as used, unlike the
+Easton's-dictionary cross-references excluded under the Dec 8/11/17/18 precedent, which Job 2:11
+was checked against and cleared this round). Live KJV wording was verified via WebFetch for
+2 Corinthians 6:18, the opening clause of Deuteronomy 15:10, and Proverbs 27:18 (confirmed
+exactly as drafted); live verification for Psalm 78:4 and 1 Samuel 23:16 was blocked by an
+unanswered permission request in this unattended run, so both are confirmed instead from
+well-established standard KJV text, the same fallback used on prior scheduled runs. Full post
+text also in `social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic, with opening line | Verse |
+| --- | --- | --- |
+| Morning | Identity: Before coffee, today's already decided what to call you | Psalm 100:3 |
+| Midday | Celebration: The acceptance email you've read fifteen times already | Psalm 40:3 |
+| Evening | Acknowledgement of Jesus: What Christmas is actually about, between the wrapping paper and the ham | 2 Corinthians 5:19 |
+| 1 | Loneliness: The group chat's been planning things for days, you're never in the plan | Isaiah 58:9 |
+| 2 | Exhaustion (pure shoulder, no CTA): Shown up early, stayed late, kept it together all day | Psalm 69:3 |
+| 3 | Sadness/grief: Put up an extra stocking out of habit | Jeremiah 9:1 |
+| 4 | Divorce/heartbreak: Still wear the ring sometimes, around the house | Isaiah 40:1 |
+| 5 | Sickness: Explained the same symptom to three different people this month | Isaiah 35:5 |
+| 6 | Promotion/work: The new hire asked you how something works, three months after getting the role over you | Proverbs 27:18 |
+| 7 | Family/children: Your child prayed for something tonight you didn't know they were carrying | Psalm 78:4 |
+| 8 | Marriage: Twenty-two years in, he still warms your side of the bed first | Proverbs 31:10 |
+| 9 | Singleness: Gotten good at answering "still single?" without flinching | 2 Corinthians 6:18 |
+| 10 | Friendship: He drove forty minutes after one text that just said "rough day" | 1 Samuel 23:16 |
+| 11 | Money/provision: Added something to the food bank box, right after wondering if you'd have enough | Deuteronomy 15:10 |
+| 12 | Fear/anxiety: Hands went cold seeing the hospital's name on the caller ID | Matthew 10:31 |
+| 13 | Exams/applications: Highlighted the same paragraph four times tonight | Proverbs 2:6 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
 is Oladapo's approved style — one or two short lines naming what the reader is living or

@@ -1,5 +1,23 @@
 [
   {
+    "id": "sermon-they-lacked-nothing",
+    "date": "2026-12-22",
+    "title": "They Lacked Nothing",
+    "description": "A short film for the sermon Thy Raiment Waxed Not Old (Deuteronomy 8:2-4): a woad-blue robe hangs on a bare acacia while forty years race past, moons, storms, a falling tree and a crumbling pillar, and the robe never fades. Then a still dawn finds the ground white with manna like frost.",
+    "style": "film",
+    "videoUrl": "/social/posts/sermon-they-lacked-nothing.mp4",
+    "posterUrl": "/social/posts/sermon-they-lacked-nothing.cover.jpg"
+  },
+  {
+    "id": "study-hid-in-the-house-of-the-lord",
+    "date": "2026-12-22",
+    "title": "Hid in the House of the LORD",
+    "description": "A short film on 2 Kings 11: the lamps of a cedar temple corridor go out one by one, but one small lamp keeps burning in a hidden side chamber. On the seventh year the doors open, the little flame relights every lamp, and a gold crown shines at the far end.",
+    "style": "film",
+    "videoUrl": "/social/posts/study-hid-in-the-house-of-the-lord.mp4",
+    "posterUrl": "/social/posts/study-hid-in-the-house-of-the-lord.cover.jpg"
+  },
+  {
     "id": "study-the-scarlet-line",
     "date": "2026-12-19",
     "title": "The Scarlet Line",

@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.", ref: "Lamentations 3:22-23" },
     { text: "Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.", ref: "Psalm 139:12" },
     { text: "A man's heart deviseth his way: but the LORD directeth his steps.", ref: "Proverbs 16:9" },
     { text: "I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.", ref: "Psalm 4:8" },
@@ -125,21 +126,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that You are with me, and I will fear no evil!",
-      "I am walking through this valley; I am not moving in!",
-      "It is only a shadow, and a shadow cannot bite!",
+      "Father, I declare today that You led me all the way this year, and not one step was wasted!",
+      "The wilderness did not lose me; it revealed me, and what You reveal, You redeem!",
+      "I will remember the way, and I will never forget the Way-Maker!",
       "",
-      "The darkness hideth not from You; my night shines as the day before Your eyes!",
-      "Your rod drives back every wolf, and Your staff lifts me out of every ditch!",
-      "I am not abandoned, I am not forgotten, I am shepherded!",
+      "I do not live by bread alone; I live by every word that proceedeth out of Your mouth!",
+      "Your manna meets me every morning, and Your mercies are new every morning!",
+      "It is of the LORD's mercies that I am not consumed; great is Your faithfulness!",
       "",
-      "You prepare a table before me in the presence of my enemies!",
-      "You anoint my head with oil, and my cup runneth over!",
-      "Goodness and mercy shall follow me all the days of my life!",
+      "What should have worn out in me this year is still standing!",
+      "My mind held, my faith held, my house held, because You held me!",
+      "Hitherto hath the LORD helped me, and He is not finished with me yet!",
       "",
-      "Save this. Speak it over your house today. The valley is real, but so is my Shepherd! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. Forty years couldn't wear out their shoes, and one hard year will not wear out my God! In Jesus' mighty name, amen!"
     ],
-    ref: "Psalm 23:4-5; Psalm 139:12"
+    ref: "Deuteronomy 8:2-4; Lamentations 3:22-23"
   };
 
 
@@ -214,6 +215,7 @@
 
 
   const SERMONS = [
+    { slug: "thy-raiment-waxed-not-old", title: "Thy Raiment Waxed Not Old", ref: "Deuteronomy 8:2-4", date: "December 22, 2026", excerpt: "Standing at the edge of the Promised Land, Moses told a generation born in the desert: remember all the way the LORD thy God led thee. The hunger had a purpose. The manna came every morning. And for forty years of sand and sun, their clothes never wore out and their feet never swelled. Before this year closes, stop counting only what you lost and count what God kept. Hitherto hath the LORD helped us." },
     { slug: "thou-art-with-me", title: "Thou Art With Me", ref: "Psalm 23:4-5", date: "December 21, 2026", excerpt: "Tonight is the longest night of the year, and for some of you it has felt like a whole year of night: an empty chair at the table, a diagnosis, a valley you never chose. David never said the valley wasn't real. He said he was walking through it, that it was only a shadow, and that thou art with me. In the dark, God stops being someone you talk about and becomes Someone you talk to. And on the far side of your enemies, He has already set a table." },
     { slug: "while-he-thought-on-these-things", title: "While He Thought on These Things", ref: "Matthew 1:19-21", date: "December 20, 2026", excerpt: "Joseph had a plan: a quiet, decent way to end things without shaming anyone, because the life he'd planned had just fallen apart. But while he thought on these things, God stepped into his overthinking and said, fear not. He woke up and obeyed, and the child he took in was named Jesus. Before you walk away from what broke your plan, let God speak. Your broken plan may be the doorway to His." },
     { slug: "from-whence-cometh-my-help", title: "From Whence Cometh My Help", ref: "Psalm 121:1-3", date: "December 19, 2026", excerpt: "The pilgrims sang it on the road up to Jerusalem, staring at hills where robbers hid and false gods had their altars. Where does my help come from? Not from the hills. From the LORD who made them. He will not let your foot slip, and the One who keeps you never dozes off. Somebody has to stay awake over your life tonight. It doesn't have to be you." },

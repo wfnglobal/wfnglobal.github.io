@@ -3611,3 +3611,181 @@ Lord, give me a clear mind and steady hands for what's ahead of me.
 
 Say this before you close the book tonight: Lord, give me wisdom.
 ```
+
+## December 22
+
+### Morning (6-8am): Thanking/acknowledging Jesus: Nothing on today's list says thank You
+
+```
+Your list today is all tasks — nothing on it just says thank You. Three days to Christmas and you still haven't stopped to say it.
+
+"...Who am I, O Lord GOD? and what is my house, that thou hast brought me hitherto?" — 2 Samuel 7:18
+
+Jesus, before I ask for one more thing today — thank You. You're the Gift every other gift this week is just wrapping around.
+
+Say it before you check off one more thing today.
+```
+
+### Midday (12-1pm): Celebration: The good news you'd stopped announcing out loud
+
+```
+The good news finally came through this week — the one you'd stopped announcing out loud because the wait had gone on so long.
+
+"We will rejoice in thy salvation... the LORD fulfil all thy petitions." — Psalm 20:5
+
+Don't downplay this one. Say it loud enough that somebody else's faith grows from watching yours get answered.
+
+Tag the friend who prayed this with you.
+```
+
+### Evening (8-9pm): Rest: You haven't actually sat down once today
+
+```
+You haven't actually sat down once today — between the cooking, the wrapping, the hosting that's still ahead.
+
+"When I say, My bed shall comfort me, my couch shall ease my complaint" — Job 7:13
+
+Lord, let my bed actually comfort me tonight — not a list still running behind my eyes. Real rest, not just the lights off.
+```
+
+### 1. Loneliness: Your name isn't on any of the lists this week
+
+```
+You keep checking who's hosting what this week, and your name isn't on any of the lists.
+
+"I looked for some to take pity, but there was none; and for comforters, but I found none." — Psalm 69:20
+
+Jesus, You know this exact kind of looking around and finding no one. Be the One who notices me tonight.
+
+Reply "SEEN" if that's where you are right now.
+```
+
+### 2. Exhaustion (pure shoulder, no CTA): Nobody's carried yours
+
+```
+You've carried everyone else's Christmas this week — the gift list, the plans, the moods at the table — and nobody's carried yours.
+
+"The strength of the bearers of burdens is decayed, and there is much rubbish." — Nehemiah 4:10
+
+Lord, I'm not making this up. The strength is really gone. I need Yours — mine ran out somewhere around Monday.
+```
+
+### 3. Sickness: "Just managing" has gotten worse
+
+```
+That thing you keep calling "just managing" has actually gotten worse since the last time anyone asked.
+
+"For my days are consumed like smoke, and my bones are burned as an hearth." — Psalm 102:3
+
+Jesus, touch what's actually wrong, not just what I let people see. And give me the courage to book the appointment I keep pushing to January.
+```
+
+### 4. Sadness/grief: Their absence sat in the middle of the room
+
+```
+You hung the lights, wrapped the gifts, did all of it — and their absence still sat in the middle of the room.
+
+"Remembering mine affliction and my misery, the wormwood and the gall. My soul hath them still in remembrance, and is humbled in me." — Lamentations 3:19-20
+
+Lord, I'm not pretending this is fine. Sit with me in exactly what I keep remembering tonight.
+```
+
+### 5. Divorce/heartbreak: Buying for one less stocking this year
+
+```
+This is the first Christmas you're buying for one less stocking, and nobody warned you how loud that quiet gets.
+
+"For I am poor and needy, and my heart is wounded within me." — Psalm 109:22
+
+Jesus, meet me in the ordinary moments this hurts the most — the empty side of the bed, the group chat with one name gone.
+
+Reply if this Christmas is harder than you're letting on.
+```
+
+### 6. Promotion/work: The recognition that never showed up
+
+```
+The office closes for the holidays this week, and the recognition you were quietly hoping for this year never showed up.
+
+"What honour and dignity hath been done to Mordecai for this?... There is nothing done for him." — Esther 6:3
+
+Lord, Mordecai never campaigned for credit — You kept the record anyway, and turned the whole thing around in one night. Keep mine too.
+```
+
+### 7. Family/children: You prayed for this child before you held them
+
+```
+You prayed for this child before you ever held them. Somewhere between now and then, that fact got buried under the loud, ordinary days.
+
+"For this child I prayed; and the LORD hath given me my petition which I asked of him." — 1 Samuel 1:27
+
+Lord, thank You. This wasn't an accident, it was an answer. Help me see them that way, even today.
+
+Tag a parent who needs this reminder.
+```
+
+### 8. Marriage: A little sharper with each other than usual
+
+```
+Christmas week has had you both a little sharper with each other than usual — tired, stretched, short on patience.
+
+"And Jacob served seven years for Rachel; and they seemed unto him but a few days, for the love he had to her." — Genesis 29:20
+
+Lord, let me see them the way I did on day one — let even these tired years still feel like a few days.
+
+Say one kind thing to them before tonight ends.
+```
+
+### 9. Singleness: A seat with your name on it and a question behind it
+
+```
+Every family gathering this week has a seat with your name on it, and a question waiting right behind it.
+
+"...thou shalt surely clothe thee with them all, as with an ornament, and bind them on thee, as a bride doeth." — Isaiah 49:18
+
+Lord, I'm not rushing You, I'm just asking — don't let me miss what You're preparing while I'm busy explaining an empty seat.
+```
+
+### 10. Friendship: She drove a whole day just to show up
+
+```
+She didn't wait for an invitation this week — she just showed up, even though it cost her a whole day's drive to do it.
+
+"...they came every one from his own place... to mourn with him and to comfort him." — Job 2:11
+
+Lord, thank You for the ones who don't need reminding. Keep that kind of friendship rare in my life.
+
+Tag the friend who shows up without being asked.
+```
+
+### 11. Money/provision: The Christmas math still doesn't add up
+
+```
+The Christmas math hasn't added up right no matter how many times you run it this week.
+
+"Give us day by day our daily bread." — Luke 11:3
+
+Lord, I'm not asking for everything on the list — just enough for today, and the faith to trust You for tomorrow's.
+```
+
+### 12. Fear/anxiety: The conversation stealing tonight's sleep
+
+```
+There's a hard conversation waiting for you right after the holidays, and it's already stealing tonight's sleep.
+
+"...fear not, nor be dismayed: for the LORD God, even my God, will be with thee; he will not fail thee, nor forsake thee..." — 1 Chronicles 28:20
+
+Lord, that conversation isn't happening tonight. Let me actually sleep instead of fighting it in my head for the twelfth time.
+
+Say it out loud before you close your eyes tonight.
+```
+
+### 13. Living abroad: Watching home's Christmas on your phone
+
+```
+Everyone back home is already three days deep into Christmas preparations you can only watch on your phone.
+
+"...they were but a few men in number; yea, very few, and strangers in it." — Psalm 105:12
+
+Lord, You watched over them as strangers in every land they crossed. Watch over me the same way here, an ocean from the table I grew up at.
+```

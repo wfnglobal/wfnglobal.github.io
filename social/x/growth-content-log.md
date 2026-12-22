@@ -1418,6 +1418,62 @@ text also in `social/samples/x-growth-daily-2026-12.md`.
 | 12 | Fear/anxiety: Hands went cold seeing the hospital's name on the caller ID | Matthew 10:31 |
 | 13 | Exams/applications: Highlighted the same paragraph four times tonight | Proverbs 2:6 |
 
+## December 22, 2026
+
+16 posts today (3 anchors + 13 more), a Tuesday, three days before Christmas (today's
+sermon is Deuteronomy 8:2-4, Thy Raiment Waxed Not Old; this morning's
+Command-the-Morning post used Psalm 59:10; tonight's Fire Prayer uses Revelation 21:5;
+no Bible study has posted yet today; yesterday's sermon used Psalm 23:4-5 and
+yesterday's study used Matthew 25:14-18, 24-29/1 Peter 4:10), continuing the Dec 13
+declarative-voice default (scene → KJV verse → short prayer/encouragement in the
+reader's own voice or straight to the Lord → one-tap invitation only where it comes
+naturally, pure-shoulder posts exempt per the Dec 16 correction) and the daily volume
+standard ("I insisted on at least 10 content posts a day") with a genuine spread across
+thanking/acknowledging Jesus, celebration, rest, loneliness, exhaustion (pure shoulder,
+no CTA), sickness, sadness/grief, divorce/heartbreak, promotion/work, family/children,
+marriage, singleness, friendship, money/provision, fear/anxiety and living abroad —
+sixteen distinct categories, none repeating back to back, and nothing echoing today's
+or yesterday's sermon/study/morning/fire-prayer verses or hooks (Deuteronomy 8:2-4,
+Deuteronomy 8:4, Psalm 59:10, Revelation 21:5, Psalm 23:4-5, Matthew 25:14-18,
+Matthew 25:24-29, 1 Peter 4:10, "zero worn-out sandals," "compassed this mountain").
+Every verse below was checked with `grep -rIlF` against app/, social/, articles/ and
+library/; four first-choice verses were rejected and swapped after turning out to be
+the same verse already used, the verse immediately next to one already used with a
+near-identical theme, or part of a passage already mined several times this month
+(2 Corinthians 9:15 — the doxology closing the same "giving" passage already quoted
+three times this month in 2 Corinthians 8-9; Psalm 142:4 — directly adjacent to the
+already-used Psalm 142:3 with the same lament theme; Colossians 3:19 — too close to
+the already-used Colossians 3:14 in the same marriage slot; Deuteronomy 20:3 — directly
+adjacent to the already-used Deuteronomy 20:4 with the identical "fear not" theme; a
+fifth candidate, 1 Samuel 20:42, was swapped for Friendship because it's a fifth
+David-and-Jonathan covenant verse after 1 Samuel 18:1, 18:3, 20:17 and 23:16 already
+carried that exact theme). Job 7:13, Job 2:11 and Luke 11:3 each had one incidental hit
+inside `app/data/bible-dictionary.json` — Easton's Bible Dictionary cross-references,
+not published Scripture content — so all three are treated as unused, consistent with
+the Dec 8/11/17/18 precedent. Live KJV wording verification was not attempted in this
+unattended run; all sixteen cited verses are confirmed instead from well-established
+standard KJV text, the same fallback used on prior scheduled runs. Full post text also
+in `social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic, with opening line | Verse |
+| --- | --- | --- |
+| Morning | Thanking/acknowledging Jesus: Your list today is all tasks, nothing says thank You | 2 Samuel 7:18 |
+| Midday | Celebration: The good news you'd stopped announcing out loud | Psalm 20:5 |
+| Evening | Rest: You haven't actually sat down once today | Job 7:13 |
+| 1 | Loneliness: Your name isn't on any of the hosting lists this week | Psalm 69:20 |
+| 2 | Exhaustion (pure shoulder, no CTA): Carried everyone else's Christmas, nobody carried yours | Nehemiah 4:10 |
+| 3 | Sickness: "Just managing" has actually gotten worse | Psalm 102:3 |
+| 4 | Sadness/grief: Their absence sat in the middle of the room anyway | Lamentations 3:19-20 |
+| 5 | Divorce/heartbreak: Buying for one less stocking this Christmas | Psalm 109:22 |
+| 6 | Promotion/work: The recognition you hoped for this year never showed up | Esther 6:3 |
+| 7 | Family/children: You prayed for this child before you ever held them | 1 Samuel 1:27 |
+| 8 | Marriage: A little sharper with each other than usual this week | Genesis 29:20 |
+| 9 | Singleness: A seat with your name on it and a question right behind it | Isaiah 49:18 |
+| 10 | Friendship: She drove a whole day just to show up, uninvited | Job 2:11 |
+| 11 | Money/provision: The Christmas math still doesn't add up | Luke 11:3 |
+| 12 | Fear/anxiety: The hard conversation already stealing tonight's sleep | 1 Chronicles 28:20 |
+| 13 | Living abroad: Watching home's Christmas three days deep on your phone | Psalm 105:12 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
 is Oladapo's approved style — one or two short lines naming what the reader is living or

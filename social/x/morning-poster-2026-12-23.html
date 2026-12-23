@@ -1,0 +1,131 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning, December 23, 2026: "The LORD Is My Banner" (Exodus 17:15 / Psalm 20:5: a great banner of light, a cross upon it, streaming across a sapphire dawn from a staff planted in Moses' altar of stones on the hilltop; the sun rising over cool blue ridges and a lit road climbing up through the valley to the altar). -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0D1526;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0D1526;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(13,21,38,0.55); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:872px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#FFD98C;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:80px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFFBEA 0%,#FFE7A6 34%,#F8C468 66%,#E8994A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,214,140,0.4)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFE2A0; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:24px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:540px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#FFD98C;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E1B3D"/><stop offset="0.18" stop-color="#1C3A6B"/><stop offset="0.33" stop-color="#3F79A6"/><stop offset="0.44" stop-color="#9CCBD6"/><stop offset="0.51" stop-color="#F3E7BE"/><stop offset="0.55" stop-color="#FFD98C"/><stop offset="0.62" stop-color="#C9B48E"/><stop offset="1" stop-color="#0D1526"/></linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFDF2"/><stop offset="0.16" stop-color="#FFF0C4"/><stop offset="0.4" stop-color="#FFD98C" stop-opacity="0.55"/><stop offset="1" stop-color="#9CCBD6" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ban" gradientUnits="userSpaceOnUse" x1="360" y1="0" x2="1030" y2="0"><stop offset="0" stop-color="#FFFBEB"/><stop offset="0.45" stop-color="#FFE7A6"/><stop offset="1" stop-color="#F6B04E"/></linearGradient>
+    <linearGradient id="staff" gradientUnits="userSpaceOnUse" x1="0" y1="250" x2="0" y2="672"><stop offset="0" stop-color="#FFFCEE"/><stop offset="1" stop-color="#E7B866"/></linearGradient>
+    <linearGradient id="road" gradientUnits="userSpaceOnUse" x1="0" y1="700" x2="0" y2="1000"><stop offset="0" stop-color="#FFEBB8" stop-opacity="0.95"/><stop offset="0.6" stop-color="#E9C88E" stop-opacity="0.45"/><stop offset="1" stop-color="#E9C88E" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D1526" stop-opacity="0"/><stop offset="1" stop-color="#0D1526"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <g id="rays"></g>
+  <circle cx="760" cy="720" r="460" fill="url(#sun)"/>
+  <circle cx="760" cy="724" r="74" fill="#FFF8E0"/>
+  <!-- far ridges, cool morning haze -->
+  <path d="M0 700 C140 676 260 690 380 704 C520 720 640 728 760 724 C880 720 980 700 1080 706 L1080 1350 L0 1350Z" fill="#8FA9B4" opacity="0.9"/>
+  <path d="M0 744 C180 720 330 740 480 756 C640 772 820 750 1080 742 L1080 1350 L0 1350Z" fill="#5D7A8A"/>
+  <!-- the hill of the altar (left) and the valley floor -->
+  <path d="M0 780 C80 730 200 690 300 676 C350 669 400 670 450 682 C560 708 640 760 760 790 C880 818 980 812 1080 800 L1080 1350 L0 1350Z" fill="#34506A"/>
+  <path d="M0 880 C200 850 380 860 560 880 C740 900 900 880 1080 870 L1080 1350 L0 1350Z" fill="#223A52"/>
+  <!-- the road through the valley, climbing toward the altar -->
+  <path d="M600 1350 C560 1180 700 1040 640 950 C600 890 470 880 420 800 C405 770 395 740 388 690 L400 690 C408 730 422 764 440 790 C496 860 648 870 686 948 C748 1060 640 1180 760 1350Z" fill="url(#road)"/>
+  <g id="travellers"></g>
+  <!-- the banner: glow, cloth, folds, stitched border -->
+  <g id="banner" transform="translate(0 56)">
+    <path id="cloth" d="M372 214 C480 168 590 262 710 232 C820 204 910 246 1022 256 L962 318 L1018 380 C912 378 826 336 712 364 C596 394 482 300 372 340 Z" fill="#FFE2A0" opacity="0.55" filter="url(#glow)"/>
+    <path d="M372 214 C480 168 590 262 710 232 C820 204 910 246 1022 256 L962 318 L1018 380 C912 378 826 336 712 364 C596 394 482 300 372 340 Z" fill="url(#ban)"/>
+    <path d="M384 232 C486 192 592 280 710 252 C818 226 900 262 990 272 M384 322 C486 284 594 374 712 346 C824 318 904 356 990 364" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 7" opacity="0.6"/>
+    <!-- a cross of light on the banner -->
+    <path d="M640 252 L640 340 M606 284 L674 284" stroke="#FFFDF4" stroke-width="9" stroke-linecap="round" opacity="0.95"/>
+    <path d="M640 252 L640 340 M606 284 L674 284" stroke="#FFF4D0" stroke-width="22" stroke-linecap="round" opacity="0.35" filter="url(#soft)"/>
+  </g>
+  <!-- the staff, planted in the altar -->
+  <path d="M370 256 L370 650" stroke="#FFEFC4" stroke-width="20" opacity="0.4" filter="url(#soft)"/>
+  <path d="M370 256 L370 650" stroke="url(#staff)" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="370" cy="252" r="9" fill="#FFFDF2"/><circle cx="370" cy="252" r="22" fill="#FFF3CC" opacity="0.5" filter="url(#soft)"/>
+  <!-- altar of stones (Jehovahnissi) -->
+  <g id="altar" transform="translate(370 672) scale(0.62) translate(-370 -672)">
+    <ellipse cx="370" cy="672" rx="110" ry="30" fill="#FFE6B0" opacity="0.35" filter="url(#glow)"/>
+    <rect x="304" y="640" width="58" height="30" rx="7" fill="#C9B79A"/><rect x="366" y="638" width="66" height="32" rx="8" fill="#B6A383"/>
+    <rect x="290" y="664" width="74" height="30" rx="8" fill="#A89474"/><rect x="368" y="666" width="80" height="28" rx="8" fill="#BBA889"/>
+    <rect x="326" y="614" width="54" height="28" rx="7" fill="#D8C8AA"/><rect x="382" y="614" width="34" height="26" rx="6" fill="#C2AF90"/>
+    <path d="M296 664 L446 664 M308 640 L430 640" stroke="#FFF1D0" stroke-width="2" opacity="0.5"/>
+  </g>
+  <rect y="820" width="1080" height="360" fill="url(#fade)"/><rect y="1179" width="1080" height="171" fill="#0D1526"/>
+</svg>
+
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">Exodus 17:15 &middot; Jehovah-Nissi</div>
+  <h1>Lift your hands first.<em>The LORD is my banner.</em></h1>
+  <p class="sub">Fifteen points for Wednesday: hands steady until sunset, every Amalek scattered from your road, every gate gone through. <b>Pray it out loud.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;&hellip;and his hands were steady until the going down of the sun.&rdquo;<span>Exodus 17:12</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1223; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 70; i++) el("circle", { cx: r() * 1080, cy: r() * 300, r: (r() * 1.2 + 0.3).toFixed(2), fill: "#E8F0FF", opacity: (0.12 + r() * 0.45).toFixed(2) }, st);
+  const ra = document.getElementById("rays");
+  for (let i = 0; i < 26; i++) { const a = Math.PI + (i + 0.5) / 26 * Math.PI;
+    el("path", { d: `M760 724 L${(760 + Math.cos(a) * 1000).toFixed(0)} ${(724 + Math.sin(a) * 1000).toFixed(0)}`, stroke: "#FFF1CC", "stroke-width": (1.5 + r() * 4).toFixed(1), opacity: (0.05 + r() * 0.11).toFixed(2), fill: "none" }, ra); }
+  // small lit travellers on the road, going up toward the banner
+  const tr = document.getElementById("travellers");
+  [[436,782,0.85],[492,826,1],[600,858,1.15]].forEach(([x,y,k]) => {
+    const g = el("g", { transform: `translate(${x} ${y}) scale(${k})` }, tr);
+    el("ellipse", { cx: 0, cy: -6, rx: 16, ry: 20, fill: "#FFEBC0", opacity: 0.45, filter: "url(#soft)" }, g);
+    el("circle", { cx: 0, cy: -16, r: 3.6, fill: "#FFF6DE" }, g);
+    el("path", { d: "M-4 -11 L4 -11 L5 2 L2 2 L1.5 12 L-1.5 12 L-2 2 L-5 2Z", fill: "#FFF6DE" }, g);
+  });
+</script>
+</div></body></html>

@@ -1,0 +1,178 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN Bible study poster - His Name Is John (Luke 1), Dec 23, 2026 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0A0712;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0A0712;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FFE3D2; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,170,140,0.45); background:rgba(50,20,30,0.45); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFB37A; box-shadow:0 0 12px 3px #FFB37A;}
+  .copy{position:absolute; left:0; right:0; top:790px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(240,206,214,0.88);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:112px; line-height:0.96; letter-spacing:-0.035em; color:#FBF0E8; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFE3C8 0%,#FFAD73 40%,#E8713A 75%,#A8432A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,150,100,0.35)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:830px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFC199; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:560px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#FFB37A;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#2A0F0A; background:linear-gradient(180deg,#FFD9B0,#E98F4F); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,143,79,0.6);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070618"/><stop offset="0.32" stop-color="#241A36"/><stop offset="0.58" stop-color="#5B3450"/><stop offset="0.78" stop-color="#B85B48"/><stop offset="1" stop-color="#E8A062"/>
+    </linearGradient>
+    <linearGradient id="hillsFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E1E36"/><stop offset="1" stop-color="#180F1E"/></linearGradient>
+    <linearGradient id="hillsNear" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#190E1E"/><stop offset="1" stop-color="#0A0611"/></linearGradient>
+    <radialGradient id="burst" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF3DA"/><stop offset="0.35" stop-color="#FFC98A" stop-opacity="0.75"/><stop offset="1" stop-color="#FFC98A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#F6C879" stop-opacity="0.5"/><stop offset="1" stop-color="#F6C879" stop-opacity="0"/></radialGradient>
+    <radialGradient id="babyGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFEBC0" stop-opacity="0.65"/><stop offset="1" stop-color="#FFEBC0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0712" stop-opacity="0"/><stop offset="1" stop-color="#0A0712"/></linearGradient>
+    <filter id="b4"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="b10"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+
+  <rect width="1080" height="800" fill="url(#sky)"/>
+  <g id="stars"></g>
+
+  <!-- dayspring glow low on the horizon, right of center -->
+  <ellipse cx="760" cy="640" rx="420" ry="260" fill="url(#glow)" opacity="0.8"/>
+
+  <!-- far Judean hill terraces -->
+  <path d="M0 560 C150 520 300 542 460 515 C620 490 760 524 900 503 C970 494 1030 503 1080 496 L1080 800 L0 800 Z" fill="url(#hillsFar)"/>
+
+  <!-- Zacharias's house, left -->
+  <g id="house">
+    <rect x="34" y="566" width="182" height="98" fill="#140C18"/>
+    <rect x="34" y="552" width="182" height="16" fill="#1C1120"/>
+    <rect x="150" y="606" width="40" height="58" fill="#09050C"/>
+    <rect x="58" y="594" width="30" height="28" rx="2" fill="#F4C879" opacity="0.5"/>
+    <circle cx="73" cy="608" r="30" fill="url(#glow)" opacity="0.6"/>
+  </g>
+
+  <!-- near ground rise, right side, where Zacharias stands -->
+  <path d="M360 800 C440 702 540 654 650 630 C770 604 930 598 1080 578 L1080 800 Z" fill="url(#hillsNear)"/>
+
+  <g id="crowd"></g>
+  <g id="elisabeth"></g>
+
+  <!-- the light bursting from Zacharias as his mouth opens -->
+  <circle cx="792" cy="676" r="150" fill="url(#burst)" opacity="0.9"/>
+  <g id="doves"></g>
+
+  <!-- Zacharias, arms raised, head back, mouth opened -->
+  <g id="zacharias" transform="translate(792 782) scale(1.72)">
+    <path d="M-30 46 C-33 10 -30 -24 -22 -46 L22 -46 C30 -24 33 10 30 46 Z" fill="#0A0611"/>
+    <path d="M-20 -30 C-46 -46 -62 -70 -66 -96" stroke="#0A0611" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <path d="M20 -30 C46 -46 62 -72 64 -98" stroke="#0A0611" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <circle cx="-66" cy="-99" r="7" fill="#0A0611"/>
+    <circle cx="65" cy="-101" r="7" fill="#0A0611"/>
+    <g transform="rotate(-13)">
+      <circle cx="0" cy="-58" r="17" fill="#0A0611"/>
+      <path d="M-15 -52 C-17 -40 -11 -32 0 -30 C11 -32 17 -40 15 -52 Z" fill="#0A0611"/>
+      <path d="M-12 -34 C-8 -24 8 -24 12 -34 C11 -27 2 -22 0 -22 C-2 -22 -11 -27 -12 -34Z" fill="#160A05"/>
+    </g>
+  </g>
+
+  <!-- the writing tablet, set down beside him, still catching the light -->
+  <g transform="translate(912 742) rotate(-10) scale(1.35)">
+    <rect x="-34" y="-9" width="68" height="20" rx="2" fill="#2E1F16"/>
+    <rect x="-28" y="-4" width="48" height="2.6" fill="#F4C879" opacity="0.92"/>
+    <rect x="-28" y="1.4" width="30" height="2.6" fill="#F4C879" opacity="0.65"/>
+    <circle cx="0" cy="-3" r="26" fill="url(#glow)" opacity="0.65"/>
+  </g>
+
+  <rect y="690" width="1080" height="112" fill="url(#fade)"/>
+  <rect y="800" width="1080" height="550" fill="#0A0712"/>
+
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Daily Bible Study</div>
+</div>
+<div class="copy">
+  <div class="kicker">Luke 1 &middot; the priest struck silent</div>
+  <h1>His Name<em>Is John.</em></h1>
+  <p class="sub">Nine months of silence broke the instant he agreed, in writing, with <b>what God had already said.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;And his mouth was opened immediately, and his tongue loosed, and he spake, and praised God.&rdquo;<span>Luke 1:64</span></div>
+  <div class="btn"><span class="l1">Study it today &rarr;</span><span class="l2">wfnglobal.org/study</span></div>
+</div>
+</div>
+<script>
+  let s = 11; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || document.querySelector("svg.art")).appendChild(e); return e; }
+
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 90; i++) { const y = r() * 360; el("circle", { cx: r() * 1080, cy: y, r: (r() * 1.3 + 0.3).toFixed(2), fill: "#F0E6E8", opacity: (0.15 + r() * 0.55 * (1 - y / 440)).toFixed(2) }, stars); }
+
+  // neighbors in the courtyard, startled at the news
+  function person(parent, x, y, sc, raise) {
+    const g = el("g", { transform: `translate(${x} ${y}) scale(${sc})` }, parent);
+    el("path", { d: "M-15 40 C-17 10 -15 -18 -10 -34 L10 -34 C15 -18 17 10 15 40 Z", fill: "#120A15" }, g);
+    el("circle", { cx: 0, cy: -42, r: 9, fill: "#120A15" }, g);
+    if (raise) {
+      el("path", { d: "M-10 -24 C-22 -34 -28 -48 -28 -60", stroke: "#120A15", "stroke-width": 5.5, "stroke-linecap": "round", fill: "none" }, g);
+      el("path", { d: "M9 -24 C18 -32 22 -42 21 -52", stroke: "#120A15", "stroke-width": 5.5, "stroke-linecap": "round", fill: "none" }, g);
+    } else {
+      el("path", { d: "M-10 -22 C-15 -10 -16 2 -14 12", stroke: "#120A15", "stroke-width": 5.5, "stroke-linecap": "round", fill: "none" }, g);
+      el("path", { d: "M9 -22 C14 -10 15 2 13 12", stroke: "#120A15", "stroke-width": 5.5, "stroke-linecap": "round", fill: "none" }, g);
+    }
+  }
+  const crowd = document.getElementById("crowd");
+  person(crowd, 320, 772, 1.5, true);
+  person(crowd, 380, 780, 1.35, false);
+  person(crowd, 270, 786, 1.25, true);
+
+  // Elisabeth, holding the eight-day-old child, a little apart from the crowd
+  const eliz = document.getElementById("elisabeth");
+  const eg = el("g", { transform: "translate(470 788) scale(1.5)" }, eliz);
+  el("path", { d: "M-16 40 C-18 8 -15 -20 -9 -36 L9 -36 C15 -20 18 8 16 40 Z", fill: "#140B18" }, eg);
+  el("circle", { cx: 0, cy: -44, r: 9.5, fill: "#140B18" }, eg);
+  el("circle", { cx: -2, cy: -14, r: 14, fill: "url(#babyGlow)" }, eg);
+  el("path", { d: "M-10 -10 C-12 -2 -10 6 -2 9 C6 6 8 -2 7 -10 C2 -14 -5 -14 -10 -10Z", fill: "#1C1420" }, eg);
+
+  // doves breaking upward from the opened mouth into the dawn
+  const doves = document.getElementById("doves");
+  function dove(x, y, sc, op) {
+    const g = el("g", { transform: `translate(${x} ${y}) scale(${sc})`, opacity: op }, doves);
+    el("path", { d: "M0 0 C-14 -8 -24 -6 -30 2 C-18 0 -10 2 0 8 C10 2 18 0 30 2 C24 -6 14 -8 0 0Z", fill: "#FBF0DE" }, g);
+  }
+  for (let i = 0; i < 13; i++) {
+    const t = i / 12;
+    const ang = -1.65 + t * 1.3 + (r() - 0.5) * 0.25;
+    const dist = 60 + t * 300 + r() * 40;
+    const x = 792 + Math.cos(ang) * dist * 0.9;
+    const y = 676 + Math.sin(ang) * dist * 0.75 - t * 90;
+    const sc = 1.4 - t * 0.85;
+    dove(x, y, Math.max(sc, 0.35), (1 - t * 0.6).toFixed(2));
+  }
+</script>
+</body></html>

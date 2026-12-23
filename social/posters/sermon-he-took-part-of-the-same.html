@@ -1,0 +1,157 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN sermon poster - He Took Part of the Same (Hebrews 2:14-15), Dec 23, 2026 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#06121A;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#06121A;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(160,214,230,0), rgba(160,214,230,0.85), rgba(160,214,230,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#EEF6F8;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(200,226,234,0.82);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#EEF6F8; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(160,214,230,0.5); background:rgba(6,22,32,0.62); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFF6DA; box-shadow:0 0 12px 3px #FFC861;}
+  .copy{position:absolute; left:0; right:0; top:850px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#8FD3E4;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:86px; line-height:0.98; letter-spacing:-0.035em; color:#F2F8F9; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(95deg,#FFF0B8 0%,#FFCB62 32%,#F2A65A 60%,#9FE0EC 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,203,98,0.3)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(214,232,238,0.92); text-wrap:balance;}
+  .sub b{white-space:nowrap; color:#FFD27A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(160,214,230,0.07); border:1px solid rgba(160,214,230,0.28); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(236,246,248,0.95); max-width:580px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#8FD3E4;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14202A; background:linear-gradient(180deg,#FFF8E2,#FFCB62); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(255,203,98,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#EEF6F8;}
+</style>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#040C14"/><stop offset="0.45" stop-color="#0B2434"/><stop offset="0.8" stop-color="#174A5C"/><stop offset="1" stop-color="#2C6A78"/></linearGradient>
+    <radialGradient id="starGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF6D6" stop-opacity="0.9"/><stop offset="0.25" stop-color="#FFE08A" stop-opacity="0.35"/><stop offset="1" stop-color="#FFE08A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4C8" stop-opacity="0.55"/><stop offset="1" stop-color="#FFD27A" stop-opacity="0.05"/></linearGradient>
+    <radialGradient id="warm" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFD27A" stop-opacity="0.85"/><stop offset="0.4" stop-color="#F2A65A" stop-opacity="0.3"/><stop offset="1" stop-color="#F2A65A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E4A58"/><stop offset="1" stop-color="#0C2430"/></linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE2EA"/><stop offset="0.45" stop-color="#5E96A6"/><stop offset="1" stop-color="#0A1C26"/></linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6A4630"/><stop offset="1" stop-color="#2A1A12"/></linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2A22"/><stop offset="1" stop-color="#1A120E"/></linearGradient>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9AB0B8"/><stop offset="0.5" stop-color="#4A5C64"/><stop offset="1" stop-color="#1A2428"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06121A" stop-opacity="0"/><stop offset="1" stop-color="#06121A"/></linearGradient>
+    <filter id="b2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="b6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="b20" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="#06121A"/>
+  <rect width="1080" height="640" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <!-- the star and its beam falling on the stable -->
+  <path d="M600 190 L520 560 L700 560 Z" fill="url(#beam)" filter="url(#b20)" opacity="0.8"/>
+  <circle cx="600" cy="190" r="150" fill="url(#starGlow)"/>
+  <path d="M600 130 L607 183 L660 190 L607 197 L600 250 L593 197 L540 190 L593 183 Z" fill="#FFF8E0"/>
+  <path d="M600 160 L604 186 L630 190 L604 194 L600 220 L596 194 L570 190 L596 186 Z" fill="#FFFFFF"/>
+  <!-- far hills -->
+  <path d="M0 520 C160 470 300 480 430 510 C560 540 700 500 840 486 C940 476 1010 490 1080 504 L1080 640 L0 640Z" fill="url(#hillFar)"/>
+  <path d="M0 520 C160 470 300 480 430 510 C560 540 700 500 840 486 C940 476 1010 490 1080 504" fill="none" stroke="#9FD8E6" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- stable -->
+  <circle cx="600" cy="560" r="230" fill="url(#warm)"/>
+  <path d="M460 600 L460 470 L740 470 L740 600 Z" fill="#2A1C14"/>
+  <path d="M480 600 L480 492 L720 492 L720 600 Z" fill="#E89A4E" opacity="0.9"/>
+  <path d="M480 600 L480 492 L720 492 L720 600 Z" fill="url(#warm)"/>
+  <path d="M430 478 L600 388 L770 478 L752 486 L600 408 L448 486 Z" fill="url(#roof)"/>
+  <path d="M430 478 L600 388 L770 478" fill="none" stroke="#EAF6F8" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+  <rect x="456" y="470" width="12" height="134" fill="url(#wood)"/><rect x="732" y="470" width="12" height="134" fill="url(#wood)"/>
+  <!-- manger -->
+  <path d="M552 560 L648 560 L636 590 L564 590 Z" fill="#5A3A24"/>
+  <path d="M548 556 L652 556" stroke="#3A2416" stroke-width="6" stroke-linecap="round"/>
+  <path d="M560 592 L548 606 M640 592 L652 606" stroke="#3A2416" stroke-width="5" stroke-linecap="round"/>
+  <path d="M556 556 C570 540 590 548 600 544 C612 540 630 546 644 556Z" fill="#FFE29A"/>
+  <ellipse cx="600" cy="548" rx="22" ry="10" fill="#FFF6DC"/>
+  <circle cx="600" cy="548" r="40" fill="#FFF2C8" opacity="0.5" filter="url(#b6)"/>
+  <!-- snowy ground -->
+  <path d="M0 600 C180 580 360 596 540 606 C720 616 900 596 1080 590 L1080 860 L0 860Z" fill="url(#snow)"/>
+  <path d="M0 600 C180 580 360 596 540 606 C720 616 900 596 1080 590" fill="none" stroke="#EAF8FC" stroke-opacity="0.7" stroke-width="2.5"/>
+  <g id="drifts"></g>
+  <!-- broken shackle and chain in the foreground -->
+  <g id="chain"></g>
+  <g id="snowfall"></g>
+  <rect x="0" y="790" width="1080" height="62" fill="url(#fade)"/><rect x="0" y="850" width="1080" height="500" fill="#06121A"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.4)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Today's Sermon</div>
+</div>
+<div class="copy">
+  <div class="kicker">Hebrews 2:14-15 &middot; Freedom From Fear</div>
+  <h1>He put on flesh<em>to break your chains.</em></h1>
+  <p class="sub">The baby in the manger came to disarm death itself and <b>set the frightened free</b>.</p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;And deliver them who through fear of death were all their lifetime subject to bondage.&rdquo;<span>Hebrews 2:15</span></div>
+  <div class="btn"><span class="l1">Read the sermon &rarr;</span><span class="l2">wfnglobal.org</span></div>
+</div>
+</div>
+<script>
+  let s = 2314155; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const SG = document.getElementById("stars");
+  for (let i = 0; i < 110; i++) { const x = r() * 1080, y = 10 + r() * 440; if (Math.hypot(x - 600, y - 190) < 120) continue;
+    el("circle", { cx: x.toFixed(0), cy: y.toFixed(0), r: (0.5 + r() * 1.5).toFixed(1), fill: "#E6F6FA", opacity: (0.25 + r() * 0.65).toFixed(2) }, SG); }
+  const D = document.getElementById("drifts");
+  for (let i = 0; i < 12; i++) { const y = 640 + i * 14 + r() * 6, x = r() * 900;
+    el("path", { d: `M${x} ${y} q 70 -10 140 0 t 140 0`, fill: "none", stroke: "#DFF4FA", "stroke-width": 1.4, opacity: (0.12 + r() * 0.2).toFixed(2) }, D); }
+  const SF = document.getElementById("snowfall");
+  for (let i = 0; i < 120; i++) { const x = r() * 1080, y = r() * 840;
+    el("circle", { cx: x.toFixed(0), cy: y.toFixed(0), r: (0.8 + r() * 2.4).toFixed(1), fill: "#F4FCFF", opacity: (0.25 + r() * 0.5).toFixed(2) }, SF); }
+  // broken chain: oval links lying on the snow, ending in an opened shackle, with a snapped link
+  const C = document.getElementById("chain");
+  el("ellipse", { cx: 470, cy: 790, rx: 360, ry: 26, fill: "#000", opacity: 0.35, filter: "url(#b6)" }, C);
+  function link(x, y, rot, k, broken) {
+    const g = el("g", { transform: `translate(${x} ${y}) rotate(${rot}) scale(${k})` }, C);
+    const d = broken ? "M-30 -10 A30 18 0 0 1 22 -16 M30 8 A30 18 0 0 1 -24 15" : "M-30 0 A30 18 0 1 1 30 0 A30 18 0 1 1 -30 0";
+    el("path", { d, fill: "none", stroke: "#0E1A1E", "stroke-width": 15, "stroke-linecap": "round" }, g);
+    el("path", { d, fill: "none", stroke: "url(#iron)", "stroke-width": 11, "stroke-linecap": "round" }, g);
+    el("path", { d: broken ? "M-26 -12 A30 18 0 0 1 10 -18" : "M-24 -10 A30 18 0 0 1 20 -12", fill: "none", stroke: "#E4F4F8", "stroke-width": 2.4, "stroke-linecap": "round", opacity: 0.8 }, g);
+  }
+  function side(x, y, rot, k) {
+    const g = el("g", { transform: `translate(${x} ${y}) rotate(${rot}) scale(${k})` }, C);
+    el("rect", { x: -36, y: -8, width: 72, height: 16, rx: 8, fill: "#0E1A1E" }, g);
+    el("rect", { x: -34, y: -6, width: 68, height: 12, rx: 6, fill: "url(#iron)" }, g);
+    el("path", { d: "M-28 -3 L26 -3", stroke: "#E4F4F8", "stroke-width": 2, "stroke-linecap": "round", opacity: 0.7 }, g);
+  }
+  [[150,774,4,0.9],[260,778,-3,0.95],[372,776,5,1]].forEach(a => link(...a, false));
+  [[205,777,2,0.9],[316,778,1,0.95]].forEach(a => side(...a));
+  side(428, 778, 6, 1);
+  link(492, 772, 26, 1.05, true);
+  // glinting sparks at the break
+  [[470,756],[512,770],[492,744],[524,754]].forEach(([x,y],i)=>{ el("circle",{cx:x,cy:y,r:6+i,fill:"#FFE6A0",opacity:0.35,filter:"url(#b6)"},C); el("circle",{cx:x,cy:y,r:1.8,fill:"#FFF8E0"},C); });
+  // the opened shackle (cuff) on the right
+  const S = el("g", { transform: "translate(640 760) rotate(-10)" }, C);
+  el("path", { d: "M-70 10 A70 46 0 0 1 64 -14", fill: "none", stroke: "#0E1A1E", "stroke-width": 26, "stroke-linecap": "round" }, S);
+  el("path", { d: "M-70 10 A70 46 0 0 1 64 -14", fill: "none", stroke: "url(#iron)", "stroke-width": 21, "stroke-linecap": "round" }, S);
+  el("path", { d: "M-62 0 A70 46 0 0 1 50 -26", fill: "none", stroke: "#E4F4F8", "stroke-width": 3, opacity: 0.75, "stroke-linecap": "round" }, S);
+  // swung-open second half of the cuff
+  el("path", { d: "M-70 18 A70 46 0 0 0 40 52", fill: "none", stroke: "#0E1A1E", "stroke-width": 26, "stroke-linecap": "round", transform: "rotate(28 -70 14)" }, S);
+  el("path", { d: "M-70 18 A70 46 0 0 0 40 52", fill: "none", stroke: "url(#iron)", "stroke-width": 21, "stroke-linecap": "round", transform: "rotate(28 -70 14)" }, S);
+  el("circle", { cx: -70, cy: 14, r: 13, fill: "#2A383E", stroke: "#9AB0B8", "stroke-width": 3 }, S);
+  el("rect", { x: 56, y: -32, width: 26, height: 30, rx: 5, fill: "#3A4A50", stroke: "#9AB0B8", "stroke-width": 2.5 }, S);
+  // little snow caps on the iron
+  [[150,758],[262,762],[376,760],[620,712]].forEach(([x,y])=>el("ellipse",{cx:x,cy:y,rx:14,ry:4,fill:"#F2FBFE",opacity:0.85},C));
+</script>
+</body></html>

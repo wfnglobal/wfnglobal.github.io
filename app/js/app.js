@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.", ref: "2 Timothy 1:7" },
     { text: "It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.", ref: "Lamentations 3:22-23" },
     { text: "Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.", ref: "Psalm 139:12" },
     { text: "A man's heart deviseth his way: but the LORD directeth his steps.", ref: "Proverbs 16:9" },
@@ -126,21 +127,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that You led me all the way this year, and not one step was wasted!",
-      "The wilderness did not lose me; it revealed me, and what You reveal, You redeem!",
-      "I will remember the way, and I will never forget the Way-Maker!",
+      "Father, I declare today that Jesus took part of my flesh and blood, and He took apart my bondage!",
+      "The God who wore a body knows my body, my tears and my fears, and He is with me!",
+      "The manger was pointing to the cross, and the cross was pointing to my freedom!",
       "",
-      "I do not live by bread alone; I live by every word that proceedeth out of Your mouth!",
-      "Your manna meets me every morning, and Your mercies are new every morning!",
-      "It is of the LORD's mercies that I am not consumed; great is Your faithfulness!",
+      "Through death He destroyed him that had the power of death; the enemy is out of a job in my life!",
+      "Every work of the devil in my mind, my body, my bloodline and my house is undone!",
+      "Death has lost its sting, and every smaller fear has lost its leash!",
       "",
-      "What should have worn out in me this year is still standing!",
-      "My mind held, my faith held, my house held, because You held me!",
-      "Hitherto hath the LORD helped me, and He is not finished with me yet!",
+      "I have not received the spirit of bondage again to fear; I cry Abba, Father!",
+      "God hath not given me the spirit of fear, but of power, and of love, and of a sound mind!",
+      "I will love, give, start, speak and hope again, because I am a child and not a slave!",
       "",
-      "Save this. Speak it over your house today. Forty years couldn't wear out their shoes, and one hard year will not wear out my God! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. Fear has had its lifetime, and it does not get the rest of mine! In Jesus' mighty name, amen!"
     ],
-    ref: "Deuteronomy 8:2-4; Lamentations 3:22-23"
+    ref: "Hebrews 2:14-15; 2 Timothy 1:7"
   };
 
 
@@ -213,6 +214,7 @@
 
 
   const SERMONS = [
+    { slug: "he-took-part-of-the-same", title: "He Took Part of the Same", ref: "Hebrews 2:14-15", date: "December 23, 2026", excerpt: "Two days before Christmas, Hebrews tells you why the manger mattered: because the children are flesh and blood, He also Himself took part of the same. God did not shout a rescue from heaven. He put on skin, walked into death and made the devil powerless from the inside, to deliver everyone who has lived all their lifetime in bondage to fear. The baby in Bethlehem came to set the frightened free." },
     { slug: "thy-raiment-waxed-not-old", title: "Thy Raiment Waxed Not Old", ref: "Deuteronomy 8:2-4", date: "December 22, 2026", excerpt: "Standing at the edge of the Promised Land, Moses told a generation born in the desert: remember all the way the LORD thy God led thee. The hunger had a purpose. The manna came every morning. And for forty years of sand and sun, their clothes never wore out and their feet never swelled. Before this year closes, stop counting only what you lost and count what God kept. Hitherto hath the LORD helped us." },
     { slug: "thou-art-with-me", title: "Thou Art With Me", ref: "Psalm 23:4-5", date: "December 21, 2026", excerpt: "Tonight is the longest night of the year, and for some of you it has felt like a whole year of night: an empty chair at the table, a diagnosis, a valley you never chose. David never said the valley wasn't real. He said he was walking through it, that it was only a shadow, and that thou art with me. In the dark, God stops being someone you talk about and becomes Someone you talk to. And on the far side of your enemies, He has already set a table." },
     { slug: "while-he-thought-on-these-things", title: "While He Thought on These Things", ref: "Matthew 1:19-21", date: "December 20, 2026", excerpt: "Joseph had a plan: a quiet, decent way to end things without shaming anyone, because the life he'd planned had just fallen apart. But while he thought on these things, God stepped into his overthinking and said, fear not. He woke up and obeyed, and the child he took in was named Jesus. Before you walk away from what broke your plan, let God speak. Your broken plan may be the doorway to His." },

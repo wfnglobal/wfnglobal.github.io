@@ -148,7 +148,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for walking with me through today's valley the way David found You walking his, close enough that the shadow never once became the thing itself. Tonight I hand You every place fear tried to convince me I was walking alone, the habit of flinching at shadows as though they could still bite, and the ache of waiting for a table You have already set in front of my enemies — You are able enough to settle all three before I sleep. Let me lay down on this longest night of the year sure that the darkness has no power to lengthen, and wake tomorrow still walking through, not stuck, with goodness and mercy following me into it.",
+    text: "Father, thank You for leading me through today's wilderness the way You led Israel through theirs, feeding me with exactly enough grace for the day's hunger and no more than I could carry. Tonight I hand You every place I measured this year only by what wore out and never by what You kept whole, the quiet fear that my strength is thinner now than it was when this year began, and the doubt that forty years of proven faithfulness could really still be covering one ordinary Tuesday — You are able enough to settle all three before I sleep. Let me wake tomorrow remembering all the way You have led me, my feet unswollen and my clothes unworn, still walking because hitherto hath the LORD helped me.",
     amen: "In Jesus' name, amen."
   };
 

@@ -1474,6 +1474,59 @@ in `social/samples/x-growth-daily-2026-12.md`.
 | 12 | Fear/anxiety: The hard conversation already stealing tonight's sleep | 1 Chronicles 28:20 |
 | 13 | Living abroad: Watching home's Christmas three days deep on your phone | Psalm 105:12 |
 
+## December 23, 2026
+
+16 posts today (3 anchors + 13 more), a Wednesday, two days before Christmas (today's sermon is
+Hebrews 2:14-15, He Took Part of the Same; this morning's Command-the-Morning post used Psalm
+20:7, and tonight's Fire Prayer/dream poster uses Isaiah 61:1; no Bible study has posted yet
+today; yesterday's sermon used Deuteronomy 8:2-4 and yesterday's study used Luke 13:1-9/2 Peter
+3:9; yesterday's Command-the-Morning used Psalm 59:10 and yesterday's Fire Prayer used Revelation
+21:5), continuing the Dec 13 declarative-voice default (scene → KJV verse → short prayer/
+encouragement in the reader's own voice or straight to the Lord → one-tap invitation only where
+it comes naturally, pure-shoulder posts exempt per the Dec 16 correction) and the daily volume
+standard ("I insisted on at least 10 content posts a day") with a genuine spread across shame/
+starting over, celebration, acknowledgement of Jesus, waiting on God, loneliness, exhaustion
+(pure shoulder, no CTA), sadness/grief, divorce/heartbreak, sickness, promotion/work, family/
+children, marriage, singleness, friendship, money/provision and fear/anxiety — sixteen distinct
+categories, none repeating back to back, with shame/starting over and waiting on God brought back
+after not anchoring recently, and nothing echoing today's or yesterday's sermon/study/morning/
+fire-prayer verses (Hebrews 2:14-15, Psalm 20:7, Isaiah 61:1, Deuteronomy 8:2-4, Luke 13:1-9, 2
+Peter 3:9, Psalm 59:10, Revelation 21:5) or hooks ("fear never locks the door," "3:07 in the
+morning"). Every verse below was checked with `grep -rlF` against app/, social/, articles/ and
+library/ and had zero real hits in published content; several first-choice verses were rejected
+and swapped after turning up already published, already logged, or too close in theme/chapter to
+one already used (Psalm 25:3 — adjacent to the already-used Psalm 25:5 with the same waiting
+theme; Isaiah 54:11 — set aside in favour of a fresh chapter after Isaiah 54 was mined heavily
+this month (54:2, 54:6, 54:7, 54:10, 54:13, 54:14 already used); Deuteronomy 28:13 — already
+published in the Command-the-Morning/dream archives; Genesis 39:3 and Psalm 75:10 — each
+adjacent to an already-used verse in the same chapter with a near-identical theme; John 14:1,
+Romans 8:15, Proverbs 29:25, Psalm 91:4, Micah 7:8, Isaiah 30:26, Habakkuk 3:19, Song of Solomon
+8:6, and John 11:5 — all already published elsewhere on the site). Live KJV wording verification
+was attempted via web search for the less common citations, but the tool returned only
+reference-page links (biblegateway/biblehub/bible.com) rather than quotable verse text, so all
+sixteen cited verses are confirmed instead from well-established standard KJV text, the same
+fallback used on prior scheduled runs. Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic, with opening line | Verse |
+| --- | --- | --- |
+| Morning | Shame/starting over: You keep saying sorry for someone you aren't anymore | Hosea 14:4 |
+| Midday | Celebration: Somebody's good news just came through, only told one person so far | Isaiah 55:12 |
+| Evening | Acknowledgement of Jesus: Two days from now the whole world stops for a baby who came to save it | Titus 2:11 |
+| 1 | Waiting on God: Same prayer again tonight, same quiet on the other end | Psalm 38:15 |
+| 2 | Loneliness: Your contacts list is long, nobody on it is calling tonight | Psalm 102:17 |
+| 3 | Exhaustion (pure shoulder, no CTA): You haven't broken down, you also haven't really rested in weeks | Jeremiah 45:3 |
+| 4 | Sadness/grief: You've cried in the car more than once this week, then wiped your face and walked in smiling | Psalm 42:3 |
+| 5 | Divorce/heartbreak: Figuring out what's actually still yours is the slower part | Jeremiah 31:4 |
+| 6 | Sickness: You've described the pain three different ways to three different people this week | Matthew 14:36 |
+| 7 | Promotion/work: They gave the spotlight role to the person with less experience and more charm, again | Proverbs 4:8 |
+| 8 | Family/children: You pray over them before they've learned there's anything to be afraid of yet | Deuteronomy 11:19 |
+| 9 | Marriage: Nobody's clapping for the two of you choosing each other again tonight | Song of Solomon 3:4 |
+| 10 | Singleness: You stopped putting an apology in your voice when they ask "still single?" | Proverbs 31:30 |
+| 11 | Friendship: She didn't wait for you to explain, she just started pulling at the roof to get to you | Mark 2:4 |
+| 12 | Money/provision: You did the Christmas math twice, hoping the second time would be kinder | Psalm 34:9 |
+| 13 | Fear/anxiety: Pressure outside, panic inside, and you've been calling it "just a busy week" | 2 Corinthians 7:5 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
 is Oladapo's approved style — one or two short lines naming what the reader is living or

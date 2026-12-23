@@ -3789,3 +3789,165 @@ Everyone back home is already three days deep into Christmas preparations you ca
 
 Lord, You watched over them as strangers in every land they crossed. Watch over me the same way here, an ocean from the table I grew up at.
 ```
+
+## December 23
+
+### Morning (6-8am): Shame/starting over: You keep saying sorry for someone you aren't anymore
+
+```
+You keep saying sorry for someone you aren't anymore.
+
+"I will heal their backsliding, I will love them freely: for mine anger is turned away from him." — Hosea 14:4
+
+Lord, I stop apologizing for who I used to be. You already turned Your anger away and started loving me freely. Help me walk today like someone starting fresh — because I am.
+```
+
+### Midday (12-1pm): Celebration: Somebody's good news just came through
+
+```
+Somebody's good news just came through, and they've only told one person so far.
+
+"For ye shall go out with joy, and be led forth with peace: the mountains and the hills shall break forth before you into singing." — Isaiah 55:12
+
+If this is you — say it louder. Let the hills sing with you. Tell one more person today and let them celebrate with you.
+```
+
+### Evening (8-9pm): Acknowledgement of Jesus: Two days from now the whole world stops for a baby
+
+```
+Two days from now the whole world stops for a baby who came to save it. Tonight, before the lights and the lists, just say thank You.
+
+"For the grace of God that bringeth salvation hath appeared to all men." — Titus 2:11
+
+Jesus, You didn't have to come, and You came anyway. Thank You for showing up when grace was the only gift the world actually needed.
+```
+
+### 1. Waiting on God: Same prayer again tonight, same quiet on the other end
+
+```
+Same prayer again tonight. Same quiet on the other end.
+
+"For in thee, O LORD, do I hope: thou wilt hear, O Lord my God." — Psalm 38:15
+
+Lord, my hope was never in the answer arriving today. It's in You hearing me even on the nights You haven't answered yet.
+```
+
+### 2. Loneliness: Your contacts list is long, nobody's calling tonight
+
+```
+Your contacts list is long. Nobody on it is calling tonight.
+
+"He will regard the prayer of the destitute, and not despise their prayer." — Psalm 102:17
+
+Lord, You don't scroll past me the way the world can. Type "HE HEARS ME" if tonight is one of those nights.
+```
+
+### 3. Exhaustion (pure shoulder, no CTA): You haven't broken down, you also haven't rested
+
+```
+You haven't broken down. You also haven't really rested in weeks.
+
+"Woe is me now! for the LORD hath added grief to my sorrow; I fainted in my sighing, and I find no rest." — Jeremiah 45:3
+
+Even the prophet said it plainly: I'm tired and I can't pretend otherwise. You don't have to pretend either. Rest is allowed.
+```
+
+### 4. Sadness/grief: You've cried in the car more than once this week
+
+```
+You've cried in the car more than once this week, then wiped your face and walked in smiling.
+
+"My tears have been my meat day and night, while they continually say unto me, Where is thy God?" — Psalm 42:3
+
+He's closer than the question. Let the tears come tonight. He isn't keeping score.
+```
+
+### 5. Divorce/heartbreak: Figuring out what's actually still yours is the slower part
+
+```
+The marriage is over. Figuring out what's actually still yours — your laugh, your faith, your future — is the slower part.
+
+"Again I will build thee, and thou shalt be built, O virgin of Israel... and shalt go forth in the dances of them that make merry." — Jeremiah 31:4
+
+Lord, rebuild what's left standing in me. I believe there's dancing on the other side of this, not just getting through it.
+```
+
+### 6. Sickness: You've described the pain three different ways to three different people
+
+```
+You've described the pain three different ways to three different people this week, hoping someone finally takes it seriously.
+
+"...as many as touched him were made perfectly whole." — Matthew 14:36
+
+Jesus, let this be the week someone really listens — and let me still keep that appointment I keep rescheduling.
+```
+
+### 7. Promotion/work: The spotlight role went to less experience and more charm, again
+
+```
+They gave the spotlight role to the person with less experience and more charm. Again.
+
+"Exalt her, and she shall promote thee: she shall bring thee to honour, when thou dost embrace her." — Proverbs 4:8
+
+Lord, let wisdom be my track record instead of charm. You do the exalting, and Your timing has never once been late.
+```
+
+### 8. Family/children: You pray over them before they've learned to be afraid
+
+```
+You pray over them before they've learned there's anything to be afraid of yet.
+
+"And ye shall teach them your children... when thou liest down, and when thou risest up." — Deuteronomy 11:19
+
+Lord, let what I teach them outlast what I leave them. Every bedtime prayer is planting something that holds.
+```
+
+### 9. Marriage: Nobody's clapping for the two of you choosing each other again tonight
+
+```
+Nobody's clapping for the two of you choosing each other again tonight, tired as you both are.
+
+"I held him, and would not let him go." — Song of Solomon 3:4
+
+Lord, some nights love just looks like staying. Thank You for a hand still worth holding after everything this year asked of it.
+```
+
+### 10. Singleness: You stopped putting an apology in your voice
+
+```
+You stopped putting an apology in your voice when they ask "still single?"
+
+"Favour is deceitful, and beauty is vain: but a woman that feareth the LORD, she shall be praised." — Proverbs 31:30
+
+Lord, my worth was never tied to a ring. Let the praise over my life come from who I actually am in You.
+```
+
+### 11. Friendship: She just started pulling at the roof to get to you
+
+```
+She didn't wait for you to explain. She just started pulling at the roof to get to you.
+
+"...they uncovered the roof where he was: and when they had broken it up, they let down the bed wherein the sick of the palsy lay." — Mark 2:4
+
+Thank You, Lord, for the ones who tear through obstacles instead of waiting for an invitation. Tag the friend who's done that for you.
+```
+
+### 12. Money/provision: You did the Christmas math twice, hoping it'd be kinder
+
+```
+You did the Christmas math twice, hoping the second time would be kinder.
+
+"O fear the LORD, ye his saints: for there is no want to them that fear him." — Psalm 34:9
+
+Lord, stretch what's in my hand the way You always have. I've never actually been as short as the math said.
+```
+
+### 13. Fear/anxiety: Pressure outside, panic inside, calling it "a busy week"
+
+```
+Pressure outside, panic inside — and you've been calling it "just a busy week."
+
+"...without were fightings, within were fears." — 2 Corinthians 7:5
+
+Lord, You see both fronts I'm fighting on. Steady my hands in the one I can't explain to anyone else.
+```

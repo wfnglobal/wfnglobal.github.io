@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "God setteth the solitary in families: he bringeth out those which are bound with chains: but the rebellious dwell in a dry land.", ref: "Psalm 68:6" },
     { text: "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.", ref: "2 Timothy 1:7" },
     { text: "It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.", ref: "Lamentations 3:22-23" },
     { text: "Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.", ref: "Psalm 139:12" },
@@ -127,21 +128,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that Jesus took part of my flesh and blood, and He took apart my bondage!",
-      "The God who wore a body knows my body, my tears and my fears, and He is with me!",
-      "The manger was pointing to the cross, and the cross was pointing to my freedom!",
+      "Father, I declare today that the closed doors of this year did not cancel Your plan for my life!",
+      "What the inn refused, heaven fulfilled; every no I heard is making way for Your yes!",
+      "Jesus was turned away so I would be let in, and I am let in!",
       "",
-      "Through death He destroyed him that had the power of death; the enemy is out of a job in my life!",
-      "Every work of the devil in my mind, my body, my bloodline and my house is undone!",
-      "Death has lost its sting, and every smaller fear has lost its leash!",
+      "I am not overlooked, I am not left out, and I am not too far outside for Jesus to find me!",
+      "The One who was born outside and died outside comes looking for me right where I stand!",
+      "My Father's house has many mansions, and my place there was prepared by name!",
       "",
-      "I have not received the spirit of bondage again to fear; I cry Abba, Father!",
-      "God hath not given me the spirit of fear, but of power, and of love, and of a sound mind!",
-      "I will love, give, start, speak and hope again, because I am a child and not a slave!",
+      "God setteth the solitary in families; loneliness is not my final address!",
+      "Every chain of rejection is broken, and I walk out into belonging!",
+      "I clear the crowded rooms of my heart tonight, and there is room for Jesus in me!",
       "",
-      "Save this. Speak it over your house today. Fear has had its lifetime, and it does not get the rest of mine! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. The inn said no, but my house says yes to Jesus! In Jesus' mighty name, amen!"
     ],
-    ref: "Hebrews 2:14-15; 2 Timothy 1:7"
+    ref: "Luke 2:6-7; Psalm 68:6"
   };
 
 
@@ -217,6 +218,7 @@
 
 
   const SERMONS = [
+    { slug: "no-room-for-them-in-the-inn", title: "No Room for Them in the Inn", ref: "Luke 2:6-7", date: "December 24, 2026", excerpt: "It is Christmas Eve, and Luke tells the whole story of the first one in a single sentence: she laid him in a manger, because there was no room for them in the inn. The Son of God arrived to a closed door, and God did not cancel the plan. He came anyway, out back, among the animals. If you know what it is to be shut out, overlooked or squeezed to the margins, this word is for you. He was turned away so you would be let in." },
     { slug: "he-took-part-of-the-same", title: "He Took Part of the Same", ref: "Hebrews 2:14-15", date: "December 23, 2026", excerpt: "Two days before Christmas, Hebrews tells you why the manger mattered: because the children are flesh and blood, He also Himself took part of the same. God did not shout a rescue from heaven. He put on skin, walked into death and made the devil powerless from the inside, to deliver everyone who has lived all their lifetime in bondage to fear. The baby in Bethlehem came to set the frightened free." },
     { slug: "thy-raiment-waxed-not-old", title: "Thy Raiment Waxed Not Old", ref: "Deuteronomy 8:2-4", date: "December 22, 2026", excerpt: "Standing at the edge of the Promised Land, Moses told a generation born in the desert: remember all the way the LORD thy God led thee. The hunger had a purpose. The manna came every morning. And for forty years of sand and sun, their clothes never wore out and their feet never swelled. Before this year closes, stop counting only what you lost and count what God kept. Hitherto hath the LORD helped us." },
     { slug: "thou-art-with-me", title: "Thou Art With Me", ref: "Psalm 23:4-5", date: "December 21, 2026", excerpt: "Tonight is the longest night of the year, and for some of you it has felt like a whole year of night: an empty chair at the table, a diagnosis, a valley you never chose. David never said the valley wasn't real. He said he was walking through it, that it was only a shadow, and that thou art with me. In the dark, God stops being someone you talk about and becomes Someone you talk to. And on the far side of your enemies, He has already set a table." },

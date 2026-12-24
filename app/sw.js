@@ -21,6 +21,8 @@ const SHELL_ASSETS = [
   "/app/js2/core.js",
   "/app/js2/today.js",
   "/app/js2/bible.js",
+  "/app/js2/games.js",
+  "/app/js2/climb-diff.js",
   "/app/js2/pages.js",
   "/app/js2/story-data.js",
   "/app/js2/story.js",

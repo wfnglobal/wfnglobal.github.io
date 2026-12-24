@@ -134,6 +134,14 @@
         </div>
       </section>
 
+      <section class="card pad today-play" aria-labelledby="playH" style="display:flex;flex-direction:column;gap:10px">
+        <div style="display:flex;align-items:baseline"><h2 id="playH" class="eyebrow amber" style="flex-grow:1">Today’s Word game</h2><a class="small" href="#/puzzles" style="font-weight:600;color:var(--spruce);text-decoration:none">All games</a></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <a href="#/puzzle/daily" style="text-decoration:none;color:var(--ink);background:var(--bg);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:2px"><span class="serif" style="font-size:17px">Word puzzle</span><span class="small muted">Six words, two minutes</span></a>
+          <a href="#/game/verse" style="text-decoration:none;color:var(--ink);background:var(--bg);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:2px"><span class="serif" style="font-size:17px">Verse builder</span><span class="small muted">Learn today’s verse</span></a>
+        </div>
+      </section>
+
       <a class="feature" href="#/study/${esc(t.study.slug)}">
         ${t.study.poster ? `<img class="poster" src="${esc(W.asset(t.study.poster))}" alt="${esc(t.study.posterAlt || "")}" loading="lazy">` : ""}
         <span class="meta"><span class="eyebrow amber">Today’s Bible study · ${esc((t.study.verses || []).map((v) => v.ref).slice(0, 2).join(" · ") || t.study.ref || "")}</span>

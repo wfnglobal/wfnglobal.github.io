@@ -48,6 +48,20 @@
     return { text, label, href: "#/bible/" + p.slug + "/" + p.ch + "/" + p.v1 };
   }
   const Sound = { play(name) { const S = window.WFNGame && window.WFNGame.Sound; try { if (S && !S.isMuted()) S[name](); } catch (e) {} } };
+  // easy-to-hard score per question (app/js2/climb-diff.js); lower is easier
+  function diffOf(q) { const D = window.WFN_CLIMB_DIFF || []; const v = (D[q.camp] || [])[+String(q.id).split(".")[1]]; return v == null ? 50 : v; }
+  // what kind of question this is, shown as a small label above it
+  function kindOf(q) {
+    const t = q.q;
+    if (/_{2,}/.test(t)) return "Fill the verse";
+    if (q.opts.length === 2 && /^true$/i.test(q.opts[0])) return "True or false";
+    if (/which (book|gospel|letter|epistle)|is found in which|in which book|which book/i.test(t)) return "Which book?";
+    if (/^“|^"|who (said|says|declares|declared|wrote|asked|cried)/i.test(t)) return "Who said it?";
+    if (/^how (many|old|long)|what number/i.test(t)) return "Numbers";
+    if (/^(where|on which island|on what mountain|to what land|what city|in what)/i.test(t)) return "Places";
+    if (/^(who|whom|whose)/i.test(t)) return "People";
+    return "The story";
+  }
   function muted() { const S = window.WFNGame && window.WFNGame.Sound; return S ? S.isMuted() : true; }
 
   // ---------- views ----------
@@ -217,7 +231,7 @@
       const seen = s.seen[campIdx] || [];
       let fresh = pool.filter((q) => !seen.includes(q.id));
       if (fresh.length < RUN) { fresh = pool; s.seen[campIdx] = []; save(s); }
-      qs = shuffle(fresh).slice(0, RUN);
+      qs = shuffle(fresh).slice(0, RUN).sort((x, y) => diffOf(x) - diffOf(y)); // best-known stories first
       title = "Camp " + (campIdx + 1) + " · " + B.levels[campIdx].name;
     } else if (mode === "daily") {
       const d = await dailySet(B); qs = d.qs; title = "Today’s challenge";
@@ -248,6 +262,12 @@
           <h1 style="font-size:14px">${esc(title)}</h1>
           <span class="wc2-count" id="wcCount" aria-live="polite"></span>
         </header>
+        ${mode === "camp" ? `<div class="wc2-mtn" aria-hidden="true"><svg viewBox="0 0 400 96" preserveAspectRatio="none">
+          <path d="M0 96 L110 40 L160 64 L250 10 L330 62 L400 40 L400 96 Z" class="m1"/><path d="M0 96 L90 68 L170 82 L260 46 L400 80 L400 96 Z" class="m2"/>
+          <path id="wcTrail" d="M20 90 C70 84 110 78 140 66 S 200 52 214 40 S 238 20 250 12" fill="none" class="tr"/>
+          <line x1="250" y1="12" x2="250" y2="-2" class="pole"/><path d="M250 -2 L262 2 L250 6 Z" class="flag"/>
+          <g id="wcClimber"><circle r="7" class="me"/></g></svg>
+          <span class="wc2-mtn-l" id="wcMtnL"></span></div>` : ""}
         <div class="wc2-track" aria-hidden="true"><span id="wcTrack"></span></div>
         <div class="page" id="wcBody" style="gap:18px;padding-top:18px"></div>
       </div>`;
@@ -257,6 +277,13 @@
     const counter = () => {
       W.$("#wcCount").textContent = sprint ? run.timeLeft + "s · " + run.score : (run.i + 1) + " / " + qs.length;
       W.$("#wcTrack").style.width = (sprint ? (run.timeLeft / SPRINT_SECS) * 100 : (run.i / qs.length) * 100) + "%";
+      const tr = W.$("#wcTrail"), me = W.$("#wcClimber");
+      if (tr && me) {
+        const f = Math.min(1, run.score / PASS); let x = 20 + f * 230, y = 90 - f * 78;
+        try { const L = tr.getTotalLength(); const pt = tr.getPointAtLength(L * f); x = pt.x; y = pt.y; } catch (e) {}
+        me.setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ")");
+        W.$("#wcMtnL").textContent = run.score >= PASS ? "Camp reached" : (PASS - run.score) + " more right to reach camp";
+      }
     };
     if (sprint) {
       timer = setInterval(() => {
@@ -270,13 +297,15 @@
       const q = qs[run.i % qs.length];
       run.answered = false;
       counter();
-      const order = sprint ? [0, 1, 2, 3] : [0, 1, 2, 3];
+      // Answers come in a new order each time (the bank lists the right one first more than half the time).
+      // A friend challenge uses the same order for both players.
+      const order = shuffle(q.opts.map((_, k) => k), friend ? rng(hash(friend.seed + "." + q.id)) : Math.random);
       body.innerHTML = `
         <section class="wc2-q">
-          <span class="eyebrow ${["spruce", "amber", "slate", "spruce", "amber"][q.camp]}">${esc(B.levels[q.camp].name)}</span>
+          <span class="wc2-kind">${esc(kindOf(q))}</span><span class="eyebrow ${["spruce", "amber", "slate", "spruce", "amber"][q.camp]}">${esc(B.levels[q.camp].name)}</span>
           <h2>${esc(q.q)}</h2>
         </section>
-        <div class="wc2-opts" role="group" aria-label="Answers">${order.map((k) => `<button class="wc2-opt" data-k="${k}"><span class="key">${"ABCD"[k]}</span><span class="txt">${esc(q.opts[k])}</span></button>`).join("")}</div>
+        <div class="wc2-opts" role="group" aria-label="Answers">${order.map((k, p) => `<button class="wc2-opt" data-k="${k}"><span class="key">${"ABCD"[p]}</span><span class="txt">${esc(q.opts[k])}</span></button>`).join("")}</div>
         ${sprint ? "" : `<div class="wc2-tools" role="toolbar" aria-label="Help">
           <button class="chip" id="wcHint" ${run.hints ? "" : "disabled"}>${icon("bible", "xs")}Scripture hint${run.hints ? " · " + run.hints : ""}</button>
           <button class="chip" id="wcFifty" ${run.fifty ? "" : "disabled"}>${icon("half", "xs")}50/50</button>
@@ -295,7 +324,7 @@
       if (f) f.onclick = () => {
         if (!run.fifty || run.answered) return;
         run.fifty = 0; f.disabled = true;
-        shuffle([0, 1, 2, 3].filter((k) => k !== q.a)).slice(0, 2).forEach((k) => { const b = W.$(`.wc2-opt[data-k="${k}"]`, body); b.classList.add("gone"); b.disabled = true; });
+        shuffle(q.opts.map((_, k) => k).filter((k) => k !== q.a)).slice(0, 2).forEach((k) => { const b = W.$(`.wc2-opt[data-k="${k}"]`, body); b.classList.add("gone"); b.disabled = true; });
       };
     };
 
@@ -306,6 +335,7 @@
       const ok = k === q.a;
       if (ok) run.score++;
       run.results.push({ id: q.id, ok });
+      if (ok && mode === "camp") counter();
       W.$$(".wc2-opt", body).forEach((b) => { const kk = +b.dataset.k; b.disabled = true; if (kk === q.a) b.classList.add("right"); else if (kk === k) b.classList.add("wrong"); });
       Sound.play(ok ? "correct" : "wrong");
       if (navigator.vibrate && !ok) navigator.vibrate(40);
@@ -343,7 +373,7 @@
             <p class="serif" style="font-style:italic;font-size:17px;line-height:27px;white-space:pre-line;color:var(--ink-2)">${esc(sc.poem)}</p>
             <p style="font-size:15.5px;line-height:24px">${esc(sc.word)}</p>`;
           actions = campIdx === 4 ? `<a class="btn lg block" href="#/climb/cert">${icon("sparkle", "sm")}Get your certificate</a><a class="btn lg block ghost" href="#/climb">Back to the mountain</a>`
-            : `<a class="btn lg block" href="#/climb/play/camp">Climb to Camp ${campIdx + 2}</a><a class="btn lg block ghost" href="#/climb">Back to the mountain</a>`;
+            : `<a class="btn lg block" href="#/climb/play/camp">Climb to Camp ${campIdx + 2}</a><button class="btn lg block ghost" id="wcShare">${icon("share", "sm")}Share my climb</button><a class="btn block soft" href="#/climb">Back to the mountain</a>`;
         } else {
           head = "Almost. " + run.score + " of " + qs.length + ".";
           msg = "You need " + PASS + " to pass Camp " + (campIdx + 1) + ". Every question you missed showed its verse, so the next run is yours.";
@@ -389,6 +419,8 @@
         if (mode === "friend") {
           const url = "https://wfnglobal.org/app/#/climb/c/" + friend.seed + "." + run.score + (first ? "." + encodeURIComponent(first) : "");
           W.shareOrCopy({ title: "The Word Climb", text: "I scored " + run.score + "/10 on The Word Climb. Same ten Bible questions — can you beat me?", url });
+        } else if (mode === "camp") {
+          W.shareOrCopy({ title: "The Word Climb", text: "I reached Camp " + (campIdx + 1) + ", " + B.levels[campIdx].name + ", on The Word Climb in the WFN app (" + run.score + " of " + qs.length + "). Your turn:", url: "https://wfnglobal.org/app/#/climb" });
         } else {
           W.shareOrCopy({ title: "The Word Climb", text: (mode === "sprint" ? "I got " + run.score + " Bible questions right in 60 seconds" : "I scored " + run.score + "/5 on today’s Word Climb challenge") + " on the WFN app. Your turn:", url: "https://wfnglobal.org/app/#/climb" });
         }

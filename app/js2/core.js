@@ -156,8 +156,12 @@
       const v0 = (C.VERSES || [])[0] || {};
       const verse = t.verse && t.verse.text ? t.verse : v0;
       const sermon = Object.assign({}, sermon0, t.sermon && t.sermon.slug === sermon0.slug ? t.sermon : (t.sermon || {}));
-      const study = Object.assign({}, study0, t.bibleStudy && t.bibleStudy.slug === study0.slug ? t.bibleStudy : {});
-      if (t.bibleStudy && t.bibleStudy.slug && t.bibleStudy.slug !== study0.slug) Object.assign(study, t.bibleStudy);
+      // Today's study: title, picture and summary must all come from the same study.
+      // today.json can name a study that isn't first in the list, so look it up by slug
+      // instead of mixing its fields into the first study's.
+      const tb = t.bibleStudy || {};
+      const match = tb.slug ? (C.BIBLE_STUDY || []).find((s) => s.slug === tb.slug) : null;
+      const study = match ? Object.assign({}, match, tb) : tb.slug ? Object.assign({}, tb) : Object.assign({}, study0);
       const declaration = t.declaration && t.declaration.lines ? t.declaration : C.DECLARATION;
       const dreamFire = t.dreamFire && t.dreamFire.points ? Object.assign({}, C.DREAM_FIRE_PRAYER, t.dreamFire) : C.DREAM_FIRE_PRAYER;
       const mp = C.MORNING_PRAYER || {};

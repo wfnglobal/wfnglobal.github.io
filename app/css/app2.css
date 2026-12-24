@@ -688,3 +688,55 @@ body.chrome-hidden .reader-tools { transform: translateY(-110%); opacity: 0; poi
 .bn-vlabel { display: block; margin-bottom: 8px; font: 600 11px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
 /* Day list: steps you haven't opened yet can't be ticked */
 .radio-dot.locked { border-style: dashed; opacity: .5; }
+
+/* ---------- Dec 2026 quick fixes + one Bible picker ---------- */
+/* Room at the end of every page so the tab bar and Listen button never sit on the last lines. */
+.page { padding-bottom: calc(120px + var(--safe-b)); }
+/* Floating chapter arrows covered the verse text on phones. The arrows at the end of the
+   chapter, and a swipe across the text, do the job there; wide screens keep them in the margin. */
+@media (max-width: 899px) { .ch-fab { display: none; } }
+/* The Listen and Ask Tolu button: hidden while you read a chapter (Listen is in the top bar),
+   and it steps aside while you scroll down any page, like the tab bar. */
+body:has(.reader) .voice-stack { display: none; }
+body.chrome-hidden .voice-stack { opacity: 0; transform: translateY(24px); pointer-events: none; }
+.voice-stack { transition: bottom .3s ease, opacity .25s ease, transform .25s ease; }
+
+/* Picker button + version pill, side by side */
+.pk-pair { flex-grow: 1; display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 0; }
+.pk-btn { height: 40px; min-width: 0; max-width: 100%; padding: 0 12px 0 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); box-shadow: 0 1px 2px rgba(31,29,27,0.06); font: 600 16px/1 var(--sans); display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.reader .pk-btn { background: color-mix(in srgb, var(--rink, #1F1D1B) 7%, transparent); border-color: transparent; color: var(--rink, var(--ink)); box-shadow: none; }
+.ver-pill { flex-shrink: 0; height: 40px; padding: 0 10px 0 12px; border: 1.5px solid var(--line); border-radius: 999px; background: transparent; color: var(--amber); font: 700 13.5px/1 var(--sans); display: inline-flex; align-items: center; gap: 4px; }
+.reader .ver-pill { border-color: color-mix(in srgb, var(--rink, #1F1D1B) 16%, transparent); }
+.pk-home { display: flex; align-items: center; gap: 10px; }
+.pk-btn.big { flex-grow: 1; height: 52px; justify-content: flex-start; font-size: 17px; padding: 0 16px; border-radius: 18px; box-shadow: var(--shadow); border-color: transparent; }
+.pk-btn.big span { flex-grow: 1; text-align: left; overflow: hidden; text-overflow: ellipsis; }
+.pk-btn.big .i:first-child { color: var(--spruce); }
+.pk-home .ver-pill { height: 52px; border-radius: 18px; padding: 0 14px; }
+
+/* The picker sheet */
+.pk-sheet { gap: 12px; }
+.pk-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 16px; background: var(--sunk); }
+.pk-steps button { min-height: 46px; border: 0; border-radius: 12px; background: transparent; color: var(--ink-3); font: 600 14px/1.1 var(--sans); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
+.pk-steps button small { font: 500 12px/1.1 var(--sans); max-width: 100%; padding: 0 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pk-steps button[aria-selected="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(31,29,27,0.12); }
+.pk-steps button:disabled { opacity: .45; }
+.pk-jump { margin: 0; }
+.pk-recent { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -20px; padding: 0 20px 2px; }
+.pk-recent::-webkit-scrollbar { display: none; }
+.pk-recent button { flex-shrink: 0; height: 36px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: 500 14px var(--sans); }
+.pk-seg { margin-bottom: 6px; }
+.pk-books button { width: 100%; min-height: 52px; border: 0; border-top: 1px solid var(--hair); background: transparent; color: var(--ink); display: flex; align-items: center; gap: 10px; text-align: left; padding: 0 2px; }
+.pk-books button:first-child { border-top: 0; }
+.pk-books .pk-n { flex-grow: 1; font: 400 17px/1.2 var(--serif); }
+.pk-books .pk-c { font: 500 13px var(--sans); color: var(--ink-3); }
+.pk-books .i { color: var(--ink-3); }
+.pk-books .cur .pk-n { color: var(--spruce); font-weight: 600; }
+.pk-title { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.pk-title h3 { margin: 0; font: 400 21px/1.2 var(--serif); }
+.pk-title button { border: 0; background: none; color: var(--spruce); font: 600 14px var(--sans); min-height: 40px; }
+.pk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(54px, 1fr)); gap: 8px; }
+.pk-grid button { height: 50px; border-radius: 14px; border: 1px solid var(--hair); background: var(--bg); color: var(--ink); font: 600 16px var(--sans); font-variant-numeric: tabular-nums; }
+.pk-grid button.cur { border-color: var(--spruce); background: var(--spruce-soft); color: var(--spruce); }
+.pk-grid button:active, .pk-books button:active, .pk-recent button:active { transform: scale(.97); }
+.ver-group { display: flex; flex-direction: column; gap: 6px; }
+.ver-ab { width: 54px; flex-shrink: 0; font: 700 12.5px var(--sans); color: var(--amber); }

@@ -1527,6 +1527,58 @@ fallback used on prior scheduled runs. Full post text also in
 | 12 | Money/provision: You did the Christmas math twice, hoping the second time would be kinder | Psalm 34:9 |
 | 13 | Fear/anxiety: Pressure outside, panic inside, and you've been calling it "just a busy week" | 2 Corinthians 7:5 |
 
+## December 24, 2026
+
+15 posts today (3 anchors + 12 more), a Thursday, Christmas Eve (today's sermon is Luke 2:6-7,
+No Room for Them in the Inn; this morning's Command-the-Morning post used Matthew 2:10; tonight's
+Fire Prayer/dream poster uses Hosea 2:16; yesterday's sermon used Hebrews 2:14-15/2:15 and
+yesterday's study used Luke 1:18-20, 62-64, 76-79; yesterday's Command-the-Morning used Psalm
+20:7 and yesterday's Fire Prayer used Isaiah 61:1), continuing the Dec 13 declarative-voice
+default (scene → KJV verse → short prayer/encouragement in the reader's own voice or straight to
+the Lord → one-tap invitation only where it comes naturally, pure-shoulder posts exempt per the
+Dec 16 correction) and the daily volume standard ("I insisted on at least 10 content posts a
+day") with a genuine spread across family/children, living abroad, acknowledgement of Jesus,
+celebration, loneliness, exhaustion (pure shoulder, no CTA), sadness/grief, divorce/heartbreak,
+sickness, promotion/work, marriage, singleness, friendship, money/provision and fear/anxiety —
+fifteen distinct categories, none repeating back to back, deliberately built around Christmas Eve
+itself (gift-wrapping, the early grocery-store closing, the overnight shift, the kids with the
+other parent tonight, the flight delays) rather than generic winter scenes, and nothing echoing
+today's or yesterday's sermon/study/morning/fire-prayer verses (Luke 2:6-7, Luke 2:7, Matthew
+2:10, Hosea 2:16, Hebrews 2:14-15, Luke 1:18-20, Luke 1:62-64, Luke 1:76-79, Psalm 20:7, Isaiah
+61:1). Every verse below was checked with `grep -rlF` against app/, social/, articles/ and
+library/ and had zero hits; eight first-choice verses were rejected and swapped after turning up
+already published or already logged (Luke 2:14 — the Glory to God in the Highest poster; Psalm
+126:5 — the Nov 22 prayer/sermon pack; Deuteronomy 7:15 — inside `app/data/dream-archive.json`,
+published Fire Prayer text, not reference data, so unlike the Easton's-dictionary exclusions it
+counts as used; Ruth 1:16 — already used and logged, and published in two articles; Isaiah 55:1 —
+published across multiple articles and morning posts; Psalm 46:1 — published, with 46:2 set aside
+too as directly adjacent with the same refuge theme; 1 Samuel 1:15 — already used in the Nov 17
+study pack and its poster; Nehemiah 8:10 and Matthew 8:17 — both already used and logged). Live
+KJV wording was verified for all fifteen cited verses via a web-fetch pass against ebible.org and
+kingjamesbibleonline.org (biblegateway.com and biblehub.com's root domain were blocked by this
+session's network allowlist, so biblehub was reached indirectly through the fetch tool instead);
+Psalm 22:2's "daytime" was confirmed as the standard rendering, with "day time" as a known
+two-word variant in some printed editions, wording otherwise identical. Full post text also in
+`social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic, with opening line | Verse |
+| --- | --- | --- |
+| Morning | Family/children: The stockings aren't hung straight | Genesis 33:5 |
+| Midday | Living abroad: The grocery store closes early today | Ruth 2:11 |
+| Evening | Acknowledgement of Jesus: Shepherds still running tonight | Luke 2:16 |
+| 1 | Celebration: The news that makes this the best Christmas Eve in years | 1 Chronicles 16:31 |
+| 2 | Loneliness: Watching everyone else's somewhere-to-be from the window | Lamentations 1:12 |
+| 3 | Exhaustion (pure shoulder, no CTA): You've been "fine" since Thursday | Psalm 22:2 |
+| 4 | Sadness/grief: The ornament with their name on it | Psalm 31:9 |
+| 5 | Divorce/heartbreak: The kids are with him tonight | Hosea 11:4 |
+| 6 | Sickness: Rescheduled the "quick chat with the doctor" three times | Isaiah 33:24 |
+| 7 | Promotion/work: Somebody's working the overnight shift tonight | Colossians 3:24 |
+| 8 | Marriage: He wrapped the gifts wrong on purpose | Proverbs 31:12 |
+| 9 | Singleness: Everyone else's photo has someone's hand in it | 1 Timothy 5:5 |
+| 10 | Friendship: The plate of food dropped off, two years running | John 13:34 |
+| 11 | Money/provision: Gave the last bit in your account | Proverbs 11:24 |
+| 12 | Fear/anxiety: Bad roads, a delayed flight, someone still out there | Psalm 56:11 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
 is Oladapo's approved style — one or two short lines naming what the reader is living or

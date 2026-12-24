@@ -3951,3 +3951,161 @@ Pressure outside, panic inside — and you've been calling it "just a busy week.
 
 Lord, You see both fronts I'm fighting on. Steady my hands in the one I can't explain to anyone else.
 ```
+
+## December 24
+
+### Morning (6-8am): Family/children: The stockings aren't hung straight
+
+```
+The stockings aren't hung straight. Someone's already asking about presents before breakfast.
+
+"...The children which God hath graciously given thy servant." — Genesis 33:5
+
+Lord, thank You for every loud, sticky, unfinished morning with them. This chaos is the gift.
+```
+
+### Midday (12-1pm): Living abroad: The grocery store closes early today
+
+```
+The grocery store closes early today, and nothing on the shelf tastes like home.
+
+"...thou hast left thy father and thy mother, and the land of thy nativity, and art come unto a people which thou knewest not heretofore." — Ruth 2:11
+
+God saw exactly what it cost you to come here. He hasn't stopped watching over you since.
+
+Tag someone spending today far from home.
+```
+
+### Evening (8-9pm): Acknowledgement of Jesus: Shepherds still running tonight
+
+```
+Somewhere tonight, shepherds are still running toward a feeding trough because an angel told them to hurry.
+
+"And they came with haste, and found Mary, and Joseph, and the babe lying in a manger." — Luke 2:16
+
+Don't let tonight get so full it crowds out the hurry toward Him. He's still worth running to.
+```
+
+### 1. Celebration: The news that makes this the best Christmas Eve in years
+
+```
+Somebody's getting the news today that makes this the best Christmas Eve they've had in years — the clear scan, the yes, the safe landing.
+
+"Let the heavens be glad, and let the earth rejoice: and let men say among the nations, The LORD reigneth." — 1 Chronicles 16:31
+
+If this is you — I'm celebrating with you. Go tell someone today.
+```
+
+### 2. Loneliness: Watching everyone else's somewhere-to-be from the window
+
+```
+Everyone's got somewhere to be tonight. You're watching it happen from the window.
+
+"Is it nothing to you, all ye that pass by?..." — Lamentations 1:12
+
+It isn't nothing to God. He sees exactly where you're sitting tonight, and He hasn't passed you by.
+```
+
+### 3. Exhaustion (pure shoulder, no CTA): You've been "fine" since Thursday
+
+```
+You've been "fine" since Thursday. You are not fine.
+
+"O my God, I cry in the daytime, but thou hearest not; and in the night season, and am not silent." — Psalm 22:2
+
+Even David had nights he felt unheard. You don't need the words together to be heard. Just stop pretending, for five minutes, tonight.
+```
+
+### 4. Sadness/grief: The ornament with their name on it
+
+```
+You hung the ornament with their name on it and had to sit down for a minute.
+
+"Have mercy upon me, O LORD, for I am in trouble: mine eye is consumed with grief, yea, my soul and my belly." — Psalm 31:9
+
+Lord, be as near tonight as You were in every psalm David wrote through tears. Grief at Christmas is still grief. It's allowed here.
+```
+
+### 5. Divorce/heartbreak: The kids are with him tonight
+
+```
+The kids are with him tonight. This is the quiet part nobody warns you about.
+
+"I drew them with cords of a man, with bands of love: and I was to them as they that take off the yoke on their jaws..." — Hosea 11:4
+
+Lord, lift what this season makes heavier. Loosen the yoke that's been on my neck since the divorce. Let me find rest in this house tonight too.
+```
+
+### 6. Sickness: Rescheduled the "quick chat with the doctor" three times
+
+```
+You've rescheduled the "quick chat with the doctor" three times because Christmas felt more urgent.
+
+"And the inhabitant shall not say, I am sick..." — Isaiah 33:24
+
+Lord, I bring You this tired, overdue body tonight. Thank You that You're not waiting for January to meet me here. Book that appointment — your body isn't asking too much.
+```
+
+### 7. Promotion/work: Somebody's working the overnight shift tonight
+
+```
+Somebody's working the overnight shift tonight so the rest of us can have Christmas morning.
+
+"Knowing that of the Lord ye shall receive the reward of the inheritance: for ye serve the Lord Christ." — Colossians 3:24
+
+If that's you tonight — thank you. What you're doing isn't invisible to Him, even when no one claps for it.
+
+Tag someone working tonight so they know they're seen.
+```
+
+### 8. Marriage: He wrapped the gifts wrong on purpose
+
+```
+He wrapped the gifts wrong on purpose so the kids would laugh at the paper, not notice the one that's a little thin this year.
+
+"She will do him good and not evil all the days of her life." — Proverbs 31:12
+
+Lord, thank You for the quiet, everyday kind of love — no fireworks, just someone who keeps choosing good toward me, year after year.
+```
+
+### 9. Singleness: Everyone else's photo has someone's hand in it
+
+```
+Everyone else's Christmas Eve photo has someone's hand in it. Yours doesn't, and that's fine until it suddenly isn't.
+
+"...trusteth in God, and continueth in supplications and prayers night and day." — 1 Timothy 5:5
+
+Lord, You know exactly who's praying alone tonight. Let my trust in You be as real as the ache. I'm not forgotten just because I'm unmatched.
+```
+
+### 10. Friendship: The plate of food dropped off, two years running
+
+```
+She's the one who dropped off a plate of food without being asked, two years running.
+
+"A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another." — John 13:34
+
+Lord, thank You for the friend who loves out loud, in casseroles and texts and showing up. Let me be that for someone too.
+
+Tag the friend who shows up without being asked.
+```
+
+### 11. Money/provision: Gave the last bit in your account
+
+```
+You gave the last bit in your account to someone who needed it more, right before checking what's left for your own list.
+
+"There is that scattereth, and yet increaseth; and there is that withholdeth more than is meet, but it tendeth to poverty." — Proverbs 11:24
+
+Lord, You've never once been confused by my math. Multiply what I gave away, and cover what I still need tonight.
+```
+
+### 12. Fear/anxiety: Bad roads, a delayed flight, someone still out there
+
+```
+The roads are bad, the flight's delayed, and somebody you love is still out there tonight.
+
+"In God have I put my trust: I will not be afraid what man can do unto me." — Psalm 56:11
+
+Lord, cover every road, every runway, every last-minute drive home tonight. I put today's whole worry list in Your hands.
+```

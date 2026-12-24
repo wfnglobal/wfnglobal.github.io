@@ -1,0 +1,136 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning, December 24, 2026 (Christmas Eve): "The Star Goes Before Me" (Matthew 2:9: a great eight-pointed morning star over a little hill town of flat-roofed houses at a rose-and-plum dawn, its beam standing over one lit house; a road of light winds up from the foreground where three travellers with camels follow it). -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#1A1030;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#1A1030;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(13,21,38,0.55); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:840px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#FFD98C;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:80px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFFBEA 0%,#FFE7A6 34%,#F8C468 66%,#E8994A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,214,140,0.4)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFE2A0; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:600px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#FFD98C;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140B2E"/><stop offset="0.16" stop-color="#3A1F57"/><stop offset="0.32" stop-color="#7A3F72"/><stop offset="0.44" stop-color="#D9787A"/><stop offset="0.52" stop-color="#FFB98A"/><stop offset="0.57" stop-color="#FFE0B0"/><stop offset="0.64" stop-color="#B7787A"/><stop offset="1" stop-color="#1A1030"/></linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.12" stop-color="#FFF6DA"/><stop offset="0.35" stop-color="#FFE3A8" stop-opacity="0.45"/><stop offset="1" stop-color="#FFC9A0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="dawn" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF1CF" stop-opacity="0.9"/><stop offset="0.5" stop-color="#FFC48E" stop-opacity="0.35"/><stop offset="1" stop-color="#FFC48E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8E2" stop-opacity="0.75"/><stop offset="1" stop-color="#FFE2A8" stop-opacity="0.12"/></linearGradient>
+    <linearGradient id="road" gradientUnits="userSpaceOnUse" x1="0" y1="740" x2="0" y2="1060"><stop offset="0" stop-color="#FFE7B8" stop-opacity="0.95"/><stop offset="0.6" stop-color="#F2C08E" stop-opacity="0.45"/><stop offset="1" stop-color="#F2C08E" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A1030" stop-opacity="0"/><stop offset="1" stop-color="#1A1030"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <ellipse cx="540" cy="760" rx="720" ry="260" fill="url(#dawn)"/>
+  <!-- the beam standing over the house -->
+  <path d="M528 330 L552 330 L630 596 L450 596 Z" fill="url(#beam)" opacity="0.55" filter="url(#soft)"/>
+  <path d="M536 330 L544 330 L562 590 L518 590 Z" fill="#FFF8E4" opacity="0.5"/>
+  <g id="rays"></g>
+  <!-- the star -->
+  <circle cx="540" cy="300" r="250" fill="url(#halo)"/>
+  <g id="star" transform="translate(540 300)">
+    <path d="M0 -160 L14 -14 L120 0 L14 14 L0 190 L-14 14 L-120 0 L-14 -14Z" fill="#FFFDF4"/>
+    <path d="M0 -70 L9 -9 L70 0 L9 9 L0 70 L-9 9 L-70 0 L-9 -9Z" fill="#FFFFFF" transform="rotate(45)"/>
+    <circle r="20" fill="#FFFFFF"/><circle r="44" fill="#FFF4D4" opacity="0.6" filter="url(#soft)"/>
+  </g>
+  <g transform="translate(0 -110)">
+  <!-- far hills -->
+  <path d="M0 740 C160 712 300 724 420 716 C520 708 600 700 700 712 C840 728 960 716 1080 724 L1080 1350 L0 1350Z" fill="#B67A8A" opacity="0.85"/>
+  <path d="M0 790 C200 760 330 770 440 734 C500 714 580 712 640 734 C760 776 900 780 1080 770 L1080 1350 L0 1350Z" fill="#7C4D72"/>
+  <!-- the little town on the hill -->
+  <g id="town"></g>
+  <path d="M0 880 C200 852 380 866 560 884 C740 902 900 878 1080 868 L1080 1350 L0 1350Z" fill="#4A2D5A"/>
+  <!-- the road of light winding up to the town -->
+  <path d="M470 1350 C420 1200 700 1100 640 990 C600 920 430 900 470 830 C490 795 520 770 534 742 L548 742 C538 776 512 800 498 832 C470 892 650 916 690 988 C760 1100 520 1200 640 1350Z" fill="url(#road)"/>
+  <g id="travellers"></g>
+  </g>
+  <rect y="860" width="1080" height="320" fill="url(#fade)"/><rect y="1179" width="1080" height="171" fill="#1A1030"/>
+</svg>
+
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">Matthew 2:9 &middot; Christmas Eve</div>
+  <h1>Lift your eyes.<em>The Star goes before you.</em></h1>
+  <p class="sub">Fifteen points for Christmas Eve: Herod&rsquo;s counsel scattered, treasures opened, every road covered, peace in your house. <b>Pray it out loud.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;When they saw the star, they rejoiced with exceeding great joy.&rdquo;<span>Matthew 2:10</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1224; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 90; i++) el("circle", { cx: r() * 1080, cy: r() * 380, r: (r() * 1.3 + 0.3).toFixed(2), fill: "#FFF0F4", opacity: (0.12 + r() * 0.5).toFixed(2) }, st);
+  const ra = document.getElementById("rays");
+  for (let i = 0; i < 32; i++) { const a = (i + 0.5) / 32 * Math.PI * 2;
+    el("path", { d: `M540 300 L${(540 + Math.cos(a) * 900).toFixed(0)} ${(300 + Math.sin(a) * 900).toFixed(0)}`, stroke: "#FFF1D8", "stroke-width": (1.2 + r() * 3).toFixed(1), opacity: (0.04 + r() * 0.08).toFixed(2), fill: "none" }, ra); }
+  // little town of flat-roofed houses on the hilltop, one lit house under the beam
+  const tw = document.getElementById("town");
+  const houses = [[372,742,46,34],[412,728,40,46],[448,720,52,40],[500,708,44,52],[540,700,58,44,1],[596,710,46,50],[636,722,50,38],[680,734,42,40],[716,746,48,30],[318,758,44,26],[758,756,40,28]];
+  houses.forEach(([x,y,w,h,lit]) => {
+    el("rect", { x: x - w/2, y: y - h, width: w, height: h + 40, rx: 3, fill: lit ? "#FFE9BE" : "#9A6584" }, tw);
+    el("rect", { x: x - w/2 - 2, y: y - h - 4, width: w + 4, height: 5, rx: 2, fill: lit ? "#FFF6DE" : "#B27C94" }, tw);
+    // small glowing windows
+    const n = w > 45 ? 2 : 1;
+    for (let k = 0; k < n; k++) el("rect", { x: x - (n === 2 ? 12 : 4) + k * 18 - 2, y: y - h + 12, width: 8, height: 10, rx: 4, fill: lit ? "#FFFFFF" : "#FFD996", opacity: lit ? 1 : 0.9 }, tw);
+  });
+  el("ellipse", { cx: 540, cy: 690, rx: 70, ry: 40, fill: "#FFF1CF", opacity: 0.55, filter: "url(#glow)" }, tw);
+  // three travellers with camels on the road of light, following the star
+  const tr = document.getElementById("travellers");
+  function camel(x, y, k) {
+    const g = el("g", { transform: `translate(${x} ${y}) scale(${k})` }, tr);
+    el("ellipse", { cx: 0, cy: -20, rx: 44, ry: 30, fill: "#FFE7BE", opacity: 0.4, filter: "url(#soft)" }, g);
+    // camel facing up-right toward the town
+    el("path", { d: "M-26 -4 L-24 -22 C-24 -34 -14 -40 -6 -36 C0 -46 12 -44 16 -32 C20 -26 22 -30 24 -40 L26 -54 C27 -60 36 -60 38 -54 L34 -50 L30 -26 C28 -18 24 -14 22 -4 L18 -4 L18 -14 L-14 -14 L-16 -4 L-20 -4 L-22 -14 Z", fill: "#FFF3DA" }, g);
+    // rider
+    el("circle", { cx: 4, cy: -50, r: 4.2, fill: "#FFF8E8" }, g);
+    el("path", { d: "M-2 -46 L10 -46 L8 -36 L-4 -36Z", fill: "#FFF8E8" }, g);
+  }
+  camel(568, 924, 1.0); camel(494, 868, 0.8); camel(526, 790, 0.62);
+</script>
+</div></body></html>

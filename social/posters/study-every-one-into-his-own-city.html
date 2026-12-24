@@ -1,0 +1,200 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN Bible study poster - Every One Into His Own City (Luke 2:1-5), Dec 24, 2026 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0B0905;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0B0905;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F7E2BA; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(214,172,110,0.45); background:rgba(42,30,14,0.45); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#E8B468; box-shadow:0 0 12px 3px #E8B468;}
+  .copy{position:absolute; left:0; right:0; top:790px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(230,210,172,0.88);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:112px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFEAC2 0%,#E8B468 38%,#B9772E 72%,#7A4A1E 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(220,160,80,0.35)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:850px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#F0C27E; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:560px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8B468;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#2A1A05; background:linear-gradient(180deg,#FFE2A6,#E9A94F); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,169,79,0.6);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05060F"/><stop offset="0.34" stop-color="#171B33"/><stop offset="0.6" stop-color="#36374A"/><stop offset="0.8" stop-color="#8A6A42"/><stop offset="1" stop-color="#D9A860"/>
+    </linearGradient>
+    <linearGradient id="hillsFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A1C2C"/><stop offset="1" stop-color="#0D0E18"/></linearGradient>
+    <linearGradient id="hillsNear" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14100E"/><stop offset="1" stop-color="#0B0905"/></linearGradient>
+    <radialGradient id="starGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF6DE"/><stop offset="0.3" stop-color="#FFD98F" stop-opacity="0.75"/><stop offset="1" stop-color="#FFD98F" stop-opacity="0"/></radialGradient>
+    <radialGradient id="townGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#F6C879" stop-opacity="0.55"/><stop offset="1" stop-color="#F6C879" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lampGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE3A0" stop-opacity="0.9"/><stop offset="0.4" stop-color="#FFB95A" stop-opacity="0.55"/><stop offset="1" stop-color="#FFB95A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sealGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FF8F5E" stop-opacity="0.85"/><stop offset="1" stop-color="#FF8F5E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B0905" stop-opacity="0"/><stop offset="1" stop-color="#0B0905"/></linearGradient>
+    <linearGradient id="parchment" x1="0" y1="0" x2="1" y2="0.08"><stop offset="0" stop-color="#D8C79A"/><stop offset="0.5" stop-color="#EAD9AE"/><stop offset="1" stop-color="#C9B589"/></linearGradient>
+    <filter id="b4"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="b10"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+
+  <rect width="1080" height="800" fill="url(#sky)"/>
+  <g id="stars"></g>
+
+  <!-- the star over Bethlehem -->
+  <circle cx="742" cy="300" r="170" fill="url(#starGlow)" opacity="0.85"/>
+  <circle cx="742" cy="300" r="7" fill="#FFF9E8"/>
+  <path d="M742 270 L747 295 L772 300 L747 305 L742 330 L737 305 L712 300 L737 295Z" fill="#FFF3D4" opacity="0.9"/>
+
+  <!-- far ridge, with Bethlehem lit on the hilltop -->
+  <path d="M0 470 C140 440 260 452 380 430 C520 406 620 420 700 398 C790 374 880 392 980 378 C1030 371 1060 376 1080 372 L1080 800 L0 800 Z" fill="url(#hillsFar)"/>
+  <ellipse cx="742" cy="400" rx="150" ry="70" fill="url(#townGlow)" opacity="0.7"/>
+  <g id="town"></g>
+
+  <!-- the road, winding down from the town toward the traveler -->
+  <path d="M742 418 C690 452 560 470 520 520 C470 584 600 606 560 668 C530 712 470 730 430 772" fill="none" stroke="#7A6646" stroke-width="10" opacity="0.4"/>
+  <path d="M742 418 C690 452 560 470 520 520 C470 584 600 606 560 668 C530 712 470 730 430 772" fill="none" stroke="#C8AE7C" stroke-width="2.4" opacity="0.4" stroke-dasharray="1 14" stroke-linecap="round"/>
+
+  <!-- nearer hill silhouette, left, framing the scene -->
+  <path d="M0 800 C80 660 160 600 260 582 C330 570 390 586 430 610 L430 800 Z" fill="url(#hillsNear)" opacity="0.92"/>
+
+  <!-- Joseph, the donkey, and Mary on the road, still well above the foreground desk -->
+  <g id="travelers" transform="translate(558 598) scale(1.2)"></g>
+
+  <!-- foreground: the scribe's desk, the unrolled decree, the seal and the lamp -->
+  <path d="M0 800 L0 700 C140 668 300 652 480 648 C660 644 840 656 1080 640 L1080 800 Z" fill="url(#hillsNear)"/>
+  <g stroke="#201810" stroke-width="2" opacity="0.5" fill="none">
+    <path d="M40 760 C260 742 460 736 680 740 C820 743 940 748 1050 752"/>
+    <path d="M20 786 C260 772 520 766 780 770 C900 772 1000 776 1070 780"/>
+  </g>
+
+  <g id="desk" transform="translate(0 0)">
+    <!-- unrolled scroll -->
+    <g transform="translate(560 706) rotate(-3)">
+      <path d="M-230 -2 C-210 -34 210 -34 232 0 C210 20 -210 22 -230 -2 Z" fill="url(#parchment)"/>
+      <ellipse cx="-230" cy="-2" rx="13" ry="20" fill="#C2AD80"/>
+      <ellipse cx="232" cy="0" rx="13" ry="20" fill="#C2AD80"/>
+      <g stroke="#6B5733" stroke-width="2" opacity="0.55" stroke-linecap="round">
+        <path d="M-196 -14 L-40 -17"/>
+        <path d="M-196 -6 L30 -9"/>
+        <path d="M-196 2 L60 -1"/>
+        <path d="M-196 10 L10 8"/>
+        <path d="M70 -14 L200 -12"/>
+        <path d="M90 -4 L204 -4"/>
+        <path d="M40 6 L196 4"/>
+      </g>
+    </g>
+
+    <!-- wax seal, stamped and glowing -->
+    <circle cx="462" cy="700" r="46" fill="url(#sealGlow)"/>
+    <circle cx="462" cy="700" r="21" fill="#7C2418"/>
+    <circle cx="462" cy="700" r="21" fill="none" stroke="#3E1009" stroke-width="2"/>
+    <path d="M462 686 L469 697 L482 700 L469 703 L462 714 L455 703 L442 700 L455 697Z" fill="#B65232" opacity="0.9"/>
+
+    <!-- oil lamp, light source -->
+    <g transform="translate(748 714)">
+      <ellipse cx="0" cy="10" rx="34" ry="36" fill="url(#lampGlow)"/>
+      <path d="M-26 8 C-26 -6 -12 -14 2 -12 C18 -10 26 2 20 14 C14 24 -4 26 -16 20 C-22 17 -26 13 -26 8Z" fill="#1C120A"/>
+      <rect x="18" y="4" width="22" height="5" rx="2.4" fill="#1C120A"/>
+      <path d="M-4 -12 C-6 -22 -2 -30 4 -36 C8 -28 10 -20 4 -12Z" fill="#FFD98F"/>
+      <path d="M-1 -14 C-2 -20 0 -25 3 -29 C5 -24 6 -19 2 -14Z" fill="#FFF6DE"/>
+    </g>
+
+    <!-- inkwell and quill, left of the scroll, balancing the lamp -->
+    <g transform="translate(300 726)">
+      <ellipse cx="0" cy="14" rx="20" ry="8" fill="#0E0905"/>
+      <path d="M-18 14 C-18 2 -12 -6 0 -6 C12 -6 18 2 18 14" fill="#1C1510" stroke="#362618" stroke-width="2"/>
+      <ellipse cx="0" cy="-6" rx="13" ry="4.5" fill="#241A10"/>
+      <path d="M4 -8 C18 -20 30 -28 40 -34" stroke="#C9B589" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <path d="M38 -36 L48 -42 L44 -30 Z" fill="#E8D9B0"/>
+    </g>
+  </g>
+
+  <rect y="690" width="1080" height="112" fill="url(#fade)"/>
+  <rect y="800" width="1080" height="550" fill="#0B0905"/>
+
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Daily Bible Study</div>
+</div>
+<div class="copy">
+  <div class="kicker">Luke 2:1-5 &middot; Caesar&rsquo;s decree, God&rsquo;s address</div>
+  <h1>Every one<em>into his own city.</em></h1>
+  <p class="sub">Caesar signed a tax form and never knew he&rsquo;d just walked Bethlehem <b>straight into prophecy.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;Out of thee shall he come forth unto me that is to be ruler in Israel.&rdquo;<span>Micah 5:2</span></div>
+  <div class="btn"><span class="l1">Study it today &rarr;</span><span class="l2">wfnglobal.org/study</span></div>
+</div>
+</div>
+<script>
+  let s = 17; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || document.querySelector("svg.art")).appendChild(e); return e; }
+
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 110; i++) { const y = r() * 380; el("circle", { cx: r() * 1080, cy: y, r: (r() * 1.3 + 0.3).toFixed(2), fill: "#EFE8E0", opacity: (0.15 + r() * 0.55 * (1 - y / 460)).toFixed(2) }, stars); }
+
+  // Bethlehem: a small cluster of flat-roofed houses on the hilltop, each with a lit window
+  const town = document.getElementById("town");
+  const houses = [[642,406,30,22],[672,398,26,20],[700,410,34,24],[736,394,28,22],[766,404,30,22],[796,412,26,20],[818,400,24,18]];
+  houses.forEach(([x,y,w,h]) => {
+    el("rect", { x: x - w/2, y: y - h, width: w, height: h, fill: "#1C1712" }, town);
+    el("rect", { x: x - w/2 - 2, y: y - h - 4, width: w + 4, height: 5, fill: "#241D16" }, town);
+    if (r() < 0.8) {
+      const wx = x - w/2 + w*0.28, wy = y - h*0.62;
+      el("rect", { x: wx, y: wy, width: w*0.2, height: h*0.3, fill: "#F6C879", opacity: 0.85 }, town);
+      el("circle", { cx: wx + w*0.1, cy: wy + h*0.15, r: 10, fill: "url(#townGlow)" }, town);
+    }
+  });
+
+  // Joseph walking, leading the donkey; Mary riding, cloaked, great with child
+  const trav = document.getElementById("travelers");
+  // donkey: simple geometric body, legs, head, ears, tail
+  el("ellipse", { cx: 30, cy: 10, rx: 34, ry: 16, fill: "#140C07" }, trav);
+  el("rect", { x: 6, y: 16, width: 6, height: 24, fill: "#140C07" }, trav);
+  el("rect", { x: 22, y: 20, width: 6, height: 26, fill: "#140C07" }, trav);
+  el("rect", { x: 44, y: 20, width: 6, height: 26, fill: "#140C07" }, trav);
+  el("rect", { x: 58, y: 16, width: 6, height: 24, fill: "#140C07" }, trav);
+  el("path", { d: "M54 -4 C68 -12 78 -8 80 3 C76 9 62 8 54 3Z", fill: "#140C07" }, trav); // head/muzzle
+  el("path", { d: "M70 -8 L78 -22", stroke: "#140C07", "stroke-width": 4.5, "stroke-linecap": "round" }, trav);
+  el("path", { d: "M78 -5 L88 -17", stroke: "#140C07", "stroke-width": 4.5, "stroke-linecap": "round" }, trav);
+  el("path", { d: "M0 6 L-14 22", stroke: "#140C07", "stroke-width": 4.5, "stroke-linecap": "round" }, trav); // tail
+  // Mary, seated, cloaked, rounded with child, veiled
+  el("path", { d: "M10 -10 C4 -27 16 -41 30 -41 C46 -41 54 -27 48 -10 C52 -2 46 6 32 6 C16 6 4 -1 10 -10Z", fill: "#1C1016" }, trav);
+  el("circle", { cx: 32, cy: -43, r: 9.5, fill: "#1C1016" }, trav);
+  el("path", { d: "M24 -47 C20 -54 24 -60 32 -60 C41 -60 45 -53 40 -46", fill: "#1C1016" }, trav); // veil
+  // Joseph, walking ahead and slightly left, leading the donkey, staff in other hand
+  (function(){
+    const g = el("g", { transform: "translate(-58 6)" }, trav);
+    el("path", { d: "M-9 36 C-11 11 -8 -15 -2 -30 L11 -30 C16 -15 13 11 10 36Z", fill: "#140C07" }, g); // robe
+    el("circle", { cx: 1, cy: -34, r: 8, fill: "#140C07" }, g); // head
+    el("path", { d: "M3 -29 C9 -21 15 -4 17 22", stroke: "#140C07", "stroke-width": 5, "stroke-linecap": "round", fill: "none" }, g); // arm forward with staff
+    el("path", { d: "M17 22 L24 52", stroke: "#140C07", "stroke-width": 4, "stroke-linecap": "round" }, g); // staff
+    el("path", { d: "M0 -29 C-7 -19 -13 -2 -17 15", stroke: "#140C07", "stroke-width": 5, "stroke-linecap": "round", fill: "none" }, g); // arm back, leading rope
+    el("path", { d: "M-17 15 L14 6", stroke: "#4A3A22", "stroke-width": 2, opacity: 0.55 }, g); // lead rope to donkey
+  })();
+</script>
+</body></html>

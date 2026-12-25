@@ -1,0 +1,138 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning, December 25, 2026 (Christmas Day): "Glory Round About Me" (Luke 2:9: a shepherd with his staff and a small flock on a pasture hillside; the deep teal night above him is torn open by a great ring of white-gold glory that encircles him, with concentric halos and rays pouring down onto the field). -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#06151C;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#06151C;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(6,21,28,0.55); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:850px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#FFD98C;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:80px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFFBEA 0%,#FFE7A6 34%,#F8C468 66%,#E8994A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,214,140,0.4)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFE2A0; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:600px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#FFD98C;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04121B"/><stop offset="0.2" stop-color="#0B2E3A"/><stop offset="0.42" stop-color="#1C5A5C"/><stop offset="0.6" stop-color="#3E7E6E"/><stop offset="0.75" stop-color="#14363A"/><stop offset="1" stop-color="#06151C"/></linearGradient>
+    <radialGradient id="glory" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.18" stop-color="#FFFBEA"/><stop offset="0.42" stop-color="#FFE7A6" stop-opacity="0.75"/><stop offset="0.7" stop-color="#F5C46A" stop-opacity="0.28"/><stop offset="1" stop-color="#F5C46A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ground" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF0C4" stop-opacity="0.85"/><stop offset="0.5" stop-color="#E9C27A" stop-opacity="0.3"/><stop offset="1" stop-color="#E9C27A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pour" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6D8" stop-opacity="0.6"/><stop offset="1" stop-color="#FFE3A0" stop-opacity="0.05"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06151C" stop-opacity="0"/><stop offset="1" stop-color="#06151C"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <g id="rays"></g>
+  <!-- the glory: a great ring of light shining round about -->
+  <circle cx="540" cy="430" r="420" fill="url(#glory)" opacity="0.9"/>
+  <g id="rings" fill="none"></g>
+  <circle cx="540" cy="430" r="120" fill="#FFFDF2" opacity="0.85" filter="url(#glow)"/>
+  <circle cx="540" cy="430" r="70" fill="#FFFFFF"/>
+  <!-- light pouring onto the field -->
+  <path d="M470 470 L610 470 L860 860 L220 860 Z" fill="url(#pour)" opacity="0.55" filter="url(#soft)"/>
+  <g transform="translate(0 -70)">
+  <!-- hills -->
+  <path d="M0 720 C180 690 330 700 470 716 C620 732 780 690 1080 700 L1080 1350 L0 1350Z" fill="#2D6A5E" opacity="0.8"/>
+  <path d="M0 790 C160 760 320 770 470 770 C640 770 820 740 1080 756 L1080 1350 L0 1350Z" fill="#1A4A45"/>
+  <ellipse cx="540" cy="800" rx="420" ry="90" fill="url(#ground)"/>
+  <path d="M0 850 C220 820 420 806 560 812 C740 820 900 840 1080 830 L1080 1350 L0 1350Z" fill="#0F3234"/>
+  <g id="flock"></g>
+  <g id="shepherd" transform="translate(540 852) scale(0.82) translate(-540 -852)"></g>
+  </g>
+  <rect y="800" width="1080" height="380" fill="url(#fade)"/><rect y="1179" width="1080" height="171" fill="#06151C"/>
+</svg>
+
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">Luke 2:9 &middot; Christmas Morning</div>
+  <h1>Same field. Same shift.<em>Glory all around you.</em></h1>
+  <p class="sub">Fifteen points for Christmas Day: every road covered, every &ldquo;no room&rdquo; reversed, your head lifted, a wall of fire round your house. <b>Pray it out loud.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;The glory of the Lord shone round about them.&rdquo;<span>Luke 2:9</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1225; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 110; i++) { const x = r() * 1080, y = r() * 620; if (Math.hypot(x - 540, y - 430) < 360) continue;
+    el("circle", { cx: x, cy: y, r: (r() * 1.3 + 0.3).toFixed(2), fill: "#EFFFF8", opacity: (0.15 + r() * 0.5).toFixed(2) }, st); }
+  const ra = document.getElementById("rays");
+  for (let i = 0; i < 48; i++) { const a = (i + 0.5) / 48 * Math.PI * 2;
+    el("path", { d: `M540 430 L${(540 + Math.cos(a) * 1000).toFixed(0)} ${(430 + Math.sin(a) * 1000).toFixed(0)}`, stroke: "#FFF3CF", "stroke-width": (1.5 + r() * 4).toFixed(1), opacity: (0.05 + r() * 0.1).toFixed(2), fill: "none" }, ra); }
+  const rg = document.getElementById("rings");
+  [[170,3,0.75],[230,1.5,0.5],[300,2.5,0.38],[372,1.2,0.26],[450,2,0.16]].forEach(([rr,w,o]) => el("circle", { cx: 540, cy: 430, r: rr, stroke: "#FFF1C6", "stroke-width": w, opacity: o }, rg));
+  // tiny figures of the heavenly host along the ring
+  for (let i = 0; i < 14; i++) { const a = -Math.PI + (i + 0.5) / 14 * Math.PI; const x = 540 + Math.cos(a) * 300, y = 430 + Math.sin(a) * 300;
+    const g = el("g", { transform: `translate(${x.toFixed(0)} ${y.toFixed(0)}) scale(1.15)`, opacity: 0.92 }, rg);
+    el("path", { d: "M-2 -4 C-12 -16 -24 -14 -26 -2 C-18 -6 -10 -2 -4 4Z", fill: "#FFF3D0", stroke: "none" }, g);
+    el("path", { d: "M2 -4 C12 -16 24 -14 26 -2 C18 -6 10 -2 4 4Z", fill: "#FFF3D0", stroke: "none" }, g);
+    el("path", { d: "M0 -6 C-4 -6 -6 -2 -6 2 L-10 20 L10 20 L6 2 C6 -2 4 -6 0 -6Z", fill: "#FFFFFF", stroke: "none" }, g);
+    el("circle", { cx: 0, cy: -11, r: 4.5, fill: "#FFFFFF", stroke: "none" }, g);
+    el("ellipse", { cx: 0, cy: -18, rx: 6, ry: 1.8, fill: "none", stroke: "#FFE7A0", "stroke-width": 1.2 }, g); }
+  // the flock, lit from above
+  const fl = document.getElementById("flock");
+  function sheep(x, y, k, f) {
+    const g = el("g", { transform: `translate(${x} ${y}) scale(${k * f} ${k})` }, fl);
+    [[-18,-6],[-6,-12],[8,-12],[20,-6],[-22,6],[22,6]].forEach(([a,b]) => el("circle", { cx: a, cy: b, r: 10, fill: "#FFF4D8" }, g));
+    el("ellipse", { cx: 0, cy: 0, rx: 30, ry: 18, fill: "#FFF4D8" }, g);
+    el("ellipse", { cx: 34, cy: -6, rx: 10, ry: 8, fill: "#3A4C48" }, g);
+    el("rect", { x: -18, y: 14, width: 5, height: 14, fill: "#3A4C48" }, g); el("rect", { x: 12, y: 14, width: 5, height: 14, fill: "#3A4C48" }, g);
+  }
+  [[330,830,0.9,1],[250,860,1.1,1],[410,862,1.05,1],[170,842,0.8,1],[760,840,0.95,-1],[850,866,1.15,-1],[690,868,1.0,-1],[930,836,0.75,-1],[600,850,0.7,-1]].forEach(a => sheep(...a));
+  // the shepherd, standing with his staff, face lifted to the glory
+  const sh = document.getElementById("shepherd");
+  el("ellipse", { cx: 540, cy: 760, rx: 70, ry: 110, fill: "#FFE9B0", opacity: 0.45, filter: "url(#glow)" }, sh);
+  el("path", { d: "M540 668 C528 668 520 680 522 694 C510 700 500 720 498 760 L490 852 L590 852 L582 760 C580 720 570 700 558 694 C560 680 552 668 540 668Z", fill: "#FFF6DE" }, sh);
+  el("path", { d: "M522 690 C524 676 556 676 558 690 C556 700 524 700 522 690Z", fill: "#FFFFFF" }, sh);
+  // one arm raised toward the glory
+  el("path", { d: "M552 708 C566 690 580 668 590 646 L606 654 C598 680 584 704 570 726Z", fill: "#FFF6DE" }, sh);
+  el("circle", { cx: 599, cy: 644, r: 9, fill: "#FFFFFF" }, sh);
+  // staff with crook
+  el("path", { d: "M486 862 L486 640 C486 618 512 618 512 640", stroke: "#FFF0C8", "stroke-width": 6, fill: "none", "stroke-linecap": "round" }, sh);
+  el("path", { d: "M494 730 L512 730", stroke: "#FFF6DE", "stroke-width": 10, "stroke-linecap": "round" }, sh);
+</script>
+</div></body></html>

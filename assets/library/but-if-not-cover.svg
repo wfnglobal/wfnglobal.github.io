@@ -1,5 +1,5 @@
 <svg viewBox="0 0 600 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="covTitle covDesc">
-        <title id="covTitle">But If Not — Word and Faith Network, by Oladapo Olaleye</title>
+        <title id="covTitle">But If Not — Word and Faith Network, by OGBENI</title>
         <desc id="covDesc">Book cover: deep ember-to-midnight gradient background with a glowing furnace arch inside a circle and four figures standing in the flames, the fourth shining gold; the bold title But If Not, the subtitle Faith That Stands When the Answer Is No, a tagline, and the author's name.</desc>
         <defs>
           <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -65,6 +65,6 @@
         <text x="300" y="622" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="22" fill="#F4D2B0">Faith That Stands</text>
         <text x="300" y="652" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="22" fill="#FFE2B0">When the Answer Is No</text>
         <text x="300" y="700" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2" fill="#C9957A" font-style="italic">Our God is able. But if not, we still will not bow.</text>
-        <text x="300" y="800" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#F7E4C8">OLADAPO OLALEYE</text>
+        <text x="300" y="800" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#F7E4C8">OGBENI</text>
         <text x="300" y="822" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="10.5" letter-spacing="2" fill="#A9786A">BOOK SEVEN &#183; THE LIBRARY</text>
       </svg>

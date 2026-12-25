@@ -1,5 +1,5 @@
 <svg viewBox="0 0 600 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="covTitle covDesc">
-        <title id="covTitle">Sufficient Unto the Day — Word and Faith Network, by Oladapo Olaleye</title>
+        <title id="covTitle">Sufficient Unto the Day — Word and Faith Network, by OGBENI</title>
         <desc id="covDesc">Book cover: a deep dawn-blue to midnight background with a single small bird perched on a bare branch inside a circle, a soft gold sunrise on the horizon behind it; the bold title Sufficient Unto the Day, the subtitle Faith for the Mind That Can't Stop Running Ahead, a tagline, and the author's name.</desc>
         <defs>
           <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -68,6 +68,6 @@
         <text x="300" y="531" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="22" fill="#D6E2EC">Faith for the Mind That</text>
         <text x="300" y="561" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="22" fill="#F3E2BE">Can’t Stop Running Ahead</text>
         <text x="300" y="607" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2" fill="#8FA9BE" font-style="italic">Take no thought for the morrow. Carry only today.</text>
-        <text x="300" y="800" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#F7E4C8">OLADAPO OLALEYE</text>
+        <text x="300" y="800" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#F7E4C8">OGBENI</text>
         <text x="300" y="822" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="10.5" letter-spacing="2" fill="#7E93A6">BOOK NINE &#183; THE LIBRARY</text>
       </svg>

@@ -157,7 +157,7 @@
       try {
         navigator.mediaSession.metadata = new MediaMetadata({
           title: tracks[cur].title,
-          artist: "Oladapo Olaleye · Word and Faith Network",
+          artist: "OGBENI · Word and Faith Network",
           album: man.title || "",
           artwork: [{ src: "/assets/library/" + slug + "-cover.jpg", sizes: "1200x1800", type: "image/jpeg" }]
         });

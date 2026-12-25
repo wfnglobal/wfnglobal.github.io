@@ -5063,12 +5063,12 @@
             <rect width="600" height="900" fill="url(#${gradId})"/>
             <text x="300" y="460" text-anchor="middle" font-family="Georgia, serif" font-size="${topSize}" font-weight="900" fill="url(#${textId})">${esc(b.top)}</text>
             <text x="300" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="${bottomSize}" font-weight="900" fill="url(#${textId})">${esc(b.bottom)}</text>
-            <text x="300" y="800" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#F0DFAE">OLADAPO OLALEYE</text>
+            <text x="300" y="800" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#F0DFAE">OGBENI</text>
           </svg>`}
         </div>
         <div class="body">
           <h3>${esc(b.title)}</h3>
-          <div class="author">By Oladapo Olaleye &middot; Word and Faith Network</div>
+          <div class="author">By OGBENI &middot; Word and Faith Network</div>
           <p>${esc(b.desc)}</p>
           <div class="library-actions">
             <a class="btn btn-sm" href="/library/${b.slug}.html">Read</a>

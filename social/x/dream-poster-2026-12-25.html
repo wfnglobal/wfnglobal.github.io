@@ -1,0 +1,206 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  WFN X poster, 1080x1350 (4:5), December 25, 2026: "My Change of Raiment
+  Has Come" — the Fire Prayer against evil garments and false coverings
+  placed on a sleeper in a dream. New scene for tonight: no ring of fire
+  around a bed this time — instead a radiant mantle of light descends
+  from an open heaven and settles over the sleeper like a robe, while a
+  torn, ash-grey garment slides off the foot of the bed and dissolves
+  into embers on the floor. Fresh palette: deep aubergine/plum night
+  breaking into a warm rose-gold dawn at the horizon (not the midnight
+  blue + orange used on prior nights).
+-->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0A0514;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden;
+    background:linear-gradient(180deg,#07040D 0%,#140A28 24%,#2B1245 42%,#5A1F45 60%,#A8432F 76%,#E09A4E 90%,#120609 100%);}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.72);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FFD9A0; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(255,170,90,0.45); background:rgba(255,120,40,0.1); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FF8A3A; box-shadow:0 0 12px 3px rgba(255,120,40,0.8);}
+  .copy{position:absolute; left:0; right:0; top:752px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(255,214,160,0.85);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:114px; line-height:0.95; letter-spacing:-0.03em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.02em;
+    background:linear-gradient(180deg,#FFE9C4 0%,#F7B86B 32%,#E07A3E 64%,#C2452B 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(224,122,62,0.45)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:800px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.86);}
+  .sub b{color:#FFD49A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:22px; line-height:1.3; color:rgba(246,236,214,0.9); max-width:530px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8C77E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#1A0C05; background:linear-gradient(180deg,#FFD488,#FF9A45); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(255,120,40,0.7);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <radialGradient id="heavenGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF2D6" stop-opacity="0.55"/><stop offset="0.45" stop-color="#F7B86B" stop-opacity="0.16"/><stop offset="1" stop-color="#F7B86B" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6DE" stop-opacity="0.95"/><stop offset="0.45" stop-color="#FFD9A0" stop-opacity="0.38"/><stop offset="1" stop-color="#E07A3E" stop-opacity="0"/></linearGradient>
+    <linearGradient id="mantle" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBF0"/><stop offset="0.4" stop-color="#FFE3AC"/><stop offset="0.75" stop-color="#F3B36A"/><stop offset="1" stop-color="#C2452B" stop-opacity="0.65"/></linearGradient>
+    <linearGradient id="mantleEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8E6"/><stop offset="1" stop-color="#E8C77E" stop-opacity="0.3"/></linearGradient>
+    <linearGradient id="ragTorn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A4150"/><stop offset="1" stop-color="#17121D"/></linearGradient>
+    <radialGradient id="glowWarm" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFB45A" stop-opacity="0.5"/><stop offset="0.45" stop-color="#C2452B" stop-opacity="0.16"/><stop offset="1" stop-color="#C2452B" stop-opacity="0"/></radialGradient>
+    <radialGradient id="mantleGlow" cx="0.4" cy="0.4" r="0.6"><stop offset="0" stop-color="#FFFBF0" stop-opacity="0.95"/><stop offset="0.45" stop-color="#FFE3AC" stop-opacity="0.8"/><stop offset="0.8" stop-color="#F3B36A" stop-opacity="0.35"/><stop offset="1" stop-color="#F3B36A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ember" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7A2410"/><stop offset="0.4" stop-color="#D9541F"/><stop offset="0.75" stop-color="#F7A94A"/><stop offset="1" stop-color="#FFEAB3"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A1424"/><stop offset="1" stop-color="#0C0610"/></linearGradient>
+    <linearGradient id="blanket" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6E6C8"/><stop offset="1" stop-color="#C9A877"/></linearGradient>
+    <filter id="blur3"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="blur14"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="smoke" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="46"/><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+
+  <g id="stars"></g>
+
+  <!-- the open heaven, high and centered -->
+  <circle cx="540" cy="210" r="230" fill="url(#heavenGlow)"/>
+  <g transform="translate(540 190)" opacity="0.95">
+    <circle r="30" fill="#FFF8E6"/>
+    <circle r="30" fill="none" stroke="#FFE7B0" stroke-width="2" opacity="0.6"/>
+    <g stroke="#FFE7B0" stroke-width="2" opacity="0.55">
+      <line x1="0" y1="-52" x2="0" y2="-40"/><line x1="0" y1="40" x2="0" y2="52"/>
+      <line x1="-52" y1="0" x2="-40" y2="0"/><line x1="40" y1="0" x2="52" y2="0"/>
+      <line x1="-37" y1="-37" x2="-28" y2="-28"/><line x1="28" y1="28" x2="37" y2="37"/>
+      <line x1="37" y1="-37" x2="28" y2="-28"/><line x1="-28" y1="28" x2="-37" y2="37"/>
+    </g>
+  </g>
+
+  <!-- distant hills, faint, retreating into night -->
+  <path d="M0 660 C140 630 260 645 380 622 C520 596 620 630 760 612 C880 596 980 622 1080 605 L1080 780 L0 780Z" fill="#1E1030" opacity="0.9"/>
+
+  <!-- ground -->
+  <path d="M0 735 C300 716 780 716 1080 735 L1080 1350 L0 1350Z" fill="url(#ground)"/>
+  <ellipse cx="540" cy="740" rx="420" ry="110" fill="url(#glowWarm)"/>
+
+  <!-- the beam from the open heaven down to the sleeper -->
+  <path d="M470 60 L610 60 L700 700 L380 700 Z" fill="url(#beam)" opacity="0.55" filter="url(#blur14)"/>
+
+  <!-- the bed and the sleeper, being reclothed -->
+  <g transform="translate(540 700)">
+    <ellipse cx="0" cy="40" rx="230" ry="22" fill="#000" opacity="0.4" filter="url(#blur8)"/>
+    <!-- headboard -->
+    <rect x="-214" y="-104" width="14" height="136" rx="5" fill="#33223A"/>
+    <rect x="-158" y="-104" width="14" height="136" rx="5" fill="#33223A"/>
+    <rect x="-202" y="-92" width="46" height="70" rx="4" fill="#452C4C"/>
+    <path d="M-196 -84 L-162 -84 M-196 -70 L-162 -70 M-196 -56 L-162 -56 M-196 -42 L-162 -42" stroke="#33223A" stroke-width="2"/>
+    <circle cx="-207" cy="-108" r="7" fill="#523662"/><circle cx="-151" cy="-108" r="7" fill="#523662"/>
+    <!-- frame -->
+    <rect x="-210" y="0" width="420" height="30" rx="8" fill="#3C2642"/>
+    <rect x="180" y="-34" width="26" height="64" rx="6" fill="#33223A"/>
+    <!-- mattress -->
+    <rect x="-150" y="-26" width="335" height="30" rx="10" fill="#E9DCC4"/>
+    <!-- pillow -->
+    <path d="M-148 -30 C-150 -56 -128 -64 -96 -62 C-70 -60 -62 -48 -64 -32 C-90 -24 -125 -24 -148 -30Z" fill="#FFF8EA"/>
+    <!-- head, at peace -->
+    <circle cx="-98" cy="-56" r="21" fill="#6B3F2A"/>
+    <path d="M-119 -60 C-118 -78 -96 -84 -82 -74 C-88 -72 -100 -68 -108 -60Z" fill="#2A1710"/>
+    <path d="M-92 -54 C-88 -51 -84 -51 -81 -54" stroke="#2A1710" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    <!-- blanket, ordinary -->
+    <path d="M-84 -40 C-60 -70 10 -78 70 -62 C120 -50 160 -46 188 -40 L190 2 L-86 2Z" fill="url(#blanket)"/>
+    <path d="M-60 -50 C0 -66 60 -60 120 -46" stroke="#B48E5C" stroke-width="2" fill="none" opacity="0.5"/>
+
+    <!-- the old garment: a dark, torn rag heaped at the foot of the bed, dissolving into smoke -->
+    <g transform="translate(168 2)">
+      <g filter="url(#smoke)" opacity="0.92">
+        <path d="M-18 -34 C6 -46 34 -44 50 -28 C62 -16 58 2 66 14 C50 18 38 10 26 16 C34 28 30 40 16 42 C4 30 -8 28 -20 34 C-14 20 -20 6 -32 -2 C-26 -16 -24 -26 -18 -34Z" fill="url(#ragTorn)"/>
+        <path d="M-6 -24 L20 -10 M-10 -4 L14 8 M2 18 L24 6" stroke="#0D0A14" stroke-width="2" opacity="0.5" fill="none"/>
+      </g>
+    </g>
+    <!-- embers rising off the dissolving rag -->
+    <g id="emberWisps"></g>
+
+    <!-- the new mantle of light: the beam pools directly onto the blanket over the sleeper's chest,
+         the ordinary cloth catching heavenly light and turning to a bright, folded robe where it lands -->
+    <g filter="url(#blur3)">
+      <ellipse cx="4" cy="-32" rx="96" ry="52" fill="url(#mantleGlow)"/>
+    </g>
+    <path d="M-56 -46 C-30 -58 6 -60 38 -50 C58 -44 76 -36 90 -24" fill="none" stroke="#FFF8E6" stroke-width="2.4" opacity="0.65" stroke-linecap="round"/>
+    <path d="M-50 -24 C-20 -36 20 -38 54 -26 C70 -20 82 -14 92 -6" fill="none" stroke="#FFE7B0" stroke-width="2.2" opacity="0.55" stroke-linecap="round"/>
+    <path d="M-40 -4 C-12 -14 24 -14 54 -4" fill="none" stroke="#F3B36A" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+
+    <!-- Bible on the nightstand -->
+    <g transform="translate(-260 -6)">
+      <rect x="-28" y="0" width="56" height="38" rx="3" fill="#2E1A2A"/>
+      <rect x="-24" y="-12" width="48" height="12" rx="2" fill="#7A2E22"/>
+      <rect x="-24" y="-12" width="48" height="2.5" fill="#E8C77E"/>
+      <rect x="-1.2" y="-10" width="2.4" height="7" fill="#E8C77E"/>
+      <rect x="-3.5" y="-8" width="7" height="2.2" fill="#E8C77E"/>
+    </g>
+    <!-- Zzz of peace -->
+    <g font-family="Fraunces, serif" font-style="italic" fill="#FFE6B8" opacity="0.85">
+      <text x="-70" y="-98" font-size="22">z</text><text x="-50" y="-122" font-size="28">z</text><text x="-24" y="-152" font-size="34">z</text>
+    </g>
+  </g>
+
+</svg>
+
+<div class="top">
+  <div class="lock">
+    <svg viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#g)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#g)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#g)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#g)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg>
+    <div class="rule"></div>
+    <div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div>
+  </div>
+  <div class="chip"><i></i>Fire Prayer · Tonight</div>
+</div>
+
+<div class="copy">
+  <div class="kicker">Before any hand can dress you tonight</div>
+  <h1>Off with the rags,<em>on with the robe.</em></h1>
+  <p class="sub">Every filthy garment, borrowed name, or false covering placed on you in your sleep &mdash; <b>stripped off and replaced with the robe of righteousness.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;I have caused thine iniquity to pass from thee, and I will clothe thee with change of raiment.&rdquo;<span>Zechariah 3:4</span></div>
+  <div class="btn"><span class="l1">Wear it tonight &rarr;</span><span class="l2">wfnglobal.org/dreams</span></div>
+</div>
+</div>
+<script>
+  // deterministic RNG
+  let s = 25; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 170; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const y = r() * 600;
+    c.setAttribute("cx", r() * 1080); c.setAttribute("cy", y);
+    c.setAttribute("r", (r() * 1.4 + 0.35).toFixed(2));
+    c.setAttribute("fill", r() > 0.85 ? "#FFE4B5" : "#E9E6FF");
+    c.setAttribute("opacity", (0.22 + r() * 0.65 * (1 - y / 800)).toFixed(2));
+    stars.appendChild(c);
+  }
+  // embers rising straight off the dissolving old garment (heaped at bed-local ~168,2 — art-space ~708,702)
+  const emberWisps = document.getElementById("emberWisps");
+  for (let i = 0; i < 30; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const baseX = 150 + r() * 80;
+    c.setAttribute("cx", baseX + (r() - 0.5) * 24);
+    c.setAttribute("cy", 10 - r() * 140);
+    c.setAttribute("r", (r() * 2.4 + 0.6).toFixed(2));
+    c.setAttribute("fill", r() > 0.5 ? "url(#ember)" : "#F7A94A");
+    c.setAttribute("opacity", (0.35 + r() * 0.55).toFixed(2));
+    emberWisps.appendChild(c);
+  }
+</script>
+</body></html>

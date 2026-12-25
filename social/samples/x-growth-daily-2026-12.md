@@ -4109,3 +4109,189 @@ The roads are bad, the flight's delayed, and somebody you love is still out ther
 
 Lord, cover every road, every runway, every last-minute drive home tonight. I put today's whole worry list in Your hands.
 ```
+
+## December 25, 2026
+
+15 posts today (3 anchors + 12 more), Christmas Day itself (today's sermon is Luke 2:10-11,
+Unto You Is Born This Day; this morning's Command-the-Morning post used Zechariah 2:5;
+tonight's Fire Prayer/dream poster used Zechariah 3:4; yesterday's sermon used Luke 2:6-7 and
+yesterday's study used Luke 2:1-5/Micah 5:2/Proverbs 21:1), continuing the Dec 13
+declarative-voice default (scene → KJV verse → short prayer/encouragement in the reader's own
+voice or straight to the Lord → one-tap invitation only where it comes naturally, pure-shoulder
+posts exempt per the Dec 16 correction) and the daily volume standard ("I insisted on at least
+10 content posts a day") with a genuine spread across family/children, celebration,
+acknowledgement of Jesus, loneliness, exhaustion (pure shoulder, no CTA), sadness/grief,
+divorce/heartbreak, sickness, promotion/work, marriage, singleness, friendship, money/
+provision, fear/anxiety and living abroad — fifteen distinct categories, none repeating back
+to back, built around Christmas Day itself (gifts already opened, dinner already on the table,
+the hospital bed instead of the table, cooking a parent's dish with substitute ingredients
+abroad) rather than "days until Christmas" framing, and nothing echoing today's or yesterday's
+sermon/study/morning/fire-prayer verses (Luke 2:10-11, Luke 2:11, Zechariah 2:5, Zechariah 3:4,
+Luke 2:6-7, Luke 2:7, Luke 2:1-5, Micah 5:2, Proverbs 21:1) or hooks ("Not unto Rome," "the
+night shift," "every one into his own city"). Every verse below was checked with `grep -rlF`
+against app/, social/, articles/ and library/; three first-choice verses were rejected and
+swapped after turning up already published (1 Samuel 2:1-2, quoted devotional text in
+app/js2/content.js; Hebrews 1:1, quoted in app/data/dream-archive.json and a Nov 20 dream
+poster; 1 Kings 19:5, the subject of the published article library/arise-and-eat.html) or
+already used this same conversation during verification (Acts 9:26-27, discussed in
+library/made-again.html). Song of Solomon 2:3 and Ruth 2:14 each had one incidental hit inside
+`app/data/bible-dictionary.json` — Easton's-style cross-references (apple-tree and bread/"sop"
+definitions), not published Scripture content — so both are treated as unused, consistent with
+the Dec 8/11/17/18 precedent. Exact KJV wording for all fifteen verses was verified via
+WebFetch against ebible.org, biblehub.com, blueletterbible.org, biblia.com and
+kingjamesbibleonline.org (biblegateway.com and a direct kingjamesbibleonline.org fetch were
+blocked by this session's network allowlist), with Esther 9:22's "turned unto them" confirmed
+as the standard rendering after one source's fetched chunk dropped "unto." Full post text also
+below.
+
+### Morning (6-8am): Family/children — Wrapping paper everywhere, cereal before 7am
+
+```
+Wrapping paper everywhere, cereal before 7am, and you already prayed over them before they even noticed you were awake.
+
+"...Bring them, I pray thee, unto me, and I will bless them." — Genesis 48:9
+
+Lord, let every gift under that tree matter less than the blessing I'm speaking over them right now.
+```
+
+### Midday (12-1pm): Celebration — The test came back clear today, of all the days
+
+```
+The test came back clear today, of all the days to finally hear good news.
+
+"...days of feasting and joy, and of sending portions one to another, and gifts to the poor." — Esther 9:22
+
+Don't just celebrate this quietly tonight. Tell someone, and let your joy be loud for once.
+```
+
+### Evening (8-9pm): Acknowledgement of Jesus — Tonight the gifts are opened
+
+```
+Tonight the gifts are opened, the food is gone, and the real reason for today is still standing.
+
+"...thou shalt call his name JESUS: for he shall save his people from their sins." — Matthew 1:21
+
+Not a theme. Not a holiday. A Saviour, with your name already on the list He came for.
+```
+
+### 1. Loneliness: Everyone's phone is lighting up with family photos
+
+```
+Everyone's phone is lighting up with family photos today. Yours hasn't buzzed once.
+
+"...Thou God seest me: for she said, Have I also here looked after him that seeth me?" — Genesis 16:13
+
+You are not invisible tonight. He saw Hagar alone in the wilderness, and He sees you alone in this room.
+```
+
+### 2. Exhaustion (pure shoulder, no CTA): You made sure everyone had a plate
+
+```
+You made sure everyone had a plate today. Nobody thought to ask if you had.
+
+"...and he reached her parched corn, and she did eat, and was sufficed, and left." — Ruth 2:14
+
+Sit down now. Somebody ought to serve you tonight too, even if it's just Jesus pulling up a chair beside you.
+```
+
+### 3. Sadness/grief: Everyone's already seated for dinner
+
+```
+Everyone's already seated for dinner, and you caught yourself glancing at the chair that used to be theirs.
+
+"A time to weep, and a time to laugh; a time to mourn, and a time to dance." — Ecclesiastes 3:4
+
+Both are allowed today, Lord — the laughing at the table and the missing them in the same breath.
+```
+
+### 4. Divorce/heartbreak: The gift still came addressed to both of you
+
+```
+The gift still came addressed to both of you this year. Habit doesn't read a decree.
+
+"He doth execute the judgment of the fatherless and widow, and loveth the stranger, in giving him food and raiment." — Deuteronomy 10:18
+
+Lord, be what the paperwork couldn't fill in. I'm not forgotten just because I'm alone this Christmas.
+```
+
+### 5. Sickness: Somebody spent today in a hospital bed instead of at the table
+
+```
+Somebody spent today in a hospital bed instead of at the table, and still asked how everyone else's Christmas was going.
+
+"...Go shew yourselves unto the priests. And it came to pass, that, as they went, they were cleansed." — Luke 17:14
+
+Lord, meet them exactly where they're lying tonight. If you know someone spending today in a hospital room, send them this.
+```
+
+### 6. Promotion/work: You told yourself you wouldn't check work email today
+
+```
+You told yourself you wouldn't check work email today. You checked anyway, and now it's sitting with you through dinner.
+
+"So shalt thou find favour and good understanding in the sight of God and man." — Proverbs 3:4
+
+Lord, let the favor they overlooked find me anyway. Say it out loud: my due season isn't cancelled.
+```
+
+### 7. Marriage: House full of relatives today, and somehow you two kept finding each other
+
+```
+House full of relatives today, and somehow you two kept finding each other across the noise anyway.
+
+"As the apple tree among the trees of the wood, so is my beloved among the sons." — Song of Solomon 2:3
+
+Thank You, Lord, for making one person feel like shelter in a room full of people. Tag the one who's your shelter in the noise.
+```
+
+### 8. Singleness: Every photo on your feed today is somebody's couple shot
+
+```
+Every photo on your feed today is somebody's couple shot. You've answered "still nobody?" twice before lunch and smiled wider each time.
+
+"(For we walk by faith, not by sight:)" — 2 Corinthians 5:7
+
+Lord, I can't see the plan for my life yet. Help me trust You with the timeline instead of fighting it.
+```
+
+### 9. Friendship: He called you today, not the group chat
+
+```
+He called you today — not the group chat, just you — in the middle of his own house full of people, to make sure you weren't spending it alone.
+
+"My little children, let us not love in word, neither in tongue; but in deed and in truth." — 1 John 3:18
+
+Tag the friend who shows up like that, not just in words.
+```
+
+### 10. Money/provision: You put more in the gift envelope for them
+
+```
+You put more in the gift envelope for them today than your account technically allowed.
+
+"A good man leaveth an inheritance to his children's children: and the wealth of the sinner is laid up for the just." — Proverbs 13:22
+
+Lord, multiply what I gave in faith. What looks smaller in my account is already bigger in their future.
+```
+
+### 11. Fear/anxiety: The one text you didn't want today came through anyway
+
+```
+The one text you didn't want today came through anyway, right in the middle of dinner.
+
+"And the LORD said unto him, Peace be unto thee; fear not: thou shalt not die." — Judges 6:23
+
+Say it out loud before you go back to the table: I will not fear. Peace is already spoken over this.
+```
+
+### 12. Living abroad: You cooked your mother's Christmas dish today
+
+```
+You cooked your mother's Christmas dish today with ingredients that aren't quite right, in a country that isn't quite home.
+
+"...A Syrian ready to perish was my father, and he went down into Egypt, and sojourned there with a few, and became there a nation, great, mighty, and populous." — Deuteronomy 26:5
+
+Lord, You've grown whole nations out of people far from home. Grow something good out of me here too.
+
+Send this to someone far from home tonight.
+```

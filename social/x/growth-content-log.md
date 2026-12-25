@@ -1579,6 +1579,58 @@ two-word variant in some printed editions, wording otherwise identical. Full pos
 | 11 | Money/provision: Gave the last bit in your account | Proverbs 11:24 |
 | 12 | Fear/anxiety: Bad roads, a delayed flight, someone still out there | Psalm 56:11 |
 
+## December 25, 2026
+
+15 posts today (3 anchors + 12 more), Christmas Day itself (today's sermon is Luke 2:10-11,
+Unto You Is Born This Day; this morning's Command-the-Morning post used Zechariah 2:5;
+tonight's Fire Prayer/dream poster used Zechariah 3:4; yesterday's sermon used Luke 2:6-7 and
+yesterday's study used Luke 2:1-5/Micah 5:2/Proverbs 21:1), continuing the Dec 13
+declarative-voice default (scene → KJV verse → short prayer/encouragement in the reader's own
+voice or straight to the Lord → one-tap invitation only where it comes naturally, pure-shoulder
+posts exempt per the Dec 16 correction) and the daily volume standard ("I insisted on at least
+10 content posts a day") with a genuine spread across family/children, celebration,
+acknowledgement of Jesus, loneliness, exhaustion (pure shoulder, no CTA), sadness/grief,
+divorce/heartbreak, sickness, promotion/work, marriage, singleness, friendship, money/
+provision, fear/anxiety and living abroad — fifteen distinct categories, none repeating back
+to back, built around Christmas Day itself (gifts already opened, dinner already on the table,
+the hospital bed instead of the table, cooking a parent's dish with substitute ingredients
+abroad) rather than "days until Christmas" framing, and nothing echoing today's or yesterday's
+sermon/study/morning/fire-prayer verses (Luke 2:10-11, Luke 2:11, Zechariah 2:5, Zechariah 3:4,
+Luke 2:6-7, Luke 2:7, Luke 2:1-5, Micah 5:2, Proverbs 21:1) or hooks ("Not unto Rome," "the
+night shift," "every one into his own city"). Every verse below was checked with `grep -rlF`
+against app/, social/, articles/ and library/; three first-choice verses were rejected and
+swapped after turning up already published (1 Samuel 2:1-2, quoted devotional text in
+app/js2/content.js; Hebrews 1:1, quoted in app/data/dream-archive.json and a Nov 20 dream
+poster; 1 Kings 19:5, the subject of the published article library/arise-and-eat.html) or
+already used this same conversation during verification (Acts 9:26-27, discussed in
+library/made-again.html). Song of Solomon 2:3 and Ruth 2:14 each had one incidental hit inside
+`app/data/bible-dictionary.json` — Easton's-style cross-references (apple-tree and bread/"sop"
+definitions), not published Scripture content — so both are treated as unused, consistent with
+the Dec 8/11/17/18 precedent. Exact KJV wording for all fifteen verses was verified via
+WebFetch against ebible.org, biblehub.com, blueletterbible.org, biblia.com and
+kingjamesbibleonline.org (biblegateway.com and a direct kingjamesbibleonline.org fetch were
+blocked by this session's network allowlist), with Esther 9:22's "turned unto them" confirmed
+as the standard rendering after one source's fetched chunk dropped "unto." Full post text also
+in `social/samples/x-growth-daily-2026-12.md`.
+
+| Slot | Area: Topic, with opening line | Verse |
+| --- | --- | --- |
+| Morning | Family/children: Wrapping paper everywhere, cereal before 7am | Genesis 48:9 |
+| Midday | Celebration: The test came back clear today, of all the days | Esther 9:22 |
+| Evening | Acknowledgement of Jesus: Tonight the gifts are opened, the food is gone | Matthew 1:21 |
+| 1 | Loneliness: Everyone's phone is lighting up with family photos | Genesis 16:13 |
+| 2 | Exhaustion (pure shoulder, no CTA): You made sure everyone had a plate | Ruth 2:14 |
+| 3 | Sadness/grief: Everyone's already seated for dinner | Ecclesiastes 3:4 |
+| 4 | Divorce/heartbreak: The gift still came addressed to both of you | Deuteronomy 10:18 |
+| 5 | Sickness: Somebody spent today in a hospital bed instead of at the table | Luke 17:14 |
+| 6 | Promotion/work: You told yourself you wouldn't check work email today | Proverbs 3:4 |
+| 7 | Marriage: House full of relatives today, you two kept finding each other | Song of Solomon 2:3 |
+| 8 | Singleness: Every photo on your feed today is somebody's couple shot | 2 Corinthians 5:7 |
+| 9 | Friendship: He called you today, not the group chat | 1 John 3:18 |
+| 10 | Money/provision: You put more in the gift envelope for them | Proverbs 13:22 |
+| 11 | Fear/anxiety: The one text you didn't want today came through anyway | Judges 6:23 |
+| 12 | Living abroad: You cooked your mother's Christmas dish today | Deuteronomy 26:5 |
+
 <!-- Next batch appends below this line. Keep the table format. -->
 <!-- STANDING FORMAT NOTE (set Dec 13, 2026, replacing every earlier format): the daily default
 is Oladapo's approved style — one or two short lines naming what the reader is living or

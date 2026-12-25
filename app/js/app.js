@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "Thanks be unto God for his unspeakable gift.", ref: "2 Corinthians 9:15" },
     { text: "God setteth the solitary in families: he bringeth out those which are bound with chains: but the rebellious dwell in a dry land.", ref: "Psalm 68:6" },
     { text: "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.", ref: "2 Timothy 1:7" },
     { text: "It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.", ref: "Lamentations 3:22-23" },
@@ -128,21 +129,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that the closed doors of this year did not cancel Your plan for my life!",
-      "What the inn refused, heaven fulfilled; every no I heard is making way for Your yes!",
-      "Jesus was turned away so I would be let in, and I am let in!",
+      "Father, I declare today that Christmas has my name on it, for unto me is born a Saviour, which is Christ the Lord!",
+      "I am not overlooked on the hillside; heaven came looking for me on the night shift!",
+      "Fear is not my portion, for good tidings of great joy have come to my house!",
       "",
-      "I am not overlooked, I am not left out, and I am not too far outside for Jesus to find me!",
-      "The One who was born outside and died outside comes looking for me right where I stand!",
-      "My Father's house has many mansions, and my place there was prepared by name!",
+      "Jesus is not someday for me; He is this day, and this day I receive Him!",
+      "He is my Saviour, so I am rescued; He is the Christ, so I am covered; He is Lord, so I bow!",
+      "I am redeemed and adopted; I am a child and an heir of God through Christ!",
       "",
-      "God setteth the solitary in families; loneliness is not my final address!",
-      "Every chain of rejection is broken, and I walk out into belonging!",
-      "I clear the crowded rooms of my heart tonight, and there is room for Jesus in me!",
+      "Thanks be unto God for His unspeakable gift; my praise today is bigger than anything under the tree!",
+      "Like the shepherds, I go to Him with haste, and I return glorifying and praising God!",
+      "What heaven announced over the fields, I announce over my family: unto us a Saviour is born!",
       "",
-      "Save this. Speak it over your house today. The inn said no, but my house says yes to Jesus! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. The gift is opened, the Saviour is received, and joy has come to stay! In Jesus' mighty name, amen!"
     ],
-    ref: "Luke 2:6-7; Psalm 68:6"
+    ref: "Luke 2:10-11; 2 Corinthians 9:15"
   };
 
 
@@ -217,6 +218,7 @@
 
 
   const SERMONS = [
+    { slug: "unto-you-is-born-this-day", title: "Unto You Is Born This Day", ref: "Luke 2:10-11", date: "December 25, 2026", excerpt: "It is Christmas morning, and the first announcement of the first Christmas went to a few tired shepherds on the night shift. The angel did not say unto Rome or unto the temple. He said, unto you is born this day a Saviour, which is Christ the Lord. Heaven put your name on the tag. Before the wrapping paper is cleared away, this word asks one question: have you opened the gift that was sent to you?" },
     { slug: "no-room-for-them-in-the-inn", title: "No Room for Them in the Inn", ref: "Luke 2:6-7", date: "December 24, 2026", excerpt: "It is Christmas Eve, and Luke tells the whole story of the first one in a single sentence: she laid him in a manger, because there was no room for them in the inn. The Son of God arrived to a closed door, and God did not cancel the plan. He came anyway, out back, among the animals. If you know what it is to be shut out, overlooked or squeezed to the margins, this word is for you. He was turned away so you would be let in." },
     { slug: "he-took-part-of-the-same", title: "He Took Part of the Same", ref: "Hebrews 2:14-15", date: "December 23, 2026", excerpt: "Two days before Christmas, Hebrews tells you why the manger mattered: because the children are flesh and blood, He also Himself took part of the same. God did not shout a rescue from heaven. He put on skin, walked into death and made the devil powerless from the inside, to deliver everyone who has lived all their lifetime in bondage to fear. The baby in Bethlehem came to set the frightened free." },
     { slug: "thy-raiment-waxed-not-old", title: "Thy Raiment Waxed Not Old", ref: "Deuteronomy 8:2-4", date: "December 22, 2026", excerpt: "Standing at the edge of the Promised Land, Moses told a generation born in the desert: remember all the way the LORD thy God led thee. The hunger had a purpose. The manna came every morning. And for forty years of sand and sun, their clothes never wore out and their feet never swelled. Before this year closes, stop counting only what you lost and count what God kept. Hitherto hath the LORD helped us." },

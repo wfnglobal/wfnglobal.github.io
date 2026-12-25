@@ -76,7 +76,7 @@
       <div class="row">
         ${W.emblem(30, document.documentElement.dataset.theme === "dark" ? "#EFEBE4" : "#1F1D1B")}
         <span style="flex-grow:1"></span>
-        <a class="icon-btn" href="#/search" aria-label="Search">${icon("search")}</a>
+        <a class="icon-btn" href="#/library/find" aria-label="Search everything">${icon("search")}</a>
       </div>
       <p class="eyebrow" style="margin-top:10px">${esc(date)}</p>
       <h1>${greeting()}${name}</h1>
@@ -100,28 +100,7 @@
         </div>
       </section>
 
-      ${t.morning && t.morning.title && new Date().getHours() < 14 ? `<a class="card pad" href="#/morning" style="display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink)">
-        <span style="display:flex;align-items:center;gap:8px"><span class="tile-ic c-amber">${icon("sun")}</span><span class="eyebrow amber" style="flex-grow:1">Command the Morning</span>${icon("chev", "sm")}</span>
-        <span class="serif" style="font-size:20px;line-height:27px">${esc(t.morning.title)}</span>
-        <span class="small ink2">Pray it out loud before you step out. ${(t.morning.points || []).length} prayer points for the day ahead.</span>
-      </a>` : ""}
-
-      <section class="card pad" id="decl" aria-labelledby="declH" style="display:flex;flex-direction:column;gap:12px">
-        <div style="display:flex;align-items:center"><h2 id="declH" class="eyebrow spruce" style="flex-grow:1">Today’s Declaration</h2><span class="small muted">${esc(t.declaration.ref || "")}</span></div>
-        <div class="serif decl-text" style="font-size:18px;line-height:29px;display:flex;flex-direction:column;gap:10px">${declPreview.map((l) => `<p data-tr>${esc(l)}</p>`).join("")}</div>
-        <div class="reveal" id="declMore" hidden>
-          <div class="serif" style="font-size:18px;line-height:29px;display:flex;flex-direction:column;gap:10px">${(t.declaration.lines || []).filter(Boolean).slice(2).map((l) => `<p data-tr>${esc(l)}</p>`).join("")}</div>
-          <div class="mini-actions light" role="toolbar" aria-label="Declaration actions">
-            <button class="glass-ic" id="dListen" aria-label="Listen" aria-pressed="false">${icon("listen", "sm")}</button>
-            <button class="glass-ic" type="button" data-translate="#decl" aria-label="Translate">${icon("globe", "sm")}<span data-tlab class="sr">Translate</span></button>
-            <button class="glass-ic" id="dShare" aria-label="Share">${icon("share", "sm")}</button>
-            <a class="glass-ic" href="#/prayer/declaration" aria-label="Open full screen">${icon("expand", "sm")}</a>
-            <span style="flex-grow:1"></span>
-            <button class="amen-pill ${done.declaration ? "on" : ""}" id="dAmen" aria-pressed="${!!done.declaration}">${icon("check", "xs")}<span>${done.declaration ? "Declared" : "Amen"}</span></button>
-          </div>
-        </div>
-        <button class="glass-btn" id="declBtn" aria-expanded="false" aria-controls="declMore"><span class="glass-sheen" aria-hidden="true"></span>${icon("flame", "sm")}<span id="declLab">Declare it all</span></button>
-      </section>
+      ${W.refugeCard ? W.refugeCard() : ""}
 
       <section class="card pad" aria-labelledby="dayH" style="display:flex;flex-direction:column;gap:14px">
         <div style="display:flex;align-items:baseline"><h2 id="dayH" class="h2" style="flex-grow:1">Your day in the Word</h2><span class="small muted" id="dayCount" style="font-variant-numeric:tabular-nums">${nDone} of ${steps.length}</span></div>
@@ -134,76 +113,43 @@
         </div>
       </section>
 
+      <div class="duo" role="group" aria-label="Today’s study and sermon">
+        <a class="duo-card" href="#/study/${esc(t.study.slug)}">
+          ${t.study.poster ? `<img src="${esc(W.asset(t.study.poster))}" alt="${esc(t.study.posterAlt || "")}" loading="lazy">` : `<span class="duo-ph c-amber">${icon("summary")}</span>`}
+          <span class="duo-meta"><span class="eyebrow amber">Bible study</span><span class="duo-t">${esc(t.study.title)}</span><span class="small muted">${esc((t.study.verses || []).map((v) => v.ref)[0] || t.study.ref || "")}</span></span>
+        </a>
+        <a class="duo-card" href="#/sermon/${esc(t.sermon.slug)}">
+          <img src="${esc(W.sermonPoster(t.sermon.slug))}" alt="" loading="lazy" onerror="this.outerHTML='<span class=&quot;duo-ph c-slate&quot;></span>'">
+          <span class="duo-meta"><span class="eyebrow slate">Sermon</span><span class="duo-t">${esc(t.sermon.title)}</span><span class="small muted">${esc(t.sermon.ref || "")}</span></span>
+        </a>
+      </div>
+
+      ${(() => {
+        const h = new Date().getHours();
+        let c;
+        if (h < 4) c = { href: "#/dreams/fire", ic: "flame", tone: "slate", eb: "Before you sleep", t: (t.dreamFire && t.dreamFire.title) || "Fire prayer", s: "Twelve prayer points to cover you through the night." };
+        else if (h < 14 && t.morning && t.morning.title) c = { href: "#/morning", ic: "sun", tone: "amber", eb: "Command the Morning", t: t.morning.title, s: "Pray it out loud before you step out. " + (t.morning.points || []).length + " prayer points for the day ahead." };
+        else if (h < 18) c = { href: "#/prayer/declaration", ic: "flame", tone: "spruce", eb: "This afternoon · Today’s declaration", t: declPreview[0] || "Declare it out loud", s: "Speak it again over the rest of your day." };
+        else c = { href: "#/prayer/night", ic: "moon", tone: "slate", eb: "Before you close your eyes", t: "Night prayer", s: (t.night.text || "").slice(0, 120) + "…" };
+        return `<a class="card pad hour-card" href="${c.href}" style="display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink)">
+          <span style="display:flex;align-items:center;gap:8px"><span class="tile-ic c-${c.tone}">${icon(c.ic)}</span><span class="eyebrow ${c.tone}" style="flex-grow:1">${esc(c.eb)}</span>${icon("chev", "sm")}</span>
+          <span class="serif" style="font-size:20px;line-height:27px">${esc(c.t)}</span>
+          <span class="small ink2">${esc(c.s)}</span></a>`;
+      })()}
+
       <section class="card pad today-play" aria-labelledby="playH" style="display:flex;flex-direction:column;gap:10px">
-        <div style="display:flex;align-items:baseline"><h2 id="playH" class="eyebrow amber" style="flex-grow:1">Today’s Word game</h2><a class="small" href="#/puzzles" style="font-weight:600;color:var(--spruce);text-decoration:none">All games</a></div>
+        <div style="display:flex;align-items:baseline"><h2 id="playH" class="eyebrow amber" style="flex-grow:1">Today’s Word game</h2><a class="small" href="#/library/games" style="font-weight:600;color:var(--spruce);text-decoration:none">All games</a></div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
           <a href="#/puzzle/daily" style="text-decoration:none;color:var(--ink);background:var(--bg);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:2px"><span class="serif" style="font-size:17px">Word puzzle</span><span class="small muted">Six words, two minutes</span></a>
           <a href="#/game/verse" style="text-decoration:none;color:var(--ink);background:var(--bg);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:2px"><span class="serif" style="font-size:17px">Verse builder</span><span class="small muted">Learn today’s verse</span></a>
         </div>
       </section>
 
-      <a class="feature" href="#/study/${esc(t.study.slug)}">
-        ${t.study.poster ? `<img class="poster" src="${esc(W.asset(t.study.poster))}" alt="${esc(t.study.posterAlt || "")}" loading="lazy">` : ""}
-        <span class="meta"><span class="eyebrow amber">Today’s Bible study · ${esc((t.study.verses || []).map((v) => v.ref).slice(0, 2).join(" · ") || t.study.ref || "")}</span>
-        <h3>${esc(t.study.title)}</h3><p>${esc(t.study.excerpt)}</p></span>
-      </a>
-
-      ${W.storyFeature ? W.storyFeature() : ""}
-
-      <a class="feature" href="#/sermon/${esc(t.sermon.slug)}">
-        <img class="poster" src="${esc(W.sermonPoster(t.sermon.slug))}" alt="" loading="lazy" onerror="this.remove()">
-        <span class="meta"><span class="eyebrow slate">Today’s sermon · ${esc(t.sermon.ref || "")}</span>
-        <h3>${esc(t.sermon.title)}</h3><p>${esc(t.sermon.excerpt)}</p></span>
-      </a>
-
       ${lastRead ? `<a class="card pad-s" href="#/bible/${esc(lastRead.slug)}/${lastRead.ch}" style="display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)">
         <span class="tile-ic c-amber">${icon("bible")}</span>
         <span style="flex-grow:1;display:flex;flex-direction:column;gap:2px"><span class="small muted">Continue reading</span><span class="serif" style="font-size:18px">${esc(lastRead.name)} ${lastRead.ch}</span></span>${icon("chev", "sm")}</a>` : ""}
 
-      ${plan ? `<a class="card pad" href="#/plan/${esc(plan.slug)}/${nextDay}" style="display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink)">
-        <span class="eyebrow spruce">Reading plan · Day ${nextDay} of ${plan.days.length}</span>
-        <span class="h2">${esc(plan.title)}</span>
-        <span class="small ink2">${esc(plan.days[nextDay - 1].title)} · ${esc(plan.days[nextDay - 1].ref)}</span>
-        <span style="height:5px;border-radius:9px;background:var(--sunk);overflow:hidden"><span style="display:block;height:5px;width:${Math.round(((nextDay - 1) / plan.days.length) * 100)}%;background:var(--spruce)"></span></span>
-      </a>` : ""}
-
-      <section class="section" aria-labelledby="nightH">
-        <a class="card pad" href="${evening ? "#/prayer/night" : "#/dreams/fire"}" style="display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink)">
-          <span style="display:flex;align-items:center;gap:8px"><span class="tile-ic c-slate">${icon(evening ? "moon" : "flame")}</span><span id="nightH" class="eyebrow slate" style="flex-grow:1">${evening ? "Before you close your eyes" : "Tonight’s fire prayer"}</span></span>
-          <span class="serif" style="font-size:21px;line-height:28px">${esc(evening ? "Night prayer" : t.dreamFire.title)}</span>
-          <span class="small ink2">${esc(evening ? (t.night.text || "").slice(0, 120) + "…" : "Twelve prayer points to cover you before you sleep. New at midnight.")}</span>
-        </a>
-      </section>
-
-      <section class="section" aria-labelledby="exH">
-        <h2 id="exH" class="h2" style="padding:0 4px">Explore</h2>
-        <div class="explore">
-          <a class="card" href="${lastRead ? `#/bible/${esc(lastRead.slug)}/${lastRead.ch}` : "#/bible/genesis/1"}"><span class="tile-ic lg c-amber">${icon("bible")}</span><span><span class="t">Read the Bible</span><br><span class="s">${lastRead ? "Back to " + esc(lastRead.name) + " " + lastRead.ch : "Start with Genesis, or any book"}</span></span></a>
-          <a class="card" href="#/studies"><span class="tile-ic lg c-spruce">${icon("summary")}</span><span><span class="t">Bible Study</span><br><span class="s">A new study every morning</span></span></a>
-          <a class="card" href="#/stories"><span class="tile-ic lg c-ink">${icon("library")}</span><span><span class="t">Nothing New Under the Sun</span><br><span class="s">A story that has happened before</span></span></a>
-          <a class="card" href="#/sermons"><span class="tile-ic lg c-slate">${icon("sermons")}</span><span><span class="t">Sermons</span><br><span class="s">Today’s and every past sermon</span></span></a>
-          <a class="card" href="${plan ? "#/plan/" + esc(plan.slug) : "#/library"}"><span class="tile-ic lg c-amber">${icon("check")}</span><span><span class="t">Reading Plans</span><br><span class="s">A few minutes a day</span></span></a>
-          <a class="card" href="#/library"><span class="tile-ic lg c-slate">${icon("library")}</span><span><span class="t">The Library</span><br><span class="s">Full books, free to read</span></span></a>
-          <a class="card" href="#/jesus"><span class="tile-ic lg c-amber">${icon("gate")}</span><span><span class="t">The Story of Jesus</span><br><span class="s">Walk it like a museum, 12 galleries</span></span></a>
-          <a class="card" href="#/puzzles"><span class="tile-ic lg c-amber">${icon("summary")}</span><span><span class="t">Word Puzzles</span><br><span class="s">Learn it by solving it</span></span></a>
-          <a class="card" href="#/climb"><span class="tile-ic lg c-spruce">${icon("mount")}</span><span><span class="t">The Word Climb</span><br><span class="s">100-question Bible quiz</span></span></a>
-          <a class="card" href="#/dreams"><span class="tile-ic lg c-slate">${icon("moon")}</span><span><span class="t">Dreams</span><br><span class="s">Discernment and fire prayer</span></span></a>
-          <a class="card" href="#/invite"><span class="tile-ic lg c-ink">${icon("qr")}</span><span><span class="t">Invite a friend</span><br><span class="s">Share WFN with your QR code</span></span></a>
-        </div>
-      </section>
-
-      <a class="card pad" href="#/prayer" style="display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink)">
-        <span class="tile-ic lg c-spruce">${icon("prayer")}</span>
-        <span style="display:flex;flex-direction:column;gap:3px;flex-grow:1"><span style="font:600 16px var(--sans)">Pray with us</span><span class="small ink2">The WhatsApp prayer group and the weekly Prayer Circle on X</span></span>
-        <span class="chev muted">${icon("chev", "sm")}</span>
-      </a>
-
-      ${!shareHidden() ? `<section class="card pad" id="shareCard" style="display:flex;flex-direction:column;gap:12px">
-        <span class="eyebrow amber">Share the Word</span>
-        <h2 class="h2">Share Word &amp; Faith Network</h2>
-        <p class="small ink2" style="font-size:14.5px;line-height:22px">Know someone who needs a word today? Send them the app. Daily verses, sermons and prayer, free.</p>
-        <div style="display:flex;gap:8px"><button class="btn" id="shareApp">${icon("share", "sm")}Share the app</button><button class="btn ghost" id="shareNo">Not now</button></div>
-      </section>` : ""}
+      <p class="small muted today-end">That’s the whole day. Sermons, studies, films, books and games are all in <a href="#/library">Library</a>.</p>
     </div>`;
 
     const toggle = (btn, panel, on) => { panel.hidden = !on; btn.setAttribute("aria-expanded", String(on)); };
@@ -220,11 +166,6 @@
       refreshDay();
     };
     W.$("#vAmen").onclick = (e) => amen(e.currentTarget, "verse", "Amen’d", "Amen", "Amen. Verse kept for today.");
-    W.$("#dAmen").onclick = (e) => amen(e.currentTarget, "declaration", "Declared", "Amen", "Amen. Declared.");
-    const dBtn = W.$("#declBtn"), dPanel = W.$("#declMore");
-    dBtn.onclick = () => { const on = dPanel.hidden; if (on) { markSeen("declaration"); refreshDay(); } toggle(dBtn, dPanel, on); W.$("#declLab").textContent = on ? "Show less" : "Declare it all"; };
-    W.$("#dListen").onclick = (e) => W.speak((t.declaration.lines || []).filter(Boolean), e.currentTarget);
-    W.$("#dShare").onclick = () => W.shareOrCopy({ title: "Today’s declaration", text: (t.declaration.lines || []).filter(Boolean).slice(0, 3).join("\n\n") + "\n\n" + (t.declaration.ref || ""), url: "https://wfnglobal.org/app/" });
     // Your day in the Word: nothing is ticked for you; tick any step, in any order.
     const tail2 = (k, d) => tail(k, d);
     function refreshDay() {
@@ -247,19 +188,12 @@
         if (k === "night") return W.toast("Night prayer opens at 6pm. Come back tonight.");
         const names = { declaration: "the declaration", study: "the Bible study", sermon: "the sermon" };
         W.toast("Open " + (names[k] || "it") + " first, then tick it.");
-        if (k === "declaration") { if (dPanel.hidden) dBtn.click(); W.$("#decl").scrollIntoView({ behavior: "smooth", block: "start" }); }
-        else { const a = b.parentElement.querySelector(".day-go"); if (a) setTimeout(() => (location.hash = a.getAttribute("href")), 700); }
+        { const a = b.parentElement.querySelector(".day-go"); if (a) setTimeout(() => (location.hash = a.getAttribute("href")), 700); }
         return;
       }
       markDone(k, !doneToday()[k]); refreshDay();
-      const map = { verse: ["#vAmen", "Amen’d"], declaration: ["#dAmen", "Declared"] }; const m = map[k];
+      const map = { verse: ["#vAmen", "Amen’d"] }; const m = map[k];
       if (m) { const on = !!doneToday()[k], a = W.$(m[0]); a.classList.toggle("on", on); a.setAttribute("aria-pressed", String(on)); a.querySelector("span").textContent = on ? m[1] : "Amen"; } });
     W.$$('[data-go="verse"]', main).forEach((a) => a.onclick = (e) => { e.preventDefault(); const v = W.$("#votd"); v.scrollIntoView({ behavior: "smooth", block: "center" }); toggle(vMore, vPanel, true); v.classList.add("pulse-once"); setTimeout(() => v.classList.remove("pulse-once"), 1400); });
-    const sc = W.$("#shareCard");
-    if (sc) {
-      const hide = () => { try { localStorage.setItem("wfn-app-share-dismissed", "1"); } catch (e) {} sc.remove(); };
-      W.$("#shareNo").onclick = hide;
-      W.$("#shareApp").onclick = () => W.shareOrCopy({ title: "Word & Faith Network", text: "Daily Bible verses, sermons and prayer, right from your phone. Join me on Word & Faith Network.", url: "https://wfnglobal.org/app/" });
-    }
   });
 })();

@@ -756,3 +756,50 @@ body.chrome-hidden .voice-stack { opacity: 0; transform: translateY(24px); point
 @media (prefers-reduced-motion: reduce) { #wcClimber { transition: none; } }
 /* games: keep the floating Listen button off the game keys and answers */
 body:has(.pz-dock) .voice-stack, body:has(.gm-box) .voice-stack, body:has(.gm-tiles) .voice-stack, body:has(.gm-q) .voice-stack, body:has(.wc2) .voice-stack { display: none; }
+
+/* ---------- Five tabs: Today, Find refuge, Library (Dec 25) ---------- */
+.explore button.card { display: flex; flex-direction: column; gap: 12px; padding: 16px; border-radius: var(--r-lg); }
+.explore button.card .t { font: 600 15.5px/20px var(--sans); }
+.explore button.card .s { font: 400 12.5px/17px var(--sans); color: var(--ink-3); }
+
+.refuge-card { display: flex; flex-direction: column; gap: 10px; background: linear-gradient(160deg, var(--spruce-soft), var(--card) 70%); }
+.refuge-q { margin: 0; font: 400 23px/30px var(--serif); }
+.feel { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px; }
+.feel-chip { min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 500 15px var(--sans); cursor: pointer; transition: transform .12s, background .2s; }
+.feel-chip:active { transform: scale(.96); background: var(--spruce-soft); }
+.refuge-sheet { display: flex; flex-direction: column; gap: 10px; padding-bottom: 6px; }
+.refuge-verse { margin: 0; font-size: 21px; line-height: 32px; color: var(--ink); }
+.refuge-ref { font: 600 13px var(--sans); color: var(--amber); }
+.refuge-prayer { margin: 0; font-size: 17.5px; line-height: 28px; color: var(--ink-2); font-style: italic; }
+.refuge-acts { display: flex; gap: 8px; flex-wrap: wrap; padding-top: 6px; }
+.refuge-more { display: flex; align-items: center; gap: 10px; margin-top: 6px; padding: 12px 14px; border-radius: var(--r-md); background: var(--sunk); color: var(--ink); text-decoration: none; font: 500 14.5px var(--sans); }
+.refuge-more span { flex-grow: 1; }
+.refuge-hero .verse { font-size: 24px; line-height: 34px; }
+
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.duo-card { display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: var(--ink); min-width: 0; }
+.duo-card img, .duo-ph { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-lg); background: var(--sunk); box-shadow: var(--shadow); display: flex; align-items: center; justify-content: center; }
+.duo-meta { display: flex; flex-direction: column; gap: 3px; padding: 0 2px; }
+.duo-t { font: 400 17px/22px var(--serif); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.today-end { text-align: center; padding: 6px 20px 0; }
+.today-end a { color: var(--spruce); font-weight: 600; text-decoration: none; }
+
+.lib { gap: 18px; }
+.lib-chips { gap: 8px; }
+.lib-chips .chip { white-space: nowrap; }
+.lib-more { border: 0; background: none; padding: 4px 0; color: var(--spruce); font: 600 13.5px/18px var(--sans); cursor: pointer; white-space: nowrap; }
+.lib-note { padding: 0 4px; }
+.lib-ext { color: var(--ink-3); display: flex; }
+.lib-bible { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.lib-bible .grow { flex-grow: 1; min-width: 0; }
+#libBody { display: flex; flex-direction: column; gap: 18px; }
+.film-tile { position: relative; width: 124px; display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: var(--ink); }
+.film-tile img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: var(--r-md); background: var(--sunk); box-shadow: var(--shadow); }
+.film-tile .film-play { position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; border-radius: 999px; background: rgba(0,0,0,.45); color: #fff; display: flex; align-items: center; justify-content: center; }
+.film-tile .t { font: 500 13.5px/18px var(--sans); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.film-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 14px 10px; }
+.film-grid .film-tile { width: auto; }
+.game-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.game-tile { display: flex; flex-direction: column; gap: 8px; padding: 16px; text-decoration: none; color: var(--ink); }
+.game-tile .t { font: 600 15px/20px var(--sans); }
+.game-tile .s { font: 400 12.5px/17px var(--sans); color: var(--ink-3); }

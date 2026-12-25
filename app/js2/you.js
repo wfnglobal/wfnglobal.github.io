@@ -47,6 +47,7 @@
         <div class="explore">
           <a class="card" href="#/invite"><span class="tile-ic lg c-spruce">${icon("qr")}</span><span><span class="t">Invite friends</span><br><span class="s">Your QR code and scanner</span></span></a>
           <a class="card" href="#/give"><span class="tile-ic lg c-amber">${icon("hand")}</span><span><span class="t">Give</span><br><span class="s">Spread the Word, help the needy</span></span></a>
+          <button class="card" id="shareApp" type="button" style="text-align:left;font:inherit;color:inherit;cursor:pointer"><span class="tile-ic lg c-slate">${icon("share")}</span><span><span class="t">Share the app</span><br><span class="s">Send WFN to someone who needs a word</span></span></button>
         </div>
       </section>
 
@@ -126,6 +127,7 @@
       };
       img.src = url;
     };
+    { const sa = W.$("#shareApp"); if (sa) sa.onclick = () => W.shareOrCopy({ title: "Word & Faith Network", text: "Daily Bible verses, sermons and prayer, right from your phone. Join me on Word & Faith Network.", url: "https://wfnglobal.org/app/" }); }
     W.$("#edit").onclick = () => W.sheet(`<div class="sheet-head"><h2>Your name</h2><button class="btn sm soft" data-close>Cancel</button></div>
       <label class="sr" for="nm">Your name</label><input class="field" id="nm" value="${esc(p.name)}" placeholder="First name" autocomplete="given-name">
       ${p.photo ? `<button class="btn soft" id="rmp">Remove photo</button>` : ""}

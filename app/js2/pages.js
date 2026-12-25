@@ -38,6 +38,11 @@
         <span class="serif" style="font-size:20px;line-height:27px">${esc(t.morning.title)}</span>
         <span class="small ink2">${(t.morning.points || []).length} prayer points to set your day before it sets you.</span>
       </a>` : ""}
+      <a class="card pad" href="#/refuge" style="display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)">
+        <span class="tile-ic lg c-spruce">${icon("shield")}</span>
+        <span style="display:flex;flex-direction:column;gap:3px;flex-grow:1"><span style="font:600 16px var(--sans)">Find refuge</span><span class="small ink2">Anxious, grieving, afraid, can’t sleep? A verse and a prayer for how you feel right now</span></span>
+        <span class="chev muted">${icon("chev", "sm")}</span>
+      </a>
       <a class="card pad" href="#/prayer/request" style="display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)">
         <span class="tile-ic lg c-spruce">${icon("hand")}</span>
         <span style="display:flex;flex-direction:column;gap:3px;flex-grow:1"><span style="font:600 16px var(--sans)">Send a prayer request</span><span class="small ink2">Keep it private, or let the WFN prayer team stand with you</span></span>
@@ -273,22 +278,6 @@
     main.innerHTML = W.topbar("Command the Morning archive", { back: "#/morning" }) + `<div class="page tight"><div class="card list">${arch.map((a) => `<a class="row-link" href="#/morning/${a.id}"><span class="small muted" style="width:52px;flex-shrink:0">${esc(shortDate(a.id))}</span><span class="grow"><span class="label serif" style="font-size:16.5px">${esc(a.title)}</span><span class="hint">${(a.points || []).length} prayer points</span></span><span class="chev">${icon("chev", "xs")}</span></a>`).join("") || '<div class="empty">The archive is empty for now.</div>'}</div></div>`;
   }
 
-  // ---------- Library ----------
-  W.view("library", async function (main) {
-    const books = C.LIBRARY_BOOKS || [], plans = C.READING_PLANS || [];
-    main.innerHTML = `
-    <header class="page-head"><div class="row"><h1 style="flex-grow:1">Library</h1><a class="icon-btn" href="#/search" aria-label="Search">${icon("search")}</a></div><p class="small muted">Books by Oladapo Olaleye and reading plans</p></header>
-    <div class="page">
-      ${W.intro("library", { eyebrow: "Welcome to the archive", title: "Be a Berean with these pages too", tone: "slate", body: ["A book on glass is still a book to study. Full books by Oladapo Olaleye, free to read in the app or download as a PDF.", "Read with your Bible open, and search the Scriptures to see whether these things are so."], verse: "They received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.", ref: "Acts 17:11" })}
-      <section class="section"><div class="section-head"><h2 class="h2">Books</h2><span class="small muted">A new book every two weeks</span></div>
-        <div class="hscroll">${books.map((b) => `<a class="book-cover" href="#/book/${b.slug}"><img src="${W.BASE}${b.cover || "assets/library/" + b.slug + "-cover.svg"}" alt="" loading="lazy" onerror="this.style.background='${b.bg1}'"><span>${esc(b.title)}</span></a>`).join("")}</div>
-        <div class="card list">${books.map((b) => `<a class="row-link" href="#/book/${b.slug}"><span class="grow"><span class="label serif" style="font-size:17px">${esc(b.title)}</span><span class="hint">${esc(b.badge || "")}</span></span><span class="chev">${icon("chev", "xs")}</span></a>`).join("")}</div>
-      </section>
-      <section class="section">${W.puzzleCard ? W.puzzleCard("#/puzzles", "Word puzzles", "Learn a chapter, a sermon or a book by solving it.") : ""}</section>
-      ${plans.length ? `<section class="section"><h2 class="h2" style="padding:0 4px">Reading plans</h2>${plans.map((pl) => { const pr = W.S.getPlanProgress(pl.slug); const n = (pr && pr.completedDays || []).length; return `<a class="card pad" href="#/plan/${pl.slug}" style="display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink)"><span class="eyebrow spruce">${pl.days.length} days${n ? " · " + n + " done" : ""}</span><span class="h2">${esc(pl.title)}</span><span class="small ink2">${esc(pl.subtitle)}</span></a>`; }).join("")}</section>` : ""}
-    </div>`;
-  });
-
   // ---------- Sermons: its own tab, with the full archive ----------
   W.view("sermons", async function (main) {
     const t = await W.today();
@@ -298,7 +287,7 @@
     const months = {};
     all.slice(1).forEach((s) => { const k = (s.date || "").replace(/^([A-Za-z]+) \d+, (\d{4})$/, "$1 $2") || "Earlier"; (months[k] = months[k] || []).push(s); });
     main.innerHTML = `
-    <header class="page-head"><div class="row"><h1 style="flex-grow:1">Sermons</h1><a class="icon-btn" href="#/search" aria-label="Search sermons">${icon("search")}</a></div><p class="small muted">A new sermon every night by midnight · ${all.length} in the archive</p></header>
+    ${W.topbar("Sermons", { back: "#/library", right: `<a class="icon-btn" href="#/library/find" aria-label="Search the Library">${icon("search")}</a>` })}<p class="small muted" style="padding:0 20px">A new sermon every night by midnight · ${all.length} in the archive</p>
     <div class="page">
       ${W.intro("sermons", { eyebrow: "You’re about to hear the Word preached", title: "A recorded message is still a sermon", tone: "slate", body: ["Hearing a sermon through a screen doesn’t make it less preached. Listen the way you would in the room: attentive, unhurried, testing what you hear against Scripture.", "Keep an open Bible beside you, and let what you hear send you back to Scripture rather than replace it."], verse: "Prove all things; hold fast that which is good.", ref: "1 Thessalonians 5:21" })}
       <a class="feature" href="#/sermon/${esc(t.sermon.slug)}">
@@ -314,7 +303,7 @@
     W.$$("[data-note]", main).forEach((b) => b.onclick = () => W.noteSheet({ type: "sermon", refKey: "sermon:" + b.dataset.note, refLabel: b.dataset.title, onSave: () => W.route() }));
   });
   W.view("studies", function (main) {
-    main.innerHTML = W.topbar("Bible studies", { back: "#/bible" }) + `<p class="small ink2" style="padding:0 20px">A new study every morning at 7. A parable, a verse, a character, a doctrine.</p>` + `<div class="page tight"><div class="card list">${(C.BIBLE_STUDY || []).map((s) => `<a class="thumb-row" href="#/study/${s.slug}">${s.poster ? `<img src="${esc(W.asset(s.poster))}" alt="" loading="lazy">` : `<span class="ph c-amber">${esc(s.title.charAt(0))}</span>`}<span class="grow"><span class="title">${esc(s.title)}</span><span class="sub">${esc((s.verses || []).map((v) => v.ref).join(" · "))}</span></span></a>`).join("")}</div></div>`;
+    main.innerHTML = W.topbar("Bible studies", { back: "#/library/studies" }) + `<p class="small ink2" style="padding:0 20px">A new study every morning at 7. A parable, a verse, a character, a doctrine.</p>` + `<div class="page tight"><div class="card list">${(C.BIBLE_STUDY || []).map((s) => `<a class="thumb-row" href="#/study/${s.slug}">${s.poster ? `<img src="${esc(W.asset(s.poster))}" alt="" loading="lazy">` : `<span class="ph c-amber">${esc(s.title.charAt(0))}</span>`}<span class="grow"><span class="title">${esc(s.title)}</span><span class="sub">${esc((s.verses || []).map((v) => v.ref).join(" · "))}</span></span></a>`).join("")}</div></div>`;
   });
 
   // Sermon: reads the full sermon from the website's article page.
@@ -322,7 +311,7 @@
     W.today().then((td) => { if (td.sermon && td.sermon.slug === parts[0] && W.markSeen) W.markSeen("sermon"); }).catch(() => {});
     const slug = parts[0];
     const s = (C.SERMONS || []).find((x) => x.slug === slug) || { slug, title: "", ref: "", excerpt: "" };
-    main.innerHTML = W.topbar("Sermon", { back: "#/sermons", right: `<button class="icon-btn" id="sl" aria-label="Listen" aria-pressed="false">${icon("listen")}</button><button class="icon-btn" id="sa" aria-label="Reading settings">${icon("aa")}</button>` }) +
+    main.innerHTML = W.topbar("Sermon", { back: "#/library/sermons", right: `<button class="icon-btn" id="sl" aria-label="Listen" aria-pressed="false">${icon("listen")}</button><button class="icon-btn" id="sa" aria-label="Reading settings">${icon("aa")}</button>` }) +
       `<div class="progress" aria-hidden="true"><span id="prog"></span></div><article class="page" id="art" style="padding:20px 24px 40px;gap:20px"><p class="small muted">Loading…</p></article>`;
     W.$("#sa").onclick = () => W.readingSheet();
     let html = "";
@@ -387,7 +376,7 @@
     const s = (C.BIBLE_STUDY || []).find((x) => x.slug === parts[0]) || (C.BIBLE_STUDY || [])[0];
     if (!s) return W.go("#/library");
     const words = (s.body || []).join(" ").split(/\s+/).length;
-    main.innerHTML = W.topbar("Bible study", { back: "#/studies", right: `<button class="icon-btn" id="sl" aria-label="Listen" aria-pressed="false">${icon("listen")}</button><button class="icon-btn" id="sa" aria-label="Reading settings">${icon("aa")}</button>` }) + `
+    main.innerHTML = W.topbar("Bible study", { back: "#/library/studies", right: `<button class="icon-btn" id="sl" aria-label="Listen" aria-pressed="false">${icon("listen")}</button><button class="icon-btn" id="sa" aria-label="Reading settings">${icon("aa")}</button>` }) + `
     <div class="progress" aria-hidden="true"><span id="prog"></span></div>
     <article class="page" id="stdy" style="padding:20px 24px 40px;gap:20px">
       ${s.poster ? `<img class="poster" src="${esc(W.asset(s.poster))}" alt="${esc(s.posterAlt || "")}">` : ""}

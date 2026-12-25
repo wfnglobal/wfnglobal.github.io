@@ -402,7 +402,7 @@
     const pzch = (S.chapters || []).filter((c) => c.puzzle).slice().sort((x, y) => y.number - x.number);
     const row = (href, title, sub, ic) => `<a class="pz-card" href="${href}"><span class="pz-ic">${ic || "?"}</span><span><span class="t">${esc(title)}</span><span class="s">${esc(sub)}</span></span></a>`;
     const books = (C.LIBRARY_BOOKS || []).slice(0, 6);
-    main.innerHTML = W.topbar("Puzzles", { back: "#/" }) + `<div class="page pz">
+    main.innerHTML = W.topbar("Puzzles", { back: "#/library/games" }) + `<div class="page pz">
       <span class="pz-eye">Learn it by playing it</span><h1>Word puzzles</h1>
       <p class="lead">Every puzzle is built from the passage itself. Solve the clues, and the answers fill in a short summary, so you leave knowing what it said.</p>
       <a class="pz-daily" href="#/puzzle/daily"><span class="pz-eye">New every day</span><span class="t">Today’s Word puzzle</span><span class="s">Six words from today’s chapter, on one screen. About two minutes.${(() => { const d = W.read("wfn2-pz-daily", null); return d && d.streak ? " · Your streak: " + d.streak : ""; })()}</span><span class="btn sm light">Play today’s puzzle</span></a>

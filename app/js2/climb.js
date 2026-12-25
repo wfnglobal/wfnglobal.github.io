@@ -69,7 +69,7 @@
     let tries = 0;
     while (!bank() && tries++ < 40) await new Promise((r) => setTimeout(r, 75));
     const B = bank();
-    if (!B) { main.innerHTML = W.topbar("The Word Climb", { back: "#/" }) + '<div class="page"><div class="empty">The game didn’t load. Check your connection and try again.</div></div>'; return; }
+    if (!B) { main.innerHTML = W.topbar("The Word Climb", { back: "#/library/games" }) + '<div class="page"><div class="empty">The game didn’t load. Check your connection and try again.</div></div>'; return; }
     const [mode, arg] = parts;
     if (!mode) return home(main, B);
     if (mode === "books") return books(main, B);
@@ -118,7 +118,7 @@
     main.innerHTML = `
     <div class="wc2">
       <header class="topbar">
-        <a class="icon-btn" href="#/" data-back aria-label="Back">${icon("back")}</a>
+        <a class="icon-btn" href="#/library/games" data-back aria-label="Back">${icon("back")}</a>
         <span style="flex-grow:1"></span>
         ${streak ? `<span class="wc2-streak" title="Daily challenge streak">${icon("flame", "xs")}${streak}-day streak</span>` : ""}
         <button class="icon-btn" id="wcSnd" aria-label="Sound" aria-pressed="${!muted()}">${icon(muted() ? "mute" : "listen")}</button>

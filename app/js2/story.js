@@ -52,7 +52,7 @@
 
   W.view("stories", function (main) {
     const s = D.series;
-    main.innerHTML = W.topbar("Stories") + `<div class="page">
+    main.innerHTML = W.topbar("Stories", { back: "#/library/stories" }) + `<div class="page">
       <section class="nn-hero"><span class="nn-eye">A WFN story series</span>
         <h1>${esc(s.title)}</h1><p>${esc(s.blurb)}</p>
         <p class="serif" style="font-style:italic">“${esc(s.verse)}”</p><cite>${esc(s.ref)} · KJV</cite></section>

@@ -125,6 +125,23 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
 .scroll-top-btn.visible{opacity:1; pointer-events:auto; transform:translateY(0);}
 .scroll-top-btn svg{width:20px; height:20px; flex-shrink:0;}
 .scroll-top-btn:active{transform:scale(0.94);}
+.story-block{margin:30px 0; padding:22px 22px 4px; background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--gold-light); border-radius:12px;}
+.story-block p{font-size:16px!important; line-height:1.8!important; margin-bottom:16px!important;}
+.story-block .story-label{font-size:11px!important; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold)!important; margin-bottom:10px!important;}
+.selah-block{margin:34px 0 26px; padding:22px 22px 8px; background:var(--surface-2); border-radius:12px;}
+.selah-block .selah-label{font-size:11px!important; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold)!important; margin-bottom:12px!important;}
+.selah-block ul{margin:0 0 16px; padding-left:20px; color:var(--ink-2);}
+.selah-block li{font-size:15.5px; line-height:1.7; margin-bottom:8px;}
+.selah-block .pass-it-on{font-size:15.5px!important; line-height:1.7!important; margin-bottom:16px!important;}
+.selah-block .pass-it-on strong{color:var(--ink);}
+.chapter-prayer{font-family:var(--font-display); font-style:italic; font-size:1.05rem!important; color:var(--ink)!important; border-top:1px solid var(--border); padding-top:20px; line-height:1.7!important;}
+.leaders-card{max-width:680px; margin:16px auto 40px; padding:30px 28px; background:var(--surface); border:1px solid var(--border); border-radius:14px;}
+.leaders-card h3{font-size:1.35rem; margin-bottom:6px;}
+.leaders-card .leaders-sub{font-size:14px; color:var(--ink-3); margin-bottom:18px;}
+.leaders-card p,.leaders-card li{font-size:15px; color:var(--ink-2); line-height:1.75;}
+.leaders-card ol{padding-left:20px; margin:12px 0 18px;}
+.leaders-card li{margin-bottom:10px;}
+  .selah-block, .leaders-card{page-break-inside:avoid;}
 </style>
 
 <header class="site-header">
@@ -233,18 +250,12 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
     <p class="copyright-line">&copy; 2026 Word and Faith Network. All rights reserved.</p>
   </div>
 
-  <div class="legal-block gutter">
-    <p><strong style="color:var(--ink-2);">Not Consumed: Sin Took the Covering. Mercy Would Not Let Go.</strong></p>
-    <p>Copyright &copy; 2026 Word and Faith Network.</p>
-    <p>All rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means &mdash; including photocopying, recording, or other electronic or mechanical methods &mdash; without prior written permission from the publisher, except for brief quotations in reviews and other noncommercial uses permitted by copyright law.</p>
-    <p>Unless otherwise noted, scripture quotations are taken from the King James Version (KJV), public domain.</p>
-  </div>
-
   <div class="book-section gutter">
-    <p>The book of Lamentations is not comfortable reading, and it was never meant to be. It is five chapters of a man watching a city he loved lie in ruins, and refusing to look away from why. Jerusalem did not fall because God stopped being God. It fell because a covenant people had worn away, sin by sin, the covering that had kept the enemy out &mdash; until one day there was nothing left standing between them and everything they had feared.</p>
-    <p>And yet the very center of that book, verse 22 of chapter 3, holds the line that changes everything: <em>"It is of the LORD's mercies that we are not consumed, because his compassions fail not."</em> Not because the sin was small. Not because it wasn't deserved. Because mercy held, even when the covering was gone.</p>
-    <p>This book sits inside that tension on purpose. It will not soften what sin actually costs &mdash; the real exposure, the real losses, the real ground given up to an enemy who does not negotiate. But it will not stop there either, because Lamentations doesn't stop there. It walks all the way to the cross, where the covering sin tore away was finally, fully restored &mdash; not patched, replaced. Not earned back, given. The faithfulness Jeremiah wept over in a ruined city is the same faithfulness that held a cross together for us.</p>
-    <p>Eight chapters, each built on scripture, each one following the line from loss to mercy. Read a chapter a day, or read it in one sitting &mdash; either way, come ready to be honest about what sin has cost, and ready to be amazed at what it did not take. This is Book Three in the Library &mdash; a new title from Word and Faith Network every two weeks.</p>
+    <p>The book of Lamentations is not comfortable reading, and it was never meant to be. It is five chapters of a man sitting in the ruins of a city he loved, refusing to look away from how it happened. Jerusalem did not fall because God stopped being God. It fell because, one sin at a time, His people had worn away the covering that had kept the enemy out, until one day there was nothing left standing between them and everything they had feared.</p>
+    <p>And yet right in the middle of that book, in chapter three, sits the line that changes everything. "It is of the LORD's mercies that we are not consumed, because his compassions fail not." Not because the sin was small. Not because the judgment was unfair. Because mercy held, even when the covering was gone.</p>
+    <p>This book sits inside that tension on purpose. It will not soften what sin costs: the real exposure, the real losses, the real ground given up to an enemy who does not negotiate. But it will not stop there, because Lamentations does not stop there. It points all the way to the cross, where the covering sin tore away was not patched but replaced. Not earned back, but given.</p>
+    <p>As you read, you will walk with a man I will call Tom. He is not one person. He is drawn from many believers I have known who loved God, served in their churches, and slowly, secretly, lost their way. His details are imagined. His shame, and the mercy that met him, are real. You may find that some of his story is yours.</p>
+    <p>At the end of each chapter you will find two questions to sit with, one thing to do for someone else this week, and a short prayer. Pray it out loud. Come ready to be honest about what sin has cost, and ready to be amazed at what it did not take. This is Book Three in the Library.</p>
   </div>
 
   <div class="translate-bar gutter" id="chapterTranslateBar">
@@ -264,6 +275,7 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <li><a href="#ch6"><span class="toc-num">VI</span> A Mercy That Does Not Change</a></li>
       <li><a href="#ch7"><span class="toc-num">VII</span> Coming Back Under the Covering</a></li>
       <li><a href="#ch8"><span class="toc-num">VIII</span> New Every Morning</a></li>
+      <li><a href="#leaders"><span class="toc-num">&#10022;</span> For Those Who Lead</a></li>
     </ol>
   </nav>
 
@@ -274,14 +286,38 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"And they were both naked, the man and his wife, and were not ashamed."</div>
       <div class="scripture-ref">Genesis 2:25 &mdash; KJV</div>
     </div>
-    <p>Before we can understand what sin takes, we have to understand what we were given in the first place. Genesis 2:25 describes a condition that sounds, at first, almost unremarkable &mdash; the man and his wife were naked, and unashamed. But read slowly, this is one of the most extraordinary statements in all of scripture. Two people stood fully exposed, fully known, with nothing hidden &mdash; and felt no fear, no shame, no need to cover anything at all.</p>
-    <p>That was not an accident of innocence. It was a covering of a different kind &mdash; not cloth, but relationship. Adam and Eve were covered by the nearness of God Himself. They walked with Him in the cool of the day (Genesis 3:8) the way a child walks beside a parent, unafraid, because nothing stood between them. Their nakedness was not vulnerability; it was intimacy. The covering was His presence, and under it, nothing about them needed to be hidden.</p>
-    <p>This is the picture we have to hold onto before we go any further, because everything in the chapters ahead &mdash; every consequence, every exposure, every tear in the fabric &mdash; only makes sense against this starting point. We were never designed to live exposed and afraid. We were designed to live covered: safe in God's nearness, hidden in Him even while fully seen by Him.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>Tom Reid is forty-seven. He runs the sound desk at church on Sundays and helps with the youth group on Fridays. He has been married to Kate for twenty-one years. They have a daughter, Ella, who is fifteen and thinks her dad is embarrassing, which he takes as proof he is doing his job.</p>
+    <p>On their wedding day, the pastor gave them one piece of advice that Tom never forgot. "No secrets," he said. "Not from each other, and not from God. The day you start hiding things is the day the walls start coming down."</p>
+    <p>For most of twenty-one years, they kept it. One bank account. One phone password, written on the inside of the kitchen cupboard. No closed doors. Tom used to say he had nothing to hide, and for most of those years, it was true.</p>
+    <p>He would give a great deal now to go back to being that man.</p>
+    </div>
+    <p>Before we can understand what sin takes, we have to see what we were given in the first place.</p>
+    <p>Genesis 2:25 sounds almost ordinary at first. The man and his wife were naked, and not ashamed. But read it slowly and it is one of the most remarkable sentences in the Bible. Two people stood completely exposed, completely known, with nothing hidden, and felt no fear, no shame, no need to cover anything at all.</p>
+    <p>That was not just innocence. It was a covering of a different kind. Not cloth, but closeness. Adam and Eve were covered by the nearness of God Himself. They walked with Him "in the cool of the day" (Genesis 3:8), the way a small child walks beside a parent, unafraid, because nothing stood between them. Their nakedness was not weakness. It was intimacy. The covering was His presence, and under it, nothing about them needed hiding.</p>
+    <p>Hold on to that picture, because everything in the chapters ahead only makes sense against it. We were never designed to live exposed and afraid. We were designed to live covered: safe in God's nearness, hidden in Him even while fully seen by Him.</p>
     <div class="pull-verse">"Thou art my hiding place; thou shalt preserve me from trouble; thou shalt compass me about with songs of deliverance."<cite>Psalm 32:7, KJV</cite></div>
-    <p>It helps to notice what "covering" means throughout scripture, because it is not a minor theme &mdash; it runs from Genesis to Revelation. To be covered is to be shielded from exposure, from accusation, from the elements that would otherwise harm you. Psalm 91 describes it as dwelling "in the secret place of the most High," abiding "under the shadow of the Almighty" (v.1) &mdash; language that assumes a real danger outside, and a real safety inside. The covering is not decoration. It is the only thing standing between a person and the forces that would consume them.</p>
-    <p>This is why Eden is the right place to begin a book about sin's consequences and God's mercy, rather than jumping straight to Lamentations' ruins. We cannot feel the weight of what was lost unless we first see what was there to lose. A people who have never known a true covering do not grieve its absence &mdash; they simply assume exposure is normal. But scripture insists otherwise: exposure was never the design. It was the deviation.</p>
-    <p>There is something worth sitting with here about how God Himself defines covering throughout the Old Testament sacrificial system. The Hebrew word often translated "atonement," <em>kaphar</em>, carries the root sense of covering over &mdash; to make a covering, to shield from view. Even before sin entered the story, God's relationship with humanity already modeled the pattern His whole redemptive plan would later follow: nearness that covers, protection that comes from proximity to Him rather than anything we manufacture ourselves.</p>
-    <p>So hold this starting image firmly: two people, fully known, fully exposed to each other and to God, and entirely unafraid &mdash; because the covering over them was not something they wore, but someone they walked with. Whatever we find broken in the chapters ahead, this is the condition it broke. And whatever restoration we find at the end of this book, this is the condition it restores us toward &mdash; not merely forgiveness, but a return to walking covered, unashamed, in the nearness of God.</p>
+    <p>Covering is not a small theme in the Bible. It runs from the first book to the last. To be covered is to be shielded from exposure, from accusation, from whatever would harm you. Psalm 91 calls it dwelling "in the secret place of the most High" and abiding "under the shadow of the Almighty" (Psalm 91:1). Those words assume there is real danger outside and real safety inside. The covering is not decoration. It is what stands between a person and the forces that would swallow them.</p>
+    <p>Even the Old Testament word we translate "atonement," kaphar, carries the sense of covering over. Long before the cross, God was already showing the pattern His whole rescue plan would follow: protection that comes from being near Him, not from anything we make ourselves.</p>
+    <p>That is why a book about sin's cost has to start in Eden, not in the ruins of Lamentations. We cannot feel the weight of what was lost until we see what was there to lose. People who have never known a true covering do not grieve its absence. They simply assume that living exposed and anxious is normal. The Bible insists otherwise. Exposure was never the design. It was the departure from it.</p>
+    <p>So keep this first image clear in your mind: two people, fully known, fully seen by each other and by God, and entirely unafraid, because the covering over them was not something they wore. It was Someone they walked with. Whatever we find broken in the chapters ahead, this is what it broke. And whatever restoration we find at the end, this is what it restores us toward. Not only forgiveness, but a return to walking covered and unashamed, close to God.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>Some evenings, Tom still finds himself looking at the cupboard door where the phone password used to be written. Kate painted over it a long time ago, when they redid the kitchen, but he remembers exactly where it was. Bottom left. In her handwriting.</p>
+    <p>He remembers what it felt like to have nothing to hide. To come home and drop his phone on the kitchen table, face up, without thinking about it. To pray at night without a knot in his stomach. To look Kate in the eye.</p>
+    <p>He did not know, in those years, that this was a gift. He thought it was simply how life was. He thought it would always be like that.</p>
+    </div>
+    <p>Think about what it means to be fully known by God and still fully loved. That is the covering we were made for. If you have it, thank Him for it today. If you have lost it, keep reading. This book was written for you.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>When did you last feel completely unhidden before God, with nothing to cover? What was different about that season?</li>
+        <li>Is there anything in your life right now that you would not want the people closest to you to see?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Tell someone you love one thing you have never told them, something good, a thank you or a memory. Practise being known.</p>
+    </div>
+    <p class="chapter-prayer">Father, thank You that I was made to walk with You uncovered and unashamed. Thank You for every season when nothing stood between us. Search me now, and show me where I have started to hide. I want to walk close to You again. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch2">
@@ -291,13 +327,40 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"And the eyes of them both were opened, and they knew that they were naked; and they sewed fig leaves together, and made themselves aprons."</div>
       <div class="scripture-ref">Genesis 3:7 &mdash; KJV</div>
     </div>
-    <p>The same two people, the same bodies, the same garden &mdash; and yet everything has changed in a single verse. Genesis 3:7 does not say their bodies were altered. It says their eyes were opened, and what they suddenly saw was their own nakedness, where a moment before there had been none to see. Sin did not add something to Adam and Eve. It removed something: the covering of unbroken nearness to God that had made their exposure invisible to them.</p>
-    <p>This is the pattern sin always follows, and Lamentations will show us its full, devastating scale later in this book: sin does not merely break a rule. It tears a covering. It opens eyes to a vulnerability that was always physically present but was, until that moment, entirely shielded by relationship. The moment the relationship fractured, the exposure that had always technically existed suddenly became felt, visible, and frightening.</p>
-    <p>Notice their first response: not repentance, but concealment. "They sewed fig leaves together, and made themselves aprons" &mdash; a desperate, human attempt to replace a covering they could not undo themselves. This is worth lingering on, because it is the first recorded religious act in human history, and it fails. Fig leaves wither. Self-made coverings cannot hold against what they are meant to shield against. Every attempt since then to cover our own exposure &mdash; through achievement, performance, denial, distraction &mdash; has been some version of the same fig leaf, and has failed for the same reason.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>It started in the spring of 2020, during the first lockdown. Tom was furloughed, bored, and awake at one in the morning, scrolling on his phone. An advert came up for a betting app. Free bet. Five pounds. Just for fun.</p>
+    <p>He won forty pounds on a horse he had never heard of. He felt something he had not felt in months: a jolt, a rush, like a window opening. He told himself it did not matter. It was free money. He did not mention it to Kate, not because it was a secret exactly, but because it seemed too small to mention.</p>
+    <p>By the summer he had three apps. He had turned off the notifications so they would not light up on the kitchen table. He had opened a credit card Kate did not know about, with statements that went to his work email. He told himself he was up overall. He was not.</p>
+    <p>That autumn he volunteered for every rota at church. Sound desk. Youth group. Car park. He put an extra twenty pounds in the offering every week. Afterwards, he would realise exactly what he had been doing.</p>
+    </div>
+    <p>The same two people. The same bodies. The same garden. And yet everything has changed in a single verse.</p>
+    <p>Genesis 3:7 does not say their bodies were different. It says their eyes were opened, and what they suddenly saw was their own nakedness, where a moment before there had been none to see. Sin did not add something to Adam and Eve. It took something away: the covering of unbroken closeness to God that had made their exposure invisible.</p>
+    <p>This is the pattern sin always follows. It does not only break a rule. It tears a covering. It opens our eyes to a vulnerability that was always there but was, until that moment, completely shielded by relationship. The moment the relationship cracked, the exposure became felt, visible, and frightening.</p>
+    <p>Notice their first response. Not repentance. Concealment. "They sewed fig leaves together, and made themselves aprons." It is the first recorded religious act in human history, and it fails. Fig leaves wither. A covering you make yourself cannot hold against what it is meant to keep out.</p>
+    <p>Every attempt since then to cover our own exposure has been some version of the same fig leaf. Achievement. Busyness. Being extra helpful. Denial. Distraction. Generosity to quiet a guilty conscience. They all fail for the same reason.</p>
     <div class="pull-verse">"We all do fade as a leaf; and our iniquities, like the wind, have taken us away."<cite>Isaiah 64:6, KJV</cite></div>
-    <p>Lamentations will later describe the fall of Jerusalem in strikingly similar terms to this scene in Eden &mdash; nakedness exposed, shame uncovered, a people suddenly seeing what sin had already made true long before it became visible. "Jerusalem... is removed: all that honoured her despise her, because they have seen her nakedness" (Lamentations 1:8). The city's walls, the temple's protection, the covenant's covering &mdash; all of it had been quietly worn through long before Babylon's armies arrived. The enemy did not create the exposure. The enemy simply walked through a tear that had already opened, one sin at a time, long before anyone was watching.</p>
-    <p>This is the sobering truth this chapter has to name honestly: sin's first casualty is almost never the dramatic consequence we eventually see. It is the quiet tearing of a covering that nobody notices right away &mdash; the small compromise, the private disobedience, the slow drift from nearness &mdash; each one a thread pulled loose, invisible until enough threads are gone that the whole garment gives way at once.</p>
-    <p>It is worth asking, honestly, what fig leaves we have been sewing. Where have we tried to manufacture our own covering &mdash; through busyness, reputation, achievement, or simply looking away &mdash; rather than returning to the one relationship that actually shields us? Fig leaves are not evil in themselves; they are simply insufficient, a human substitute for a divine covering that only God can restore. Chapter five of this book will show us exactly what He did about that. But first, Lamentations requires us to look honestly at what the tear costs &mdash; which is where we go next.</p>
+    <p>Lamentations describes the fall of Jerusalem in words that echo this scene. "Jerusalem hath grievously sinned; therefore she is removed: all that honoured her despise her, because they have seen her nakedness" (Lamentations 1:8). The city's walls, the temple, the covenant: all of it had been quietly worn through long before Babylon's army arrived. The enemy did not create the exposure. The enemy simply walked through a tear that had already opened, one sin at a time, long before anyone was watching.</p>
+    <p>Here is the sobering truth this chapter has to name. Sin's first casualty is almost never the dramatic consequence we see later. It is the quiet tearing of a covering that nobody notices at first. The small compromise. The private disobedience. The secret that seems too small to mention. Each one is a thread pulled loose, invisible, until enough threads are gone that the whole garment gives way at once.</p>
+    <p>And notice what Adam and Eve did next. "Adam and his wife hid themselves from the presence of the LORD God amongst the trees of the garden" (Genesis 3:8). The very nearness that used to cover them now frightened them. That is what sin does to prayer. The place that should be our safest becomes the place we avoid.</p>
+    <p>So it is worth asking, honestly: what fig leaves have you been sewing? Where have you tried to make your own covering, through reputation, through serving, through simply looking away, instead of returning to the only relationship that actually shields you? Fig leaves are not evil. They are simply not enough. Chapter five will show what God did about that. But first, Lamentations asks us to look honestly at what the tear costs.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>By Christmas 2021, Tom has stopped praying at night. He tells himself he is tired. The truth is that every time he closes his eyes to pray, he sees the numbers.</p>
+    <p>He still runs the sound desk every Sunday. He still sings. He still says "Amen" in the right places. But something has gone quiet inside him, and he cannot remember the last time he read his Bible without feeling sick.</p>
+    <p>One Friday at youth group, a fourteen-year-old boy asks him, in front of everyone, "Tom, have you ever done something you couldn't tell your parents?"</p>
+    <p>Tom laughs and makes a joke, and the boys laugh too. On the drive home he has to pull over, because his hands are shaking on the wheel.</p>
+    </div>
+    <p>Look honestly at your own life this week. Is there a thread coming loose that nobody else can see yet? A small secret, a private habit, a fig leaf you have been sewing? The time to deal with a tear is before the whole garment gives way.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What fig leaves do you reach for when you feel guilty: busyness, serving, generosity, distraction, staying away from God?</li>
+        <li>Is there a small secret in your life right now that you have told yourself is "too small to mention"?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Pray this week for someone you know who seems to be hiding behind busyness. Then ask them, kindly, how they are really doing, and wait for the real answer.</p>
+    </div>
+    <p class="chapter-prayer">Lord, show me the fig leaves I have been sewing. Show me the threads that have come loose. I do not want to hide from You among the trees. I would rather be seen and covered by You than hidden and alone. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch3">
@@ -307,13 +370,40 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"The adversary hath spread out his hand upon all her pleasant things: for she hath seen that the heathen entered into her sanctuary."</div>
       <div class="scripture-ref">Lamentations 1:10 &mdash; KJV</div>
     </div>
-    <p>Lamentations does not describe sin in the abstract. It describes what sin actually produces when it is left unaddressed long enough: a city, once protected, now trampled by exactly the kind of enemy its covering had been keeping out. "How doth the city sit solitary, that was full of people!" the book opens (1:1) &mdash; a line that only makes sense if we remember what that city once was, and what stood guard over it before.</p>
-    <p>This chapter asks us to take seriously something many believers would rather skip past quickly: sin has an actual enemy standing ready to exploit it, not a metaphorical one. "Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour" (1 Peter 5:8). A lion does not stalk the strong, guarded, and covered. It watches for the exposed, the separated, the one who has wandered from the protection of the herd. Sin does not merely offend God in the abstract &mdash; it creates the exact conditions an adversary is waiting for.</p>
-    <div class="pull-verse">"Mine enemies chased me sore, like a bird, without cause... Thou hast heard my voice: hide not thine ear at my breathing, at my cry."<cite>Lamentations 3:52,56, KJV</cite></div>
-    <p>Lamentations 1:16 says it plainly: "for these things I weep; mine eye, mine eye runneth down with water, because the comforter that should relieve my soul is far from me: my children are desolate, because the enemy prevailed." Notice the order of causation the verse itself gives: the comforter is far &mdash; the covering had already withdrawn &mdash; and only then does the enemy prevail. The enemy's victory was never really a contest of strength. It was an opportunity created by an absence.</p>
-    <p>This matters enormously for how we understand our own seasons of being overwhelmed, attacked, or worn down. It is tempting, in such seasons, to focus entirely on the enemy's aggression &mdash; and there is real aggression to name and resist (Ephesians 6:11-12). But Lamentations insists we also ask the harder question: what covering had quietly gone missing before the trouble arrived? Not to manufacture guilt over every hardship &mdash; some suffering has nothing to do with our own sin, as Job's story makes clear. But some does, and pretending otherwise leaves us fighting symptoms while the actual breach stays open.</p>
-    <p>The language of being "trampled" is deliberately physical and humiliating. Lamentations 1:15 says, "The Lord hath trodden under foot all my mighty men in the midst of me" &mdash; the imagery of a vineyard crushed in the wine-press, of something valuable reduced to pulp underfoot. This is what the loss of covering actually feels like from the inside: not a single dramatic blow, but an ongoing crushing, a steady loss of dignity and strength, exactly as the prophet describes it, exactly as it feels when we have drifted from the nearness that once protected us.</p>
-    <p>It would be easy to let this chapter end in despair, and Lamentations itself spends most of its five chapters in exactly this kind of unflinching grief, because grief over real loss is not weakness &mdash; it is honesty. But the very same book that describes the trampling in such detail also contains, right at its center, the turn this book is named for. We are not left in chapter three's trampling. We go there next.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>By the spring of 2023, Tom owes nineteen thousand pounds across four credit cards and two loans. He has moved money from the joint account three times and put it back twice. He has missed one mortgage payment and borrowed from a payday lender to cover the next.</p>
+    <p>He is not sleeping. He has started having what he thinks might be panic attacks, in the car, in the shower, once in the middle of a song at church. He has lost eleven kilos. Kate thinks he is stressed at work. She has started making him sandwiches to take in, because she is worried he is not eating.</p>
+    <p>In May, Ella comes home with a letter about the school trip to France. It is three hundred and forty pounds, due in two weeks. Tom tells her of course she can go.</p>
+    <p>That night he sits in the car on the drive and opens the betting app, telling himself that one good win would cover France and the mortgage and everything else. By two in the morning he has lost another eight hundred pounds.</p>
+    </div>
+    <p>Lamentations does not describe sin in the abstract. It describes what sin actually produces when it is left alone long enough: a city that was once protected, now trampled by exactly the kind of enemy its covering used to keep out. "How doth the city sit solitary, that was full of people!" the book begins (Lamentations 1:1). That line only makes sense if we remember what the city once was, and what stood guard over it.</p>
+    <p>This chapter asks us to take seriously something many believers would rather skip past. Sin has a real enemy waiting to use it. Not a metaphor. "Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour" (1 Peter 5:8). A lion does not stalk the strong and the guarded. It watches for the one who has wandered from the herd. Sin does not only offend God. It creates exactly the conditions an enemy has been waiting for.</p>
+    <div class="pull-verse">"Mine enemies chased me sore, like a bird, without cause."<cite>Lamentations 3:52, KJV</cite></div>
+    <p>Listen to how Lamentations explains the defeat. "For these things I weep; mine eye, mine eye runneth down with water, because the comforter that should relieve my soul is far from me: my children are desolate, because the enemy prevailed" (Lamentations 1:16).</p>
+    <p>Look at the order. The comforter is far away first. Only then does the enemy prevail. The enemy's victory was never really a contest of strength. It was an opportunity created by an absence.</p>
+    <p>This matters for how we understand our own seasons of being overwhelmed and worn down. In those seasons it is tempting to focus entirely on the enemy's attack, and there is real attack to name and resist (Ephesians 6:11-12). But Lamentations asks a harder question too: what covering had quietly gone missing before the trouble arrived?</p>
+    <p>Hear me carefully here. Not every hardship is caused by our own sin. Job's whole book exists to say so. If you are suffering and you have searched your heart honestly, do not let anyone heap guilt on you that is not yours. But some trouble does grow from our own choices, and pretending otherwise leaves us fighting symptoms while the real breach stays open.</p>
+    <p>The word "trampled" is deliberately physical and humiliating. "The Lord hath trodden the virgin, the daughter of Judah, as in a winepress" (Lamentations 1:15). It is the picture of grapes crushed underfoot, something precious reduced to pulp. That is what losing your covering feels like from the inside. Not one dramatic blow, but an ongoing crushing. A steady loss of dignity, sleep, peace and strength.</p>
+    <p>Notice too how the enemy works. He promises that one more step into the sin will fix the damage the sin has done. One more drink to steady the nerves. One more lie to cover the last lie. One more bet to win back the losses. It is always a lie, and it always digs the pit deeper.</p>
+    <p>It would be easy to end this chapter in despair, and Lamentations itself spends most of its five chapters in this kind of honest grief, because grief over real loss is not weakness. It is honesty. But the same book that describes the trampling in such detail also holds, at its very centre, the turn this book is named for. We are not left here. That is where we go next.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>The letter from the mortgage company arrives on a Thursday. Tom has been watching the post every day for weeks, getting home early to intercept it. On Thursday, he is stuck in traffic.</p>
+    <p>Kate is standing in the kitchen when he walks in. The letter is open on the table. Beside it, she has laid out three other envelopes she found in his work bag. Credit card statements, all in his name, none she has ever seen.</p>
+    <p>She does not shout. That is the worst part. She just looks at him with an expression he has never seen on her face in twenty-one years, and says very quietly, "Tom. What have you done?"</p>
+    <p>Upstairs, Ella's music is playing. Tom sits down at the kitchen table, in front of the envelopes, and for the first time in three years, he tells the truth.</p>
+    </div>
+    <p>If you are in a season of being trampled, it is worth asking honestly whether a covering went missing before the trouble came. If it did, there is hope, and the next chapter is for you. If it did not, if your suffering is not your own doing, then let no one tell you otherwise. Either way, you are not abandoned.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Is there an area of your life where you feel trampled right now? Can you trace it back to a time when something quietly went missing?</li>
+        <li>Has the enemy ever told you that one more step into a sin would fix the damage it had already done?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> If you know someone who is struggling with a hidden addiction, pray for them by name every day this week, and let them know, gently, that you are a safe person to talk to.</p>
+    </div>
+    <p class="chapter-prayer">Father, I am tired of being trampled. Where my own choices opened the door, show me. Where the trouble is not my doing, comfort me and do not let me carry false guilt. Draw near to me again, because the comforter should never have been far. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch4">
@@ -323,13 +413,41 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness."</div>
       <div class="scripture-ref">Lamentations 3:22-23 &mdash; KJV</div>
     </div>
-    <p>This is the hinge the entire book of Lamentations turns on, and the hinge this book is built around. For two and a half chapters, Jeremiah has described devastation in some of the rawest language in all of scripture &mdash; starvation, siege, humiliation, grief with no bottom to it. And then, in the exact middle of the book, without the circumstances changing at all, he writes the line that reframes everything: "it is of the LORD's mercies that we are not consumed."</p>
-    <p>Notice precisely what this verse does and does not say. It does not say the judgment wasn't deserved &mdash; the surrounding chapters make clear it was. It does not say the consequences were undone &mdash; the city was still in ruins as Jeremiah wrote this. What it says is narrower, and more remarkable: whatever was lost, whatever was deserved, the people were not consumed. Something held. Something stopped the judgment from becoming total annihilation. That something was not the strength of the people. It was the mercy of the One they had sinned against.</p>
-    <div class="pull-verse">"The LORD is merciful and gracious, slow to anger, and plenteous in mercy... He will not always chide: neither will he keep his anger for ever."<cite>Psalm 103:8-9, KJV</cite></div>
-    <p>This is the distinction scripture draws consistently between discipline and destruction, and it is essential to hold onto here. "For whom the Lord loveth he chasteneth" (Hebrews 12:6) &mdash; discipline is real, and Lamentations does not soften it. But discipline has a floor that destruction does not. A loving father disciplines his child precisely because he intends for that child to still be standing afterward. Lamentations 3:31-33 makes this explicit: "For the Lord will not cast off for ever: but though he cause grief, yet will he have compassion according to the multitude of his mercies... for he doth not afflict willingly." The grief is real. The compassion underneath it is more real still, and it is what keeps the grief from becoming the final word.</p>
-    <p>It is worth asking why Jeremiah places this declaration of mercy in the center of a book otherwise devoted to grief, rather than at the very end as a tidy resolution. The placement itself teaches something: mercy is not merely the conclusion we reach once the suffering is over. It is the ground we are already standing on in the middle of it, even while the ruins are still smoking, even while nothing visible has changed yet. "Not consumed" was true the day Jeremiah wrote it &mdash; not a promise for someday, but a present fact underneath present pain.</p>
-    <p>This is also where the chapter's final phrase deserves full weight: "great is thy faithfulness." Not great is thy leniency, as though God simply overlooks sin. Faithfulness &mdash; the steady, covenant-keeping character of God that does not waver based on how badly His people have behaved. The mercy that kept Jerusalem from total consumption was not an emotional impulse. It was the faithful outworking of who God has always said He is: slow to anger, plenteous in mercy, not willing that any should perish (2 Peter 3:9).</p>
-    <p>Hold this verse the way Jeremiah clearly held it &mdash; not as an excuse to minimize what sin costs, which the previous two chapters have made unmistakably clear, but as the one unshakeable fact standing in the middle of the wreckage. Whatever your own covering has cost you, whatever the enemy has trampled, you are reading this chapter instead of being swallowed by it. That is not an accident. It is of the LORD's mercies.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>It takes Tom two hours to tell Kate everything. The apps. The credit cards. The loans. The payday lender. The mortgage. The money from the joint account. The school trip.</p>
+    <p>When he has finished, Kate goes upstairs without a word. He hears the bedroom door close. He sits alone at the kitchen table until three in the morning, certain that his marriage is over. He thinks about Ella. He thinks about the house, and about what he has done to all three of them.</p>
+    <p>At half past six, Kate comes down. Her eyes are swollen. She makes two cups of tea, puts one in front of him, and sits down opposite.</p>
+    <p>"I am so angry with you I can hardly breathe," she says. "I don't know if I can trust you again. I don't know what happens next." She stares at her tea. "But I'm not going anywhere. Not today."</p>
+    <p>Tom puts his head down on the table and weeps.</p>
+    </div>
+    <p>This is the hinge the whole book of Lamentations turns on, and the hinge this book is built around.</p>
+    <p>For two and a half chapters, Jeremiah has described ruin in some of the rawest language in the Bible. Starvation. Siege. Humiliation. Grief with no bottom to it. And then, in the exact middle of the book, without the circumstances changing at all, he writes the line that changes everything. "It is of the LORD's mercies that we are not consumed."</p>
+    <p>Look carefully at what this verse does and does not say. It does not say the judgment was undeserved. The chapters around it make clear it was deserved. It does not say the consequences were undone. The city was still in ruins as he wrote. What it says is narrower, and more remarkable. Whatever was lost, whatever was deserved, the people were not consumed. Something held. Something stopped the judgment from becoming total destruction. That something was not the people's strength. It was the mercy of the One they had sinned against.</p>
+    <div class="pull-verse">"The LORD is merciful and gracious, slow to anger, and plenteous in mercy. He will not always chide: neither will he keep his anger for ever."<cite>Psalm 103:8-9, KJV</cite></div>
+    <p>The Bible draws a clear line between discipline and destruction, and it is essential to hold on to it here. "For whom the Lord loveth he chasteneth" (Hebrews 12:6). Discipline is real, and Lamentations does not pretend otherwise. But discipline has a floor that destruction does not. A loving father disciplines his child precisely because he means for that child to still be standing afterwards.</p>
+    <p>Lamentations says so plainly a few verses later: "For the Lord will not cast off for ever: but though he cause grief, yet will he have compassion according to the multitude of his mercies. For he doth not afflict willingly nor grieve the children of men" (Lamentations 3:31-33). Not willingly. The grief is real. The compassion underneath it is more real still, and it is what keeps the grief from being the final word.</p>
+    <p>Why does Jeremiah put this declaration in the middle of the book, rather than at the end as a tidy happy ending? The placement itself teaches us something. Mercy is not only the conclusion we reach once the suffering is over. It is the ground we are already standing on in the middle of it, while the ruins are still smoking and nothing visible has changed yet. "Not consumed" was true on the day Jeremiah wrote it. Not a promise for someday, but a present fact underneath present pain.</p>
+    <p>And notice the last phrase: "great is thy faithfulness." Not great is thy leniency, as though God simply shrugs at sin. Faithfulness. The steady, promise-keeping character of God, which does not waver depending on how badly His people have behaved.</p>
+    <p>Hold this verse the way Jeremiah held it. Not as an excuse to make light of what sin costs, which the last two chapters have made clear. But as the one unshakeable fact standing in the middle of the wreckage. Whatever your choices have cost you, whatever the enemy has trampled, you are reading this chapter instead of being swallowed by it. That is not an accident. It is of the LORD's mercies.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>That afternoon, Kate drives Tom to see an old man from church called Frank. Frank is seventy-two, a retired lorry driver with enormous hands and a gentle voice. Everyone at church knows that Frank was an alcoholic for twenty years, and has been sober for twenty-six. He tells the story every time someone asks.</p>
+    <p>Frank listens to the whole thing in his front room without interrupting once. Then he leans forward.</p>
+    <p>"Do you know what I used to think, when I was drinking?" he says. "I thought God must be finished with me. I thought every bottle used up a bit more of His patience, and one day I'd find the bottom of it." He shakes his head. "I was wrong. You're still here, aren't you? Your wife's still sitting next to you. That's not luck, son. That's mercy."</p>
+    <p>He picks up his Bible from the side table, opens it without looking, and puts it on Tom's knee. It falls open at Lamentations 3. The page is soft and grey with thumbprints.</p>
+    <p>"Twenty-six years ago," Frank says, "that verse kept me alive."</p>
+    </div>
+    <p>Whatever you have done, and whatever it has cost, you are not consumed. Read Lamentations 3:22-23 out loud today, slowly. If you can, read it with someone who loves you. Let it be the ground you stand on, right in the middle of the ruins.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Where in your life can you see that you were not consumed, even though you could have been?</li>
+        <li>Do you believe that God's discipline has a floor, that He means for you to still be standing afterwards?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Think of someone whose life is in ruins right now because of their own choices. Do not lecture them. Sit with them, the way Kate did, and tell them you are not going anywhere.</p>
+    </div>
+    <p class="chapter-prayer">Lord, it is of Your mercies that I am not consumed. I deserved worse than I got. Thank You that Your compassions do not fail. Thank You that Your discipline has a floor, and that You mean for me to still be standing. Great is Your faithfulness. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch5">
@@ -339,13 +457,45 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"He hath clothed me with the garments of salvation, he hath covered me with the robe of righteousness."</div>
       <div class="scripture-ref">Isaiah 61:10 &mdash; KJV</div>
     </div>
-    <p>Lamentations 3 told us we were not consumed. It did not yet tell us how the covering itself would be restored &mdash; that answer comes centuries later, and it comes in a Person rather than a policy. Isaiah 61:10 describes exactly what Adam and Eve's fig leaves failed to accomplish and what no human effort since has accomplished either: a covering made and given by God Himself, not sewn together out of what we had on hand.</p>
-    <p>This is not a patch over the old tear. It is a replacement garment, described in the strongest possible terms &mdash; "garments of salvation," "the robe of righteousness." Where Eden's original covering was relational nearness, and the fig leaves were a desperate human substitute, this covering is something else entirely: righteousness itself, worn like clothing, covering what sin had stripped bare, not by hiding it but by genuinely answering it.</p>
-    <p>Jesus Himself tells this exact story in miniature through the parable of the prodigal son. The younger son returns home in rags, having spent everything, rehearsing a speech about being made a servant rather than a son (Luke 15:18-19). But before he can even finish the speech, his father runs to him, and the first thing he does is call for "the best robe" to be put on him (v.22) &mdash; not a servant's garment, the finest one in the house. The son's own coverings &mdash; his effort, his plan, his bargained-for servanthood &mdash; are set aside entirely. What covers him is given, not earned, and given before he has done anything to deserve it beyond simply coming home.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>In the weeks that follow, Tom tries very hard to fix everything.</p>
+    <p>He takes on extra shifts at work. He sells his car and buys an old one for cash. He makes a spreadsheet of every debt and pins it to the fridge. He volunteers to run the sound desk at both Sunday services. He brings Kate flowers on Friday. He apologises, over and over, until she asks him to stop.</p>
+    <p>One evening Frank comes round for tea, and afterwards, while Kate is washing up, he takes Tom out into the garden.</p>
+    <p>"You're working very hard," Frank says.</p>
+    <p>"I've got to put it right."</p>
+    <p>Frank nods slowly. "You've got to pay the debts, yes. That's right and proper. But that's not what you're doing, is it?" He looks at Tom for a long moment. "You're trying to earn your way back. To Kate. To God. To yourself." He puts a heavy hand on Tom's shoulder. "Son, I know fig leaves when I see them. I sewed them for twenty years."</p>
+    </div>
+    <p>Lamentations told us we were not consumed. It did not yet tell us how the covering itself would be restored. That answer came centuries later, and it came in a Person, not a policy.</p>
+    <p>Isaiah 61:10 describes exactly what Adam and Eve's fig leaves could never do, and what no human effort since has done either: a covering made and given by God Himself, not sewn together from whatever we had to hand.</p>
+    <p>This is not a patch over the old tear. It is a new garment. "Garments of salvation." "The robe of righteousness." Eden's original covering was closeness to God. The fig leaves were a desperate human substitute. This covering is something else entirely: righteousness itself, worn like clothing, covering what sin had stripped bare. Not by hiding it, but by answering it.</p>
+    <p>Jesus tells this exact story in miniature in the parable of the prodigal son. The younger son comes home in rags, having spent everything, rehearsing a speech about being taken on as a servant (Luke 15:18-19). But before he can finish it, his father runs to him, and the first thing he does is call for "the best robe" (Luke 15:22). Not a servant's clothes. The finest garment in the house. The son's own plan, his effort, his bargained-for servanthood, are set aside entirely. What covers him is given, not earned, and given before he has done anything to deserve it except come home.</p>
     <div class="pull-verse">"But put ye on the Lord Jesus Christ, and make not provision for the flesh, to fulfil the lusts thereof."<cite>Romans 13:14, KJV</cite></div>
-    <p>Paul's instruction in Romans 13:14 uses the same clothing language deliberately: "put ye on the Lord Jesus Christ." This is not a metaphor for moral improvement. It is the New Testament's answer to the fig-leaf problem that began in Eden. Every attempt to cover our own exposure through willpower, performance, or self-manufactured righteousness eventually withers, the same way fig leaves wither. But Christ, put on like a garment, does not wither &mdash; because what covers us is His own righteousness, not our own.</p>
-    <p>This is worth sitting with carefully, because it reframes what "the better covering" actually is. It is not merely forgiveness for what was done, though it includes that. It is a restored condition &mdash; the exposure itself answered, not just excused. "For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him" (2 Corinthians 5:21). The exchange is total: our exposure for His covering, our shame for His righteousness, our nakedness for His robe.</p>
-    <p>Remember what Genesis 3:21 shows us, even in the middle of judgment: "Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them." Even as He pronounced the consequences of their sin, God Himself provided the covering they could not make for themselves &mdash; at the cost of a life, a shadow of the far greater covering to come. The pattern was set in the garden and fulfilled at the cross: God does not merely tell us to cover ourselves better. He covers us Himself, at His own cost, because no fig leaf we could ever sew was going to be enough.</p>
+    <p>Paul uses the same clothing language on purpose. "Put ye on the Lord Jesus Christ." This is not a picture of trying harder to be good. It is the New Testament's answer to the fig-leaf problem that began in Eden. Every attempt to cover our own exposure through willpower, performance or good works eventually withers, the same way fig leaves wither. But Christ, put on like a garment, does not wither, because what covers us is His righteousness, not ours.</p>
+    <p>So the better covering is not only forgiveness for what was done, though it includes that. It is a restored condition. "For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him" (2 Corinthians 5:21). The exchange is complete. Our exposure for His covering. Our shame for His righteousness. Our rags for His robe.</p>
+    <p>Go back to the garden one more time, because there is a detail there that is easy to miss. Even as God pronounced the consequences of their sin, He did something extraordinary. "Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them" (Genesis 3:21). God Himself made the covering they could not make. And it cost a life. That was a shadow of the far greater covering to come.</p>
+    <p>The pattern was set in the garden and fulfilled at the cross. God does not merely tell us to cover ourselves better. He covers us Himself, at His own cost, because no fig leaf we could ever sew was going to be enough.</p>
+    <p>Hear me on this, because it matters. Receiving the robe does not mean the debts disappear or the consequences vanish. Tom still owes the money. Kate's trust will still take time. Making things right with people is part of repentance (Luke 19:8). But making things right with people is not how you get right with God. That has already been done, at the cross, and it is offered as a gift.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>That night, after Frank has gone home, Tom goes out to the car on the drive, the same place where he used to open the betting apps at two in the morning. He sits in the driver's seat in the dark.</p>
+    <p>For the first time in three years, he does not try to explain or bargain. He does not promise to do better. He just says it.</p>
+    <p>"God, I can't fix this. I've tried. I can't cover it. I'm sorry. Please."</p>
+    <p>He sits there for a long time. Nothing dramatic happens. No voice, no vision. But something in his chest that has been clenched for three years slowly lets go.</p>
+    <p>When he goes back inside, Kate is sitting on the stairs in her dressing gown. She has been watching from the window.</p>
+    <p>"Are you all right?" she asks.</p>
+    <p>"No," Tom says. "But I think I might be going to be."</p>
+    </div>
+    <p>What fig leaves are you still sewing? What are you trying to earn that has already been given? Take them off this week, before God. Let Him put the robe on you. Then, if there are things to make right with people, make them right, not to earn His covering, but because you already have it.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Are you trying to earn your way back to God through effort, busyness or good works? What would it look like to receive His covering as a gift?</li>
+        <li>Is there something you need to put right with another person, not to win God's favour, but because you already have it?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Give something to someone this week that they cannot repay and did not earn: a meal, a gift, your time. Let it remind you both of the robe.</p>
+    </div>
+    <p class="chapter-prayer">Father, I cannot cover myself. Every fig leaf I sew withers. Thank You that You made the covering I could not make, and that it cost the life of Your Son. I take off my own efforts and I put on the Lord Jesus Christ. Clothe me with salvation and cover me with His righteousness. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch6">
@@ -355,15 +505,45 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"If we believe not, yet he abideth faithful: he cannot deny himself."</div>
       <div class="scripture-ref">2 Timothy 2:13 &mdash; KJV</div>
     </div>
-    <p>There is a question underneath everything this book has walked through so far, and it deserves to be asked directly: if mercy kept Jerusalem from being consumed, and if Christ's covering answers what sin exposed, what happens when we fail again after that? What happens when the same patterns of drift, the same quiet tearing of the covering, the same wandering from nearness, show up not once but repeatedly, long after we thought we had learned the lesson?</p>
-    <p>2 Timothy 2:13 answers this with a statement that should stop us: "if we believe not, yet he abideth faithful: he cannot deny himself." Paul is not describing a mercy that depends on our consistency. He is describing a faithfulness anchored entirely in God's own unchanging character &mdash; which means our unfaithfulness, real as it is, does not get the final vote on whether His covering holds.</p>
-    <p>This is not a license for careless living, and the rest of scripture is careful to say so &mdash; "shall we continue in sin, that grace may abound? God forbid" (Romans 6:1-2). But it is an answer to a very real fear many believers carry quietly: the fear that mercy has a limited number of uses, that eventually the well runs dry, that this time &mdash; this particular failure &mdash; might finally be the one that exhausts God's patience. 2 Timothy 2:13 says plainly: His faithfulness was never running on a meter that counted our failures toward a limit. It runs on His own nature, which does not change.</p>
-    <div name="pull-verse-wrap">
-    <div class="pull-verse">"For I am the LORD, I change not; therefore ye sons of Jacob are not consumed."<cite>Malachi 3:6, KJV</cite></div>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>For four months, Tom does everything right. He deletes the apps. He gives Kate his phone every evening. He goes to a support group for people with gambling problems in a church hall across town on Tuesday nights. He meets Frank for breakfast every Saturday. The spreadsheet on the fridge slowly turns from red to amber.</p>
+    <p>Then, in October, there is a big match on a Wednesday night. Kate is away at her sister's. Ella is asleep. Tom is alone in the house, and his phone is in his hand, and it is so easy. He downloads one app. He tells himself it is one bet, just for the match, just this once.</p>
+    <p>By midnight he has lost six hundred pounds.</p>
+    <p>He sits on the bathroom floor until dawn, hating himself. Four months. Four months of meetings and breakfasts and honesty, and he has thrown it all away in a single night. He is certain that this time is the time God will finally be done with him.</p>
     </div>
-    <p>Malachi 3:6 draws the connection explicitly, in language that echoes Lamentations 3:22 almost word for word: "ye sons of Jacob are not consumed" &mdash; not because Jacob's descendants had become faithful, but because the LORD "change not." The reason God's people across both testaments survive their own repeated failures is never their improved performance. It is His unimproved, unchangeable character. He does not become more faithful when we behave better, and He does not become less faithful when we don't. Faithfulness, by definition, cannot be partial or conditional &mdash; otherwise it would simply be a longer version of conditional love.</p>
-    <p>Consider Peter, who denied Christ three times in a single night, the third time with cursing (Mark 14:71), after being warned directly that it would happen. By any reasonable accounting, that failure should have ended something. Instead, the risen Christ's first recorded message after the resurrection singles Peter out by name &mdash; "go your way, tell his disciples and Peter" (Mark 16:7) &mdash; and later restores him personally, three times, matching the three denials exactly (John 21:15-17). The restoration was not generic. It was aimed precisely at the specific failure, because faithfulness does not merely overlook our worst moments &mdash; it meets them directly and answers them fully.</p>
-    <p>This is the faithfulness this chapter wants us to actually believe, not just recite: the same mercy that kept a ruined Jerusalem from total consumption, the same robe that covered a prodigal before he finished his apology, the same patience that restored a disciple who had just denied Christ with an oath &mdash; none of it was ever measuring our consistency before deciding whether to hold. It was always measuring His own unchanging name. That is a mercy strong enough to survive our worst days, because it was never built on our best ones.</p>
+    <p>There is a question underneath everything this book has said so far, and it deserves to be asked directly. If mercy kept Jerusalem from being consumed, and if Christ's robe covers what sin exposed, what happens when we fail again after that? What happens when the same patterns of drift show up not once but over and over, long after we thought we had learned our lesson?</p>
+    <p>Paul answers with a sentence that should stop us. "If we believe not, yet he abideth faithful: he cannot deny himself."</p>
+    <p>Paul is not describing a mercy that depends on our consistency. He is describing a faithfulness anchored entirely in God's own unchanging character. Which means our unfaithfulness, real as it is, does not get the final vote on whether His covering holds.</p>
+    <p>Now, hear me. This is not permission to live carelessly. Paul himself says so plainly: "Shall we continue in sin, that grace may abound? God forbid" (Romans 6:1-2). But it is the answer to a real fear many believers carry in silence: the fear that mercy has a limited number of uses, that the well will eventually run dry, that this particular failure might be the one that finally exhausts God's patience.</p>
+    <p>His faithfulness was never running on a meter that counts our failures toward a limit. It runs on His own nature, and His nature does not change.</p>
+    <div class="pull-verse">"For I am the LORD, I change not; therefore ye sons of Jacob are not consumed."<cite>Malachi 3:6, KJV</cite></div>
+    <p>Malachi makes the connection directly, in words that echo Lamentations almost exactly. "Ye sons of Jacob are not consumed." Not because Jacob's descendants had become faithful, but because the LORD does not change.</p>
+    <p>The reason God's people survive their own repeated failures, all through both testaments, is never their improved performance. It is His unchanging character. He does not become more faithful when we behave better, and He does not become less faithful when we do not.</p>
+    <p>Think of Peter. He denied Jesus three times in a single night, the third time with cursing and swearing (Mark 14:71), after being warned to his face that it would happen. By any reasonable reckoning, that should have ended something.</p>
+    <p>Instead, look at what happened on the first Easter morning. The angel at the empty tomb gave the women a message: "go your way, tell his disciples and Peter" (Mark 16:7). And Peter. Named, singled out. Later, by the lake, the risen Jesus restored him personally, asking three times, "Lovest thou me?" (John 21:15-17). Three questions for three denials. The restoration was not general. It was aimed precisely at the specific failure. Faithfulness does not just overlook our worst moments. It meets them head on and answers them fully.</p>
+    <p>There is one more thing to say, gently. Falling again does not send you back to the beginning. A man who has walked four miles and stumbles has not lost the four miles. He is still four miles down the road, lying on the ground. The question is not whether he has fallen. It is whether he will let someone help him up.</p>
+    <p>This is the faithfulness this chapter wants you to actually believe, not just recite. The mercy that kept a ruined city from total destruction, the robe that covered a prodigal before he finished his apology, the patience that restored a disciple who had just denied Jesus with an oath, none of it was ever measuring our consistency before deciding whether to hold. It was always measuring His own unchanging name. That is a mercy strong enough to survive our worst days, because it was never built on our best ones.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>At seven in the morning, Tom phones Frank. He can barely get the words out.</p>
+    <p>Frank lets him finish. Then he says, "Right. Put the kettle on. I'm coming round."</p>
+    <p>He arrives twenty minutes later in his slippers. He sits at the kitchen table across from Tom, exactly where Kate sat in May.</p>
+    <p>"I fell eleven times," Frank says. "In my first two years. Eleven. I kept count." He wraps his huge hands round his mug. "Every single time, I thought, that's it, He's done with me now. And every single time, He wasn't."</p>
+    <p>Tom stares at the table. "Four months, Frank. Four months, gone."</p>
+    <p>"Gone?" Frank shakes his head. "Did you forget everything you learned? Did the meetings stop being true? Did God stop loving you last night?" He leans across the table. "You fell over, son. You didn't go back to the start. You're still four months down the road. You're just lying in it."</p>
+    <p>He reaches out a hand. "Now. You're going to tell Kate when she gets home. And then you're going to your meeting on Tuesday. And I'll drive you."</p>
+    </div>
+    <p>If you have fallen again, after you thought you were done with something, hear this: you have not gone back to the beginning, and God has not changed. He cannot deny Himself. Get up, tell someone, and keep walking.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Is there a failure you have repeated so often that you have started to believe God must be tired of you?</li>
+        <li>Who is your Frank? Who could you phone at seven in the morning after your worst night?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Be someone's Frank this week. Tell someone who keeps falling that you will not give up on them, and mean it.</p>
+    </div>
+    <p class="chapter-prayer">Father, I have failed again, and You know it. But You abide faithful. You cannot deny Yourself. Thank You that Your mercy was never measuring my consistency, only Your own name. As You restored Peter, restore me. Help me up, and help me keep walking. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch7">
@@ -373,38 +553,127 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness."</div>
       <div class="scripture-ref">1 John 1:9 &mdash; KJV</div>
     </div>
-    <p>Everything this book has described so far &mdash; the covering we were given, the tear sin causes, the trampling that follows, the mercy that keeps us from being consumed, the better covering found in Christ, the faithfulness that does not change &mdash; still leaves one practical question unanswered: how does a person who has drifted from the covering actually come back under it? 1 John 1:9 gives the plainest possible answer: confess, and be covered again.</p>
-    <p>Notice what this verse does not require. It does not require a lengthy process of earning trust back, a probationary period, or proof of changed behavior sustained over time before forgiveness becomes available. It requires confession &mdash; an honest acknowledgment of what actually happened, without excuse or minimizing &mdash; and promises, in response, that God is "faithful and just" to forgive and to cleanse. Faithful, because this is exactly who He has always said He is. Just, because the cost of that forgiveness was already paid in full at the cross; granting it is not God bending His own justice, but honoring what justice has already settled.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>Telling Kate about the relapse is, in some ways, harder than telling her the first time. The first time, she did not know he was capable of it. This time, she has to decide whether to believe him again.</p>
+    <p>She listens. She cries. She is quiet for a long time. Then she asks him three questions. Did you lie about anything else? Have you told Frank? Will you let Pastor Owen know?</p>
+    <p>He answers yes, yes, and yes. And on Sunday afternoon, he sits in Pastor Owen's office and tells him everything, from the first free bet in 2020 to the bathroom floor on Wednesday night.</p>
+    <p>Pastor Owen listens without a word. When Tom has finished, he says, "Thank you for telling me. That took courage." Then he asks, gently, "And have you told God?"</p>
+    <p>Tom realises that he has told Frank, and Kate, and now the pastor. But he has not sat down and told God, plainly, without bargaining.</p>
+    </div>
+    <p>Everything this book has described still leaves one practical question. How does a person who has drifted out from under the covering actually come back?</p>
+    <p>1 John 1:9 gives the plainest possible answer. Confess, and be covered again.</p>
+    <p>Notice what the verse does not require. It does not require a long process of earning trust, a probation period, or months of proof before forgiveness becomes available. It requires confession: an honest admission of what actually happened, without excuse and without making it smaller. And in response, it promises that God is "faithful and just" to forgive and to cleanse.</p>
+    <p>Faithful, because this is exactly who He has always said He is. Just, because the cost of that forgiveness was paid in full at the cross. When God forgives you, He is not bending His own justice. He is honouring what justice has already settled.</p>
     <div class="pull-verse">"Rend your heart, and not your garments, and turn unto the LORD your God: for he is gracious and merciful, slow to anger, and of great kindness."<cite>Joel 2:13, KJV</cite></div>
-    <p>Joel's instruction &mdash; "rend your heart, and not your garments" &mdash; points at something important about what real confession actually involves. In the ancient world, tearing one's outer garment was a visible, public gesture of grief or repentance, and it could be performed without anything underneath actually changing. Joel redirects the tearing to where it matters: the heart itself, honestly broken over what was done, rather than a performance of brokenness staged for an audience. God is not interested in the theater of repentance. He responds to the reality of it.</p>
-    <p>Return again to the prodigal son, because Luke 15 gives us the clearest narrative picture of exactly this kind of return. The son's actual words of confession &mdash; "Father, I have sinned against heaven, and before thee, and am no more worthy to be called thy son" (v.21) &mdash; are almost an afterthought by the time he speaks them, because the father has already seen him "a great way off," already run to meet him, already embraced him before a single word of confession was spoken (v.20). This is worth noticing carefully: the robe, the ring, the feast &mdash; the full restoration of covering &mdash; was never contingent on the son finishing his rehearsed speech of self-deprecation. It was contingent only on him turning around and walking home.</p>
-    <p>This is the pattern 1 John 1:9 describes in doctrine and Luke 15 describes in story: coming back under the covering is not a complicated negotiation. It is turning, honestly, toward the One who was already watching for your return. The distance sin created feels, from the inside, like it should require an elaborate bridge to close. Scripture insists it requires only a turn &mdash; because the Father was already running before the son ever finished walking.</p>
-    <p>If something in these chapters has surfaced a specific tear you have been carrying quietly &mdash; a place where the covering has worn thin, where you have felt exposed longer than you have admitted to anyone, including yourself &mdash; this is the invitation this chapter exists to extend. Not a program to complete. A confession to make, honestly, to a Father who is already faithful and just to answer it.</p>
+    <p>Joel's words point to what real confession involves. In the ancient world, tearing your outer clothes was a public sign of grief or repentance, and it was possible to do it without anything inside you changing at all. Joel moves the tearing to where it matters: the heart itself, honestly broken over what was done, not a performance of brokenness for an audience. God is not interested in the theatre of repentance. He responds to the reality of it.</p>
+    <p>Go back to the prodigal son once more, because Luke 15 gives us the clearest picture of this kind of return. When the son finally speaks his confession, "Father, I have sinned against heaven, and in thy sight, and am no more worthy to be called thy son" (Luke 15:21), it is almost an afterthought. The father has already seen him "a great way off," already run to meet him, already thrown his arms round him and kissed him, before a single word of confession was spoken (Luke 15:20).</p>
+    <p>That is worth noticing. The robe, the ring, the feast, the whole restoration, was never waiting on the son finishing his speech. It was waiting only on him turning round and walking home.</p>
+    <p>Confession to God is the heart of it. But the Bible also says, "Confess your faults one to another, and pray one for another, that ye may be healed" (James 5:16). Telling a trusted believer brings sin out of the dark, where it grows, into the light, where it withers. And for some struggles, like addiction, it is wise to get practical help too: a support group, a counsellor, tools that put distance between you and the temptation. None of that replaces grace. It is how grace often works, through the hands of other people.</p>
+    <p>This is the pattern 1 John 1:9 describes in teaching and Luke 15 describes in story. Coming back under the covering is not a complicated negotiation. It is turning, honestly, toward the One who was already watching for you. The distance sin created feels as if it should need an elaborate bridge to cross. The Bible says it needs only a turn, because the Father was already running before the son finished walking.</p>
+    <p>If something in these pages has brought up a tear you have been carrying in silence, a place where the covering has worn thin, where you have felt exposed for longer than you have admitted to anyone, this chapter is your invitation. Not a programme to complete. A confession to make, honestly, to a Father who is faithful and just to answer it.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>That evening, Tom sits on the edge of the bed with his Bible open at 1 John 1. Kate is downstairs with Ella. The house is quiet.</p>
+    <p>He does not make a speech. He tells God everything, the way he told Pastor Owen, but this time he does not leave anything out to make himself look better. The first bet. The hidden credit card. The lies to Kate. The school trip. The bathroom floor. All of it.</p>
+    <p>When he has finished, he reads the verse out loud. "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness."</p>
+    <p>All. He reads it again. All unrighteousness.</p>
+    <p>He thinks about the prodigal son, halfway through his rehearsed speech, with his father's arms already round his neck.</p>
+    <p>Downstairs, Ella is laughing at something on the television. Tom closes his Bible, goes down, and sits on the sofa beside his wife and daughter. Kate does not say anything. But after a few minutes, she leans her head on his shoulder, for the first time since May.</p>
+    </div>
+    <p>Is there something you have told other people about, or nobody at all, but never brought plainly to God? Tonight, tell Him. Everything. No speech, no bargaining. Then read 1 John 1:9 out loud, and believe the word "all."</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Have you confessed your sin to God plainly, or only felt bad about it? What is the difference?</li>
+        <li>Is there one trusted believer you could tell, so that what is in the dark can come into the light?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> If someone has confessed something to you, keep it safe. This week, pray for them by name, and tell them you are proud of their courage.</p>
+    </div>
+    <p class="chapter-prayer">Father, I have sinned. Here it is, all of it, with nothing left out: (tell Him now). I am not making a speech. I am coming home. Thank You that You are faithful and just to forgive me and to cleanse me from all unrighteousness. Thank You that You were already running before I finished walking. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch8">
     <p class="chapter-eyebrow">Chapter Eight</p>
     <h2 class="chapter-title">New Every Morning</h2>
     <div class="scripture">
-      <div class="scripture-text">"They are new every morning: great is thy faithfulness... He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty."</div>
-      <div class="scripture-ref">Lamentations 3:23, Psalm 91:1 &mdash; KJV</div>
+      <div class="scripture-text">"They are new every morning: great is thy faithfulness."</div>
+      <div class="scripture-ref">Lamentations 3:23 &mdash; KJV</div>
     </div>
-    <p>We end where chapter four turned, because it is worth returning to that verse once more with the rest of the book now behind us. "His compassions fail not. They are new every morning." Not renewed occasionally, when we have been especially faithful. Not restored once and then left to our own maintenance after that. New every morning &mdash; a mercy with no accumulated wear, no diminishing supply, available again today exactly as fresh as it was the day Jeremiah first wrote those words over a city in ruins.</p>
-    <p>This is the daily reality this book has been building toward, and it is worth being specific about what it actually looks like to live inside it, rather than leaving it as a beautiful but abstract idea. Living under a restored covering does not mean sin stops being a real danger, or that vigilance becomes unnecessary &mdash; Peter's warning about the roaring lion in chapter three remains just as true for someone walking in restored mercy as for anyone else. What changes is the posture: not a person constantly trying to rebuild a covering from scratch through performance, but a person who has learned to dwell, daily, in a covering that is already there.</p>
-    <div class="pull-verse">"I will say of the LORD, He is my refuge and my fortress: my God; in him will I trust."<cite>Psalm 91:2, KJV</cite></div>
-    <p>Psalm 91 describes this dwelling in physical, almost architectural language &mdash; "the secret place," "the shadow of the Almighty," a "refuge and fortress." These are not one-time destinations visited during a crisis and abandoned once things calm down. They are places of ongoing residence. The psalm pictures a person who has made their home inside God's nearness, so that when trouble comes &mdash; and the psalm is honest that it will &mdash; it finds someone already covered, already sheltered, rather than someone scrambling at the last moment to find protection they never maintained.</p>
-    <p>This is the practical difference between the fig leaves of chapter two and the robe of chapter five, lived out day by day rather than described in theory. Fig leaves require constant rebuilding &mdash; sewn fresh each time the old ones wither, never quite sufficient, always one storm away from failing again. The robe of righteousness does not wear out, because it was never made from anything we grew ourselves. Dwelling under it daily looks like continual nearness &mdash; scripture read not as obligation but as hearing the voice of the One we live with, prayer offered not as emergency signal flare but as ongoing conversation, confession offered quickly rather than let to fester, exactly as chapter seven described.</p>
-    <p>This is also the real answer to the fear that sits underneath so much of this book's subject matter: the fear that one more failure might finally be the one that exhausts mercy's supply. Lamentations 3:23 answers that fear not with a reassurance about our own improving performance, but with a fact about God's unchanging nature: the mercy is new <em>every morning</em>, which means tomorrow's mercy was never going to be yesterday's leftovers. Whatever covering wore thin today, there is a fresh one waiting with the sunrise &mdash; not because the old one failed, but because His compassions were never designed to run on a finite reserve in the first place.</p>
-    <p>The covering we were given in Eden was lost in a single disobedient moment. The covering restored to us in Christ cannot be lost the same way, because it never depended on our unbroken performance to begin with &mdash; it depends on a faithfulness that does not change, offered fresh every single morning to anyone who will turn and dwell under it. Whatever sin has cost you, whatever the enemy has trampled, whatever tear you have been quietly carrying: you are not consumed. His mercies will meet you again tomorrow morning, exactly as new as they were today.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>It is a Saturday morning in May, one year after the letter on the kitchen table, and Tom is up before six.</p>
+    <p>These days he is always up early. He makes two cups of tea, one for himself and one for Kate, and sits at the kitchen table with his Bible and a notebook. He reads a chapter. He writes one line about what God showed him. Then he prays, out loud but quietly, for Kate, for Ella, for Frank, and for the men in his Tuesday group by name.</p>
+    <p>The spreadsheet on the fridge is mostly green now. There are still two loans to clear. The new car is still the old car. Tom still has days when the pull is strong, and on those days he phones Frank before he does anything else.</p>
+    <p>Kate's trust is coming back slowly, the way feeling comes back into cold hands. Some days it hurts. But last week, for the first time, she left her phone on the table and went upstairs without thinking about it, and it was only afterwards that they both noticed.</p>
+    </div>
+    <p>We end where chapter four turned, because it is worth coming back to that verse with the rest of the book behind us.</p>
+    <p>"His compassions fail not. They are new every morning." Not renewed now and then, when we have been especially good. Not restored once and then left for us to maintain. New every morning. A mercy with no wear and tear, no shrinking supply, as fresh today as on the day Jeremiah first wrote those words over a city in ruins.</p>
+    <p>This is the daily reality this book has been building toward, and it is worth being specific about what it looks like to live inside it.</p>
+    <p>Living under a restored covering does not mean sin stops being a danger, or that we can stop being watchful. Peter's warning about the roaring lion is just as true for someone walking in restored mercy as for anyone else. What changes is the posture. Not a person constantly trying to rebuild a covering from scratch through performance, but a person who has learned to dwell, daily, in a covering that is already there.</p>
+    <div class="pull-verse">"He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty."<cite>Psalm 91:1, KJV</cite></div>
+    <p>Psalm 91 describes this in almost architectural language: "the secret place," "the shadow of the Almighty," a "refuge" and a "fortress" (Psalm 91:2). These are not places you visit only in a crisis and leave once things calm down. They are places you live. The psalm pictures a person who has made their home in God's nearness, so that when trouble comes, and the psalm is honest that it will, it finds someone already covered, already sheltered, not someone scrambling to find protection they never kept up.</p>
+    <p>This is the practical difference between the fig leaves of chapter two and the robe of chapter five, lived out day by day. Fig leaves need constant rebuilding. They have to be sewn fresh every time the old ones wither, they are never quite enough, and they are always one storm away from failing again. The robe of righteousness does not wear out, because it was never made from anything we grew ourselves.</p>
+    <p>Dwelling under it daily looks like ordinary things. Reading the Bible, not as a duty, but as listening to the voice of the One you live with. Prayer, not as an emergency flare, but as an ongoing conversation. Confession made quickly, before things fester. People you are honest with. Mornings that start with God.</p>
+    <p>And this is the answer to the fear that sits underneath so much of this book: the fear that one more failure might be the one that finally exhausts mercy. Lamentations 3:23 does not answer that fear with a promise about our improving performance. It answers it with a fact about God. The mercy is new every morning. Tomorrow's mercy was never going to be yesterday's leftovers. Whatever wore thin today, there is fresh mercy waiting with the sunrise. Not because the old mercy failed, but because His compassions were never designed to run on a limited supply.</p>
+    <p>The covering we were given in Eden was lost in a single moment. The covering given to us in Christ cannot be lost the same way, because it never depended on our unbroken performance. It depends on a faithfulness that does not change, offered fresh every single morning to anyone who will turn and live under it.</p>
+    <p>Whatever sin has cost you, whatever the enemy has trampled, whatever tear you have been carrying in silence: you are not consumed. His mercies will meet you again tomorrow morning, just as new as they were today.</p>
+    <div class="story-block">
+      <p class="story-label">Tom's Story</p>
+    <p>At half past six, Ella comes downstairs in her pyjamas, which never happens on a Saturday. She is sixteen now. She pours herself some cereal and sits down opposite her dad, eyeing his Bible.</p>
+    <p>"Do you do that every day?" she asks.</p>
+    <p>"Every day."</p>
+    <p>She eats for a while. Then, without looking up, she says, "Mum told me. About last year. The money and everything."</p>
+    <p>Tom puts his pen down. His heart is pounding. "Ella, I'm so sorry. I..."</p>
+    <p>"I know," she says. "She told me that too." She pushes her cereal around the bowl. "I was really angry. For ages." She looks up. "But you're different now. You're actually here. You used to always be on your phone."</p>
+    <p>Tom cannot speak.</p>
+    <p>Ella reaches across the table and turns his notebook round to read the line he has just written. In his untidy handwriting, it says: Not consumed. New this morning.</p>
+    <p>"Can I read the bit you read?" she asks.</p>
+    <p>So he turns his Bible round and pushes it across the table, open at Lamentations 3, and outside the kitchen window, the sun comes up.</p>
+    </div>
+    <p>Start tomorrow morning with God. A chapter, a line, a prayer. If you have fallen, start again. If you have been faithful, keep going. Either way, the mercy will be new, and it will be waiting.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What would it look like for you to dwell under God's covering daily, rather than visiting it only in a crisis?</li>
+        <li>Which part of this book do you most need to hold on to: the covering we were given, the fig leaves, not consumed, the robe, the mercy that does not change, or coming home?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Tell someone your story this week, the honest version, if it is safe to do so. Let God's mercy in your life become hope for theirs.</p>
+    </div>
+    <p><strong>Pray this with me:</strong></p>
+    <p class="chapter-prayer">Father, thank You for the covering You gave me, and forgive me for every way I have torn it. Forgive me for the fig leaves I sewed. Thank You that it is of Your mercies that I am not consumed. Thank You for the robe of righteousness, given to me in Jesus, at the cost of His life. Thank You that You abide faithful even when I do not. I confess my sins, and I believe that You forgive me and cleanse me from all unrighteousness. Teach me to dwell in Your secret place, every single day. Your mercies are new this morning. Great is Your faithfulness. In Jesus' name, Amen.</p>
   </article>
+
+  <section class="leaders-card gutter" id="leaders">
+    <h3>For Those Who Lead</h3>
+    <p class="leaders-sub">Using this book with a small group, house fellowship, or prayer circle</p>
+    <p>This book touches tender places, so read it with people you trust. Meet once a week for eight weeks, in a home, a church room, or on a video or WhatsApp call. Ask everyone to read the chapter before you meet. Open in prayer, read the opening scripture aloud, talk through the Selah questions, and agree on the Pass It On step together. Most of all, pray for one another at every meeting.</p>
+    <ol>
+      <li><strong>Week 1 &mdash; The Covering We Were Given:</strong> Ask each person to describe a time they felt fully known and fully loved by God. Thank God for that covering together.</li>
+      <li><strong>Week 2 &mdash; When the Covering Tears:</strong> Talk about the "fig leaves" we reach for: busyness, serving, distraction. No one needs to name their specific sin. Pray for honesty.</li>
+      <li><strong>Week 3 &mdash; Trampled by the Enemy:</strong> Read 1 Peter 5:8 together. Pray for anyone who feels trampled, and be careful not to assume their trouble is their fault.</li>
+      <li><strong>Week 4 &mdash; Yet Not Consumed:</strong> Read Lamentations 3:21-33 aloud slowly. Invite each person to share one way they were "not consumed."</li>
+      <li><strong>Week 5 &mdash; The Better Covering:</strong> Read Luke 15:11-24. Ask: what are we trying to earn that God has already given? Pray to receive the robe.</li>
+      <li><strong>Week 6 &mdash; A Mercy That Does Not Change:</strong> Read John 21:15-17. Talk about what it means that falling again does not send you back to the start.</li>
+      <li><strong>Week 7 &mdash; Coming Back Under the Covering:</strong> Give quiet time for each person to confess privately to God. Offer to pray with anyone who wants it afterwards.</li>
+      <li><strong>Week 8 &mdash; New Every Morning:</strong> Share one daily habit each person will start. Close by praying the book's final prayer aloud together.</li>
+    </ol>
+    <p>A word of care: this book may bring up hidden struggles, including addictions, debts or secrets. Never press anyone to share more than they want to. What is shared in the group stays in the group, unless someone is in danger. If someone tells you they are struggling with an addiction, encourage them to get practical help as well as prayer: a support group, a counsellor or their doctor. And if someone is carrying a sorrow that is not their own doing, point them gently to But If Not, Book Seven in this Library.</p>
+  </section>
 
   <div class="closing-card">
     <h3>Carry This With You</h3>
-    <p>Follow Word and Faith Network for the next book in the Library, plus daily scripture and sermons as they're published.</p>
+    <p>If you are carrying a sorrow that was not your own doing, read <a href="/library/but-if-not.html">But If Not</a> next. And follow Word and Faith Network for daily scripture, sermons and every new book in the Library.</p>
     <div class="closing-actions">
       <a class="btn" href="https://x.com/wfnglobal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true" style="flex-shrink:0;"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>Follow @wfnglobal &rarr;</a>
       <a class="btn btn-outline" href="/library/">Back to the Library</a>
     </div>
+  </div>
+  <div class="legal-block gutter">
+    <p><strong style="color:var(--ink-2);">Not Consumed: Sin Took the Covering. Mercy Would Not Let Go.</strong></p>
+    <p>Copyright &copy; 2026 Word and Faith Network.</p>
+    <p>All rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means &mdash; including photocopying, recording, or other electronic or mechanical methods &mdash; without prior written permission from the publisher, except for brief quotations in reviews and other noncommercial uses permitted by copyright law.</p>
+    <p>Unless otherwise noted, scripture quotations are taken from the King James Version (KJV), public domain.</p>
   </div>
 </main>
 
@@ -493,7 +762,7 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       document.getElementById('chapterTranslate'),
       document.getElementById('chapterTranslateNote'),
       document.querySelector('main'),
-      '.chapter-eyebrow, .chapter-title, .scripture-text, .book-section p, article.chapter > p'
+      '.chapter-eyebrow, .chapter-title, .scripture-text, .book-section p, article.chapter > p, .story-block p, .selah-block li, .selah-block p'
     );
   }
 </script>

@@ -150,7 +150,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for taking part of my flesh and blood today the way Your Son did at Bethlehem, walking through my ordinary hours in a real body instead of watching them from a distance. Tonight I hand You the fear I kept treating like an unbeaten master, the quiet dread that crept back in even though the grave has no claim left on anyone who belongs to You, and the doubt that a manger two thousand years old could really reach all the way into this one Wednesday night — You are able enough to settle all three before I sleep. Let me wake tomorrow carrying power, and love, and a sound mind instead of the spirit of fear, certain that the baby who took on my flesh also took apart my bondage.",
+    text: "Father, thank You for making room for me in the ordinary corners of today the way You made room for Your Son in a manger when every proper door stayed shut. Tonight I hand You the sting of every closed door I mistook for Your final word, the ache of feeling overlooked or pushed to the edge of what mattered, and the doubt that something as small as a feeding trough could really hold enough of Your presence for someone like me — You are able enough to settle all three before I sleep. Let me wake tomorrow sure that the door closed in Bethlehem was never closed against me, certain that He was turned away at the inn so I would always be let in.",
     amen: "In Jesus' name, amen."
   };
 

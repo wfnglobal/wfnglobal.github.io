@@ -125,6 +125,23 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
 .scroll-top-btn.visible{opacity:1; pointer-events:auto; transform:translateY(0);}
 .scroll-top-btn svg{width:20px; height:20px; flex-shrink:0;}
 .scroll-top-btn:active{transform:scale(0.94);}
+.story-block{margin:30px 0; padding:22px 22px 4px; background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--gold-light); border-radius:12px;}
+.story-block p{font-size:16px!important; line-height:1.8!important; margin-bottom:16px!important;}
+.story-block .story-label{font-size:11px!important; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold)!important; margin-bottom:10px!important;}
+.selah-block{margin:34px 0 26px; padding:22px 22px 8px; background:var(--surface-2); border-radius:12px;}
+.selah-block .selah-label{font-size:11px!important; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold)!important; margin-bottom:12px!important;}
+.selah-block ul{margin:0 0 16px; padding-left:20px; color:var(--ink-2);}
+.selah-block li{font-size:15.5px; line-height:1.7; margin-bottom:8px;}
+.selah-block .pass-it-on{font-size:15.5px!important; line-height:1.7!important; margin-bottom:16px!important;}
+.selah-block .pass-it-on strong{color:var(--ink);}
+.chapter-prayer{font-family:var(--font-display); font-style:italic; font-size:1.05rem!important; color:var(--ink)!important; border-top:1px solid var(--border); padding-top:20px; line-height:1.7!important;}
+.leaders-card{max-width:680px; margin:16px auto 40px; padding:30px 28px; background:var(--surface); border:1px solid var(--border); border-radius:14px;}
+.leaders-card h3{font-size:1.35rem; margin-bottom:6px;}
+.leaders-card .leaders-sub{font-size:14px; color:var(--ink-3); margin-bottom:18px;}
+.leaders-card p,.leaders-card li{font-size:15px; color:var(--ink-2); line-height:1.75;}
+.leaders-card ol{padding-left:20px; margin:12px 0 18px;}
+.leaders-card li{margin-bottom:10px;}
+  .selah-block, .leaders-card{page-break-inside:avoid;}
 </style>
 
 <header class="site-header">
@@ -233,18 +250,13 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
     <p class="copyright-line">&copy; 2026 Word and Faith Network. All rights reserved.</p>
   </div>
 
-  <div class="legal-block gutter">
-    <p><strong style="color:var(--ink-2);">Look Back, Look Forward: Thank God for the Past. Trust Him for What's Next.</strong></p>
-    <p>Copyright &copy; 2026 Word and Faith Network.</p>
-    <p>All rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means &mdash; including photocopying, recording, or other electronic or mechanical methods &mdash; without prior written permission from the publisher, except for brief quotations in reviews and other noncommercial uses permitted by copyright law.</p>
-    <p>Unless otherwise noted, scripture quotations are taken from the King James Version (KJV), public domain.</p>
-  </div>
-
   <div class="book-section gutter">
-    <p>There is a billboard we passed that said it best, in nine words: <em>Look back and thank God. Look forward and trust God.</em> It stopped us because it compresses an entire way of walking with God into a single, simple instruction &mdash; one most of us know in theory and rarely practice on purpose.</p>
-    <p>We are often taught to do one or the other. Some seasons call us to count our blessings; others call us to step out in faith for what's next. Rarely are we shown how the two connect &mdash; that gratitude for what God has already done is not a separate exercise from trust for what He hasn't done yet. It is the foundation trust is built on.</p>
-    <p>This book follows that one sentence through scripture, in two movements. The first four chapters look back &mdash; at Israel's wilderness, at David's inventory of mercies, at the danger of looking back for the wrong reasons, and at the stone Samuel set down to remember help already given. The last four chapters look forward &mdash; releasing what's behind, trusting a future we cannot see, walking with courage into it, and discovering that both postures were never two different postures at all.</p>
-    <p>Eight chapters, each built on one passage. This is Book Two in the Library &mdash; a new title from Word and Faith Network every two weeks.</p>
+    <p>There was a sign by the side of a road once, nine words long, that said it better than most sermons: Look back and thank God. Look forward and trust God.</p>
+    <p>It is simple enough to fit on a fridge magnet, and most of us still get it wrong. Some of us live looking backwards. We replay the good years, or the bad ones, and we cannot seem to step into what is next. Others of us live with our eyes fixed on tomorrow, bracing for it, planning for it, worrying about it, and we have forgotten almost everything God has already done. Very few of us are ever shown how the two belong together.</p>
+    <p>Here is the secret this book is built on. Gratitude for yesterday is not a different exercise from trust for tomorrow. It is the ground trust stands on. You can only lean your weight on a God you remember.</p>
+    <p>The first four chapters look back: at Israel in the wilderness, at David counting his blessings, at the woman who looked back the wrong way, and at the stone Samuel set down to say, so far God has helped us. The last four look forward: letting go of what is behind, trusting a road you cannot see, walking into it with courage, and waking up each morning to mercy that is new.</p>
+    <p>As you read, you will walk with a man I will call Martin. He is not one person. He is drawn from many believers I have known whose working lives ended before they were ready, and who had to learn, in their fifties, how to start again. His details are imagined. His questions are real. You may find that some of them are yours.</p>
+    <p>At the end of each chapter you will find two questions to sit with, one thing to do for someone else this week, and a short prayer. Pray it out loud. This is Book Two in the Library.</p>
   </div>
 
   <div class="translate-bar gutter" id="chapterTranslateBar">
@@ -264,6 +276,7 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <li><a href="#ch6"><span class="toc-num">VI</span> Trust in the Lord With All Thine Heart</a></li>
       <li><a href="#ch7"><span class="toc-num">VII</span> Be Strong and of a Good Courage</a></li>
       <li><a href="#ch8"><span class="toc-num">VIII</span> New Every Morning</a></li>
+      <li><a href="#leaders"><span class="toc-num">&#10022;</span> For Those Who Lead</a></li>
     </ol>
   </nav>
 
@@ -274,13 +287,44 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"And thou shalt remember all the way which the LORD thy God led thee these forty years in the wilderness, to humble thee, and to prove thee, to know what was in thine heart, whether thou wouldest keep his commandments, or no."</div>
       <div class="scripture-ref">Deuteronomy 8:2 &mdash; KJV</div>
     </div>
-    <p>Moses is standing at the edge of the Promised Land with a generation that has never known anything but wilderness, and before he lets them cross over, he gives them one instruction that sounds almost strange for the moment: remember. Not prepare. Not strategize. Not even pray, not yet. Remember &mdash; all the way, the whole forty years, every mile of it, the good and the humiliating both.</p>
-    <p>This is worth noticing, because most of us treat remembering as optional, a sentimental extra for people who have time for nostalgia. Moses treats it as a command, placed deliberately at the threshold of something new. Before Israel takes one step into the land flowing with milk and honey, God wants them to look back first. Why would the doorway into the future require a long look at the past?</p>
-    <p>Because the wilderness was not wasted time. "To humble thee, and to prove thee, to know what was in thine heart" &mdash; the forty years were not a detour God regretted. They were formation. Every provided manna, every water from rock, every garment that did not wear out (v.4) was God proving something to Israel that no sermon could have taught them as effectively as the experience itself: that He is faithful even when the way is hard and the end is not yet visible.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>On the last Friday in March, Martin Hale clears out his locker at the print works for the last time.</p>
+    <p>Thirty-one years. He started here at twenty-five, sweeping floors on the night shift. He ended as foreman of the big press, the one that roars so loudly you feel it in your teeth. Now the company has been sold, the presses are going to a factory overseas, and on Monday the gates will be locked.</p>
+    <p>The locker smells of oil and old coffee. At the back, behind a spare pair of boots, he finds an envelope he had forgotten. Inside is his first payslip, from 1995, and a photograph of a young man with too much hair, standing beside the press with his arm round a lad who must be about seventeen. Martin cannot remember the lad's name. He cannot remember being that young.</p>
+    <p>He sits on the bench in the empty changing room for a long time, holding the photograph. He is fifty-six years old. He has no idea what comes next.</p>
+    </div>
+    <p>Moses is standing at the edge of the promised land with a generation that has known nothing but desert. Before he lets them cross the river, he gives them one instruction, and it sounds almost strange for the moment. Remember.</p>
+    <p>Not prepare. Not plan. Not even pray, not yet. Remember. All the way. The whole forty years, every mile of it, the good and the humbling both.</p>
+    <p>Most of us treat remembering as optional, a soft extra for people with time for nostalgia. Moses treats it as a command, and he places it on purpose at the doorway to something new. Before Israel takes one step into the land of milk and honey, God wants them to turn round and look at the road they have walked.</p>
+    <p>Why would the door to the future need a long look at the past?</p>
+    <p>Because the wilderness was not wasted time. Moses tells them why God led them that way: "to humble thee, and to prove thee, to know what was in thine heart." The forty years were not a detour God regretted. They were training. Every morning of manna. Every drink of water from a rock. Every garment that somehow did not wear out (Deuteronomy 8:4). Each one taught Israel something no sermon could have taught as well: that God is faithful even when the road is hard and the end is out of sight.</p>
     <div class="pull-verse">"Hitherto hath the LORD helped us."<cite>1 Samuel 7:12, KJV</cite></div>
-    <p>If you skip the remembering, you walk into your future carrying none of the evidence that got you here. You face the new mountain as if God has never moved a mountain for you before &mdash; and that is a dangerous way to face anything. The believer who remembers rightly does not walk into tomorrow empty-handed. They walk in holding receipts: the time provision came from nowhere expected, the relationship that healed, the diagnosis that did not become the whole story, the year that should have broken them and somehow didn't.</p>
-    <p>This is not about living in the past. Moses is not telling Israel to stay in the wilderness &mdash; the very next chapters are full of forward movement, cities to take, a land to possess. Remembering all the way is not the opposite of moving forward; it is what makes moving forward possible without fear. You do not look back to stay there. You look back to gather what you need for the road ahead, the way a traveler checks the map of the road already walked before trusting the road not yet walked.</p>
-    <p>So before this book goes any further into what it means to trust God for what's next, it asks what Moses asked first: have you actually remembered? Not in a vague, general way &mdash; "God has been good" &mdash; but specifically, all the way, mile by mile. The chapters ahead will ask you to trust God for a future you cannot see. That trust will stand on firmer ground once you have taken an honest, detailed look at the ground already covered.</p>
+    <p>If you skip the remembering, you walk into your future carrying none of the evidence that got you here. You face the next mountain as if God has never moved a mountain for you before. That is a frightening way to face anything.</p>
+    <p>The believer who remembers rightly does not walk into tomorrow empty-handed. They walk in holding receipts. The month the money came from somewhere they did not expect. The friendship that healed. The test result that did not become the whole story. The year that should have broken them and somehow did not.</p>
+    <p>Hear me, though. This is not about living in the past. Moses is not telling Israel to stay in the desert. The very next chapters are full of forward movement: cities to enter, a land to possess. Remembering is not the opposite of moving on. It is what makes moving on possible without fear. You do not look back to stay there. You look back to gather what you will need for the road ahead, the way a traveller checks the road already walked before trusting the road still to come.</p>
+    <p>And notice the word "all." Remember all the way. Not only the miracles. The humbling parts too. The times you grumbled. The times you wanted to go back. God was faithful through those as well, and those memories may be the most useful of all, because they prove His faithfulness never depended on yours.</p>
+    <p>So before this book says anything about trusting God for what is next, it asks what Moses asked first. Have you actually remembered? Not in a vague way, "God has been good," but specifically, mile by mile? The chapters ahead will ask you to trust God for a future you cannot see. That trust will stand on firmer ground once you have taken an honest look at the ground you have already covered.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>That night Martin cannot sleep. His wife, Carol, finds him at the kitchen table at two in the morning with the photograph and the payslip in front of him.</p>
+    <p>"I keep thinking it was all for nothing," he says. "Thirty-one years, and they just lock the gate."</p>
+    <p>Carol sits down. She is a nurse, and she has the gift of saying hard things gently. "Was it for nothing?" she asks. "Lucy went to university on that job. We paid off this house on that job. You stood up in church and gave your testimony in that boiler suit, because you came straight from a shift."</p>
+    <p>Martin says nothing.</p>
+    <p>"And you've never once been out of work," Carol adds. "Not one week. Not in thirty-one years. Do you know how many men at church can say that?"</p>
+    <p>He looks at the payslip. Sixty-two pounds a week, in 1995. He remembers being frightened that they would never manage on it. They managed.</p>
+    <p>Before he goes back to bed, he takes a pen and writes on the back of the old envelope, in capitals: REMEMBER ALL THE WAY.</p>
+    </div>
+    <p>Tonight, before you think about what is next, look back at what has been. Take a piece of paper and start at the beginning. Where were you ten years ago? Twenty? What did God carry you through? Write it down, mile by mile.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>When you think back over the last ten years, what are the first three things God did that come to mind? Have you ever thanked Him for them specifically?</li>
+        <li>Is there a hard season in your past that you have only ever remembered as pain? What might God have been teaching you in it?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Ask an older believer this week to tell you about a time God was faithful to them. Listen to the whole story, and thank them for telling it.</p>
+    </div>
+    <p class="chapter-prayer">Father, thank You for every mile of the road behind me, the easy parts and the hard parts. Thank You for being faithful when I was not. Help me to remember all the way, so that I walk into what is next carrying the evidence of who You are. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch2">
@@ -290,12 +334,51 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"Bless the LORD, O my soul, and forget not all his benefits: Who forgiveth all thine iniquities; who healeth all thy diseases; Who redeemeth thy life from destruction; who crowneth thee with lovingkindness and tender mercies."</div>
       <div class="scripture-ref">Psalm 103:2-4 &mdash; KJV</div>
     </div>
-    <p>David does not simply say "remember" &mdash; he says "forget not," which is a sharper, more honest command. It assumes forgetting is the default. Left alone, the human mind does not naturally hold onto mercy the way it holds onto injury. We can recite the one time a prayer seemed to go unanswered in detail, while a hundred quiet provisions from the same month slip past unnoticed and unthanked. David is writing to correct that imbalance on purpose, out loud, to his own soul.</p>
-    <p>Notice he does not say "forget not <em>a</em> benefit" &mdash; a single highlight reel moment. He says "forget not <em>all</em> his benefits," and then immediately starts listing categories: forgiveness, healing, redemption, lovingkindness, tender mercies, satisfaction, renewal (vv.3-5). This is not vague gratitude. This is an inventory. David is doing with his own life what Moses asked Israel to do with the wilderness &mdash; counting it specifically, not just feeling generally thankful in passing.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>Two weeks after the print works closes, Martin is still not sleeping well. He has started keeping a list. Not a good list.</p>
+    <p>The redundancy money is less than he was promised. The pension will not start for nine years. The job centre adviser is twenty-three and keeps calling him "my friend." Two of the lads from the works have already found jobs, and he has not.</p>
+    <p>He keeps this list in his head, and he adds to it every day.</p>
+    <p>Next door lives Mrs Abbott. She is eighty-eight, widowed for twenty years, and still mows her own front lawn. On her kitchen windowsill there is a big glass jar full of stones, smooth grey pebbles from the beach, and every one of them has something written on it in black marker.</p>
+    <p>One afternoon Martin helps her carry in her shopping, and he asks about the jar.</p>
+    </div>
+    <p>David does not simply say "remember." He says "forget not." That is a sharper, more honest command, because it assumes forgetting is what we do by default.</p>
+    <p>Left alone, the human mind does not hold on to mercy the way it holds on to hurt. We can recite in detail the one prayer that seemed to go unanswered, while a hundred quiet provisions from the same month slip past without a word of thanks. David is writing to correct that, on purpose, out loud, and the person he is talking to is himself. "Bless the LORD, O my soul." He is preaching to his own heart.</p>
+    <p>Look at what he does next. He does not say "forget not a benefit," as if one highlight would do. He says "forget not all his benefits," and then he starts counting. Forgiveness. Healing. Redemption. Lovingkindness. Tender mercies. Good things that satisfy. Strength renewed like an eagle's (Psalm 103:3-5).</p>
+    <p>This is not vague gratitude. This is an inventory. David is doing with his own life what Moses asked Israel to do with the wilderness. He is counting it.</p>
     <div class="pull-verse">"In every thing give thanks: for this is the will of God in Christ Jesus concerning you."<cite>1 Thessalonians 5:18, KJV</cite></div>
-    <p>Try this honestly: could you list, right now, five specific things God has done in the last year that you have never actually said "thank you" for out loud? Most of us could not, not because God has been inactive, but because gratitude that is never specifically named tends to evaporate. It becomes a feeling we assume we have rather than a practice we actually do.</p>
-    <p>This matters for more than sentiment. A soul that has catalogued God's past faithfulness carries a different weight into hardship than a soul that hasn't. When the next trial comes &mdash; and it will &mdash; the question in the quiet hours is rarely "is God real?" It is usually "has He actually been good to me, or have I just been lucky and told myself it was Him?" David's psalm is the answer written in advance: yes, specifically, repeatedly, by name. Forgiven. Healed. Redeemed. Crowned. Satisfied. Renewed.</p>
-    <p>Before you move into the next chapter, take the exercise literally. Not as a thought, but as a list. Write five things, with dates if you can remember them, that God actually did &mdash; not things you hoped for that are still pending, but things already received. This is not busywork. It is building the exact inventory the rest of this book is going to ask you to stand on.</p>
+    <p>Try something honest. Could you list, right now, five specific things God has done for you in the last year that you have never thanked Him for out loud?</p>
+    <p>Most of us could not. Not because God has been idle, but because gratitude that is never named tends to evaporate. It becomes a feeling we assume we have, rather than something we actually do.</p>
+    <p>This matters for more than good manners. A soul that has counted God's past faithfulness carries a different weight into hard times. When the next trial comes, and it will, the question in the small hours is rarely "Is God real?" It is usually something quieter and more dangerous: "Has He actually been good to me, or have I just been lucky and called it God?"</p>
+    <p>David's psalm is the answer, written in advance. Yes. Specifically. Over and over. By name. Forgiven. Healed. Redeemed. Crowned. Satisfied. Renewed.</p>
+    <p>Notice too that the first benefit on David's list is forgiveness. Before health, before provision, before anything else, he remembers that his sins are gone. "As far as the east is from the west, so far hath he removed our transgressions from us" (Psalm 103:12). If you can remember nothing else God has done, remember that. It is the benefit every other benefit stands on.</p>
+    <p>So before you move on, take this literally. Not as a thought, but as a list. Write down five things God has already done. Not things you are still hoping for. Things already received. Put dates beside them if you can. This is not busywork. You are building the very ground the rest of this book will ask you to stand on.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>"Every one is a thank you," Mrs Abbott says, tipping a few stones into her hand. "My mother started it during the war. When God did something, she wrote it on a stone and put it in the jar. I took over when she died."</p>
+    <p>She hands him one. In faded marker it says 1944, Dad home safe.</p>
+    <p>Another: 1961, Peter born, both of us lived.</p>
+    <p>Another: 2004, the lump was nothing.</p>
+    <p>"When I'm frightened," Mrs Abbott says, "I tip them out on the table and read them. All of them. Then I'm not so frightened."</p>
+    <p>Martin goes home and sits in the car on the drive for a while. He thinks about the list in his head, the one he adds to every day. He has never kept the other kind.</p>
+    <p>That evening he finds a notebook and makes himself write five things. It takes him almost an hour. Not because there is nothing to write, but because he has to dig for it.</p>
+    <p>Lucy born seven weeks early, 1998. She lived.</p>
+    <p>Carol's scan, 2015. All clear.</p>
+    <p>Thirty-one years, never out of work.</p>
+    <p>The house paid off.</p>
+    <p>Forgiven. All of it.</p>
+    <p>He reads the list out loud, quietly, in the kitchen. It is the first prayer of thanks he has prayed since the gates closed.</p>
+    </div>
+    <p>Start your own list tonight. Five things, already received, with dates if you can remember them. Then read it out loud to God. You may find, like Martin, that you have to dig. Dig anyway.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What is on the list you keep in your head? Is it mostly complaints, or mostly thanks?</li>
+        <li>Which of David's benefits in Psalm 103 have you received but rarely thanked God for: forgiveness, healing, redemption, kindness, satisfaction or renewed strength?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Write a short note to someone God used to help you in the past. Tell them specifically what they did and what it meant.</p>
+    </div>
+    <p class="chapter-prayer">Bless the Lord, O my soul, and forget not all His benefits. Father, forgive me for keeping the wrong list. Thank You for forgiving me, for healing me, for redeeming my life, and for crowning me with kindness. Here are five things You have done that I have never thanked You for: (name them now). In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch3">
@@ -305,12 +388,45 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"But his wife looked back from behind him, and she became a pillar of salt."</div>
       <div class="scripture-ref">Genesis 19:26 &mdash; KJV</div>
     </div>
-    <p>So far this book has made the case that looking back rightly is not optional &mdash; it is commanded, it builds faith, it is the evidence we carry into tomorrow. But scripture does not let that stand uncomplicated for long. Tucked into the story of Sodom's destruction is one of the Bible's starkest warnings: Lot's wife, told plainly to flee and not look back, looks back anyway, and the text does not soften what happens next.</p>
-    <p>This is not a contradiction of everything chapters one and two established. It is a necessary corrective, because there are two entirely different ways to look back, and confusing them will cost you. One kind of looking back gathers evidence of God's faithfulness and carries it forward as fuel. The other kind looks back with longing for what God has already told you to leave &mdash; and it does not fuel the journey. It stops it cold.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>By June, Martin has a new habit he has told nobody about.</p>
+    <p>Every few days, on the way back from the job centre, he takes the long way home, past the print works. He parks across the road and looks at the locked gates and the empty car park. Sometimes he stays twenty minutes.</p>
+    <p>He is also still in the WhatsApp group the lads set up, The Press Crew. It used to be about football and shift swaps. Now it is mostly men telling each other how much better things were. How the new owners ruined everything. How nobody makes anything anymore. Martin reads every message. He feels worse after every one.</p>
+    <p>Then a friend from church tells him about a job at a builders' merchant. Good pay. Steady hours. Martin goes for a look round and says no on the spot.</p>
+    <p>"It's not the same," he tells Carol. "It's a warehouse. I'm a print man."</p>
+    </div>
+    <p>So far this book has argued that looking back rightly is not optional. It is commanded. It builds faith. It is the evidence we carry into tomorrow.</p>
+    <p>But the Bible does not let that stand without a warning. Tucked into the story of Sodom is one of its starkest sentences. Lot's wife, told plainly to flee and not look back, looks back anyway. And the Bible does not soften what happens.</p>
+    <p>This does not cancel what the first two chapters said. It is a needed correction, because there are two completely different ways to look back, and confusing them will cost you.</p>
+    <p>One kind of looking back gathers evidence of God's faithfulness and carries it forward like fuel. The other kind looks back with longing at what God has already told you to leave. That kind does not fuel the journey. It stops it.</p>
     <div class="pull-verse">"No man, having put his hand to the plough, and looking back, is fit for the kingdom of God."<cite>Luke 9:62, KJV</cite></div>
-    <p>Jesus' words here echo the same warning in a gentler key. A plowman who keeps turning to look behind him cannot cut a straight furrow &mdash; his attention divided between where he's going and where he's been guarantees he does neither well. The issue was never that Lot's wife remembered Sodom existed. The issue was that some part of her heart had not actually left it, and the backward glance revealed where her trust still lived.</p>
-    <p>This is the test worth applying honestly to your own remembering: are you looking back at what God did, or are you looking back at what you miss? The first builds faith for what's ahead. The second anchors you to a place &mdash; a season, a relationship, a version of your life &mdash; that God has already called you out of. Gratitude says, "look what He carried me through." Lingering regret says, "I wish I were still there," even when "there" was never safe to begin with.</p>
-    <p>If this chapter stings a little, let it. Most of us are not tempted to look back at genuine wilderness and miss it &mdash; we are tempted to look back at a version of comfort, control, or familiarity that God interrupted for good reason. Paul names the better posture plainly in the next chapter of scripture we'll study: not staying fixed on what's behind, but forgetting it in the sense that matters &mdash; releasing its grip &mdash; so both hands are free to press toward what's ahead.</p>
+    <p>Jesus says the same thing more gently. A ploughman who keeps turning round cannot cut a straight furrow. His attention is split between where he is going and where he has been, and he does neither well.</p>
+    <p>The problem was never that Lot's wife remembered Sodom existed. The problem was that some part of her heart had not left it. The backward glance showed where her trust still lived. Jesus Himself used her as a warning: "Remember Lot's wife" (Luke 17:32). It is one of the shortest verses in the Bible, and one of the most searching.</p>
+    <p>Here is a test worth applying honestly to your own remembering. Are you looking back at what God did, or at what you miss?</p>
+    <p>The first builds faith for what is ahead. The second ties you to a place, a season, a relationship, a version of your life, that God has already called you out of. Gratitude says, "Look what He carried me through." Longing says, "I wish I were still there," even when "there" was never as good as you remember.</p>
+    <p>Israel did this too. Only weeks after God brought them out of slavery, they were already looking back. "We remember the fish, which we did eat in Egypt freely; the cucumbers, and the melons, and the leeks, and the onions, and the garlick" (Numbers 11:5). Notice what they forgot to mention: the whips. Longing has a way of editing the past. It keeps the cucumbers and cuts out the chains.</p>
+    <p>If this chapter stings a little, let it. Most of us are not tempted to miss real wilderness. We are tempted to miss comfort, control, or familiarity that God interrupted for a good reason. Paul shows us the better way in the chapter after next: not pretending the past never happened, but letting go of its grip, so both hands are free for what is ahead.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>Carol does not argue with him about the warehouse. But on Sunday afternoon she sits beside him on the sofa and asks a question.</p>
+    <p>"Martin, what do you actually miss?"</p>
+    <p>He starts to answer. The work. The lads. Being good at something. Then he stops, because he is remembering other things too. The night shifts that meant he missed Lucy's school plays. The Christmas Eve he worked a double because the press broke down. The way his back hurt every morning for the last ten years. The new managers who never learned his name.</p>
+    <p>"I miss knowing who I was," he says at last.</p>
+    <p>Carol takes his hand. "You're still who you were," she says. "That place was just where you were standing."</p>
+    <p>That evening Martin opens the WhatsApp group, scrolls through a week of men being bitter together, and quietly leaves it. Then he drives home from church the short way, the way that does not go past the print works.</p>
+    <p>It feels like a small thing. It is the first time in three months he has not looked back.</p>
+    </div>
+    <p>Ask yourself honestly this week: what am I looking back at? If it is God's faithfulness, keep looking. If it is a place God has called you out of, it may be time to take the short way home.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>When you look back, are you mostly gathering evidence of God's goodness, or mostly missing something He has moved you on from?</li>
+        <li>Like Israel with the cucumbers, is there a season you remember as better than it really was?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Think of someone who is stuck looking back at a job, a relationship or a season that has ended. Take them for a coffee this week and ask what they are hoping for next.</p>
+    </div>
+    <p class="chapter-prayer">Lord, show me what I am really looking back at. Where I am gathering evidence of Your goodness, let me keep remembering. Where my heart is still living somewhere You have called me out of, help me to let go. Keep my hand on the plough and my eyes on the road ahead. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch4">
@@ -320,12 +436,43 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"Then Samuel took a stone, and set it between Mizpeh and Shen, and called the name of it Ebenezer, saying, Hitherto hath the LORD helped us."</div>
       <div class="scripture-ref">1 Samuel 7:12 &mdash; KJV</div>
     </div>
-    <p>This chapter is the hinge of the book &mdash; the point where looking back rightly turns into looking forward with faith. Samuel has just watched God deliver Israel from the Philistines in a battle they did not win by their own strength, and his response is not simply relief. He builds a monument. A physical stone, set in the ground, with a name attached to it, so that every time anyone passed that spot afterward, they would be reminded: hitherto &mdash; up to this very point &mdash; the LORD has helped us.</p>
-    <p>Notice what the stone does not say. It does not say "the LORD has finished helping us," as if the victory meant no more battles were coming. Israel's story did not end at Ebenezer; there were more enemies, more fights, more need for help still ahead. The stone was never a monument to a closed chapter. It was evidence collected for the chapters not yet written &mdash; proof to stand on the next time fear whispered that God might not come through.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>In July, Mrs Abbott has a fall in her garden and spends a week in hospital. Martin and Carol visit her every evening.</p>
+    <p>On the last evening, she asks Martin to bring her the jar from her windowsill. When he does, she rummages in her handbag and pulls out a single grey pebble with nothing written on it yet, and a black marker.</p>
+    <p>"For you," she says.</p>
+    <p>Martin turns it over in his hands. "What do I write?"</p>
+    <p>"What God has done," says Mrs Abbott. "Up to now. Not what you're waiting for. What He's already done." She closes her eyes. "That's what the old word means. Ebenezer. Up to now, the Lord has helped us."</p>
+    </div>
+    <p>This chapter is the hinge of the book: the point where looking back turns into looking forward.</p>
+    <p>Samuel has just watched God rescue Israel from the Philistines in a battle they did not win by their own strength. His response is not just relief. He builds a monument. A stone, set in the ground, with a name. Ebenezer, which means "stone of help." So that every time anyone passed that spot afterwards, they would remember: hitherto, up to this very point, the LORD has helped us.</p>
+    <p>Notice what the stone does not say. It does not say "the LORD has finished helping us," as if this victory meant there would be no more battles. Israel's story did not end at Ebenezer. There were more enemies ahead, more fights, more need. The stone was never a monument to a closed chapter. It was evidence collected for the chapters not yet written. Proof to stand on the next time fear whispered that God might not come.</p>
     <div class="pull-verse">"I am the LORD, I change not."<cite>Malachi 3:6, KJV</cite></div>
-    <p>This is the exact bridge this book has been building toward. The looking back of chapters one and two was never meant to end in a scrapbook. It was meant to become a stone &mdash; something you can point to and stand on the next time the ground feels uncertain. "Hitherto" is a word that faces two directions at once: it surveys everything behind and uses it to steady everything ahead. That is what rightly remembered history does. It does not just comfort you about yesterday. It arms you for tomorrow.</p>
-    <p>Think of your own life this way for a moment. What is your Ebenezer? Not a vague memory, but a specific moment you could set a stone down for &mdash; a point where help arrived that you could not have manufactured yourself. Maybe it was provision when the money did not add up. Maybe it was a door that closed that you now recognize as mercy. Maybe it was simply still standing after a year that should have taken you under. Name it. That is your stone.</p>
-    <p>Here is why this matters for everything that follows in this book: the same God who was faithful "hitherto" is the God you are being asked to trust for "henceforth." Those two words are not separate promises. They are the same faithfulness, viewed from two different points on the same timeline. If He helped you up to this point, that is not proof the help is over. It is the strongest available evidence that it isn't.</p>
+    <p>There is a detail in the story that makes it even more striking. About twenty years earlier, in 1 Samuel 4, Israel had lost a terrible battle against the same enemy, at a place with the same name: Ebenezer. They had carried the ark of the covenant into battle like a lucky charm, and they had lost it. So when Samuel sets up his stone, he may well be reclaiming a name that had meant defeat. The same word that once meant "the place we lost everything" now means "the place God helped us."</p>
+    <p>God is good at that. He takes the names of our worst places and gives them new meaning.</p>
+    <p>This is the bridge this book has been building. The remembering of chapters one and two was never meant to end in a scrapbook. It was meant to become a stone. Something you can point to and stand on the next time the ground feels shaky.</p>
+    <p>"Hitherto" is a word that faces two ways at once. It looks back over everything behind and uses it to steady everything ahead. That is what rightly remembered history does. It does not only comfort you about yesterday. It equips you for tomorrow.</p>
+    <p>So think about your own life for a moment. What is your Ebenezer? Not a vague memory. A specific moment you could set a stone down for. A point where help arrived that you could not have made happen yourself. Provision when the numbers did not add up. A door that closed that you now see was mercy. Or simply still standing after a year that should have taken you under. Name it. That is your stone.</p>
+    <p>And here is why it matters for everything that follows. The same God who was faithful "hitherto" is the God you are being asked to trust "henceforth." Those are not two separate promises. They are the same faithfulness, seen from two points on the same road. If He helped you up to now, that is not proof that the help is over. It is the strongest evidence you have that it is not.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>Martin takes the stone home and leaves it on the kitchen table for three days. He does not know what to write.</p>
+    <p>On the fourth morning he gets the notebook out again, the one with his list from May. He reads it through. Then he picks up the marker and, in careful capitals, writes on the stone:</p>
+    <p>1995 to 2026. NEVER WITHOUT.</p>
+    <p>Never without work. Never without food. Never without a roof. Never without Carol. Never without God.</p>
+    <p>He puts the stone on the dashboard of the car, where he will see it every time he drives to another interview. Carol notices it that afternoon and does not say anything, but she squeezes his shoulder on her way past.</p>
+    <p>That week he has two interviews and hears nothing back from either. On the drive home from the second one, he finds himself reading the stone at the traffic lights. Hitherto. Up to now. He realises he is not nearly as frightened as he was in March.</p>
+    </div>
+    <p>Find a stone this week, or a card, or a page at the front of your Bible. Write on it one thing God has done that you could not have done yourself. Put it where you will see it often. Let it remind you, every time you look at it, that up to now, the Lord has helped you.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What is your Ebenezer? Can you name one specific moment when God helped you in a way you could not have managed yourself?</li>
+        <li>Is there a place or a season in your life that still means defeat to you? What might it look like for God to give it a new name?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Give someone a stone, a card or a note this week that says, "Hitherto hath the LORD helped us." Tell them one way you have seen God help them.</p>
+    </div>
+    <p class="chapter-prayer">Father, hitherto You have helped me. Up to this very moment, You have never failed me. Thank You for every stone of help I can point to. Where a place in my past still means defeat, give it a new name. Let what You have done steady me for what is ahead. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch5">
@@ -335,12 +482,44 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"Forgetting those things which are behind, and reaching forth unto those things which are before, I press toward the mark for the prize of the high calling of God in Christ Jesus."</div>
       <div class="scripture-ref">Philippians 3:13-14 &mdash; KJV</div>
     </div>
-    <p>Paul writes this from a position almost no one else could claim: a résumé most Pharisees would have envied &mdash; of the tribe of Benjamin, a Hebrew of Hebrews, blameless according to the law (vv.5-6). And in the same breath, he calls all of it loss, dung, worthless, compared to knowing Christ. If anyone had reason to keep looking back at an impressive past, it was Paul. Instead, he does something deliberate: he forgets it, on purpose, so both hands are free for what's ahead.</p>
-    <p>This is not the same forgetting this book warned against in chapter three. Paul is not pretending his past did not happen, or refusing to learn from it. The Greek sense here is closer to "no longer being controlled by" &mdash; releasing the past's grip on his identity and his pace, whether that past was impressive or shameful. A runner does not forget the track behind him exists. He simply stops looking at it, because looking back while running only slows the runner down and does nothing for the one behind.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>In August, a young man knocks on Martin's front door. He is about thirty, broad-shouldered, with oil under his fingernails and a nervous smile.</p>
+    <p>"Mr Hale? You won't remember me. Ben Carter. I was your apprentice at the works. 2009."</p>
+    <p>Martin remembers. He remembers very well. In 2009 a guard on the big press was not fastened properly, and a seventeen-year-old apprentice lost the tip of a finger. Martin was the foreman on shift. There was an inquiry. Nobody was found to blame, officially. But Martin has carried it for seventeen years. He has never told anyone, not even Carol, how often he still dreams about that night.</p>
+    <p>Ben holds up his left hand, grinning, and wiggles the shortened finger. "Doesn't stop me," he says. "I've got my own bike repair shop now, by the station. I heard the works closed. I wondered if you'd want to come and see it."</p>
+    <p>Martin realises with a jolt that the lad in the old photograph from his locker, the one whose name he could not remember, is the man on his doorstep.</p>
+    </div>
+    <p>Paul writes these words from a position almost nobody else could claim. Look at the list he gives a few verses earlier: born into the tribe of Benjamin, a Hebrew of the Hebrews, a Pharisee, "touching the righteousness which is in the law, blameless" (Philippians 3:5-6). Most religious men of his day would have given anything for that record.</p>
+    <p>And in the same breath he calls all of it loss. Worse than loss. Rubbish, compared to knowing Christ. If anyone had reason to keep looking back at an impressive past, it was Paul. Instead, he does something deliberate. He forgets it, on purpose, so both hands are free for what is ahead.</p>
+    <p>This is not the forgetting chapter three warned against, and it is not the forgetting of chapter two either. Paul is not pretending his past did not happen, or refusing to learn from it. He is not forgetting God's benefits. The sense here is closer to "no longer being ruled by." He lets go of the past's grip on who he is and how fast he can move.</p>
+    <p>A runner does not forget the track behind him exists. He simply stops looking at it. Looking back while running only slows the runner down, and it does nothing for the track.</p>
     <div class="pull-verse">"Behold, I will do a new thing; now it shall spring forth; shall ye not know it?"<cite>Isaiah 43:19, KJV</cite></div>
-    <p>Here is the part worth sitting with: Paul needed to forget both kinds of past &mdash; the failures that could have shackled him with shame, and the achievements that could have made him comfortable, satisfied, finished. Both pulls are real. Some of us are held back by regret over what we did. Others are held back by pride over who we used to be, coasting on a version of faith or success we reached years ago. Both postures look backward instead of forward, and Paul says plainly: neither one is where the prize is.</p>
-    <p>"Reaching forth" is a physical image &mdash; a runner's whole body leaning into the next stride before the current one is even finished, eyes fixed past the current position toward the line still ahead. That posture is not possible while still looking over your shoulder. You cannot lean fully into what God is doing next while one hand is still gripping what He finished doing last season.</p>
-    <p>This is the turn this book has been building to since its opening pages. Chapters one through four asked you to look back honestly, gather the evidence, set the stone. This chapter asks you to do something different with what you found: release its grip on your pace. Let gratitude remain. Let regret and even nostalgia for old comfort go. The God who met you yesterday is already at work on what's ahead &mdash; and He is asking for your full attention there now.</p>
+    <p>Here is the part worth sitting with. Paul had to let go of two kinds of past.</p>
+    <p>The first was his achievements. His record could have made him comfortable, satisfied, finished. Some of us are held back by who we used to be, coasting on a faith, a reputation or a success we reached years ago.</p>
+    <p>The second was his failures. Paul had once hunted Christians. He had stood by and held the coats while Stephen was stoned to death (Acts 7:58). He called himself the least of the apostles, "because I persecuted the church of God" (1 Corinthians 15:9). If anyone could have been chained by shame, it was Paul.</p>
+    <p>Both pulls are real. Some of us are held back by pride over the past, and some by regret over it. Both look backward instead of forward, and Paul says plainly that neither one is where the prize is.</p>
+    <p>"Reaching forth" is a runner's picture: the whole body leaning into the next stride before the last one is finished, eyes fixed past where you are toward the line ahead. You cannot run like that while looking over your shoulder. You cannot lean fully into what God is doing next while one hand still grips what He finished last season.</p>
+    <p>Chapters one to four asked you to look back honestly, gather the evidence, and set your stone. This chapter asks you to do something different with what you found. Keep the gratitude. Let the grip go. Let regret go. Let pride go. Let nostalgia for old comfort go. The God who met you yesterday is already at work on what is ahead, and He wants your full attention there now.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>Martin goes to see the shop that Saturday. It is a narrow unit under the railway arches, crammed with bikes hanging from the ceiling, and it smells of rubber and chain oil. Ben shows him round like a proud father.</p>
+    <p>Over tea in paper cups, Martin finally says what he has never said. "Ben, about 2009. The guard on the press. That was my shift. I should have checked it. I'm sorry."</p>
+    <p>Ben looks at him for a long moment. "Mr Hale," he says, "you drove me to the hospital yourself. You sat with me for six hours. You came to my mum's house the next day and told her it was your fault before anyone asked you to." He shakes his head. "I didn't come here to make you feel bad. I came because you were the best boss I ever had."</p>
+    <p>Martin cannot speak. Ben pours him more tea.</p>
+    <p>On the drive home, Martin stops in a lay-by and sits with his hands on the wheel. He has carried that night for seventeen years, like a stone in his pocket. Not an Ebenezer stone. A heavy one.</p>
+    <p>He tells God about it, out loud, in the car. All of it. Then he asks to be allowed to put it down.</p>
+    </div>
+    <p>What are you still carrying from behind you? It might be an achievement you are still living on, or a failure you are still paying for. This week, name it before God, and ask Him to help you let go of its grip.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Which pulls at you more: pride in who you used to be, or regret over what you did? How is it slowing you down?</li>
+        <li>Is there a failure from your past that God has forgiven, but you have not let go of?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> If someone has been carrying guilt about something they did to you, and you have forgiven them, tell them so this week, in plain words.</p>
+    </div>
+    <p class="chapter-prayer">Lord, I bring You the things behind me that still grip me: the successes I lean on and the failures I cannot forget. I let them go. Thank You that You are doing a new thing. Free both my hands, and help me lean into what You have for me next. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch6">
@@ -350,12 +529,42 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths."</div>
       <div class="scripture-ref">Proverbs 3:5-6 &mdash; KJV</div>
     </div>
-    <p>Looking forward in faith is harder than looking back in gratitude, for one simple reason: the past is settled, and the future is not. You can examine what God already did with total confidence, because it already happened. But trusting Him for what has not happened yet requires something gratitude alone cannot supply &mdash; a willingness to walk a path you cannot fully see, led by understanding that is not your own.</p>
-    <p>"Lean not unto thine own understanding" is a command most of us quietly resist, because understanding feels like safety. We want to know the plan before we commit to the road. But Proverbs is not telling you to abandon wisdom &mdash; it is telling you where ultimate trust belongs when your own understanding runs out, which it eventually always does. No amount of planning gives a human being full sight of tomorrow. The only question is whether you will trust the One who already sees it.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>Two weeks later, Ben phones with an idea. The shop is too busy for one man. He wants to add a second unit next door and start repairing mobility scooters and wheelchairs as well as bikes. There is nobody else doing it for miles, and the waiting lists at the council are months long.</p>
+    <p>"I can fix a bike," Ben says. "But you understand machines. Proper machines. Will you come in with me?"</p>
+    <p>It would mean putting in half of Martin's redundancy money. It would mean no guaranteed wage for at least a year.</p>
+    <p>The same week, the builders' merchant phones again. They still have a vacancy. Steady hours, a pension, a company van.</p>
+    <p>Martin makes a list of the pros and cons, just as he did in his first week out of work. The builders' merchant wins easily on paper.</p>
+    </div>
+    <p>Looking forward in faith is harder than looking back in thanks, for one simple reason. The past is settled, and the future is not.</p>
+    <p>You can look at what God has already done with total confidence, because it already happened. But trusting Him for what has not happened yet needs something gratitude cannot supply on its own. It needs a willingness to walk a path you cannot fully see, led by understanding that is not your own.</p>
+    <p>"Lean not unto thine own understanding." Most of us quietly resist that, because understanding feels like safety. We want to see the whole plan before we commit to the road. But Proverbs is not telling you to switch your brain off. The same book praises wisdom on almost every page. It is telling you where your final trust belongs when your understanding runs out, as it always eventually does. No amount of planning gives a human being full sight of tomorrow. The only question is whether you will trust the One who already sees it.</p>
     <div class="pull-verse">"Now faith is the substance of things hoped for, the evidence of things not seen."<cite>Hebrews 11:1, KJV</cite></div>
-    <p>This is where the Ebenezer stone from chapter four becomes essential again. Trusting an unseen future is not a blind leap taken with no information &mdash; it is a reasoned step taken on the strength of a track record. You are not asked to trust a stranger with your next ten years. You are asked to trust the same God whose faithfulness you already catalogued in chapter two. The evidence of things not seen is not evidence pulled from nowhere; it is built on the evidence of things already seen and already proven trustworthy.</p>
-    <p>"In all thy ways acknowledge him" extends this trust beyond the big, obvious decisions into the ordinary ones &mdash; not reserving God for the crossroads moments only, but bringing Him into the daily, unremarkable ways as well. A life that only turns to God at major decisions and otherwise leans entirely on its own understanding has not actually learned to trust Him; it has simply learned to consult Him occasionally. Full acknowledgment is a continuous posture, not an emergency measure.</p>
-    <p>And the promise attached to this trust is worth noting carefully: "he shall direct thy paths." Not reveal the whole map in advance. Direct &mdash; step by step, turn by turn, exactly as much as is needed for the next stretch of road. This is why looking back matters so much to looking forward well: you are not being asked to trust a God who has never directed a path before. You are being asked to trust Him for the next turn, based on how reliably He has turned every corner so far.</p>
+    <p>This is where your stone from chapter four matters again. Trusting an unseen future is not a blind leap taken with no information. It is a reasoned step taken on the strength of a track record. You are not being asked to trust a stranger with the next ten years of your life. You are being asked to trust the same God whose faithfulness you counted in chapter two. The evidence of things not seen is not pulled from nowhere. It stands on the evidence of things already seen.</p>
+    <p>Notice the words "with all thine heart." Not most of it. Not the parts that feel safe. Half-hearted trust keeps a back door open, a plan B that makes sure we never actually have to depend on God. Proverbs asks for the whole heart.</p>
+    <p>Then "in all thy ways acknowledge him." That takes trust beyond the big, obvious decisions into ordinary ones. Not saving God for the crossroads, but bringing Him into Tuesday afternoons as well. A life that only turns to God for major decisions, and otherwise runs entirely on its own understanding, has not really learned to trust Him. It has only learned to consult Him now and then.</p>
+    <p>And look carefully at the promise: "he shall direct thy paths." Not show you the whole map in advance. Direct. Step by step, turn by turn, as much as you need for the next stretch of road. That is how a satnav works. It does not tell you every turn of a three-hour journey at once. It tells you the next one, when you need it, and it is never late.</p>
+    <p>This is why looking back matters so much to looking forward. You are not being asked to trust a God who has never directed a path before. You are being asked to trust Him for the next turn, because of how reliably He has taken every turn so far.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>Martin does not sleep much that week. On the Thursday night, at the kitchen table, he does something he has not done in all his years of decisions. He puts the list away and prays before he decides, instead of after.</p>
+    <p>"Lord, I don't understand which one is right. My head says the warehouse. I don't want to lean on my head this time. Show me."</p>
+    <p>He prays it on Friday too, and Saturday.</p>
+    <p>On Sunday, a woman he barely knows comes up to him after church. She is in a wheelchair, and she wants to know if he is the man who used to fix the presses at the print works. Her husband used to work there. "Only my chair's been broken for six weeks," she says, "and the council says it could be three more months. I'm stuck in the house most days. I don't suppose you know anything about motors?"</p>
+    <p>Martin drives straight to the railway arches that afternoon. Ben is just locking up.</p>
+    <p>"I'm in," Martin says. "But I've got a customer already, and she needs her chair by Wednesday."</p>
+    </div>
+    <p>What decision is in front of you that you have been trying to solve with your own understanding? Before you decide, pray. Ask God to direct the next step, not the whole map. Then watch for the turn.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Where are you holding back part of your heart from trusting God: a plan B, a back door, a list?</li>
+        <li>Do you bring God into the ordinary decisions of your week, or only the big ones?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Ask someone this week who is facing a decision how you can pray for them, and then pray Proverbs 3:5-6 over them by name.</p>
+    </div>
+    <p class="chapter-prayer">Father, I trust You with all my heart. I will not lean on my own understanding. In all my ways, the big ones and the small ones, I acknowledge You. Direct my next step. I do not need the whole map. I only need You. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch7">
@@ -365,12 +574,42 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest."</div>
       <div class="scripture-ref">Joshua 1:9 &mdash; KJV</div>
     </div>
-    <p>Joshua inherits the leadership of Israel at the worst possible moment to feel unprepared: Moses, the only leader this generation had ever truly known, is dead, and an entire nation is waiting at the edge of a land full of walled cities and giants, looking to Joshua for what comes next. If there was ever a reasonable moment for fear, this was it. God's response is not a strategy briefing. It is a direct command: be strong and of a good courage. Not a suggestion, not encouragement offered gently &mdash; a command, repeated three times across this short chapter (vv.6, 7, 9), as if God knew exactly how much Joshua would need to hear it.</p>
-    <p>What makes the command bearable is not Joshua's own strength &mdash; scripture gives us no indication Joshua felt particularly ready for this. What makes it bearable is the reason attached to it: "for the LORD thy God is with thee whithersoever thou goest." Courage here is not a personality trait some people have and others lack. It is a direct response to a specific fact: wherever this road goes, God is already there before you arrive.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>The workshop opens on the first Monday in October. Martin is there at six in the morning, two hours early, sweeping a floor that is already clean.</p>
+    <p>He is terrified.</p>
+    <p>For thirty-one years someone else signed his wages. Now there is no one. He and Ben have put their savings into tools, parts and a van with "Carter and Hale, Repairs" painted on the side. If it fails, it is his money, and Carol's.</p>
+    <p>At half past seven, Carol arrives with bacon sandwiches and a flask. She looks at his face and laughs. "You look like you did on our wedding day," she says.</p>
+    <p>At eight, the phone has not rung. At nine, it still has not rung.</p>
+    </div>
+    <p>Joshua takes over the leadership of Israel at the worst possible moment to feel ready. Moses is dead. Moses, the man who parted the sea, the man who spoke with God face to face, the only leader this generation has ever known. And now a whole nation is camped at the edge of a land full of walled cities and giants, looking at Joshua to see what happens next.</p>
+    <p>If there was ever a reasonable moment to be afraid, this was it.</p>
+    <p>God's answer is not a battle plan. It is a command: be strong and of a good courage. Not a gentle suggestion. A command, repeated three times in this one short chapter (Joshua 1:6, 7, 9), as if God knew exactly how often Joshua would need to hear it.</p>
+    <p>What makes the command bearable is not Joshua's own strength. Nothing in the Bible suggests he felt ready. What makes it bearable is the reason attached: "for the LORD thy God is with thee whithersoever thou goest." Courage here is not a personality trait that some people have and others lack. It is a response to a fact. Wherever this road goes, God is already there before you arrive.</p>
     <div class="pull-verse">"Fear thou not; for I am with thee: be not dismayed; for I am thy God."<cite>Isaiah 41:10, KJV</cite></div>
-    <p>This is where chapters one through six of this book converge into something practical. You looked back honestly (chapters 1-2). You learned to release the backward glance that only paralyzes (chapter 3). You built your Ebenezer &mdash; the specific stone of evidence that God has helped you before (chapter 4). You learned to stop gripping the past so both hands are free (chapter 5), and to trust a future you cannot fully see, based on a past you can (chapter 6). Joshua 1:9 is the command that puts all of that to work: walk forward, without the paralysis of fear, because the same God who directed every step so far has already gone ahead of the step you haven't taken yet.</p>
-    <p>Notice, too, that courage is commanded before the victories, not after them. God does not wait until Jericho has fallen to tell Joshua to be strong. The courage is required at the threshold, while the walls are still standing and the outcome is still unknown. This is precisely the kind of forward trust this book has been building toward &mdash; not confidence that waits for proof the battle is already won, but confidence rooted in who is walking beside you into the battle.</p>
-    <p>Wherever you are standing at your own version of the Jordan &mdash; a decision, a transition, a door you are not sure you are ready to walk through &mdash; hear the same command Joshua heard. Not because the unknown ahead is small, but because it is not unknown to the One going with you. Be strong. Be of good courage. He has not changed addresses since the last time He helped you.</p>
+    <p>Notice too what God says just before: "as I was with Moses, so I will be with thee" (Joshua 1:5). Even Joshua's courage was built on looking back. He had watched God part the sea. He had seen the manna fall. He had stood at the foot of Sinai. God was saying, "You have seen what I did for Moses. That is what I will do for you."</p>
+    <p>This is where the whole book comes together. You looked back honestly. You learned to let go of the backward glance that only paralyses. You set your stone. You released the grip of the past. You learned to trust a future you cannot see because of a past you can. Joshua 1:9 is the command that puts it all to work. Walk forward, without being frozen by fear, because the same God who has directed every step so far has already gone ahead of the step you have not taken yet.</p>
+    <p>Notice also that courage is commanded before the victories, not after them. God does not wait until the walls of Jericho have fallen to tell Joshua to be strong. The courage is needed at the riverbank, while the walls are still standing and nobody knows how it will end. That is the kind of trust this book has been building toward. Not confidence that waits for proof that the battle is already won, but confidence rooted in who is walking beside you into it.</p>
+    <p>And notice one more thing. Courage is not the absence of fear. God would not have said "be not afraid" three times to a man who was not afraid. Courage is walking forward while your knees are shaking, because Someone stronger is walking with you.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>At ten past nine, the door opens. It is the woman from church, the one with the wheelchair. Martin fixed her chair in September, in Ben's back room, over two evenings. She has brought her neighbour, who also uses a chair, and whose motor has just failed.</p>
+    <p>"I told everyone at the day centre about you," she says. "There's a list."</p>
+    <p>She hands him a piece of paper with eleven names on it.</p>
+    <p>By the end of that first week, Carter and Hale has fourteen jobs booked. By the end of the month, they have taken on a part-time helper. It is Josh, a lad from the church youth group who needs work experience.</p>
+    <p>On the Friday, Martin takes his stone off the car dashboard and looks at it. 1995 to 2026. NEVER WITHOUT. He thinks about how frightened he was on Monday morning, sweeping a clean floor.</p>
+    <p>Then he puts the stone in the pocket of his new work overalls, where it stays.</p>
+    </div>
+    <p>Where are you standing at your own riverbank? A decision, a change, a door you are not sure you are ready to walk through? Hear what Joshua heard. Not because what lies ahead is small, but because it is not unknown to the One going with you. Be strong. Be of good courage. He has not moved house since the last time He helped you.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What are you afraid to step into right now? What would it mean to be courageous while you are still afraid?</li>
+        <li>Joshua's courage rested on what he had seen God do for Moses. What have you seen God do that you can stand on today?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Think of someone who is facing a new beginning this month: a new job, a move, a hospital appointment, a baby. Send them Joshua 1:9 and tell them you are praying.</p>
+    </div>
+    <p class="chapter-prayer">Lord, I am afraid, and You know it. But You have commanded me to be strong and of a good courage, and You have promised to be with me wherever I go. So I step forward. Not because I am brave, but because You are with me. As You were with those who went before me, so be with me. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch8">
@@ -380,21 +619,77 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <div class="scripture-text">"It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness."</div>
       <div class="scripture-ref">Lamentations 3:22-23 &mdash; KJV</div>
     </div>
-    <p>It is worth knowing where these words come from. Lamentations is not a book of easy praise &mdash; it is Jeremiah's grief over a Jerusalem in ruins, written in the wreckage of real loss. And yet in the exact middle of that grief, these verses sit like a window suddenly opened in a dark room: His mercies are new every morning. Great is His faithfulness. This is not denial of the pain surrounding it. It is a declaration made <em>from inside</em> the pain, which is a different and far sturdier thing than praise offered only when life is easy.</p>
-    <p>This final chapter exists to hold together everything the book has built. Looking back (chapters 1-4) and looking forward (chapters 5-7) are not two separate disciplines you alternate between. They meet, every single day, in this one verse. His mercy toward yesterday is not exhausted; it is new again this morning. The faithfulness that carried you through what's behind is the same faithfulness already active in what's ahead &mdash; not a reservoir that runs low, but one renewed before you even wake to need it.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>On New Year's Eve, Mrs Abbott moves into a care home across town. She is eighty-nine now, and the stairs have become too much for her.</p>
+    <p>Martin and Carol help her pack. When everything is in boxes, she points to the glass jar on the windowsill, full of stones.</p>
+    <p>"I want you to have that," she says.</p>
+    <p>Martin protests. It is her family's history. Her mother started it in the war.</p>
+    <p>Mrs Abbott shakes her head. "My Peter lives in Australia. He doesn't want a jar of stones." She pats Martin's hand. "You know what they're for now. Keep it going."</p>
+    </div>
+    <p>It is worth knowing where these famous words come from. Lamentations is not a book of easy praise. It is a funeral song for a city. Jerusalem has been burned. The temple is gone. People are starving in the streets. The writer is sitting in the ruins of everything he loved.</p>
+    <p>Read the verses just before: "My soul hath them still in remembrance, and is humbled in me" (Lamentations 3:20). He is remembering, and the memories hurt.</p>
+    <p>And then, right in the middle of the grief, a turn. "This I recall to my mind, therefore have I hope" (Lamentations 3:21). He chooses to remember something else. And what he remembers sits in the middle of the book like a window suddenly opened in a dark room. It is because of the Lord's mercies that we are not finished. His compassions do not fail. They are new every morning. Great is His faithfulness.</p>
+    <p>This is not denial of the pain around it. It is a declaration made from inside the pain, and that is a far sturdier thing than praise offered only when life is easy.</p>
+    <p>This last chapter exists to hold together everything the book has built. Looking back and looking forward are not two separate habits you switch between. They meet every single day, in this one verse. His mercy toward yesterday has not run out. It is new again this morning. The faithfulness that carried you through what is behind is the same faithfulness already at work in what is ahead. Not a tank that runs low, but a spring that is filled again before you even wake up to need it.</p>
     <div class="pull-verse">"Jesus Christ the same yesterday, and to day, and for ever."<cite>Hebrews 13:8, KJV</cite></div>
-    <p>This is the real answer to the question a reader might reasonably ask after seven chapters: which posture am I actually supposed to hold &mdash; gratitude for the past, or faith for the future? The honest answer is both, held at once, the way Lamentations holds them. You do not graduate out of looking back once you learn to look forward. Every new morning offers fresh mercy specifically because yesterday's mercy was real and is not being withdrawn &mdash; it is simply being renewed into a new day that has not happened yet.</p>
-    <p>If you take nothing else from this book, take this: your life is not divided into a settled past you look back on and an uncertain future you brace for. It is one continuous story, held by one unchanging God, whose compassions do not run dry between yesterday and tomorrow. Set your stone. Name what He has done. Then lift your eyes, strong and of good courage, because the mercy that met you yesterday is already waiting in tomorrow morning, new again, exactly on time.</p>
-    <p>Look back, and thank Him. Look forward, and trust Him. They were never two different postures &mdash; only two directions to face the same faithful God.</p>
+    <p>So which are you meant to do: thank God for the past, or trust Him for the future? The honest answer is both, held at once, the way Lamentations holds them. You do not grow out of looking back once you learn to look forward. Every new morning brings fresh mercy precisely because yesterday's mercy was real and has not been taken away. It has simply been renewed into a new day.</p>
+    <p>Notice the word "morning." God does not hand out mercy a year at a time, or even a week at a time. He gives it daily, like manna. Enough for today. You cannot store up tomorrow's mercy tonight, and you do not need to. It will be there when the sun comes up. It always has been.</p>
+    <p>If you take nothing else from this book, take this. Your life is not split into a settled past you look back on and an uncertain future you brace yourself for. It is one story, held by one God who does not change, whose compassion does not run dry somewhere between yesterday and tomorrow.</p>
+    <p>Set your stone. Name what He has done. Then lift your eyes, strong and of good courage, because the mercy that met you yesterday is already waiting in tomorrow morning, new again, right on time.</p>
+    <div class="story-block">
+      <p class="story-label">Martin's Story</p>
+    <p>On New Year's morning, Martin is up before it is light, out of habit. Thirty-one years of early shifts do not leave a man easily.</p>
+    <p>He makes a cup of tea and sits at the kitchen table. Mrs Abbott's jar is there now, on his own windowsill, catching the first grey light. He tips the stones out and reads them, one by one, the way she taught him. 1944, Dad home safe. 1961, Peter born, both of us lived. 2004, the lump was nothing. Eighty years of a family's thank yous.</p>
+    <p>Then he takes his own stone out of his overalls pocket and adds it to the pile. 1995 to 2026. NEVER WITHOUT.</p>
+    <p>From a bag on the counter he takes a new pebble, picked up on a walk with Carol at the beach in the autumn, and a black marker. He thinks for a moment about the year. The locked gates. The WhatsApp group. The list in his head. The knock at the door. Ben's hand with its shortened finger. The woman in the wheelchair. The phone that did not ring until ten past nine.</p>
+    <p>He writes: 2026. LOCKED OUT, LED IN.</p>
+    <p>Carol comes down in her dressing gown and reads it over his shoulder. She doesn't say anything. She just puts her arms round him.</p>
+    <p>Martin puts all the stones back in the jar, his two on top. Outside the window, the sun is coming up. New, he thinks. Every single morning.</p>
+    </div>
+    <p>Look back, and thank Him. Look forward, and trust Him. They were never two different ways of living. They are only two directions in which to face the same faithful God.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What new mercy can you see in your life this morning, that was not there yesterday?</li>
+        <li>Which part of this book do you most need to practise this year: remembering, counting, letting go, setting your stone, trusting, or stepping forward?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Start a jar, a notebook or a list with someone you love this week. Write the first thank you together, with today's date.</p>
+    </div>
+    <p><strong>Pray this with me:</strong></p>
+    <p class="chapter-prayer">Father, thank You for every mile of the road behind me. I will not forget Your benefits. Where I have looked back the wrong way, turn my eyes forward. Hitherto You have helped me, and I trust You for what is ahead. I let go of what grips me. I trust You with all my heart. I step forward, strong and of a good courage, because You are with me. And I thank You that Your mercies are new this morning, and they will be new again tomorrow. Great is Your faithfulness. In Jesus' name, Amen.</p>
   </article>
+
+  <section class="leaders-card gutter" id="leaders">
+    <h3>For Those Who Lead</h3>
+    <p class="leaders-sub">Using this book with a small group, house fellowship, or prayer circle</p>
+    <p>This book is best read with others. Meet once a week for eight weeks, in a home, a church room, or on a video or WhatsApp call. Ask everyone to read the chapter before you meet. Open in prayer, read the opening scripture aloud, talk through the Selah questions, and agree on the Pass It On step together. Most of all, give thanks together at every meeting. A group that only talks about gratitude has missed the point.</p>
+    <ol>
+      <li><strong>Week 1 &mdash; Remember All the Way:</strong> Ask each person to share one thing God carried them through in the last ten years. Thank God for each one by name.</li>
+      <li><strong>Week 2 &mdash; Forget Not All His Benefits:</strong> Everyone writes their five things at home and brings them. Read them aloud as a group, then pray Psalm 103:1-5 together.</li>
+      <li><strong>Week 3 &mdash; The Looking Back That Hurts You:</strong> Gently ask: is there a season you miss that God has moved you on from? Pray for one another to let go.</li>
+      <li><strong>Week 4 &mdash; Hitherto Hath the Lord Helped Us:</strong> Bring stones and markers. Each person writes their Ebenezer and takes it home.</li>
+      <li><strong>Week 5 &mdash; Forgetting Those Things Which Are Behind:</strong> Invite anyone willing to name a past success or failure that still grips them. Pray Philippians 3:13-14 over each person.</li>
+      <li><strong>Week 6 &mdash; Trust in the Lord With All Thine Heart:</strong> Pair up. Each person shares a decision they face, and their partner prays Proverbs 3:5-6 over it.</li>
+      <li><strong>Week 7 &mdash; Be Strong and of a Good Courage:</strong> Ask what new beginning each person is facing. Read Joshua 1:9 aloud over each one by name.</li>
+      <li><strong>Week 8 &mdash; New Every Morning:</strong> Spend most of the meeting in thanksgiving. Start a group jar or notebook of answered prayers, and close by praying the book's final prayer aloud together.</li>
+    </ol>
+    <p>A word of care: never press anyone to share more than they want to. What is shared in the group stays in the group. Some people's pasts hold real pain, not only nostalgia. Do not hurry them to "let go." Pray with them, listen to them, and point them gently to Not Consumed, Book Three in this Library.</p>
+  </section>
 
   <div class="closing-card">
     <h3>Carry This With You</h3>
-    <p>Follow Word and Faith Network for the next book in the Library, plus daily scripture and sermons as they're published.</p>
+    <p>If your past still holds real pain, read <a href="/library/not-consumed.html">Not Consumed</a> next. And follow Word and Faith Network for daily scripture, sermons and every new book in the Library.</p>
     <div class="closing-actions">
       <a class="btn" href="https://x.com/wfnglobal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true" style="flex-shrink:0;"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>Follow @wfnglobal &rarr;</a>
       <a class="btn btn-outline" href="/library/">Back to the Library</a>
     </div>
+  </div>
+  <div class="legal-block gutter">
+    <p><strong style="color:var(--ink-2);">Look Back, Look Forward: Thank God for the Past. Trust Him for What's Next.</strong></p>
+    <p>Copyright &copy; 2026 Word and Faith Network.</p>
+    <p>All rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means &mdash; including photocopying, recording, or other electronic or mechanical methods &mdash; without prior written permission from the publisher, except for brief quotations in reviews and other noncommercial uses permitted by copyright law.</p>
+    <p>Unless otherwise noted, scripture quotations are taken from the King James Version (KJV), public domain.</p>
   </div>
 </main>
 
@@ -483,7 +778,7 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       document.getElementById('chapterTranslate'),
       document.getElementById('chapterTranslateNote'),
       document.querySelector('main'),
-      '.chapter-eyebrow, .chapter-title, .scripture-text, .book-section p, article.chapter > p'
+      '.chapter-eyebrow, .chapter-title, .scripture-text, .book-section p, article.chapter > p, .story-block p, .selah-block li, .selah-block p'
     );
   }
 </script>

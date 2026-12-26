@@ -1,0 +1,129 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN Bible study poster - Rich Toward God (Luke 12:16-21), Dec 26, 2026 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#060912;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#060912;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#DCE8FF; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(165,190,230,0.4); background:rgba(14,20,45,0.5); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#9FC4FF; box-shadow:0 0 12px 3px #9FC4FF;}
+  .copy{position:absolute; left:0; right:0; top:800px; text-align:center; padding:0 66px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.3em; text-transform:uppercase; color:rgba(210,222,250,0.88);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:106px; line-height:0.97; letter-spacing:-0.03em; color:#F7F3EA; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.02em; background:linear-gradient(180deg,#FFF3C8 0%,#F4CE78 42%,#D99A3E 75%,#9C6420 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(244,206,120,0.3)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:830px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(234,238,250,0.9);}
+  .sub b{color:#FFD98F; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:58px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.065); border:1px solid rgba(255,255,255,0.12); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:22px; line-height:1.3; color:rgba(240,240,250,0.92); max-width:550px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F4CE78;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#241705; background:linear-gradient(180deg,#FFE7A6,#E9B24F); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,178,79,0.6);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#F7F3EA;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#03050C"/><stop offset="0.45" stop-color="#0A1026"/><stop offset="0.72" stop-color="#17213F"/><stop offset="1" stop-color="#293454"/>
+    </linearGradient>
+    <radialGradient id="beam" cx="0.5" cy="0" r="0.75"><stop offset="0" stop-color="#F3F6FF" stop-opacity="0.95"/><stop offset="0.4" stop-color="#C8D6F5" stop-opacity="0.45"/><stop offset="1" stop-color="#C8D6F5" stop-opacity="0"/></radialGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171D30" stop-opacity="0.8"/><stop offset="1" stop-color="#090B16"/></linearGradient>
+    <linearGradient id="barn1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241A10"/><stop offset="1" stop-color="#120D08"/></linearGradient>
+    <linearGradient id="barn2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C140C"/><stop offset="1" stop-color="#0D0906"/></linearGradient>
+    <linearGradient id="grain" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9C878"/><stop offset="1" stop-color="#9C7430"/></linearGradient>
+    <radialGradient id="moonglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#EAF0FF" stop-opacity="0.5"/><stop offset="1" stop-color="#EAF0FF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060912" stop-opacity="0"/><stop offset="1" stop-color="#060912"/></linearGradient>
+    <filter id="b10"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="b22"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+
+  <rect width="1080" height="800" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <circle cx="540" cy="0" r="340" fill="url(#moonglow)"/>
+
+  <!-- the shaft of light breaking open directly above the man -->
+  <path d="M545 0 L655 0 L730 590 L470 590Z" fill="url(#beam)"/>
+
+  <!-- low distant hills on the horizon, left, to break the empty sky -->
+  <path d="M0 540 C110 500 190 520 270 500 C350 480 420 510 520 500 L520 800 L0 800Z" fill="url(#field)" opacity="0.7"/>
+  <!-- distant flat field, barely visible in the dark -->
+  <path d="M0 560 C260 548 440 556 620 548 C800 540 960 552 1080 544 L1080 800 L0 800Z" fill="url(#field)"/>
+
+  <!-- three new barns, tall and freshly built, right of center -->
+  <g id="barns">
+    <path d="M660 800 L660 540 L730 480 L800 540 L800 800Z" fill="url(#barn1)"/>
+    <path d="M800 800 L800 500 L880 430 L960 500 L960 800Z" fill="url(#barn2)"/>
+    <path d="M960 800 L960 560 L1015 510 L1070 560 L1070 800Z" fill="url(#barn1)"/>
+    <rect x="690" y="620" width="36" height="90" fill="#0A0704"/>
+    <rect x="825" y="580" width="40" height="110" fill="#0A0704"/>
+    <rect x="985" y="630" width="30" height="80" fill="#0A0704"/>
+    <!-- grain spilling out of the open barn doors, piled high -->
+    <path d="M690 710 C710 680 745 672 726 710 C760 690 800 686 790 712 C820 694 855 690 850 712 L690 718Z" fill="url(#grain)" opacity="0.92"/>
+    <g id="grainTexture"></g>
+  </g>
+
+  <!-- the man, standing alone, facing his barns, directly under the light -->
+  <g id="man" transform="translate(600 705) scale(1.3)">
+    <ellipse cx="0" cy="96" rx="34" ry="8" fill="#000" opacity="0.4" filter="url(#b10)"/>
+    <path d="M-15 -52 C-22 -16 -24 30 -20 70 L20 70 C22 30 20 -16 15 -52Z" fill="#05070E"/>
+    <circle cx="0" cy="-64" r="14" fill="#05070E"/>
+    <path d="M13 -42 L34 -14" stroke="#05070E" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-13 -42 L-30 -16" stroke="#05070E" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <circle cx="600" cy="610" r="110" fill="url(#beam)" opacity="0.55" filter="url(#b22)"/>
+
+  <rect y="700" width="1080" height="112" fill="url(#fade)"/>
+  <rect y="800" width="1080" height="550" fill="#060912"/>
+
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Daily Bible Study</div>
+</div>
+<div class="copy">
+  <div class="kicker">Luke 12:16&ndash;21 &middot; The Rich Fool</div>
+  <h1>Rich toward<em>God, not barns.</em></h1>
+  <p class="sub">He built bigger barns for a future he didn't have. <b>God only asked him one question: then whose shall those things be?</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;So is he that layeth up treasure for himself, and is not rich toward God.&rdquo;<span>Luke 12:21</span></div>
+  <div class="btn"><span class="l1">Study it today &rarr;</span><span class="l2">wfnglobal.org/study</span></div>
+</div>
+</div>
+<script>
+  let s = 23; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || document.querySelector("svg.art")).appendChild(e); return e; }
+
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 160; i++) { const y = r() * 560; el("circle", { cx: r() * 1080, cy: y, r: (r() * 1.3 + 0.3).toFixed(2), fill: "#E8EEFF", opacity: (0.2 + r() * 0.65 * (1 - y / 620)).toFixed(2) }, stars); }
+
+  // texture flecks of grain spilling from the barn doors
+  const gt = document.getElementById("grainTexture");
+  for (let i = 0; i < 90; i++) {
+    const x = 690 + r() * 165; const y = 680 + r() * 40 - (x < 760 ? 0 : (x < 850 ? 10 : 0));
+    el("circle", { cx: x, cy: y, r: (r() * 2 + 0.6).toFixed(2), fill: r() > 0.5 ? "#F3D894" : "#C9973F", opacity: (0.5 + r() * 0.4).toFixed(2) }, gt);
+  }
+</script>
+</body></html>

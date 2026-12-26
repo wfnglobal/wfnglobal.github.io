@@ -1,0 +1,203 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  WFN X poster, 1080x1350 (4:5), December 26, 2026: "No Hand Reopens What
+  the Blood Has Shut" — the Fire Prayer against every gate, lock, or door
+  forced open against a sleeper in a dream. New scene for tonight: a small
+  house at night, one window glowing warm inside (the believer at peace),
+  and its front door sealed shut with a streak of blood-gold light across
+  the lintel and doorposts (Exodus 12 Passover image). A shadow hand
+  reaching for the latch recoils and dissolves into smoke/embers the
+  instant it meets the sealed threshold — it never touches the door.
+  Fresh palette: cool deep indigo/navy night (not the warm aubergine,
+  gold-navy, or teal-amber used on recent nights), with the blood-gold
+  seal glow as the one hot accent, isolated to the door itself.
+-->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#04060F;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden;
+    background:linear-gradient(180deg,#02030A 0%,#050A1C 22%,#0A1430 40%,#102A4D 58%,#0B1A33 76%,#060C1A 90%,#020309 100%);}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(232,199,122,0), rgba(232,199,122,0.8), rgba(232,199,122,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E8C77E;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.72);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FFD9A0; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(255,170,90,0.45); background:rgba(255,120,40,0.1); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FF8A3A; box-shadow:0 0 12px 3px rgba(255,120,40,0.8);}
+  .copy{position:absolute; left:0; right:0; top:752px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(255,214,160,0.85);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:110px; line-height:0.96; letter-spacing:-0.03em; color:#F2EEE6; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.02em;
+    background:linear-gradient(180deg,#FFE9C4 0%,#F7B86B 30%,#E0622E 62%,#B8321F 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(224,98,46,0.45)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:800px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(230,232,240,0.86);}
+  .sub b{color:#FFD49A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:21px; line-height:1.3; color:rgba(246,236,214,0.9); max-width:550px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#E8C77E;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#1A0C05; background:linear-gradient(180deg,#FFD488,#FF9A45); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(255,120,40,0.7);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#F2EEE6;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <radialGradient id="moonHalo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#CFE0FF" stop-opacity="0.30"/><stop offset="0.45" stop-color="#8FB4FF" stop-opacity="0.10"/><stop offset="1" stop-color="#8FB4FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moon" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#F3F6FF"/><stop offset="1" stop-color="#C7D4EC"/></radialGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101A33"/><stop offset="1" stop-color="#030510"/></linearGradient>
+    <linearGradient id="houseWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2748"/><stop offset="1" stop-color="#0D1428"/></linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26324F"/><stop offset="1" stop-color="#121B33"/></linearGradient>
+    <radialGradient id="windowGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE9B0" stop-opacity="0.95"/><stop offset="0.5" stop-color="#FFC56A" stop-opacity="0.4"/><stop offset="1" stop-color="#FFC56A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="windowPane" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3D4"/><stop offset="1" stop-color="#F6C878"/></linearGradient>
+    <linearGradient id="doorWood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2A1C"/><stop offset="1" stop-color="#1E140C"/></linearGradient>
+    <linearGradient id="seal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE3A0"/><stop offset="0.3" stop-color="#FFB24A"/><stop offset="0.65" stop-color="#E8562C"/><stop offset="1" stop-color="#8E1F16"/></linearGradient>
+    <radialGradient id="sealGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFC268" stop-opacity="0.9"/><stop offset="0.5" stop-color="#E8562C" stop-opacity="0.35"/><stop offset="1" stop-color="#E8562C" stop-opacity="0"/></radialGradient>
+    <linearGradient id="shadowHand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#04030A" stop-opacity="0"/><stop offset="1" stop-color="#04030A" stop-opacity="0.92"/></linearGradient>
+    <filter id="blur3"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="blur16"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="smoke" x="-40%" y="-40%" width="180%" height="180%"><feTurbulence type="fractalNoise" baseFrequency="0.015 0.025" numOctaves="3" seed="12"/><feDisplacementMap in="SourceGraphic" scale="54"/><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+
+  <g id="stars"></g>
+
+  <!-- moon, upper left this time -->
+  <circle cx="230" cy="220" r="170" fill="url(#moonHalo)"/>
+  <g transform="translate(230 220)">
+    <mask id="cres"><rect x="-80" y="-80" width="160" height="160" fill="#fff"/><circle r="56" cx="-26" cy="-14" fill="#000"/></mask>
+    <circle r="58" fill="url(#moon)" mask="url(#cres)"/>
+  </g>
+
+  <!-- distant rooftops, faint -->
+  <path d="M0 560 C160 540 300 550 460 532 C620 514 760 540 920 524 C1000 516 1050 522 1080 518 L1080 640 L0 640Z" fill="#0C1326" opacity="0.85"/>
+
+  <!-- ground -->
+  <path d="M0 735 C300 720 780 720 1080 735 L1080 1350 L0 1350Z" fill="url(#ground)"/>
+  <ellipse cx="540" cy="735" rx="420" ry="100" fill="#060A18" opacity="0.55"/>
+
+  <!-- the house: everything sits between the roof apex and the ground line (y=735), above the copy block -->
+  <g transform="translate(540 735)">
+    <!-- ambient glow spilling from the window onto the yard -->
+    <ellipse cx="70" cy="-120" rx="220" ry="140" fill="url(#windowGlow)" opacity="0.45" filter="url(#blur16)"/>
+
+    <!-- walls -->
+    <rect x="-200" y="-220" width="400" height="220" fill="url(#houseWall)"/>
+    <!-- roof -->
+    <path d="M-226 -220 L0 -330 L226 -220 Z" fill="url(#roof)"/>
+    <path d="M-226 -220 L0 -330 L226 -220 L226 -206 L0 -312 L-226 -206 Z" fill="#0A1020"/>
+    <!-- chimney -->
+    <rect x="110" y="-300" width="28" height="70" fill="#1C2740"/>
+
+    <!-- window, glowing warm, the believer's peace inside -->
+    <g transform="translate(78 -110)">
+      <rect x="-42" y="-42" width="84" height="84" rx="4" fill="url(#windowPane)"/>
+      <rect x="-42" y="-42" width="84" height="84" rx="4" fill="none" stroke="#0D1428" stroke-width="6"/>
+      <rect x="-3" y="-42" width="6" height="84" fill="#0D1428"/>
+      <rect x="-42" y="-3" width="84" height="6" fill="#0D1428"/>
+    </g>
+    <circle cx="78" cy="-110" r="78" fill="url(#windowGlow)" opacity="0.8"/>
+
+    <!-- the front door, arched, its top reaching the eave -->
+    <g transform="translate(-70 0)">
+      <path d="M-50 0 L-50 -140 C-50 -162 -28 -174 0 -174 C28 -174 50 -162 50 -140 L50 0 Z" fill="url(#doorWood)"/>
+      <path d="M-50 0 L-50 -140 C-50 -162 -28 -174 0 -174 C28 -174 50 -162 50 -140 L50 0" fill="none" stroke="#120B06" stroke-width="3"/>
+      <path d="M-32 0 L-32 -124 M32 0 L32 -124" stroke="#120B06" stroke-width="2.2" opacity="0.6"/>
+      <circle cx="36" cy="-72" r="4.2" fill="#8A6A32"/>
+
+      <!-- the blood-gold seal: a streak across the lintel and down both doorposts (Exodus 12 token) -->
+      <g filter="url(#blur3)">
+        <path d="M-58 -168 C-28 -182 28 -182 58 -168" fill="none" stroke="url(#seal)" stroke-width="9" stroke-linecap="round"/>
+        <path d="M-54 -158 L-54 4" fill="none" stroke="url(#seal)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M54 -158 L54 4" fill="none" stroke="url(#seal)" stroke-width="8" stroke-linecap="round"/>
+      </g>
+      <ellipse cx="0" cy="-168" rx="74" ry="24" fill="url(#sealGlow)"/>
+      <ellipse cx="-54" cy="-76" rx="28" ry="90" fill="url(#sealGlow)" opacity="0.7"/>
+      <ellipse cx="54" cy="-76" rx="28" ry="90" fill="url(#sealGlow)" opacity="0.7"/>
+    </g>
+
+    <!-- the shadow hand, reaching up out of the dark at ground level toward the doorpost, recoiling and
+         dissolving into embers the instant its fingertips meet the sealed, blood-marked wood -->
+    <g id="shadowHand" transform="translate(-104 -24) rotate(-40)" filter="url(#smoke)" opacity="0.92">
+      <!-- forearm, trailing off into shadow -->
+      <path d="M-20 10 L20 10 L15 110 C15 128 -15 128 -15 110 Z" fill="#07060F"/>
+      <!-- palm -->
+      <ellipse cx="0" cy="2" rx="27" ry="32" fill="#07060F"/>
+      <!-- splayed fingers reaching toward the seal -->
+      <path d="M-24 -18 C-30 -42 -24 -64 -12 -72 C-16 -52 -15 -34 -11 -18 Z" fill="#07060F"/>
+      <path d="M-9 -26 C-12 -52 -6 -74 7 -82 C2 -58 0 -40 2 -24 Z" fill="#07060F"/>
+      <path d="M8 -25 C8 -51 17 -70 30 -76 C23 -54 18 -38 16 -22 Z" fill="#07060F"/>
+      <path d="M22 -14 C26 -36 37 -51 50 -54 C41 -36 34 -22 31 -10 Z" fill="#07060F"/>
+      <!-- thumb -->
+      <path d="M-25 8 C-42 5 -55 -6 -57 -20 C-44 -15 -31 -5 -22 4 Z" fill="#07060F"/>
+    </g>
+    <g id="handEmbers"></g>
+  </g>
+
+</svg>
+
+<div class="top">
+  <div class="lock">
+    <svg viewBox="0 0 48 48"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#g)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#g)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#g)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#g)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg>
+    <div class="rule"></div>
+    <div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div>
+  </div>
+  <div class="chip"><i></i>Fire Prayer · Tonight</div>
+</div>
+
+<div class="copy">
+  <div class="kicker">Before any hand reaches your door tonight</div>
+  <h1>Shut by the blood,<em>not by any hand.</em></h1>
+  <p class="sub">Every gate forced, every lock picked, every hand that reached for you in your sleep &mdash; <b>met by a door the blood has already sealed.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;The blood shall be to you for a token upon the houses where ye are: and when I see the blood, I will pass over you.&rdquo;<span>Exodus 12:13</span></div>
+  <div class="btn"><span class="l1">Seal it tonight &rarr;</span><span class="l2">wfnglobal.org/dreams</span></div>
+</div>
+</div>
+<script>
+  // deterministic RNG
+  let s = 26; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  const stars = document.getElementById("stars");
+  for (let i = 0; i < 180; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const y = r() * 620;
+    c.setAttribute("cx", r() * 1080); c.setAttribute("cy", y);
+    c.setAttribute("r", (r() * 1.4 + 0.35).toFixed(2));
+    c.setAttribute("fill", r() > 0.88 ? "#FFE4B5" : "#D8E2FF");
+    c.setAttribute("opacity", (0.2 + r() * 0.65 * (1 - y / 820)).toFixed(2));
+    stars.appendChild(c);
+  }
+  // embers where the shadow hand's fingertips dissolve against the sealed doorpost
+  // (house-group-local ~ -135,-90, just left of the door's left post at x=-124)
+  const handEmbers = document.getElementById("handEmbers");
+  for (let i = 0; i < 24; i++) {
+    const c = document.createElementNS(NS, "circle");
+    const baseX = -14 + r() * 24;
+    const baseY = -10 - r() * 54;
+    c.setAttribute("cx", baseX + (r() - 0.5) * 14);
+    c.setAttribute("cy", baseY);
+    c.setAttribute("r", (r() * 2 + 0.5).toFixed(2));
+    c.setAttribute("fill", r() > 0.5 ? "#FFB24A" : "#E8562C");
+    c.setAttribute("opacity", (0.3 + r() * 0.55).toFixed(2));
+    handEmbers.appendChild(c);
+  }
+  handEmbers.setAttribute("transform", "translate(-135 -90)");
+</script>
+</body></html>

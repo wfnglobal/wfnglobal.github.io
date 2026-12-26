@@ -1,0 +1,137 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN sermon poster - I See the Heavens Opened (Acts 7:55-56), Dec 26, 2026 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0C0614;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0C0614;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(214,180,240,0), rgba(214,180,240,0.85), rgba(214,180,240,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#F8F1FC;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(226,210,240,0.82);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F8F1FC; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(214,180,240,0.5); background:rgba(26,12,38,0.62); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFF6DA; box-shadow:0 0 12px 3px #FFC861;}
+  .copy{position:absolute; left:0; right:0; top:846px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#D9A8F0;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:84px; line-height:0.98; letter-spacing:-0.035em; color:#FCF7FE; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(95deg,#FFF3C4 0%,#FFD36E 38%,#F2B45A 62%,#F08AB8 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,203,98,0.3)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(232,220,242,0.92); text-wrap:balance;}
+  .sub b{white-space:nowrap; color:#FFDB7E; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(214,180,240,0.07); border:1px solid rgba(214,180,240,0.28); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(246,238,252,0.95); max-width:580px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#D9A8F0;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#2A1236; background:linear-gradient(180deg,#FFF8E2,#FFCB62); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(255,203,98,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#F8F1FC;}
+</style>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0412"/><stop offset="0.45" stop-color="#2A1240"/><stop offset="1" stop-color="#5A2346"/></linearGradient>
+    <radialGradient id="glory" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFDF2"/><stop offset="0.2" stop-color="#FFE9A8" stop-opacity="0.9"/><stop offset="0.5" stop-color="#F2B860" stop-opacity="0.32"/><stop offset="1" stop-color="#C870C0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1C6" stop-opacity="0.6"/><stop offset="1" stop-color="#FFD98E" stop-opacity="0"/></linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A1B44"/><stop offset="1" stop-color="#1A0B22"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E1430"/><stop offset="1" stop-color="#0C0614"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C0614" stop-opacity="0"/><stop offset="1" stop-color="#0C0614"/></linearGradient>
+    <filter id="b3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="b24" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="24"/></filter>
+    <linearGradient id="fig" x1="0" x2="0" gradientUnits="userSpaceOnUse" y1="-80" y2="90"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#FFE9B0"/><stop offset="1" stop-color="#F2C46A"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="#0C0614"/>
+  <rect width="1080" height="860" fill="url(#sky)"/>
+  <!-- storm clouds tearing open -->
+  <g id="clouds"></g>
+  <g id="rays" filter="url(#b8)"></g>
+  <ellipse cx="540" cy="230" rx="330" ry="270" fill="url(#glory)"/>
+  <!-- the open doorway of heaven and the Son of man standing -->
+  <path d="M478 330 L478 200 C478 150 602 150 602 200 L602 330 Z" fill="#FFFBEC" opacity="0.85" filter="url(#b8)"/>
+  <ellipse cx="540" cy="250" rx="70" ry="110" fill="#FFF4D0" opacity="0.5" filter="url(#b24)"/>
+  <g transform="translate(540 232)" fill="url(#fig)">
+    <circle cx="0" cy="-58" r="13"/>
+    <path d="M-14 -42 C-24 -10 -30 40 -34 88 L34 88 C30 40 24 -10 14 -42 Z"/>
+    <path d="M-12 -36 C-30 -24 -44 -8 -52 6 M12 -36 C30 -24 44 -8 52 6" stroke="url(#fig)" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <circle cx="0" cy="-58" r="24" fill="none" stroke="#FFF2C4" stroke-width="2.5" opacity="0.9"/>
+  </g>
+  <!-- Jerusalem wall and gate -->
+  <path d="M0 640 L0 600 L40 600 L40 588 L60 588 L60 600 L150 600 L150 588 L170 588 L170 600 L260 600 L260 588 L280 588 L280 600 L370 600 L370 588 L390 588 L390 600 L470 600 L470 580 L610 580 L610 600 L690 600 L690 588 L710 588 L710 600 L800 600 L800 588 L820 588 L820 600 L910 600 L910 588 L930 588 L930 600 L1020 600 L1020 588 L1040 588 L1040 600 L1080 600 L1080 640Z" fill="url(#wall)"/>
+  <path d="M512 640 L512 612 C512 596 568 596 568 612 L568 640Z" fill="#FFCF80" opacity="0.35"/>
+  <rect x="0" y="636" width="1080" height="20" fill="#1E0E26"/>
+  <!-- ground outside the city -->
+  <path d="M0 690 C200 660 380 670 540 680 C720 690 880 664 1080 676 L1080 860 L0 860Z" fill="url(#ground)"/>
+  <path d="M0 690 C200 660 380 670 540 680 C720 690 880 664 1080 676" fill="none" stroke="#F0A8D0" stroke-opacity="0.3" stroke-width="2"/>
+  <path d="M540 300 L360 800 L720 800 Z" fill="url(#beam)" opacity="0.7" filter="url(#b24)"/>
+  <!-- light falling on Stephen -->
+  <ellipse cx="540" cy="760" rx="170" ry="40" fill="#FFE2A0" opacity="0.22" filter="url(#b24)"/>
+  <!-- Stephen kneeling, face and hands lifted -->
+  <g fill="#120818">
+    <path d="M498 780 C496 744 506 716 522 704 C514 694 516 676 530 672 C546 670 552 686 544 700 C562 712 574 740 576 780 C560 790 520 790 498 780Z"/>
+    <path d="M526 708 C510 690 498 668 494 640 M546 708 C562 690 574 668 578 640" stroke="#120818" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <path d="M488 782 C470 784 454 786 446 790 L600 790 C592 786 586 784 576 782Z"/>
+  </g>
+  <path d="M526 708 C510 690 498 668 494 640 M546 708 C562 690 574 668 578 640" stroke="#FFDE9A" stroke-opacity="0.55" stroke-width="2" fill="none" transform="translate(0 -2)"/>
+  <path d="M522 674 C528 668 540 668 546 676" stroke="#FFE9B4" stroke-width="2.5" fill="none" opacity="0.8"/>
+  <!-- flying stones -->
+  <g id="stones"></g>
+  <!-- the crowd with stones raised, foreground edges -->
+  <g fill="#07030C">
+    <path d="M0 860 L0 720 C20 700 52 696 70 712 C64 690 76 672 96 672 C116 674 124 696 112 714 C140 724 156 760 160 860Z"/>
+    <path d="M102 712 C124 690 140 664 146 630" stroke="#07030C" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <path d="M170 860 C172 790 188 760 210 750 C200 736 204 716 222 714 C240 714 246 734 236 748 C262 760 276 800 278 860Z"/>
+    <path d="M228 752 C246 726 254 700 252 672" stroke="#07030C" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M1080 860 L1080 716 C1060 700 1030 696 1012 712 C1018 690 1006 672 986 672 C966 674 958 696 970 714 C942 724 926 760 922 860Z"/>
+    <path d="M978 712 C956 690 940 664 934 628" stroke="#07030C" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <path d="M910 860 C908 792 892 762 870 752 C880 738 876 718 858 716 C840 716 834 736 844 750 C818 762 804 800 802 860Z"/>
+    <path d="M852 754 C834 728 826 702 828 674" stroke="#07030C" stroke-width="12" stroke-linecap="round" fill="none"/>
+  </g>
+  <g fill="#2A1A2E"><circle cx="146" cy="624" r="12"/><circle cx="252" cy="666" r="10"/><circle cx="934" cy="622" r="12"/><circle cx="828" cy="668" r="10"/></g>
+  <g id="sparks"></g>
+  <rect x="0" y="800" width="1080" height="62" fill="url(#fade)"/><rect x="0" y="860" width="1080" height="490" fill="#0C0614"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.4)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Today's Sermon</div>
+</div>
+<div class="copy">
+  <div class="kicker">Acts 7:55-56 &middot; Heaven Opened</div>
+  <h1>The stones are real.<em>But the sky is open.</em></h1>
+  <p class="sub">With rocks in the air, Stephen looked up and saw Jesus <b>standing for him.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;Behold, I see the heavens opened, and the Son of man standing on the right hand of God.&rdquo;<span>Acts 7:56</span></div>
+  <div class="btn"><span class="l1">Read the sermon &rarr;</span><span class="l2">wfnglobal.org</span></div>
+</div>
+</div>
+<script>
+  let s = 2612267; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const CL = document.getElementById("clouds");
+  [-1,1].forEach(d=>{ for(let i=0;i<8;i++){ const x=540+d*(230+i*48+r()*30), y=120+r()*260; el("ellipse",{cx:x,cy:y,rx:120+r()*70,ry:34+r()*20,fill:"#4A2058",opacity:(0.45+r()*0.3).toFixed(2),filter:"url(#b8)"},CL); el("ellipse",{cx:x-d*40,cy:y-8,rx:90,ry:12,fill:"#F6C8E0",opacity:0.16,filter:"url(#b3)"},CL);} });
+  const RY = document.getElementById("rays");
+  for (let i=0;i<20;i++){ const a=(i/20)*Math.PI*2, a2=a+0.06; el("path",{d:`M540 230 L${540+Math.cos(a)*380} ${230+Math.sin(a)*380} L${540+Math.cos(a2)*380} ${230+Math.sin(a2)*380}Z`,fill:"#FFEBB8",opacity:0.1},RY); }
+  const ST = document.getElementById("stones");
+  [[330,600,1],[390,540,1],[300,690,1],[430,620,1],[700,560,-1],[760,610,-1],[650,640,-1],[800,530,-1],[360,470,1],[720,480,-1]].forEach(([x,y,d])=>{
+    const sz=9+r()*9; el("path",{d:`M${x} ${y} L${x-d*90} ${y+30}`,stroke:"#F0B8D8","stroke-opacity":0.18,"stroke-width":sz*0.9,"stroke-linecap":"round",filter:"url(#b3)"},ST);
+    let pts=[]; for(let k=0;k<7;k++){const a=k/7*Math.PI*2, rr=sz*(0.7+r()*0.5); pts.push((x+Math.cos(a)*rr).toFixed(1)+" "+(y+Math.sin(a)*rr).toFixed(1));}
+    el("path",{d:"M"+pts.join(" L")+"Z",fill:"#1A0E1C",stroke:"#C890B0","stroke-opacity":0.5,"stroke-width":1.5},ST); });
+  const SP = document.getElementById("sparks");
+  for (let i=0;i<50;i++){ const x=340+r()*400, y=300+r()*420; el("circle",{cx:x.toFixed(0),cy:y.toFixed(0),r:(0.8+r()*2).toFixed(1),fill:"#FFF0C8",opacity:(0.2+r()*0.5).toFixed(2)},SP); }
+</script>
+</body></html>

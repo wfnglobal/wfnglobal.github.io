@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "I have set the LORD always before me: because he is at my right hand, I shall not be moved.", ref: "Psalm 16:8" },
     { text: "Thanks be unto God for his unspeakable gift.", ref: "2 Corinthians 9:15" },
     { text: "God setteth the solitary in families: he bringeth out those which are bound with chains: but the rebellious dwell in a dry land.", ref: "Psalm 68:6" },
     { text: "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.", ref: "2 Timothy 1:7" },
@@ -129,21 +130,20 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that Christmas has my name on it, for unto me is born a Saviour, which is Christ the Lord!",
-      "I am not overlooked on the hillside; heaven came looking for me on the night shift!",
-      "Fear is not my portion, for good tidings of great joy have come to my house!",
+      "Father, I declare today that I am full of the Holy Ghost, and I look up stedfastly into heaven!",
+      "The heavens are not closed over my life; I see the heavens opened over me and my house!",
+      "Jesus is not sitting this one out; He is standing at the right hand of God for me!",
       "",
-      "Jesus is not someday for me; He is this day, and this day I receive Him!",
-      "He is my Saviour, so I am rescued; He is the Christ, so I am covered; He is Lord, so I bow!",
-      "I am redeemed and adopted; I am a child and an heir of God through Christ!",
+      "I will not stare at the stones; I fix my eyes on Jesus, the author and finisher of my faith!",
+      "No accusation can condemn me, for Christ who died and rose again makes intercession for me!",
+      "I have set the LORD always before me; He is at my right hand, and I shall not be moved!",
       "",
-      "Thanks be unto God for His unspeakable gift; my praise today is bigger than anything under the tree!",
-      "Like the shepherds, I go to Him with haste, and I return glorifying and praising God!",
-      "What heaven announced over the fields, I announce over my family: unto us a Saviour is born!",
+      "I release every person who threw stones at me; Lord, lay not this sin to their charge!",
+      "Bitterness has no seat in my heart; my face shines with the glory of God!",
       "",
-      "Save this. Speak it over your house today. The gift is opened, the Saviour is received, and joy has come to stay! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. The sky is open, Jesus is standing, and I am looking up! In Jesus' mighty name, amen!"
     ],
-    ref: "Luke 2:10-11; 2 Corinthians 9:15"
+    ref: "Acts 7:55-56; Psalm 16:8"
   };
 
 
@@ -217,6 +217,7 @@
 
 
   const SERMONS = [
+    { slug: "i-see-the-heavens-opened", title: "I See the Heavens Opened", ref: "Acts 7:55-56", date: "December 26, 2026", excerpt: "It is the day after Christmas, and the church has long remembered it as the feast of Stephen, the first man to die for the Child born in Bethlehem. With stones in the air and hatred all around him, Stephen looked up and saw what no one else in that crowd could see: the heavens opened, and Jesus standing at the right hand of God. If your life feels like a hailstorm right now, this word is for you. Look up. Heaven is not closed, and Jesus is not sitting this one out." },
     { slug: "unto-you-is-born-this-day", title: "Unto You Is Born This Day", ref: "Luke 2:10-11", date: "December 25, 2026", excerpt: "It is Christmas morning, and the first announcement of the first Christmas went to a few tired shepherds on the night shift. The angel did not say unto Rome or unto the temple. He said, unto you is born this day a Saviour, which is Christ the Lord. Heaven put your name on the tag. Before the wrapping paper is cleared away, this word asks one question: have you opened the gift that was sent to you?" },
     { slug: "no-room-for-them-in-the-inn", title: "No Room for Them in the Inn", ref: "Luke 2:6-7", date: "December 24, 2026", excerpt: "It is Christmas Eve, and Luke tells the whole story of the first one in a single sentence: she laid him in a manger, because there was no room for them in the inn. The Son of God arrived to a closed door, and God did not cancel the plan. He came anyway, out back, among the animals. If you know what it is to be shut out, overlooked or squeezed to the margins, this word is for you. He was turned away so you would be let in." },
     { slug: "he-took-part-of-the-same", title: "He Took Part of the Same", ref: "Hebrews 2:14-15", date: "December 23, 2026", excerpt: "Two days before Christmas, Hebrews tells you why the manger mattered: because the children are flesh and blood, He also Himself took part of the same. God did not shout a rescue from heaven. He put on skin, walked into death and made the devil powerless from the inside, to deliver everyone who has lived all their lifetime in bondage to fear. The baby in Bethlehem came to set the frightened free." },

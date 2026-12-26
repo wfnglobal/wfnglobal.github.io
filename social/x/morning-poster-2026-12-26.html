@@ -1,0 +1,133 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN X poster - Command the Morning, December 26, 2026: "Every Mountain Made Low" (Isaiah 40:4: a straight golden highway runs through a valley into a huge rising sun; the mountain ranges on either side bow low and part like curtains, their crests crumbling into drifting gold chaff, under a plum-to-coral dawn). -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#170B22;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#170B22;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between; z-index:3;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(240,200,130,0), rgba(240,200,130,0.8), rgba(240,200,130,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#E9D7A0;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,226,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F3EBDD; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(240,190,110,0.45); background:rgba(23,11,34,0.55); display:flex; align-items:center; gap:10px;}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE7A8; box-shadow:0 0 12px 3px #FFD27A;}
+
+
+  .copy{position:absolute; left:0; right:0; top:850px; text-align:center; padding:0 64px; z-index:3;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#FFD98C;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:80px; line-height:0.96; letter-spacing:-0.035em; color:#FBF3E4; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFFBEA 0%,#FFE7A6 34%,#F8C468 66%,#E8994A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,214,140,0.4)); padding:0 14px 10px;}
+  .sub{margin:12px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(240,232,220,0.88);}
+  .sub b{color:#FFE2A0; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.13); z-index:3;}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(246,236,214,0.92); max-width:600px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#FFD98C;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#14110A; background:linear-gradient(180deg,#FFF2C8,#E9B556); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,181,86,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF3E4;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A0C2C"/><stop offset="0.16" stop-color="#3A1A4E"/><stop offset="0.3" stop-color="#7A2F62"/><stop offset="0.4" stop-color="#C9506A"/><stop offset="0.47" stop-color="#F08A62"/><stop offset="0.52" stop-color="#FFC47E"/><stop offset="0.6" stop-color="#5A2A55"/><stop offset="1" stop-color="#170B22"/></linearGradient>
+    <radialGradient id="sunglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFDF0"/><stop offset="0.14" stop-color="#FFF1C6"/><stop offset="0.36" stop-color="#FFC982" stop-opacity="0.7"/><stop offset="0.65" stop-color="#F38A66" stop-opacity="0.25"/><stop offset="1" stop-color="#F38A66" stop-opacity="0"/></radialGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6DA"/><stop offset="0.35" stop-color="#FFD58E"/><stop offset="1" stop-color="#C77A4E"/></linearGradient>
+    <linearGradient id="farL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4E2460"/><stop offset="1" stop-color="#B9577A"/></linearGradient>
+    <linearGradient id="farR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#4E2460"/><stop offset="1" stop-color="#B9577A"/></linearGradient>
+    <linearGradient id="midL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2A1238"/><stop offset="1" stop-color="#7A3560"/></linearGradient>
+    <linearGradient id="midR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#2A1238"/><stop offset="1" stop-color="#7A3560"/></linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A2148"/><stop offset="1" stop-color="#1E0E2A"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#170B22" stop-opacity="0"/><stop offset="1" stop-color="#170B22"/></linearGradient>
+    <linearGradient id="rm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.55" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="roadmask" maskUnits="userSpaceOnUse" x="0" y="640" width="1080" height="280"><rect x="0" y="640" width="1080" height="250" fill="url(#rm)"/></mask>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <g id="rays"></g>
+  <circle cx="540" cy="640" r="520" fill="url(#sunglow)"/>
+  <circle cx="540" cy="640" r="150" fill="#FFF3CF" opacity="0.8" filter="url(#glow)"/>
+  <circle cx="540" cy="640" r="104" fill="#FFFDF4"/>
+  <!-- far ranges: bowed low, parted away from the road -->
+  <path d="M0 360 C70 330 120 300 170 318 C210 332 230 300 270 330 C320 376 370 470 400 590 L420 660 L0 660Z" fill="url(#farL)"/>
+  <path d="M1080 360 C1010 330 960 300 910 318 C870 332 850 300 810 330 C760 376 710 470 680 590 L660 660 L1080 660Z" fill="url(#farR)"/>
+  <!-- ghost of the old peaks, now brought down -->
+  <path d="M120 330 L230 150 L330 360" fill="none" stroke="#FFD9A8" stroke-width="2" stroke-dasharray="3 12" stroke-linecap="round" opacity="0.35"/>
+  <path d="M960 330 L850 150 L750 360" fill="none" stroke="#FFD9A8" stroke-width="2" stroke-dasharray="3 12" stroke-linecap="round" opacity="0.35"/>
+  <!-- lit ridgelines -->
+  <path d="M270 330 C320 376 370 470 400 590 L420 660" fill="none" stroke="#FFC98E" stroke-width="3" opacity="0.8"/>
+  <path d="M810 330 C760 376 710 470 680 590 L660 660" fill="none" stroke="#FFC98E" stroke-width="3" opacity="0.8"/>
+  <g id="chaff"></g>
+  <!-- nearer hills, low and opened -->
+  <path d="M0 520 C120 500 240 540 330 590 C360 628 400 650 430 664 L0 700Z" fill="url(#midL)"/>
+  <path d="M1080 520 C960 500 840 540 750 590 C720 628 680 650 650 664 L1080 700Z" fill="url(#midR)"/>
+  <path d="M330 590 C360 628 400 650 430 664" fill="none" stroke="#FFB485" stroke-width="2.5" opacity="0.7"/>
+  <path d="M750 590 C720 628 680 650 650 664" fill="none" stroke="#FFB485" stroke-width="2.5" opacity="0.7"/>
+  <!-- the plain -->
+  <path d="M0 660 L1080 660 L1080 1350 L0 1350Z" fill="url(#field)"/>
+  <ellipse cx="540" cy="668" rx="430" ry="40" fill="#FFCF94" opacity="0.45" filter="url(#glow)"/>
+  <!-- the highway, straight into the sun -->
+  <path d="M528 660 L552 660 L800 900 L280 900Z" fill="url(#road)" mask="url(#roadmask)"/>
+  <path d="M528 660 L280 900" mask="url(#roadmask)" stroke="#FFF1CC" stroke-width="3" opacity="0.8"/>
+  <path d="M552 660 L800 900" mask="url(#roadmask)" stroke="#FFF1CC" stroke-width="3" opacity="0.8"/>
+  <g id="dashes"></g>
+  <path d="M528 660 L552 660 L640 760 L440 760Z" fill="#FFFBEA" opacity="0.55" filter="url(#soft)"/>
+  <rect y="760" width="1080" height="380" fill="url(#fade)"/><rect y="1139" width="1080" height="211" fill="#170B22"/>
+</svg>
+
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Command the Morning</div>
+</div>
+
+
+
+<div class="copy">
+  <div class="kicker">Isaiah 40:4 &middot; Mountains Made Low</div>
+  <h1>Speak to the mountain.<em>Watch it bow.</em></h1>
+  <p class="sub">Fourteen points for the road back: debts and delays told to move, the highway covered, help from the hills, good tidings over the mountains. <b>Pray it out loud.</b></p>
+</div>
+
+<div class="cta">
+  <div class="verse">&ldquo;Every valley shall be exalted, and every mountain and hill shall be made low.&rdquo;<span>Isaiah 40:4</span></div>
+  <div class="btn"><span class="l1">Pray it now &rarr;</span><span class="l2">wfnglobal.org/morning</span></div>
+</div>
+
+<script>
+  let s = 1226; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const st = document.getElementById("stars");
+  for (let i = 0; i < 90; i++) { const x = r() * 1080, y = r() * 300; if (Math.hypot(x - 540, y - 640) < 420) continue;
+    el("circle", { cx: x, cy: y, r: (r() * 1.2 + 0.3).toFixed(2), fill: "#FFF0F4", opacity: (0.12 + r() * 0.45).toFixed(2) }, st); }
+  const ra = document.getElementById("rays");
+  for (let i = 0; i < 40; i++) { const a = Math.PI + (i + 0.5) / 40 * Math.PI;
+    el("path", { d: `M540 640 L${(540 + Math.cos(a) * 1100).toFixed(0)} ${(640 + Math.sin(a) * 1100).toFixed(0)}`, stroke: "#FFE9C4", "stroke-width": (2 + r() * 6).toFixed(1), opacity: (0.05 + r() * 0.1).toFixed(2), fill: "none" }, ra); }
+  // crests beaten small: gold chaff drifting off the bowed ridges into the light
+  const ch = document.getElementById("chaff");
+  for (let i = 0; i < 140; i++) { const side = i % 2 ? 1 : -1; const t = r();
+    const bx = 540 + side * (270 - t * 150), by = 330 + t * 290;
+    const x = bx + side * (r() * 40 - 10) - side * r() * 60, y = by - r() * 120;
+    el("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (r() * 2.4 + 0.6).toFixed(2), fill: r() < 0.5 ? "#FFE3A8" : "#FFF6DE", opacity: (0.3 + r() * 0.6).toFixed(2) }, ch); }
+  const da = document.getElementById("dashes");
+  for (let k = 0; k < 9; k++) { const t0 = Math.pow(k / 9, 1.6) * 0.62, t1 = Math.pow((k + 0.45) / 9, 1.6) * 0.62;
+    const y0 = 664 + t0 * 336, y1 = 664 + t1 * 336, w0 = 1 + t0 * 9, w1 = 1 + t1 * 9;
+    el("path", { d: `M${540 - w0} ${y0} L${540 + w0} ${y0} L${540 + w1} ${y1} L${540 - w1} ${y1}Z`, fill: "#FFFFFF", opacity: (0.85 - k * 0.08).toFixed(2) }, da); }
+</script>
+</div></body></html>

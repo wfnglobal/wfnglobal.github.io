@@ -1,0 +1,67 @@
+name: Site upkeep
+
+# After each new sermon or Bible study is pushed, refresh the pieces that are
+# built from them: study pages (study/<slug>.html), the search index, the
+# sitemap, and the "Keep going" script tag on sermon pages. See
+# tools/site-upkeep.js. It never touches app/data/today.json or social/.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "app/js/app.js"
+      - "articles/**"
+      - "library/**"
+      - "videos/manifest.json"
+      - "tools/site-upkeep.js"
+      - "tools/study-template.html"
+  workflow_dispatch:
+
+concurrency:
+  group: site-upkeep
+  cancel-in-progress: false
+
+jobs:
+  upkeep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            app/js
+            articles
+            library
+            study
+            story
+            videos
+            tools
+            assets/library
+            sitemap.xml
+            search-index.json
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Rebuild study pages, search index and sitemap
+        run: node tools/site-upkeep.js
+
+      - name: Commit if anything changed
+        run: |
+          set -euo pipefail
+          git add -A study articles sitemap.xml search-index.json
+          if git diff --cached --quiet; then echo "Nothing to update."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Site upkeep: study pages, search index and sitemap"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            echo "Push failed (attempt $i), retrying..."
+            sleep $((i * 5))
+          done
+          exit 1

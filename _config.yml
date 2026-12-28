@@ -1,0 +1,19 @@
+# GitHub Pages (Jekyll) settings.
+# Keeps the published website under GitHub Pages' 1 GB limit by leaving out
+# folders the website never links to. social/ holds Instagram and X files:
+# Instagram posting reads them straight from GitHub (raw.githubusercontent.com),
+# so they don't need to be on wfnglobal.org. Films shown on the website live
+# in videos/media/ (phone-size copies), not in social/.
+exclude:
+  - social
+  - redesign
+  - tools
+  - node_modules
+  - package.json
+  - package-lock.json
+  - .github
+  - README.md
+  # Full-size story card masters (about 9 MB each). No page links to them; the
+  # story pages use the smaller copies beside them.
+  - assets/story/still-speaking/ch01/full
+  - assets/story/still-speaking/ch02/full

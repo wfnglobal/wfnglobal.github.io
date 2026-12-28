@@ -13,11 +13,21 @@ name: Generate Library audiobook
 # voiceovers. A book is ~25,000-70,000 characters. Listening costs nothing:
 # the audio is made once and served as static files.
 on:
+  # Jan 1 2027, 11:00 UTC: record the books that have no audio yet, at the
+  # start of a new month of Azure's free voice allowance (the daily films use
+  # the same allowance). Books that already have audio are skipped, so later
+  # runs of this schedule do nothing unless a book's audio folder is removed.
+  schedule:
+    - cron: "0 11 1 1 *"
   workflow_dispatch:
     inputs:
       slugs:
         description: "Book slug(s), space-separated (e.g. hold-up-his-hands made-again)"
         required: true
+      only:
+        description: "Optional: remake only these track numbers of books that already have audio (e.g. 0 for the Introduction)"
+        required: false
+        default: ""
 
 jobs:
   audiobook:
@@ -44,7 +54,8 @@ jobs:
         env:
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
-          SLUGS: ${{ github.event.inputs.slugs }}
+          SLUGS: ${{ github.event.inputs.slugs || 'ask-boldly look-back-look-forward not-consumed another-jesus but-if-not detained-in-the-village' }}
+          ONLY: ${{ github.event.inputs.only }}
         run: |
           set -euo pipefail
           for s in $SLUGS; do
@@ -58,11 +69,16 @@ jobs:
           # made. A book that already has a manifest is skipped; delete its
           # assets/library/audio/<slug>/ folder to regenerate it.
           for s in $SLUGS; do
-            if [ -f "assets/library/audio/$s/manifest.json" ]; then
-              echo "Skipping $s: audio already exists."
-              continue
+            case "$ONLY" in *[!0-9,]*) echo "Bad track list: $ONLY"; exit 1;; esac
+            if [ -n "$ONLY" ]; then
+              node tools/audiobook.js "$s" "--only=$ONLY"
+            else
+              if [ -f "assets/library/audio/$s/manifest.json" ]; then
+                echo "Skipping $s: audio already exists."
+                continue
+              fi
+              node tools/audiobook.js "$s"
             fi
-            node tools/audiobook.js "$s"
             git add "assets/library/audio/$s"
             git commit -m "$(printf 'Generate audiobook: %s\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>' "$s")"
             for i in 1 2 3 4 5; do

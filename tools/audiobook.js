@@ -236,7 +236,7 @@ function buildTracks(slug) {
   const introPieces = [
     { text: `${title}.` }, { pause: 500 },
     ...(sub ? [{ text: `${sub}.` }, { pause: 500 }] : []),
-    { text: "By Oladapo Olaleye. Word and Faith Network." }, { pause: 1200 },
+    { text: "By Ogbeni. Word and Faith Network." }, { pause: 1200 },
     { text: "Introduction." }, { pause: BREAK_TITLE },
     ...(intro ? piecesFromEvents(walk(intro.inner)) : []),
   ];
@@ -343,8 +343,12 @@ async function main() {
   const args = process.argv.slice(2);
   const dry = args.includes("--dry-run");
   const slugs = args.filter((a) => !a.startsWith("--"));
+  // --only=0,3 remakes just those tracks and keeps the rest of an existing book
+  // (e.g. --only=0 to re-record only the Introduction).
+  const onlyArg = args.find((a) => a.startsWith("--only="));
+  const only = onlyArg ? onlyArg.slice(7).split(",").filter(Boolean).map(Number) : null;
   if (!slugs.length) {
-    console.error("Usage: node tools/audiobook.js <slug> [<slug>...] [--dry-run]");
+    console.error("Usage: node tools/audiobook.js <slug> [<slug>...] [--dry-run] [--only=0,1]");
     process.exit(2);
   }
   const key = process.env.AZURE_SPEECH_KEY;
@@ -360,11 +364,17 @@ async function main() {
     const work = fs.mkdtempSync(path.join(os.tmpdir(), `wfn-ab-${slug}-`));
     if (!dry) fs.mkdirSync(outDir, { recursive: true });
     const manifest = { slug, title: book.title, voice: "Andrew", generated: new Date().toISOString(), tracks: [] };
+    let old = null;
+    if (only) {
+      try { old = JSON.parse(fs.readFileSync(path.join(outDir, "manifest.json"), "utf8")); } catch (e) { throw new Error(`--only needs an existing ${slug} manifest`); }
+      if (old.tracks.length !== book.tracks.length) throw new Error(`${slug}: the book now has ${book.tracks.length} tracks but its audio has ${old.tracks.length}; remake the whole book instead`);
+    }
     let bookText = 0, bookSsml = 0;
 
     for (let i = 0; i < book.tracks.length; i++) {
       const tr = book.tracks[i];
       const nn = String(i).padStart(2, "0");
+      if (only && !only.includes(i)) { manifest.tracks.push(old.tracks[i]); continue; }
       const chunks = chunkPieces(tr.pieces);
       const textChars = tr.pieces.reduce((a, p) => a + (p.text ? p.text.length + 1 : 0), 0);
       const ssmlChars = chunks.reduce((a, c) => a + ssmlFor(c, VOICE).length, 0);

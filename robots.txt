@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /prayer-wall/admin.html
 
 Sitemap: https://wfnglobal.org/sitemap.xml

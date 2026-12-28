@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prayer Wall — Word and Faith Network</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CWM8XH3FTC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CWM8XH3FTC');
+</script>
+<meta name="description" content="Share a prayer request with the Word and Faith Network family, and pray for others. Every request is read before it appears.">
+<link rel="canonical" href="https://wfnglobal.org/prayer-wall/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Word and Faith Network">
+<meta property="og:title" content="Prayer Wall — Word and Faith Network">
+<meta property="og:description" content="You were never meant to pray alone. Share a request, and stand with others in prayer.">
+<meta property="og:url" content="https://wfnglobal.org/prayer-wall/">
+<meta property="og:image" content="https://wfnglobal.org/app/icons/icon-512.png">
+<link rel="icon" href="/app/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/app/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --bg:#FAF8F3; --surface:#FFFFFF; --surface-2:#F2EFE7; --ink:#262420; --ink-2:#585349; --ink-3:#8C8678;
+  --gold:#A9824F; --gold-light:#D3AE75; --gold-wash:#F1E7D5; --sage:#6F8C7D; --border:rgba(38,36,32,0.12);
+  --font-display:'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-body:'Inter', -apple-system, system-ui, sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box; margin:0; min-width:0;}
+html,body{background:var(--bg);}
+body{color:var(--ink); font-family:var(--font-body); font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased;}
+a{color:inherit;}
+header{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px max(16px, env(safe-area-inset-right)) 14px max(16px, env(safe-area-inset-left)); border-bottom:1px solid var(--border);}
+.logo{font-family:var(--font-display); font-weight:600; font-size:19px; text-decoration:none;}
+.logo em{color:var(--gold); font-style:normal;}
+.back{font-size:15px; font-weight:600; color:var(--gold); text-decoration:none;}
+.hero{background:var(--gold-wash); padding:36px 16px 40px;}
+.in{max-width:640px; margin:0 auto;}
+.kicker{font-size:13px; font-weight:600; color:var(--gold); margin-bottom:8px;}
+h1{font-family:var(--font-display); font-weight:600; font-size:clamp(32px,8vw,46px); line-height:1.08; margin-bottom:12px;}
+.lede{color:var(--ink-2); font-size:17px;}
+form{background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:20px; margin-top:24px; box-shadow:0 10px 30px rgba(60,48,24,.08);}
+label{display:block; font-size:14px; font-weight:600; margin:0 0 6px;}
+input,textarea{width:100%; border:1px solid var(--border); border-radius:14px; padding:12px 14px; font:16px/1.5 var(--font-body); background:var(--bg); color:var(--ink);}
+textarea{min-height:120px; resize:vertical;}
+input{min-height:48px;}
+.row{margin-bottom:14px;}
+.hint{font-size:13px; color:var(--ink-3); margin-top:6px;}
+.hp{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden;}
+button{font:600 15px var(--font-body); cursor:pointer;}
+.send{width:100%; min-height:50px; border:0; border-radius:100px; background:var(--gold); color:#FFFDF8;}
+.send:disabled{opacity:.6;}
+:focus-visible{outline:3px solid var(--sage); outline-offset:2px;}
+.msg{margin-top:12px; font-size:15px; font-weight:600; color:var(--sage);}
+.msg.err{color:#A4472C;}
+.wall{padding:32px 16px 56px;}
+.wall h2{font-family:var(--font-display); font-weight:600; font-size:28px; margin-bottom:4px;}
+.wall .sub{color:var(--ink-2); margin-bottom:18px;}
+.req{background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:16px; margin-bottom:12px;}
+.req p{font-size:16px; line-height:1.55; margin-bottom:12px; white-space:pre-wrap; overflow-wrap:anywhere;}
+.req .foot{display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;}
+.who{font-size:13px; color:var(--ink-3);}
+.pray{min-height:44px; padding:0 16px; border-radius:100px; border:1.5px solid var(--gold); background:var(--surface); color:var(--gold);}
+.pray[aria-pressed="true"]{background:var(--gold); color:#FFFDF8;}
+.empty{background:var(--surface-2); border-radius:16px; padding:22px; color:var(--ink-2);}
+.more{display:block; margin:8px auto 0; min-height:44px; padding:0 20px; border-radius:100px; border:1px solid var(--border); background:var(--surface); color:var(--ink);}
+footer{border-top:1px solid var(--border); padding:20px 16px 32px; font-size:13px; color:var(--ink-3); text-align:center;}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="/">Word <em>&amp;</em> Faith Network</a>
+  <a class="back" href="/">&larr; Home</a>
+</header>
+
+<section class="hero">
+  <div class="in">
+    <p class="kicker">Prayer Wall</p>
+    <h1>You were never meant to pray alone</h1>
+    <p class="lede">Share what you're carrying, and the WFN family will stand with you in prayer. Then take a moment to pray for someone else.</p>
+
+    <form id="f" novalidate>
+      <div class="row">
+        <label for="req">Your prayer request</label>
+        <textarea id="req" maxlength="500" required placeholder="Please pray for…"></textarea>
+        <p class="hint"><span id="count">0</span> of 500 characters</p>
+      </div>
+      <div class="row">
+        <label for="nm">Your first name</label>
+        <input id="nm" maxlength="40" autocomplete="given-name" placeholder="Leave blank to stay anonymous">
+      </div>
+      <div class="hp" aria-hidden="true"><label for="site">Leave this empty</label><input id="site" tabindex="-1" autocomplete="off"></div>
+      <button class="send" id="send" type="submit">Send for prayer</button>
+      <p class="hint">Every request is read before it appears on the wall. Please leave out phone numbers, addresses, and other people's private details.</p>
+      <p class="msg" id="msg" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+
+<section class="wall">
+  <div class="in">
+    <h2>Stand with them</h2>
+    <p class="sub">Tap "I prayed" when you've prayed. They'll see that they're not alone.</p>
+    <div id="list"><p class="empty">Loading the wall…</p></div>
+    <button class="more" id="more" type="button" hidden>Show more requests</button>
+  </div>
+</section>
+
+<footer>&copy; 2026 Word and Faith Network &middot; <a href="/privacy.html">Privacy</a></footer>
+
+<script src="/assets/js/wfn-prayer-config.js"></script>
+<script>
+{
+  const C = window.WFN_PRAYER;
+  const H = { apikey: C.key, Authorization: 'Bearer ' + C.key, 'Content-Type': 'application/json' };
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const track = (n, p) => { try { gtag('event', n, p || {}); } catch (e) {} };
+  const LS = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+  const prayed = new Set(LS.get('wfn-prayed', []));
+
+  const req = document.getElementById('req');
+  const count = document.getElementById('count');
+  req.addEventListener('input', () => { count.textContent = req.value.length; });
+
+  function ago(iso) {
+    const s = (Date.now() - new Date(iso).getTime()) / 1000;
+    if (s < 3600) return Math.max(1, Math.round(s / 60)) + ' min ago';
+    if (s < 86400) return Math.round(s / 3600) + 'h ago';
+    const d = Math.round(s / 86400);
+    return d < 30 ? d + (d === 1 ? ' day ago' : ' days ago') : new Date(iso).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+  }
+
+  const list = document.getElementById('list');
+  const more = document.getElementById('more');
+  let offset = 0;
+  const PAGE = 20;
+  function card(r) {
+    const on = prayed.has(r.id);
+    return `<article class="req"><p>${esc(r.request)}</p><div class="foot"><span class="who">${esc(r.name || 'Anonymous')} · ${esc(ago(r.created_at))}</span>` +
+      `<button class="pray" type="button" data-id="${esc(r.id)}" data-n="${Number(r.prayed) || 0}" aria-pressed="${on}">${on ? 'You prayed' : 'I prayed'} · ${Number(r.prayed) || 0}</button></div></article>`;
+  }
+  function load() {
+    fetch(`${C.url}/rest/v1/prayer_requests?select=id,created_at,name,request,prayed&status=eq.approved&order=created_at.desc&limit=${PAGE}&offset=${offset}`, { headers: H })
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then((rows) => {
+        if (offset === 0) list.innerHTML = rows.length ? '' : '<p class="empty">The wall is just getting started. Your request could be the first one we pray over.</p>';
+        list.insertAdjacentHTML('beforeend', rows.map(card).join(''));
+        offset += rows.length;
+        more.hidden = rows.length < PAGE;
+      })
+      .catch(() => { if (offset === 0) list.innerHTML = '<p class="empty">The wall couldn\'t load just now. Please try again in a moment.</p>'; });
+  }
+  more.addEventListener('click', load);
+  list.addEventListener('click', (e) => {
+    const b = e.target.closest('.pray');
+    if (!b || prayed.has(b.dataset.id)) return;
+    prayed.add(b.dataset.id); LS.set('wfn-prayed', [...prayed].slice(-500));
+    const n = Number(b.dataset.n) + 1;
+    b.setAttribute('aria-pressed', 'true'); b.textContent = 'You prayed · ' + n;
+    track('prayer_wall_prayed');
+    fetch(`${C.url}/rest/v1/rpc/pray_for`, { method: 'POST', headers: H, body: JSON.stringify({ req: b.dataset.id }) })
+      .then((r) => r.json()).then((v) => { if (typeof v === 'number') b.textContent = 'You prayed · ' + v; }).catch(() => {});
+  });
+  load();
+
+  const f = document.getElementById('f');
+  const msg = document.getElementById('msg');
+  const send = document.getElementById('send');
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    msg.hidden = true; msg.className = 'msg';
+    const text = req.value.trim();
+    if (document.getElementById('site').value) return;
+    if (text.length < 5) { msg.textContent = 'Please write a little more so we know how to pray.'; msg.className = 'msg err'; msg.hidden = false; return; }
+    const name = document.getElementById('nm').value.trim().slice(0, 40) || 'Anonymous';
+    send.disabled = true; send.textContent = 'Sending…';
+    fetch(`${C.url}/rest/v1/prayer_requests`, { method: 'POST', headers: { ...H, Prefer: 'return=minimal' }, body: JSON.stringify({ name, request: text }) })
+      .then((r) => { if (!r.ok) throw new Error(r.status); })
+      .then(() => {
+        f.reset(); count.textContent = '0';
+        msg.textContent = "Thank you. Your request has been received. It will appear on the wall once it has been read, so others can pray with you.";
+        msg.hidden = false; track('prayer_request_sent');
+      })
+      .catch(() => { msg.textContent = "That didn't send. Please try again in a few minutes."; msg.className = 'msg err'; msg.hidden = false; })
+      .then(() => { send.disabled = false; send.textContent = 'Send for prayer'; });
+  });
+}
+</script>
+</body>
+</html>

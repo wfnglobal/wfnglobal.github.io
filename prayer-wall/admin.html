@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prayer Wall approvals — WFN</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/app/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/app/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@600&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#FAF8F3;--surface:#FFFFFF;--surface-2:#F2EFE7;--ink:#262420;--ink-2:#585349;--ink-3:#8C8678;--gold:#A9824F;--gold-wash:#F1E7D5;--sage:#5E7B6C;--red:#A4472C;--border:rgba(38,36,32,0.12);color-scheme:light}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 'Inter',-apple-system,system-ui,sans-serif;padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 48px max(16px,env(safe-area-inset-left))}
+.in{max-width:640px;margin:0 auto}
+h1{font-family:'Newsreader',Georgia,serif;font-weight:600;font-size:32px;line-height:1.1;margin:6px 0 6px}
+h2{font-family:'Newsreader',Georgia,serif;font-weight:600;font-size:22px;margin:28px 0 10px}
+.k{font-size:13px;font-weight:600;color:var(--gold)}
+.sub{color:var(--ink-2);margin-bottom:18px}
+.box{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:18px}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 6px}
+input{width:100%;min-height:48px;border:1px solid var(--border);border-radius:14px;padding:0 14px;font:16px 'Inter',sans-serif;background:var(--bg);color:var(--ink)}
+button{font:600 15px 'Inter',sans-serif;cursor:pointer;min-height:46px;border-radius:100px;padding:0 18px;border:1.5px solid var(--gold);background:var(--gold);color:#FFFDF8}
+button.o{background:var(--surface);color:var(--ink);border-color:var(--border)}
+button.x{background:var(--surface);color:var(--red);border-color:rgba(164,71,44,.35)}
+button:disabled{opacity:.55}
+:focus-visible{outline:3px solid var(--sage);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.note{font-size:14px;color:var(--ink-2);margin-top:12px}
+.note.err{color:var(--red);font-weight:600}
+.req{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;margin-bottom:12px}
+.req p{white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:10px}
+.who{font-size:13px;color:var(--ink-3)}
+.empty{background:var(--surface-2);border-radius:14px;padding:16px;color:var(--ink-2)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.count{display:inline-block;background:var(--gold-wash);color:var(--gold);font-weight:700;border-radius:100px;padding:2px 10px;font-size:14px;margin-left:6px}
+</style>
+</head>
+<body>
+<main class="in">
+  <p class="k">Word &amp; Faith Network</p>
+  <h1>Prayer Wall approvals</h1>
+  <p class="sub">Requests appear on the public wall only after you approve them here.</p>
+
+  <section class="box" id="signin" hidden>
+    <div class="bar"><b id="modeTitle">Sign in</b><button class="o" type="button" id="toggle">First time? Create your sign-in</button></div>
+    <form id="authForm">
+      <label for="em">Email</label>
+      <input id="em" type="email" autocomplete="username" required>
+      <label for="pw">Password</label>
+      <input id="pw" type="password" autocomplete="current-password" required minlength="8">
+      <div class="row"><button type="submit" id="go">Sign in</button></div>
+    </form>
+    <p class="note" id="authMsg" role="status"></p>
+  </section>
+
+  <section id="panel" hidden>
+    <div class="bar"><span class="who" id="me"></span><button class="o" type="button" id="out">Sign out</button></div>
+    <h2>Waiting for you<span class="count" id="pc">0</span></h2>
+    <div id="pending"></div>
+    <h2>On the wall now</h2>
+    <div id="live"></div>
+  </section>
+</main>
+
+<script src="/assets/js/wfn-prayer-config.js"></script>
+<script>
+{
+  const C = window.WFN_PRAYER;
+  const $ = (i) => document.getElementById(i);
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const KEY = 'wfn-prayer-admin-session';
+  let session = null;
+  try { session = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+  const save = (s) => { session = s; try { s ? localStorage.setItem(KEY, JSON.stringify(s)) : localStorage.removeItem(KEY); } catch (e) {} };
+
+  async function auth(path, body) {
+    const r = await fetch(`${C.url}/auth/v1/${path}`, { method: 'POST', headers: { apikey: C.key, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.msg || d.error_description || d.message || ('Error ' + r.status));
+    return d;
+  }
+  async function token() {
+    if (!session) return null;
+    if (session.expires_at && Date.now() / 1000 > session.expires_at - 60) {
+      try { save(await auth('token?grant_type=refresh_token', { refresh_token: session.refresh_token })); }
+      catch (e) { save(null); return null; }
+    }
+    return session.access_token;
+  }
+  async function api(path, opts = {}) {
+    const t = await token();
+    if (!t) throw new Error('signed-out');
+    const r = await fetch(`${C.url}/rest/v1/${path}`, { ...opts, headers: { apikey: C.key, Authorization: 'Bearer ' + t, 'Content-Type': 'application/json', Prefer: 'return=representation', ...(opts.headers || {}) } });
+    if (!r.ok) throw new Error('Error ' + r.status);
+    return r.status === 204 ? null : r.json();
+  }
+
+  let creating = false;
+  $('toggle').addEventListener('click', () => {
+    creating = !creating;
+    $('modeTitle').textContent = creating ? 'Create your sign-in' : 'Sign in';
+    $('go').textContent = creating ? 'Create sign-in' : 'Sign in';
+    $('toggle').textContent = creating ? 'I already have one' : 'First time? Create your sign-in';
+    $('pw').setAttribute('autocomplete', creating ? 'new-password' : 'current-password');
+    $('authMsg').textContent = creating ? 'Use the WFN admin email. Choose a password of at least 8 characters.' : '';
+  });
+  $('authForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const msg = $('authMsg'); msg.className = 'note'; $('go').disabled = true;
+    const email = $('em').value.trim(), password = $('pw').value;
+    try {
+      if (creating) {
+        await auth('signup', { email, password });
+        msg.textContent = 'Check your email for a message from Supabase and tap "Confirm your mail". If the page it opens doesn\'t load, that\'s fine: your email is confirmed. Then come back here and sign in.';
+        $('toggle').click();
+      } else {
+        save(await auth('token?grant_type=password', { email, password }));
+        $('pw').value = '';
+        show();
+      }
+    } catch (err) {
+      msg.textContent = /confirm/i.test(err.message) ? 'Please confirm your email first, using the link Supabase sent you.' : err.message;
+      msg.className = 'note err';
+    }
+    $('go').disabled = false;
+  });
+  $('out').addEventListener('click', () => { save(null); show(); });
+
+  function card(r, pending) {
+    const when = new Date(r.created_at).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+    return `<article class="req" data-id="${esc(r.id)}"><p>${esc(r.request)}</p><p class="who">${esc(r.name)} · ${esc(when)}${pending ? '' : ' · prayed ' + (Number(r.prayed) || 0)}</p><div class="row">` +
+      (pending ? `<button type="button" data-act="approved">Approve</button><button class="x" type="button" data-act="hidden">Don't show</button>` : `<button class="x" type="button" data-act="hidden">Take down</button>`) +
+      `</div></article>`;
+  }
+  async function loadLists() {
+    const [p, l] = await Promise.all([
+      api('prayer_requests?select=id,created_at,name,request,prayed,status&status=eq.pending&order=created_at.asc&limit=100'),
+      api('prayer_requests?select=id,created_at,name,request,prayed,status&status=eq.approved&order=created_at.desc&limit=50')
+    ]);
+    $('pc').textContent = p.length;
+    $('pending').innerHTML = p.length ? p.map((r) => card(r, true)).join('') : '<p class="empty">Nothing waiting. New requests will show up here.</p>';
+    $('live').innerHTML = l.length ? l.map((r) => card(r, false)).join('') : '<p class="empty">No requests on the wall yet.</p>';
+  }
+  document.addEventListener('click', async (e) => {
+    const b = e.target.closest('button[data-act]');
+    if (!b) return;
+    const id = b.closest('.req').dataset.id;
+    b.disabled = true;
+    try {
+      const rows = await api(`prayer_requests?id=eq.${encodeURIComponent(id)}`, { method: 'PATCH', body: JSON.stringify({ status: b.dataset.act, approved_at: b.dataset.act === 'approved' ? new Date().toISOString() : null }) });
+      if (!rows || !rows.length) throw new Error('This sign-in can\'t approve requests.');
+      await loadLists();
+    } catch (err) { b.disabled = false; alertBox(err.message); }
+  });
+  function alertBox(t) { const m = $('authMsg'); m.textContent = t; m.className = 'note err'; $('signin').hidden = false; }
+
+  async function show() {
+    const t = await token();
+    $('signin').hidden = !!t; $('panel').hidden = !t;
+    if (!t) return;
+    $('me').textContent = 'Signed in as ' + ((session.user && session.user.email) || '');
+    try { await loadLists(); }
+    catch (err) {
+      if (err.message === 'signed-out') return show();
+      $('pending').innerHTML = '<p class="empty">Couldn\'t load requests. Pull to refresh, or sign out and in again.</p>';
+    }
+  }
+  show();
+}
+</script>
+</body>
+</html>

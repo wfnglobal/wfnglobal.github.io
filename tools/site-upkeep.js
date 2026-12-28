@@ -143,7 +143,7 @@ write("search-index.json", JSON.stringify({ items }) + "\n");
 
 /* ---------- 3. sitemap ---------- */
 {
-  const fixed = ["/", "/app/", "/articles/", "/study/all.html", "/library/", "/videos/", "/story/", "/newsletter/", "/dreams/", "/morning/", "/whats-new.html", "/privacy.html", "/terms.html"];
+  const fixed = ["/", "/app/", "/articles/", "/study/all.html", "/library/", "/videos/", "/prayer-wall/", "/story/", "/newsletter/", "/dreams/", "/morning/", "/whats-new.html", "/privacy.html", "/terms.html"];
   const story = ex("story") ? fs.readdirSync(path.join(ROOT, "story")).filter((f) => f.endsWith(".html") && f !== "index.html").map((f) => "/story/" + f) : [];
   const storyDirs = ex("story") ? fs.readdirSync(path.join(ROOT, "story"), { withFileTypes: true }).filter((d) => d.isDirectory() && ex("story/" + d.name + "/index.html")).map((d) => "/story/" + d.name + "/") : [];
   const seen = new Set();

@@ -154,7 +154,7 @@
   var wrap = el("section", { "class": "wk", "aria-label": "Keep going" });
   wrap.innerHTML = '<h3>Keep going</h3><p class="wk-sub">Read on while the word is fresh.</p><div class="wk-cards" id="wkCards"></div>' +
     '<div class="wk-row">' + (verseText ? '<button type="button" class="wk-btn" id="wkShare">Share this verse</button>' : "") +
-    '<a class="wk-btn o" href="/app/#/prayer">Pray with us</a></div>' +
+    '<a class="wk-btn o" href="/prayer-wall/">Pray with us</a></div>' +
     '<div class="wk-mail"><b>Get the Word in your inbox</b><span class="wk-note" style="margin:0">Email from WFN when there\'s something worth sending. No spam, unsubscribe any time.</span>' +
     '<form id="wkForm"><label class="sr-only" for="wkEmail" style="position:absolute;left:-9999px">Email address</label><input class="wk-in" type="email" id="wkEmail" placeholder="you@example.com" required autocomplete="email">' +
     '<button class="wk-btn" type="submit" id="wkJoin">Join</button></form><p class="wk-note" id="wkMsg" hidden></p></div>' ;

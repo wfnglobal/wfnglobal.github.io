@@ -1,0 +1,126 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN sermon poster - Hitherto Hath the LORD Helped Us (1 Samuel 7:10-12), Dec 28, 2026 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#050B12;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#050B12;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(150,196,220,0), rgba(150,196,220,0.85), rgba(150,196,220,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#F2F7FA;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(200,222,234,0.82);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F2F7FA; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(150,196,220,0.5); background:rgba(8,20,30,0.62); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFF2D6; box-shadow:0 0 12px 3px #FFB24A;}
+  .copy{position:absolute; left:0; right:0; top:846px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#F0B060;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:84px; line-height:0.98; letter-spacing:-0.035em; color:#F7FAFC; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(95deg,#FFF0C8 0%,#FFC86A 36%,#F29A48 66%,#E8705A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,203,98,0.3)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(214,230,238,0.92); text-wrap:balance;}
+  .sub b{white-space:nowrap; color:#FFCB74; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(150,196,220,0.07); border:1px solid rgba(150,196,220,0.28); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(238,246,250,0.95); max-width:580px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F0B060;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#2A1608; background:linear-gradient(180deg,#FFF8E2,#FFCB62); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(255,203,98,0.5);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#F2F7FA;}
+</style>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#03080F"/><stop offset="0.42" stop-color="#0F2A3C"/><stop offset="0.74" stop-color="#2E5266"/><stop offset="1" stop-color="#B87A44"/></linearGradient>
+    <radialGradient id="flash" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#E8F6FF" stop-opacity="0.75"/><stop offset="0.4" stop-color="#9CCBE6" stop-opacity="0.25"/><stop offset="1" stop-color="#5A8AA8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="stoneGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE3A6" stop-opacity="0.85"/><stop offset="0.35" stop-color="#F6A850" stop-opacity="0.35"/><stop offset="1" stop-color="#E07A3A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5A4632"/><stop offset="0.45" stop-color="#C98E52"/><stop offset="0.7" stop-color="#F2C07A"/><stop offset="1" stop-color="#7A5636"/></linearGradient>
+    <linearGradient id="hills" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C3A4C"/><stop offset="1" stop-color="#0C1C28"/></linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16303A"/><stop offset="1" stop-color="#050B12"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050B12" stop-opacity="0"/><stop offset="1" stop-color="#050B12"/></linearGradient>
+    <filter id="b3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="b24" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="#050B12"/>
+  <rect width="1080" height="860" fill="url(#sky)"/>
+  <ellipse cx="300" cy="300" rx="420" ry="300" fill="url(#flash)"/>
+  <g id="clouds"></g>
+  <g id="rain"></g>
+  <!-- the thunder of the LORD -->
+  <path id="bolt" d="M330 150 L300 260 L338 262 L290 380 L326 384 L262 540" fill="none" stroke="#9FD4F2" stroke-width="16" stroke-linejoin="round" opacity="0.45" filter="url(#b8)"/>
+  <path d="M330 150 L300 260 L338 262 L290 380 L326 384 L262 540" fill="none" stroke="#F4FBFF" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M300 260 L258 318 M326 384 L372 446" fill="none" stroke="#DDF1FF" stroke-width="2.2" opacity="0.8"/>
+  <ellipse cx="262" cy="545" rx="90" ry="22" fill="#CFEFFF" opacity="0.4" filter="url(#b8)"/>
+  <!-- far hills where the Philistines flee -->
+  <path d="M0 560 C120 520 220 540 320 548 C420 556 520 520 640 530 C760 540 880 512 1080 534 L1080 640 L0 640Z" fill="url(#hills)"/>
+  <path d="M0 560 C120 520 220 540 320 548 C420 556 520 520 640 530 C760 540 880 512 1080 534" fill="none" stroke="#9CC8DE" stroke-opacity="0.35" stroke-width="2"/>
+  <g id="army"></g>
+  <!-- Mizpeh hill with tents -->
+  <path d="M600 640 C700 590 860 580 1080 600 L1080 680 L600 680Z" fill="#0E2230"/>
+  <g fill="#E8B070" opacity="0.55"><path d="M880 600 l14 -16 l14 16z"/><path d="M930 598 l12 -14 l12 14z"/><path d="M980 600 l14 -16 l14 16z"/></g>
+  <!-- near field -->
+  <path d="M0 650 C220 628 420 640 600 652 C780 664 920 640 1080 650 L1080 860 L0 860Z" fill="url(#field)"/>
+  <!-- the stone of help -->
+  <ellipse cx="640" cy="560" rx="230" ry="260" fill="url(#stoneGlow)" filter="url(#b8)"/>
+  <ellipse cx="640" cy="800" rx="200" ry="34" fill="#F6B060" opacity="0.28" filter="url(#b24)"/>
+  <path d="M584 806 L592 560 L600 492 L618 452 L644 434 L668 440 L686 470 L692 540 L706 806Z" fill="url(#stone)"/>
+  <path d="M600 492 L618 452 L644 434 L668 440 L686 470" fill="none" stroke="#FFE6B0" stroke-width="3" stroke-linejoin="round" opacity="0.85"/>
+  <path d="M644 434 L652 520 L646 640 L660 806" stroke="#FFE0A8" stroke-width="2" opacity="0.35" fill="none"/>
+  <path d="M600 540 L640 556 L690 548 M596 660 L632 650 L700 664" stroke="#5A3E24" stroke-width="2.2" opacity="0.55" fill="none"/>
+  <!-- Samuel, an old prophet, setting the stone upright -->
+  <g fill="#060C12">
+    <path d="M462 808 C458 760 470 716 492 684 C500 672 512 662 524 656 C516 648 512 632 518 618 C526 600 552 598 564 614 C572 626 572 644 562 656 C574 668 580 690 580 720 C582 750 578 780 574 808Z"/>
+    <path d="M562 664 C576 660 590 656 600 652" stroke="#060C12" stroke-width="15" stroke-linecap="round" fill="none"/>
+    <path d="M556 696 C574 698 588 696 600 692" stroke="#060C12" stroke-width="15" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M518 618 C526 600 552 598 564 614 C572 626 572 644 562 656" stroke="#FFC878" stroke-width="2.6" fill="none" opacity="0.75"/>
+  <path d="M562 657 C576 653 590 649 600 645 M556 689 C574 691 588 689 600 685" stroke="#FFC878" stroke-opacity="0.55" stroke-width="2" fill="none"/>
+  <path d="M560 646 C566 664 562 684 552 700" stroke="#D8D4C8" stroke-width="3" opacity="0.4" fill="none"/>
+  <path d="M446 810 L452 596" stroke="#060C12" stroke-width="7" stroke-linecap="round"/><path d="M452 596 C446 588 458 580 462 590" stroke="#060C12" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <g id="sparks"></g>
+  <rect x="0" y="800" width="1080" height="62" fill="url(#fade)"/><rect x="0" y="860" width="1080" height="490" fill="#050B12"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.4)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Today's Sermon</div>
+</div>
+<div class="copy">
+  <div class="kicker">1 Samuel 7:10-12 &middot; Ebenezer</div>
+  <h1>Raise your stone.<em>God helped you here.</em></h1>
+  <p class="sub">Before this year closes, count the help, not just the hurt. <b>He is not finished.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;Then Samuel took a stone&hellip; and called the name of it Ebenezer, saying, Hitherto hath the LORD helped us.&rdquo;<span>1 Samuel 7:12</span></div>
+  <div class="btn"><span class="l1">Read the sermon &rarr;</span><span class="l2">wfnglobal.org</span></div>
+</div>
+</div>
+<script>
+  let s = 2612287; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const CL = document.getElementById("clouds");
+  for (let i=0;i<18;i++){ const x=r()*1080, y=60+r()*260; el("ellipse",{cx:x,cy:y,rx:130+r()*90,ry:30+r()*22,fill:"#0B1E2C",opacity:(0.55+r()*0.35).toFixed(2),filter:"url(#b8)"},CL); el("ellipse",{cx:x-30,cy:y+14,rx:90,ry:9,fill:"#8CC0DC",opacity:0.12,filter:"url(#b3)"},CL); }
+  const RN = document.getElementById("rain");
+  for (let i=0;i<120;i++){ const x=r()*1100, y=120+r()*480, l=20+r()*30; el("path",{d:`M${x.toFixed(0)} ${y.toFixed(0)} l-${(l*0.25).toFixed(0)} ${l.toFixed(0)}`,stroke:"#A8D2EA","stroke-opacity":(0.08+r()*0.16).toFixed(2),"stroke-width":1.4},RN); }
+  const AR = document.getElementById("army");
+  for (let i=0;i<22;i++){ const x=60+i*24+r()*14, y=548+r()*10, h=14+r()*5, d=-1;
+    el("path",{d:`M${x} ${y} l2 -${h*0.65} l4 0 l2 ${h*0.65} M${x+4} ${y-h*0.65} l${d*6} -4 M${x+4} ${y-h*0.65} l6 2`,stroke:"#061018","stroke-width":2.4,fill:"none","stroke-linecap":"round"},AR);
+    el("circle",{cx:x+4,cy:y-h*0.65-4,r:2.8,fill:"#061018"},AR);
+    if (r()<0.4) el("path",{d:`M${x+8} ${y-h*0.5} l12 -10`,stroke:"#061018","stroke-width":1.6},AR); }
+  const SP = document.getElementById("sparks");
+  for (let i=0;i<46;i++){ const x=520+r()*240, y=380+r()*420; el("circle",{cx:x.toFixed(0),cy:y.toFixed(0),r:(0.8+r()*2).toFixed(1),fill:"#FFE2A8",opacity:(0.2+r()*0.5).toFixed(2)},SP); }
+</script>
+</body></html>

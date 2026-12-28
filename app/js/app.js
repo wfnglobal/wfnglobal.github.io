@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "Bless the LORD, O my soul, and forget not all his benefits:", ref: "Psalm 103:2" },
     { text: "I have set the LORD always before me: because he is at my right hand, I shall not be moved.", ref: "Psalm 16:8" },
     { text: "Thanks be unto God for his unspeakable gift.", ref: "2 Corinthians 9:15" },
     { text: "God setteth the solitary in families: he bringeth out those which are bound with chains: but the rebellious dwell in a dry land.", ref: "Psalm 68:6" },
@@ -130,20 +131,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I am full of the Holy Ghost, and I look up stedfastly into heaven!",
-      "The heavens are not closed over my life; I see the heavens opened over me and my house!",
-      "Jesus is not sitting this one out; He is standing at the right hand of God for me!",
+      "Father, I declare today that hitherto hath the LORD helped me, and He is not finished helping me now!",
+      "I raise my Ebenezer over this year; every day I made it through is a stone of Your help!",
+      "Bless the LORD, O my soul; I will not forget all His benefits!",
       "",
-      "I will not stare at the stones; I fix my eyes on Jesus, the author and finisher of my faith!",
-      "No accusation can condemn me, for Christ who died and rose again makes intercession for me!",
-      "I have set the LORD always before me; He is at my right hand, and I shall not be moved!",
+      "The LORD thunders over every enemy that came back for me; they are confused and scattered before me!",
+      "I do not fight in my own strength; my help is in the Lamb of God who was offered for me!",
+      "What used to chase me is now running from me; I pursue, I overtake, and I recover all!",
       "",
-      "I release every person who threw stones at me; Lord, lay not this sin to their charge!",
-      "Bitterness has no seat in my heart; my face shines with the glory of God!",
+      "Ichabod is not my name; the glory has not departed from my life or my house!",
+      "The field where I lost is becoming the place of my testimony!",
+      "He who began a good work in me will perform it; I walk into the new year with Ebenezer, not with fear!",
       "",
-      "Save this. Speak it over your house today. The sky is open, Jesus is standing, and I am looking up! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. Thus far the LORD has helped me, and all the way He will carry me! In Jesus' mighty name, amen!"
     ],
-    ref: "Acts 7:55-56; Psalm 16:8"
+    ref: "1 Samuel 7:10-12; Psalm 103:2"
   };
 
 
@@ -217,6 +219,7 @@
 
 
   const SERMONS = [
+    { slug: "hitherto-hath-the-lord-helped-us", title: "Hitherto Hath the LORD Helped Us", ref: "1 Samuel 7:10-12", date: "December 28, 2026", excerpt: "Twenty years after Israel lost the ark in a crushing defeat near a place called Ebenezer, the Philistines came against them again. This time Israel repented, cried out, and the LORD thundered from heaven. When the battle was over, Samuel set up a stone and named it Ebenezer, the stone of help: hitherto hath the LORD helped us. With this year almost gone, it is time to raise your stone. Count the help, not just the hurt, because the God who helped you this far is not finished helping you." },
     { slug: "i-see-the-heavens-opened", title: "I See the Heavens Opened", ref: "Acts 7:55-56", date: "December 26, 2026", excerpt: "It is the day after Christmas, and the church has long remembered it as the feast of Stephen, the first man to die for the Child born in Bethlehem. With stones in the air and hatred all around him, Stephen looked up and saw what no one else in that crowd could see: the heavens opened, and Jesus standing at the right hand of God. If your life feels like a hailstorm right now, this word is for you. Look up. Heaven is not closed, and Jesus is not sitting this one out." },
     { slug: "unto-you-is-born-this-day", title: "Unto You Is Born This Day", ref: "Luke 2:10-11", date: "December 25, 2026", excerpt: "It is Christmas morning, and the first announcement of the first Christmas went to a few tired shepherds on the night shift. The angel did not say unto Rome or unto the temple. He said, unto you is born this day a Saviour, which is Christ the Lord. Heaven put your name on the tag. Before the wrapping paper is cleared away, this word asks one question: have you opened the gift that was sent to you?" },
     { slug: "no-room-for-them-in-the-inn", title: "No Room for Them in the Inn", ref: "Luke 2:6-7", date: "December 24, 2026", excerpt: "It is Christmas Eve, and Luke tells the whole story of the first one in a single sentence: she laid him in a manger, because there was no room for them in the inn. The Son of God arrived to a closed door, and God did not cancel the plan. He came anyway, out back, among the animals. If you know what it is to be shut out, overlooked or squeezed to the margins, this word is for you. He was turned away so you would be let in." },

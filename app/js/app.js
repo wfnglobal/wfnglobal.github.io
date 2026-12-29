@@ -153,7 +153,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for finding me tonight the way the angel found ordinary shepherds on their night shift, when heaven could have gone first to Rome or to the temple and came instead to the overlooked. Tonight I hand You every hour today when I felt unnoticed or unimportant, the stubborn doubt that this far into my life heaven's biggest gift could still really have my name on it, and the noise of wrapping paper and errands and striving that nearly crowded out the one word that mattered — You are able enough to settle all three before I sleep. Let me wake tomorrow still holding what was opened tonight, sure that He was not born for the worthy but for me, and that the gift already received in my heart is Christ the Lord Himself.",
+    text: "Father, thank You for thundering over every battle that came for me today the way You thundered over the Philistines at Mizpeh, turning ground where I expected to lose into ground I am still standing on tonight. Tonight I hand You the habit of totaling up this year by its losses when I rarely pause to count what You carried me through, the worry that whatever is still unfinished will not be finished in time, and the doubt that gratitude for help already given is enough to carry me into whatever is still ahead — You are able enough to settle all three before I sleep. Let me wake tomorrow able to set up my own stone and say hitherto hath the LORD helped me, certain the hand that brought me this far has not grown tired of carrying me.",
     amen: "In Jesus' name, amen."
   };
 

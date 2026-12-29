@@ -9,7 +9,9 @@ importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 
 const CACHE_VERSION = "wfn-app-v148";
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
-const BIBLE_CACHE = `${CACHE_VERSION}-bible`;
+// The Bible and the daily files keep one cache across versions, so an app
+// update never downloads the whole Bible again.
+const BIBLE_CACHE = "wfn-bible-v1";
 
 const SHELL_ASSETS = [
   "/app/",
@@ -49,42 +51,43 @@ const SHELL_ASSETS = [
 
 const SHELL_SET = new Set(SHELL_ASSETS.filter((p) => p !== "/app/"));
 
+async function fillBible() {
+  try {
+    const bible = await caches.open(BIBLE_CACHE);
+    // Move books from an older version's Bible cache instead of downloading them again.
+    for (const k of await caches.keys()) {
+      if (k === BIBLE_CACHE || !/^wfn-app-.*-bible$/.test(k)) continue;
+      const old = await caches.open(k);
+      for (const req of await old.keys()) { if (!(await bible.match(req))) { const r = await old.match(req); if (r) await bible.put(req, r); } }
+      await caches.delete(k);
+    }
+    const idxRes = (await bible.match("/app/data/bible/index.json")) || (await fetch("/app/data/bible/index.json"));
+    const books = await idxRes.clone().json();
+    if (!(await bible.match("/app/data/bible/index.json"))) await bible.put("/app/data/bible/index.json", idxRes);
+    for (const b of books) {
+      const u = `/app/data/bible/${b.slug}.json`;
+      if (!(await bible.match(u))) { try { const r = await fetch(u); if (r.ok) await bible.put(u, r); } catch (e) { return; } }
+    }
+  } catch (e) {}
+}
+
 self.addEventListener("install", (event) => {
-  event.waitUntil(
-    (async () => {
-      const shell = await caches.open(SHELL_CACHE);
-      await shell.addAll(SHELL_ASSETS);
-
-      // Pull the whole KJV text into its own cache so the Bible works fully offline
-      // once the app has been opened one time on a connection.
-      try {
-        const bible = await caches.open(BIBLE_CACHE);
-        const idxRes = await fetch("/app/data/bible/index.json");
-        const books = await idxRes.json();
-        const urls = ["/app/data/bible/index.json", ...books.map((b) => `/app/data/bible/${b.slug}.json`)];
-        await bible.addAll(urls);
-      } catch (e) {
-        // Offline on first install, or slow network — the app still works online,
-        // and books get cached individually as they're opened (see fetch handler).
-      }
-
-      self.skipWaiting();
-    })()
-  );
+  // Only the app's own small files: the new version is ready in a moment.
+  event.waitUntil(caches.open(SHELL_CACHE).then((shell) => shell.addAll(SHELL_ASSETS)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     (async () => {
       const keys = await caches.keys();
-      await Promise.all(
-        keys
-          .filter((k) => k.startsWith("wfn-app-") && k !== SHELL_CACHE && k !== BIBLE_CACHE)
-          .map((k) => caches.delete(k))
-      );
+      await Promise.all(keys.filter((k) => k.startsWith("wfn-app-") && k !== SHELL_CACHE && !/-bible$/.test(k)).map((k) => caches.delete(k)));
       await self.clients.claim();
     })()
   );
+});
+
+self.addEventListener("message", (event) => {
+  if (event.data && event.data.type === "wfn-fill-bible") event.waitUntil(fillBible());
 });
 
 // Fetch past the browser's HTTP cache (GitHub Pages serves max-age=600), so

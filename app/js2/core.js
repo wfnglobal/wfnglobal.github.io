@@ -452,15 +452,10 @@
         delete cache["today.json"];
         if (!location.hash.replace(/^#\/?/, "") && !document.querySelector(".sheet")) route();
       });
-      // When a new version takes over, reload once so the phone shows it
-      // straight away instead of on the next launch.
-      let reloaded = false;
-      const hadController = !!navigator.serviceWorker.controller;
-      navigator.serviceWorker.addEventListener("controllerchange", () => {
-        if (reloaded || !hadController) return;
-        if (document.querySelector(".sheet, .selbar, #nowPlaying")) return; // don't interrupt someone mid-task
-        reloaded = true; location.reload();
-      });
+      // A new version takes over quietly and shows on the next open, so the
+      // app never loads twice. Once the app has settled, ask the offline copy
+      // to fetch any Bible books it is still missing.
+      setTimeout(() => { navigator.serviceWorker.ready.then((reg) => { if (reg.active) reg.active.postMessage({ type: "wfn-fill-bible" }); }).catch(() => {}); }, 8000);
     }
     refreshContent();
   }

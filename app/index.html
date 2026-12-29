@@ -38,6 +38,16 @@
 <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0c0f" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="apple-touch-startup-image" media="screen and (device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/launch-1320x2868.png">
+<link rel="apple-touch-startup-image" media="screen and (device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/launch-1206x2622.png">
+<link rel="apple-touch-startup-image" media="screen and (device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/launch-1290x2796.png">
+<link rel="apple-touch-startup-image" media="screen and (device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/launch-1179x2556.png">
+<link rel="apple-touch-startup-image" media="screen and (device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/launch-1170x2532.png">
+<link rel="apple-touch-startup-image" media="screen and (device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/launch-1284x2778.png">
+<link rel="apple-touch-startup-image" media="screen and (device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/launch-1125x2436.png">
+<link rel="apple-touch-startup-image" media="screen and (device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/launch-1242x2688.png">
+<link rel="apple-touch-startup-image" media="screen and (device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/launch-828x1792.png">
+<link rel="apple-touch-startup-image" media="screen and (device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/launch-750x1334.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="WFN">
@@ -50,8 +60,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"></noscript>
 <link rel="stylesheet" href="css/onair.css">
 <style id="airOpenCss">
-#airOpen{position:fixed;inset:0;z-index:9999;background:#0b0c0f;color:#f3efe6;display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:"Archivo","Helvetica Neue",Arial,sans-serif;-webkit-tap-highlight-color:transparent}
-#airOpen .ao-line{position:absolute;left:50%;top:50%;width:0;height:2px;margin-top:-1px;background:linear-gradient(90deg,transparent,#f3efe6 18%,#fff 50%,#f3efe6 82%,transparent);box-shadow:0 0 18px 2px rgba(255,236,214,.55);transform:translateX(-50%);animation:aoLine .55s cubic-bezier(.2,.8,.2,1) .05s forwards}
+#airOpen{position:fixed;inset:0;z-index:9999;background:#0b0c0f;color:#f3efe6;display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:"Archivo","HelveticaNeue-CondensedBold","Helvetica Neue",Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+#airOpen .ao-line{position:absolute;left:50%;top:50%;width:22vw;height:2px;margin-top:-1px;background:linear-gradient(90deg,transparent,#f3efe6 18%,#fff 50%,#f3efe6 82%,transparent);box-shadow:0 0 18px 2px rgba(255,236,214,.55);transform:translateX(-50%);animation:aoLine .55s cubic-bezier(.2,.8,.2,1) .05s forwards}
 #airOpen .ao-glow{position:absolute;left:50%;top:50%;width:140vmax;height:140vmax;margin:-70vmax 0 0 -70vmax;background:radial-gradient(closest-side,rgba(255,180,168,.16),rgba(255,75,75,.05) 45%,transparent 70%);opacity:0;animation:aoFade .9s ease .45s forwards}
 #airOpen .ao-mark{position:relative;text-align:center;opacity:0;transform:scale(1.06);animation:aoMark .8s cubic-bezier(.2,.8,.2,1) .5s forwards}
 #airOpen .ao-wfn{font-weight:800;font-size:clamp(64px,21vw,120px);line-height:.9;letter-spacing:.02em;font-stretch:76%}
@@ -71,32 +81,41 @@
 </style>
 </head>
 <body>
-<div id="airOpen" aria-hidden="true"><div class="ao-top"></div><div class="ao-bot"></div><div class="ao-glow"></div><div class="ao-line"></div><div class="ao-mark"><div class="ao-wfn">WFN</div><div class="ao-name">Word and Faith Network</div><div class="ao-air"><i class="ao-dot"></i>On air</div></div></div>
+<div id="airOpen" aria-hidden="true"></div>
 <script>
 /* The WFN opening: plays on a fresh open of the app while it loads, then the
-   screen opens like a curtain. Never longer than the load needs (at least
-   1.6 seconds so it reads, at most 4), once per visit, and a tap skips it. */
+   screen parts like a curtain. At least 2 seconds so it reads, closes as soon
+   as Today has drawn after that, never more than 4.5 seconds, once per visit,
+   and a tap skips it. Its first frame matches the phone's launch picture. */
 (function () {
-  var o = document.getElementById("airOpen"); if (!o) return;
-  var seen = false; try { seen = sessionStorage.getItem("wfn-opened") === "1"; sessionStorage.setItem("wfn-opened", "1"); } catch (e) {}
-  if (window.WFN_OPEN_TEST) seen = false;
-  if (seen || location.pathname.indexOf("/app/") !== 0 && !window.WFN_OPEN_TEST) { o.parentNode.removeChild(o); return; }
-  var t0 = Date.now(), done = false;
-  function close() {
-    if (done) return; done = true;
-    o.classList.add("out");
-    setTimeout(function () { if (o.parentNode) o.parentNode.removeChild(o); }, 700);
-  }
+  var HTML = '<div class="ao-top"></div><div class="ao-bot"></div><div class="ao-glow"></div><div class="ao-line"></div><div class="ao-mark"><div class="ao-wfn">WFN</div><div class="ao-name">Word and Faith Network</div><div class="ao-air"><i class="ao-dot"></i>On air</div></div>';
   function ready() {
     var m = document.getElementById("main");
     return !!(m && m.firstElementChild && !m.querySelector("[data-boot]"));
   }
-  (function wait() {
-    if (done) return;
-    var t = Date.now() - t0;
-    if ((t >= 1600 && ready()) || t >= 4000) close(); else setTimeout(wait, 100);
-  })();
-  o.addEventListener("click", close);
+  function play(min) {
+    var o = document.getElementById("airOpen");
+    if (!o) { o = document.createElement("div"); o.id = "airOpen"; o.setAttribute("aria-hidden", "true"); document.body.appendChild(o); }
+    o.className = ""; o.innerHTML = HTML;
+    var t0 = Date.now(), done = false;
+    function close() {
+      if (done) return; done = true;
+      o.classList.add("out");
+      setTimeout(function () { if (o.parentNode) o.parentNode.removeChild(o); }, 700);
+    }
+    (function wait() {
+      if (done) return;
+      var t = Date.now() - t0;
+      if ((t >= min && ready()) || t >= 4500) close(); else setTimeout(wait, 100);
+    })();
+    o.addEventListener("click", close);
+  }
+  window.WFNOpening = { play: function () { play(2600); } };
+  var seen = false; try { seen = sessionStorage.getItem("wfn-opened") === "1"; sessionStorage.setItem("wfn-opened", "1"); } catch (e) {}
+  if (window.WFN_OPEN_TEST) seen = false;
+  var o0 = document.getElementById("airOpen");
+  if (seen || (location.pathname.indexOf("/app/") !== 0 && !window.WFN_OPEN_TEST)) { if (o0) o0.parentNode.removeChild(o0); return; }
+  play(2000);
 })();
 </script>
 <a class="sr" href="#main">Skip to content</a>

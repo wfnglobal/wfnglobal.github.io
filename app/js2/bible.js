@@ -356,80 +356,81 @@
     }
     W.go(h);
   }
+  // One place for book, chapter and verse: tap the book name in the reader or on
+  // the Bible home. Old and New Testament tabs list the books; tap a book and its
+  // chapters open right under it, then a Verse tab picks the verse. The version
+  // sits beside the title at the top.
   async function picker(cur) {
     const idx = await W.bookIndex();
-    let bi = cur ? Math.max(0, idx.findIndex((x) => x.slug === cur.slug)) : -1;
-    let ch = cur ? cur.ch : 0;
-    let step = "book", test = bi >= 0 ? idx[bi].testament : W.read("wfn2-testament", "new"), filter = "";
-    const el = W.sheet(`<div class="sheet-head"><h2>Go to</h2><button class="btn sm soft" data-close>Done</button></div>
-      <div class="pk-steps" role="tablist" aria-label="Book, chapter and verse">
-        <button role="tab" data-step="book">Book<small id="pkB"></small></button>
-        <button role="tab" data-step="ch">Chapter<small id="pkC"></small></button>
-        <button role="tab" data-step="verse">Verse<small id="pkV"></small></button>
-      </div>
+    const curB = cur ? idx.find((x) => x.slug === cur.slug) : null;
+    let open = curB ? curB.slug : null, ch = curB ? cur.ch : 0, pane = "ch";
+    let test = curB ? curB.testament : W.read("wfn2-testament", "new"), filter = "";
+    const verShort = () => (VERSIONS.find((v) => v.code === W.read("wfn2-version", "kjv")) || VERSIONS[0]).short;
+    const el = W.sheet(`<div class="sheet-head pk2-head"><h2>Bible</h2><button class="ver-pill" id="pkVer" type="button" aria-haspopup="dialog" aria-label="Bible version">${esc(verShort())}${icon("down", "xs")}</button><button class="btn sm soft" data-close>Done</button></div>
       <form class="search-field pk-jump" id="pkJump" role="search"><span aria-hidden="true">${icon("search", "sm")}</span><input id="pkQ" type="text" placeholder="Type a book or John 3:16" aria-label="Type a book or a reference" autocomplete="off" autocapitalize="words" enterkeyhint="go"></form>
       <div class="pk-recent" id="pkRec"></div>
-      <div id="pkBody" class="pk-body"></div>`);
-    el.classList.add("pk-sheet");
+      <div class="seg pk-seg" role="tablist" aria-label="Testament" id="pkSeg"><button role="tab" data-t="old">Old Testament</button><button role="tab" data-t="new">New Testament</button></div>
+      <div class="card book-nav pk2-list" id="pkBody"></div>`);
+    el.classList.add("pk-sheet", "pk2");
     const body = W.$("#pkBody", el);
-    const recents = W.read("wfn2-recent-ch", []).filter((r) => idx.some((b) => b.slug === r[0]));
-    const nameOf = (slug) => (idx.find((b) => b.slug === slug) || {}).name || slug;
+    const recents = W.read("wfn2-recent-ch", []).filter((r) => idx.some((x) => x.slug === r[0]));
+    const nameOf = (slug) => (idx.find((x) => x.slug === slug) || {}).name || slug;
     W.$("#pkRec", el).innerHTML = recents.map((r) => `<button type="button" data-rec="${esc(r[0])}" data-rc="${r[1]}">${esc(nameOf(r[0]))} ${r[1]}</button>`).join("");
     W.$("#pkRec", el).hidden = !recents.length;
+    const inner = (bk) => {
+      const tabs = `<div class="pk2-tabs" role="tablist" aria-label="${esc(bk.name)}"><button role="tab" data-pane="ch" aria-selected="${pane === "ch"}">Chapter<small>${ch || "–"}</small></button><button role="tab" data-pane="v" aria-selected="${pane === "v"}" ${ch ? "" : "disabled"}>Verse<small>${ch ? "Pick one" : "–"}</small></button></div>`;
+      if (pane === "ch") return tabs + `<div class="pk-grid pk2-grid">${Array.from({ length: bk.chapters }, (_, i) => `<button type="button" data-c="${i + 1}" class="${ch === i + 1 ? "cur" : ""}" aria-label="Chapter ${i + 1}">${i + 1}</button>`).join("")}</div>`;
+      return tabs + `<a class="btn block pk2-read" href="#/bible/${esc(bk.slug)}/${ch}" data-all>Read ${esc(bk.name)} ${ch}</a><div class="pk-grid pk2-grid" id="pkVerses"><span class="small muted">Loading verses…</span></div>`;
+    };
     async function draw() {
-      const b = idx[bi];
-      W.$("#pkB", el).textContent = b ? b.name : "Pick one";
-      W.$("#pkC", el).textContent = ch || "–";
-      W.$("#pkV", el).textContent = step === "verse" ? "Pick one" : "All";
-      W.$$(".pk-steps [data-step]", el).forEach((x) => { x.setAttribute("aria-selected", String(x.dataset.step === step)); x.disabled = (x.dataset.step === "ch" && !b) || (x.dataset.step === "verse" && !ch); });
-      if (step === "book") {
-        const f = normName(filter), fa = ALIAS[f] || f;
-        let list = idx.map((x, i) => [x, i]).filter(([x]) => f ? normName(x.name).includes(fa) : x.testament === test);
-        if (f) list.sort((p, q) => normName(q[0].name).startsWith(fa) - normName(p[0].name).startsWith(fa));
-        body.innerHTML = (f ? "" : `<div class="seg pk-seg" role="tablist" aria-label="Testament"><button role="tab" data-t="old" aria-selected="${test === "old"}">Old Testament</button><button role="tab" data-t="new" aria-selected="${test === "new"}">New Testament</button></div>`) +
-          (list.length ? `<div class="pk-books">${list.map(([x, i]) => `<button type="button" data-bi="${i}" class="${i === bi ? "cur" : ""}"><span class="pk-n">${esc(x.name)}</span><span class="pk-c">${x.chapters} ${x.chapters === 1 ? "chapter" : "chapters"}</span>${icon("chev", "xs")}</button>`).join("")}</div>`
-            : `<p class="small muted">No book matches “${esc(filter)}”. Try a name like Psalms or John 3:16.</p>`);
-      } else if (step === "ch") {
-        body.innerHTML = `<div class="pk-title"><h3>${esc(b.name)}</h3><button type="button" data-step="book">Change book</button></div>
-          <div class="pk-grid">${Array.from({ length: b.chapters }, (_, i) => `<button type="button" data-c="${i + 1}" class="${cur && b.slug === cur.slug && i + 1 === cur.ch ? "cur" : ""}" aria-label="Chapter ${i + 1}">${i + 1}</button>`).join("")}</div>`;
-      } else {
-        body.innerHTML = `<div class="pk-title"><h3>${esc(b.name)} ${ch}</h3><button type="button" data-all>Read from verse 1</button></div><div class="pk-grid"><span class="small muted">Loading verses…</span></div>`;
+      W.$$("#pkSeg [data-t]", el).forEach((x) => x.setAttribute("aria-selected", String(x.dataset.t === test)));
+      W.$("#pkSeg", el).hidden = !!filter;
+      const f = normName(filter), fa = ALIAS[f] || f;
+      let list = idx.filter((x) => (f ? normName(x.name).includes(fa) : x.testament === test));
+      if (f) list.sort((p, q) => normName(q.name).startsWith(fa) - normName(p.name).startsWith(fa));
+      if (!list.length) { body.innerHTML = `<p class="small muted" style="padding:16px">No book matches “${esc(filter)}”. Try a name like Psalms or John 3:16.</p>`; return; }
+      body.innerHTML = list.map((bk) => {
+        const isOpen = bk.slug === open;
+        return `<div class="bn-book ${isOpen ? "open" : ""}"><button class="bn-row" type="button" data-book="${esc(bk.slug)}" aria-expanded="${isOpen}"><span class="bn-name">${esc(bk.name)}</span><span class="bn-count">${bk.chapters}</span><span class="bn-chev">${icon("down", "xs")}</span></button>${isOpen ? `<div class="pk2-open">${inner(bk)}</div>` : ""}</div>`;
+      }).join("");
+      if (open && pane === "v" && ch) {
+        const g = W.$("#pkVerses", el);
         try {
-          const d = await W.book(b.slug);
+          const d = await W.book(open);
           const n = (d.chapters[ch - 1] || []).length;
-          W.$(".pk-grid", body).innerHTML = Array.from({ length: n }, (_, i) => `<button type="button" data-v="${i + 1}" aria-label="Verse ${i + 1}">${i + 1}</button>`).join("");
-        } catch (e) { W.$(".pk-grid", body).innerHTML = `<span class="small muted">Couldn’t load the verses. Check your connection, or tap Read from verse 1.</span>`; }
+          if (g) g.innerHTML = Array.from({ length: n }, (_, i) => `<button type="button" data-v="${i + 1}" aria-label="Verse ${i + 1}">${i + 1}</button>`).join("");
+        } catch (e) { if (g) g.innerHTML = `<span class="small muted">Couldn’t load the verses. Check your connection, or tap Read.</span>`; }
       }
     }
-    const setStep = (s) => { step = s; draw(); body.scrollTop = 0; el.scrollTop = 0; };
+    const reveal = () => { const r = W.$(".bn-book.open", el); if (r) r.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
     el.addEventListener("click", (e) => {
-      const t = e.target.closest("button"); if (!t || !el.contains(t)) return;
-      const b = idx[bi];
-      if (t.dataset.step && !t.disabled) setStep(t.dataset.step);
-      else if (t.dataset.t) { test = t.dataset.t; W.write("wfn2-testament", test); draw(); }
-      else if (t.dataset.bi) { bi = +t.dataset.bi; ch = 0; filter = ""; W.$("#pkQ", el).value = ""; if (idx[bi].chapters === 1) { ch = 1; setStep("verse"); } else setStep("ch"); }
-      else if (t.dataset.c) { ch = +t.dataset.c; setStep("verse"); }
-      else if (t.dataset.v) { W.closeSheet(); goVerse(b.slug, ch, +t.dataset.v); }
-      else if ("all" in t.dataset) { W.closeSheet(); goVerse(b.slug, ch, 0); }
+      const t = e.target.closest("button, a"); if (!t || !el.contains(t)) return;
+      if (t.id === "pkVer") {
+        versionSheet(W.read("wfn2-version", "kjv"), (code) => { W.write("wfn2-version", code); W.route(); setTimeout(() => picker(open ? { slug: open, ch: ch || 1 } : cur), 60); });
+      } else if (t.dataset.t) { test = t.dataset.t; W.write("wfn2-testament", test); open = null; ch = 0; pane = "ch"; draw(); }
+      else if (t.dataset.book) { const was = open === t.dataset.book; open = was ? null : t.dataset.book; ch = 0; pane = "ch"; filter = ""; W.$("#pkQ", el).value = "";
+        const bk = idx.find((x) => x.slug === open); if (bk && bk.chapters === 1) { ch = 1; pane = "v"; } draw().then(reveal); }
+      else if (t.dataset.pane && !t.disabled) { pane = t.dataset.pane; draw(); }
+      else if (t.dataset.c) { ch = +t.dataset.c; pane = "v"; draw().then(reveal); }
+      else if (t.dataset.v) { W.closeSheet(); goVerse(open, ch, +t.dataset.v); }
+      else if ("all" in t.dataset) { e.preventDefault(); W.closeSheet(); goVerse(open, ch, 0); }
       else if (t.dataset.rec) { W.closeSheet(); goVerse(t.dataset.rec, +t.dataset.rc, 0); }
     });
     W.$("#pkQ", el).addEventListener("input", (e) => {
       const q = e.target.value;
       if (/[a-z]/i.test(q) && /\d\s*$/.test(q) && /\s/.test(q.trim())) return; // a reference in progress: wait for Go
-      filter = q; step = "book"; draw();
+      filter = q; draw();
     });
     W.$("#pkJump", el).addEventListener("submit", (e) => {
       e.preventDefault();
       const q = W.$("#pkQ", el);
       const r = parseRef(idx, q.value);
       if (!r) { q.value = ""; q.placeholder = "Try John 3:16 or Psalm 23"; filter = ""; draw(); return; }
-      bi = r.b; filter = "";
-      if (!r.c) { ch = 0; q.value = ""; setStep("ch"); return; }
+      if (!r.c) { open = idx[r.b].slug; test = idx[r.b].testament; ch = 0; pane = "ch"; filter = ""; q.value = ""; draw().then(reveal); return; }
       W.closeSheet(); goVerse(idx[r.b].slug, r.c, r.v);
     });
     await draw();
-    const c0 = W.$(".pk-books .cur", el); if (c0) c0.scrollIntoView({ block: "center" });
-    // Don't pop the keyboard over the list on a phone.
+    const o = W.$(".bn-book.open", el); if (o) o.scrollIntoView({ block: "start" });
     setTimeout(() => { if (document.activeElement && document.activeElement.id === "pkQ") document.activeElement.blur(); }, 80);
   }
   W.biblePicker = picker;

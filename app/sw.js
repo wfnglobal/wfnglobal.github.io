@@ -7,7 +7,7 @@
 // OneSignal.init() points serviceWorkerPath at this file for the same reason.
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 
-const CACHE_VERSION = "wfn-app-v147";
+const CACHE_VERSION = "wfn-app-v148";
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const BIBLE_CACHE = `${CACHE_VERSION}-bible`;
 
@@ -46,6 +46,8 @@ const SHELL_ASSETS = [
   "/app/icons/icon-192.png",
   "/app/icons/icon-512.png",
 ];
+
+const SHELL_SET = new Set(SHELL_ASSETS.filter((p) => p !== "/app/"));
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -144,6 +146,24 @@ self.addEventListener("fetch", (event) => {
         } catch (e) {
           return cached || Response.error();
         }
+      })()
+    );
+    return;
+  }
+
+  // The app's own files (the list above) and opening the app: straight from
+  // the phone, so it opens at once, while a fresh copy is fetched in the
+  // background for next time. A new version still arrives the usual way
+  // (a new sw.js installs, takes over and the app reloads once).
+  const key = url.pathname === "/app/index.html" ? "/app/" : url.pathname;
+  if (key === "/app/" || SHELL_SET.has(key)) {
+    event.respondWith(
+      (async () => {
+        const cache = await caches.open(SHELL_CACHE);
+        const cached = await cache.match(key);
+        const net = freshFetch(req).then((r) => { if (r.ok) cache.put(key, r.clone()); return r; });
+        if (cached) { event.waitUntil(net.catch(() => {})); return cached; }
+        try { return await net; } catch (e) { return Response.error(); }
       })()
     );
     return;

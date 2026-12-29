@@ -41,7 +41,7 @@
   function shareHidden() { try { return localStorage.getItem("wfn-app-share-dismissed") === "1"; } catch (e) { return false; } }
 
   W.view("", async function (main) {
-    main.innerHTML = '<div class="page" style="min-height:60vh;display:flex;align-items:center;justify-content:center"><p class="muted" style="font-size:15px">Opening today\u2019s Word\u2026</p></div>';
+    main.innerHTML = '<div class="page" data-boot style="min-height:60vh;display:flex;align-items:center;justify-content:center"><p class="muted" style="font-size:15px">Opening today\u2019s Word\u2026</p></div>';
     const t = await W.today();
     const p = W.profile();
     const name = p.name ? ", " + esc(p.name.split(" ")[0]) : "";

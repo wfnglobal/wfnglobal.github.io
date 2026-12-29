@@ -44,13 +44,61 @@
 <link rel="icon" href="icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Spectral:wght@400;500;600&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Spectral:wght@400;500;600&family=Atkinson+Hyperlegible:wght@400;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Spectral:wght@400;500;600&family=Atkinson+Hyperlegible:wght@400;700&display=swap"></noscript>
 <link rel="stylesheet" href="css/app2.css">
 <link rel="stylesheet" href="css/wordclimb.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"></noscript>
 <link rel="stylesheet" href="css/onair.css">
+<style id="airOpenCss">
+#airOpen{position:fixed;inset:0;z-index:9999;background:#0b0c0f;color:#f3efe6;display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:"Archivo","Helvetica Neue",Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+#airOpen .ao-line{position:absolute;left:50%;top:50%;width:0;height:2px;margin-top:-1px;background:linear-gradient(90deg,transparent,#f3efe6 18%,#fff 50%,#f3efe6 82%,transparent);box-shadow:0 0 18px 2px rgba(255,236,214,.55);transform:translateX(-50%);animation:aoLine .55s cubic-bezier(.2,.8,.2,1) .05s forwards}
+#airOpen .ao-glow{position:absolute;left:50%;top:50%;width:140vmax;height:140vmax;margin:-70vmax 0 0 -70vmax;background:radial-gradient(closest-side,rgba(255,180,168,.16),rgba(255,75,75,.05) 45%,transparent 70%);opacity:0;animation:aoFade .9s ease .45s forwards}
+#airOpen .ao-mark{position:relative;text-align:center;opacity:0;transform:scale(1.06);animation:aoMark .8s cubic-bezier(.2,.8,.2,1) .5s forwards}
+#airOpen .ao-wfn{font-weight:800;font-size:clamp(64px,21vw,120px);line-height:.9;letter-spacing:.02em;font-stretch:76%}
+#airOpen .ao-name{margin-top:12px;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:#c9c3b7}
+#airOpen .ao-air{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:7px 14px;border-radius:999px;background:rgba(243,239,230,.08);font-size:13px;font-weight:600;letter-spacing:.04em;opacity:0;animation:aoFade .5s ease 1s forwards}
+#airOpen .ao-dot{width:8px;height:8px;border-radius:50%;background:#ff4b4b;box-shadow:0 0 0 0 rgba(255,75,75,.7);animation:aoPulse 1.6s infinite 1s}
+#airOpen .ao-top,#airOpen .ao-bot{position:absolute;left:0;right:0;height:50%;background:#0b0c0f;transition:transform .6s cubic-bezier(.7,0,.2,1)}
+#airOpen .ao-top{top:0}#airOpen .ao-bot{bottom:0}
+#airOpen.out{background:transparent;pointer-events:none}
+#airOpen.out .ao-top{transform:translateY(-100%)}#airOpen.out .ao-bot{transform:translateY(100%)}
+#airOpen.out .ao-mark,#airOpen.out .ao-line,#airOpen.out .ao-glow{opacity:0!important;transition:opacity .25s ease;animation:none}
+@keyframes aoLine{to{width:78vw}}
+@keyframes aoFade{to{opacity:1}}
+@keyframes aoMark{to{opacity:1;transform:none}}
+@keyframes aoPulse{0%{box-shadow:0 0 0 0 rgba(255,75,75,.7)}70%{box-shadow:0 0 0 8px rgba(255,75,75,0)}100%{box-shadow:0 0 0 0 rgba(255,75,75,0)}}
+@media (prefers-reduced-motion:reduce){#airOpen *{animation-duration:.01s!important;animation-delay:0s!important}#airOpen .ao-top,#airOpen .ao-bot{transition:none}#airOpen.out{opacity:0;transition:opacity .3s}}
+</style>
 </head>
 <body>
+<div id="airOpen" aria-hidden="true"><div class="ao-top"></div><div class="ao-bot"></div><div class="ao-glow"></div><div class="ao-line"></div><div class="ao-mark"><div class="ao-wfn">WFN</div><div class="ao-name">Word and Faith Network</div><div class="ao-air"><i class="ao-dot"></i>On air</div></div></div>
+<script>
+/* The WFN opening: plays on a fresh open of the app while it loads, then the
+   screen opens like a curtain. Never longer than the load needs (at least
+   1.6 seconds so it reads, at most 4), once per visit, and a tap skips it. */
+(function () {
+  var o = document.getElementById("airOpen"); if (!o) return;
+  var seen = false; try { seen = sessionStorage.getItem("wfn-opened") === "1"; sessionStorage.setItem("wfn-opened", "1"); } catch (e) {}
+  if (window.WFN_OPEN_TEST) seen = false;
+  if (seen || location.pathname.indexOf("/app/") !== 0 && !window.WFN_OPEN_TEST) { o.parentNode.removeChild(o); return; }
+  var t0 = Date.now(), done = false;
+  function close() {
+    if (done) return; done = true;
+    o.classList.add("out");
+    setTimeout(function () { if (o.parentNode) o.parentNode.removeChild(o); }, 700);
+  }
+  function ready() {
+    var m = document.getElementById("main");
+    return !!(m && m.firstElementChild && !m.querySelector("[data-boot]"));
+  }
+  (function wait() {
+    if (done) return;
+    var t = Date.now() - t0;
+    if ((t >= 1600 && ready()) || t >= 4000) close(); else setTimeout(wait, 100);
+  })();
+  o.addEventListener("click", close);
+})();
+</script>
 <a class="sr" href="#main">Skip to content</a>
 <div id="app"><main id="main" tabindex="-1"></main></div>
 <nav class="nav" id="nav" aria-label="Main"></nav>

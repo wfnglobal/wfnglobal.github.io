@@ -7,7 +7,7 @@
 // OneSignal.init() points serviceWorkerPath at this file for the same reason.
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 
-const CACHE_VERSION = "wfn-app-v144";
+const CACHE_VERSION = "wfn-app-v145-onair";
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const BIBLE_CACHE = `${CACHE_VERSION}-bible`;
 
@@ -18,6 +18,7 @@ const SHELL_ASSETS = [
   "/app/manifest.webmanifest",
   "/app/css/app2.css",
   "/app/css/wordclimb.css",
+  "/app/css/onair.css",
   "/app/js2/core.js",
   "/app/js2/today.js",
   "/app/js2/bible.js",
@@ -34,6 +35,7 @@ const SHELL_ASSETS = [
   "/app/js2/climb-refs.js",
   "/app/js2/climb.js",
   "/app/js2/voice.js",
+  "/app/js2/onair.js",
   "/app/js/bible.js",
   "/app/js2/content.js",
   "/app/vendor/qrcode.js",

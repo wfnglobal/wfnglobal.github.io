@@ -163,4 +163,27 @@ for (const f of fs.readdirSync(path.join(ROOT, "articles")).filter((f) => f.ends
   write("articles/" + f, /<\/body>/i.test(s) ? s.replace(/<\/body>/i, TAG + "\n</body>") : s.replace(/\s*$/, "\n" + TAG + "\n"));
 }
 
+/* ---------- 5. On Air look and no links to the locked X account ---------- */
+// New sermon pages are written nightly from an older template, so every run
+// adds the shared On Air stylesheet and swaps any X link for the WhatsApp group.
+{
+  const WA = "https://chat.whatsapp.com/J0JkLpylQiVKTHKcJkaKEs";
+  const LINK = '<link rel="stylesheet" href="/assets/css/onair-pages.css">';
+  const fixX = (s) => s.replace(/<a\b([^>]*?)href="https:\/\/(?:x|twitter)\.com\/wfnglobal[^"]*"([^>]*)>([\s\S]*?)<\/a>/g, (m, a, b, inner) => {
+    const cls = (a + b).match(/class="[^"]*"/); const c = cls ? " " + cls[0] : "";
+    const txt = inner.replace(/<svg[\s\S]*?<\/svg>/g, "").replace(/<[^>]+>/g, "").trim();
+    if (/^@wfnglobal$/.test(txt)) return '<a href="/app/">The WFN app</a>';
+    if (/Follow @wfnglobal|Join|Get Notified/i.test(txt)) return `<a${c} href="${WA}" target="_blank" rel="noopener">Pray with us on WhatsApp &rarr;</a>`;
+    return `<a${c} href="${WA}" target="_blank" rel="noopener">WhatsApp</a>`;
+  }).replace(/every day, on X\./g, "every day, with the WFN family.");
+  for (const dir of ["articles", "study", "library"]) {
+    for (const f of fs.readdirSync(path.join(ROOT, dir)).filter((x) => x.endsWith(".html"))) {
+      const s = rd(dir + "/" + f); if (!s || isStub(s)) continue;
+      let t = fixX(s);
+      if (!t.includes("/assets/css/onair-pages.css") && /<\/head>/i.test(t)) t = t.replace(/<\/head>/i, LINK + "\n</head>");
+      if (t !== s) write(dir + "/" + f, t);
+    }
+  }
+}
+
 console.log(`site-upkeep: ${studies.length} studies, ${items.length} index items, ${changed} file(s) changed`);

@@ -1,0 +1,64 @@
+/* WFN On Air: the broadcast look for the app. Loaded after app2.css; it only
+   changes design tokens, type and a few surfaces, so every screen and feature
+   keeps working. Light theme = "On Air day", dark theme = "On Air night". */
+:root{
+  --bg:#f7f6f2; --card:#ffffff; --sunk:#ecebe6; --band:#e7e5df;
+  --ink:#141518; --ink-2:#4b4c50; --ink-3:#6f7074;
+  --line:rgba(20,21,24,.09); --hair:rgba(20,21,24,.06); --track:#d6d4ce;
+  --spruce:#c0332e; --spruce-ink:#9d2824; --spruce-soft:#f7e2df;
+  --amber:#a3302c; --amber-soft:#f6e3df; --slate:#3d5a80; --slate-soft:#e3e8f0;
+  --hero:radial-gradient(120% 90% at 100% 0%,#2a1f2a 0%,#14161b 55%,#0b0c0f 100%);
+  --hero-ink:#f3efe6; --hero-2:#c9c3b7; --hero-accent:#ffb4a8;
+  --nav:rgba(255,255,255,.9); --grain-op:0;
+  --sans:"Archivo",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --air-night:#0b0c0f; --air-ivory:#f3efe6; --air-red:#ff4b4b;
+}
+:root[data-theme="dark"]{
+  --bg:#0b0c0f; --card:#14161b; --sunk:#1c1f26; --band:#181a20;
+  --ink:#f3efe6; --ink-2:#c3bdb1; --ink-3:#8e897f;
+  --line:rgba(243,239,230,.09); --hair:rgba(243,239,230,.06); --track:#30343d;
+  --spruce:#ff8a7d; --spruce-ink:#ffb4a8; --spruce-soft:#2a1615;
+  --amber:#ffb4a8; --amber-soft:#2a1a17; --slate:#a9bde0; --slate-soft:#1b2232;
+  --hero:radial-gradient(120% 90% at 100% 0%,#2a2340 0%,#14161b 55%,#0b0c0f 100%);
+  --nav:rgba(20,22,27,.88); --shadow:0 1px 2px rgba(0,0,0,.3),0 14px 34px -18px rgba(0,0,0,.6);
+}
+h1,h2,.page-head h1{font-family:var(--sans);font-weight:800;font-stretch:78%;letter-spacing:-.005em}
+.eyebrow{letter-spacing:0;text-transform:none;font-weight:600}
+.hero .verse{font-family:var(--serif)}
+.page-head h1{font-size:38px;line-height:1}
+.nav a[aria-current="page"]{color:var(--ink)}
+.nav a[aria-current="page"] .pill{background:var(--sunk)}
+/* On Air strip on Today */
+.air{margin:0 0 18px;border-radius:24px;overflow:hidden;background:var(--air-night);color:var(--air-ivory);box-shadow:0 24px 50px -30px rgba(0,0,0,.7)}
+.air-hero{position:relative;height:230px;background:#000 center 25%/cover;display:flex;align-items:flex-end}
+.air-hero::before{content:"";position:absolute;inset:0;background:inherit;background-size:cover;animation:airkb 22s ease-in-out infinite alternate}
+.air-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,12,15,.35),transparent 35%,rgba(11,12,15,.95))}
+@keyframes airkb{from{transform:scale(1)}to{transform:scale(1.12)}}
+.air-cap{position:relative;z-index:1;padding:16px 18px;width:100%}
+.air-lab{display:inline-flex;align-items:center;gap:7px;font:600 12.5px/1 var(--sans);color:#ffb4a8}
+.air-dot{width:8px;height:8px;border-radius:50%;background:var(--air-red);animation:airp 1.8s infinite}
+@keyframes airp{0%{box-shadow:0 0 0 0 rgba(255,75,75,.7)}70%{box-shadow:0 0 0 8px rgba(255,75,75,0)}100%{box-shadow:0 0 0 0 rgba(255,75,75,0)}}
+.air-t{font:800 28px/1 var(--sans);font-stretch:78%;margin:8px 0 4px;color:#fff}
+.air-m{font-size:13.5px;color:#cfc9bd}
+.air-go{display:inline-flex;align-items:center;gap:8px;margin-top:12px;min-height:44px;padding:0 18px;border-radius:13px;background:var(--air-ivory);color:var(--air-night);font-weight:600;font-size:15px;text-decoration:none;border:0}
+.air-next{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;border-top:1px solid #23262e;font-size:13.5px;color:#a7a296}
+.air-next b{font:800 22px/1 var(--sans);font-stretch:78%;color:var(--air-ivory);font-variant-numeric:tabular-nums}
+.air-row{display:flex;gap:10px;overflow-x:auto;padding:0 18px 16px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.air-row::-webkit-scrollbar{display:none}
+.air-slot{flex:none;width:136px;scroll-snap-align:start;background:#1a1c22;border-radius:14px;padding:11px;font-size:12.5px;color:#a7a296;text-align:left;border:0;min-height:84px;display:flex;flex-direction:column;cursor:pointer}
+.air-slot b{color:var(--air-ivory);font-size:15px;margin:4px 0 2px}
+.air-slot.now{background:#2a1515;box-shadow:inset 0 0 0 1px #6e2b2b}
+.air-slot.sel{box-shadow:inset 0 0 0 2px var(--air-ivory)}
+.air-films{display:flex;gap:10px;overflow-x:auto;padding:4px 0 2px;scrollbar-width:none}
+.air-films::-webkit-scrollbar{display:none}
+.air-film{flex:none;width:118px;border:0;padding:0;background:none;text-align:left;cursor:pointer;color:var(--ink)}
+.air-film i{display:block;aspect-ratio:9/16;border-radius:12px;background:#222 center/cover}
+.air-film span{display:block;font-size:13px;font-weight:600;margin-top:6px;line-height:1.2}
+.air-th{position:fixed;inset:0;z-index:200;background:#000;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}
+.air-th::-webkit-scrollbar{display:none}
+.air-reel{position:relative;height:100svh;scroll-snap-align:start;scroll-snap-stop:always}
+.air-reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.air-reel div{position:absolute;left:0;right:0;bottom:0;padding:80px 20px calc(30px + var(--safe-b));background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;font:800 26px/1 var(--sans);font-stretch:80%;pointer-events:none}
+.air-x{position:fixed;z-index:201;top:calc(12px + var(--safe-t));min-height:44px;min-width:44px;padding:0 14px;border-radius:22px;border:0;background:rgba(0,0,0,.5);color:#fff;font:600 14px var(--sans)}
+@media (prefers-reduced-motion:reduce){.air-hero::before,.air-dot{animation:none}}

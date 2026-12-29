@@ -135,6 +135,23 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
   .closing-card{page-break-before:always;}
   body{font-size:12.5px;}
 }
+.story-block{margin:30px 0; padding:22px 22px 4px; background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--gold-light); border-radius:12px;}
+.story-block p{font-size:16px!important; line-height:1.8!important; margin-bottom:16px!important;}
+.story-block .story-label{font-size:11px!important; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold)!important; margin-bottom:10px!important;}
+.selah-block{margin:34px 0 26px; padding:22px 22px 8px; background:var(--surface-2); border-radius:12px;}
+.selah-block .selah-label{font-size:11px!important; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold)!important; margin-bottom:12px!important;}
+.selah-block ul{margin:0 0 16px; padding-left:20px; color:var(--ink-2);}
+.selah-block li{font-size:15.5px; line-height:1.7; margin-bottom:8px;}
+.selah-block .pass-it-on{font-size:15.5px!important; line-height:1.7!important; margin-bottom:16px!important;}
+.selah-block .pass-it-on strong{color:var(--ink);}
+.chapter-prayer{font-family:var(--font-display); font-style:italic; font-size:1.05rem!important; color:var(--ink)!important; border-top:1px solid var(--border); padding-top:20px; line-height:1.7!important;}
+.leaders-card{max-width:680px; margin:16px auto 40px; padding:30px 28px; background:var(--surface); border:1px solid var(--border); border-radius:14px;}
+.leaders-card h3{font-size:1.35rem; margin-bottom:6px;}
+.leaders-card .leaders-sub{font-size:14px; color:var(--ink-3); margin-bottom:18px;}
+.leaders-card p,.leaders-card li{font-size:15px; color:var(--ink-2); line-height:1.75;}
+.leaders-card ol{padding-left:20px; margin:12px 0 18px;}
+.leaders-card li{margin-bottom:10px;}
+  .selah-block, .leaders-card{page-break-inside:avoid;}
 </style>
 <link rel="stylesheet" href="/assets/css/onair-pages.css">
 
@@ -193,18 +210,12 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
     <p class="copyright-line">&copy; 2026 Word and Faith Network. All rights reserved.</p>
   </div>
 
-  <div class="legal-block gutter">
-    <p><strong style="color:var(--ink-2);">Arise and Eat: For the Tired Believer Who Is Still Called</strong></p>
-    <p>Copyright &copy; 2026 Word and Faith Network.</p>
-    <p>All rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means &mdash; including photocopying, recording, or other electronic or mechanical methods &mdash; without prior written permission from the publisher, except for brief quotations in reviews and other noncommercial uses permitted by copyright law.</p>
-    <p>Unless otherwise noted, scripture quotations are taken from the King James Version (KJV), public domain.</p>
-  </div>
-
   <div class="book-section gutter">
-    <p>Nobody warns you about the day after the victory. They teach you how to pray for the fire. They teach you how to build the altar, how to stand in front of the crowd, how to call heaven down. Nobody teaches you what to do the next morning, when the fire has gone out, the crowd has gone home, one threatening message has landed on your phone, and you suddenly cannot remember why you ever started.</p>
-    <p>Elijah knew that morning. One day he was standing on Mount Carmel watching fire fall from heaven at his word. The next he was running for his life, alone in a wilderness, collapsed under a scrubby desert tree, asking God to let him die. Same man. Same God. Same anointing. And yet there he lay, emptied out, praying the most honest prayer of his life: "It is enough" (1 Kings 19:4).</p>
-    <p>What happens next is the reason this book exists. God did not shout at him. God did not withdraw the calling. God did not send a rebuke. God sent an angel with a hot meal, a jar of water, and two words that have been lifting tired believers off the ground for three thousand years: "Arise and eat" (1 Kings 19:5). Then He let him sleep. Then He fed him again. Then, and only then, He spoke to him about the future.</p>
-    <p>This book is for you if you are tired in a way that sleep alone has not fixed. If you have served, given, prayed, carried, and kept smiling until the smile became a mask. If you still love God but you have run out of strength to show it. Eight chapters walk with Elijah from the fire to the juniper tree, from the tree to the cave, and from the cave back into his calling. Read it slowly. Read it the way Elijah ate: one bite at a time. You do not have to be strong to finish this book. You only have to be willing to be fed.</p>
+    <p>Some of the most tired people in the church are the ones who just won. They led the outreach, carried the family through the crisis, finished the building project, preached the revival, got everyone through Christmas. Everyone clapped. And the next morning, alone in the kitchen, they could barely lift the kettle.</p>
+    <p>If that is you, you are in good company. The prophet Elijah called down fire from heaven on Mount Carmel, ended a three-year drought with one prayer, and outran a king's chariot in a single day. Then one threatening message arrived, and the bravest man in Israel ran into the desert, sat under a bush, and told God he was done.</p>
+    <p>What God did next is one of the gentlest stories in the whole Bible. No lecture. No rebuke. An angel, a touch, a hot meal, and permission to sleep. Then a long walk, a hard question, a quiet voice, and a road back into his calling with a friend beside him.</p>
+    <p>As you read, you will walk with a woman I will call Rachel. She is not one person. She is drawn from many faithful believers I have watched burn bright, burn out, and be lovingly restored by God. Her details are imagined. Her exhaustion, and the kindness that met her, are real. You may find that some of her story is yours.</p>
+    <p>At the end of each chapter you will find two questions to sit with, one thing to do for someone else this week, and a short prayer. Pray it out loud. And if you are reading this on the morning after your own Carmel, take a breath. You are tired. You are not finished. This is Book Five in the Library.</p>
   </div>
 
   <div class="translate-bar gutter" id="chapterTranslateBar">
@@ -224,6 +235,7 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       <li><a href="#ch6"><span class="toc-num">VI</span> Not in the Wind</a></li>
       <li><a href="#ch7"><span class="toc-num">VII</span> The Still Small Voice</a></li>
       <li><a href="#ch8"><span class="toc-num">VIII</span> Seven Thousand and an Elisha</a></li>
+      <li><a href="#leaders"><span class="toc-num">&#10022;</span> For Those Who Lead</a></li>
     </ol>
   </nav>
 
@@ -231,145 +243,429 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
     <p class="chapter-eyebrow">Chapter One</p>
     <h2 class="chapter-title">After Carmel</h2>
     <div class="scripture">
-      <div class="scripture-text">"Then the fire of the LORD fell, and consumed the burnt sacrifice, and the wood, and the stones, and the dust, and licked up the water that was in the trench... And Ahab told Jezebel all that Elijah had done... Then Jezebel sent a messenger unto Elijah... And when he saw that, he arose, and went for his life."</div>
-      <div class="scripture-ref">1 Kings 18:38; 19:1-3 &mdash; KJV</div>
+      <div class="scripture-text">"And when he saw that, he arose, and went for his life."</div>
+      <div class="scripture-ref">1 Kings 19:3 &mdash; KJV</div>
     </div>
-    <p>Look at the timeline, because the timeline is the whole lesson. In chapter eighteen, Elijah stands alone against four hundred and fifty prophets of Baal. He mocks them. He soaks his altar with water, twelve barrels of it, just to make the miracle harder. He prays one short prayer, and fire falls out of a clear sky and licks up the water in the trench. The whole nation falls on its face and shouts, "The LORD, he is the God; the LORD, he is the God" (1 Kings 18:39). Then he prays seven times on the top of the mountain until a cloud the size of a man's hand becomes a storm that ends three and a half years of drought. Then the hand of the Lord comes on him and he outruns a king's chariot for miles to Jezreel.</p>
-    <p>That is one day. One day of fire, rain, and running.</p>
-    <p>And then, in the very next verse, one woman sends one message. Not an army. Not a sword. A sentence: "So let the gods do to me, and more also, if I make not thy life as the life of one of them by to morrow about this time" (1 Kings 19:2). And the man who faced down four hundred and fifty prophets picks up his feet and runs.</p>
-    <p>How does that happen? How does the bravest man in Israel fold in front of a text message? Here is the answer, and I need you to hear it before you judge him or judge yourself: it happened <em>after</em> Carmel. Not before. Not during. After. The crash came the morning after the victory, when the adrenaline was gone, the body was spent, and the enemy picked the exact hour when the prophet had nothing left in the tank.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>Rachel Bennett is forty-four. She runs the food bank at her church, leads the women's Bible study on Thursdays, works three days a week as a school receptionist, and has three teenagers and a husband called Mark who says she has never once sat down for a whole film.</p>
+    <p>For six months, she planned the church's Christmas outreach. On the Saturday before Christmas, it happened. Twelve hundred families came through the doors of the sports hall. Two hundred volunteers. Forty tonnes of food. A choir, a nativity, a hot dinner, a gift for every child. The local paper took photos. The pastor hugged her on the stage and the whole hall stood and clapped.</p>
+    <p>She drove home at midnight with her ears ringing, too tired to feel anything but a kind of floating joy. God had done it. Every family fed. Every child with a present.</p>
+    <p>On Sunday morning, before church, she opened her email.</p>
+    <p>It was from a woman on the women's ministry team, copied to two of the elders. It was long. It said Rachel had been proud. That she had "made the outreach all about herself." That several people were hurt by how she had spoken to them in the planning. That if things did not change, the writer would be "taking this further."</p>
+    <p>Rachel read it twice. Then she closed the laptop, went upstairs, got back into bed fully dressed, and pulled the duvet over her head.</p>
+    <p>She did not go to church that morning. She did not answer her phone. When Mark came up to ask what was wrong, she said, "I can't. I just can't."</p>
+    </div>
+    <p>Look at the timeline, because the timeline is the whole lesson.</p>
+    <p>In 1 Kings 18, Elijah stands alone against four hundred and fifty prophets of Baal. He soaks his altar with twelve barrels of water to make the miracle harder. He prays one short prayer, and fire falls out of a clear sky and licks up the water in the trench. The whole nation falls on its face shouting, "The LORD, he is the God; the LORD, he is the God" (1 Kings 18:39). Then he prays seven times on the mountain until a cloud the size of a hand turns into a storm that ends three and a half years of drought. Then he runs ahead of the king's chariot all the way to Jezreel.</p>
+    <p>That is one day. One day of fire, rain and running.</p>
+    <p>Then, in the very next chapter, one woman sends one message. Not an army. A sentence. "So let the gods do to me, and more also, if I make not thy life as the life of one of them by to morrow about this time" (1 Kings 19:2). And the man who faced down four hundred and fifty prophets runs for his life.</p>
+    <p>How does that happen? How does the bravest man in Israel fold in front of a single message? Here is the answer, and I want you to hear it before you judge him, or yourself. It happened after Carmel. Not before. Not during. After. The crash came the morning after the victory, when the adrenaline was gone, the body was spent, and the enemy chose the hour when the prophet had nothing left.</p>
     <div class="pull-verse">"Elias was a man subject to like passions as we are."<cite>James 5:17, KJV</cite></div>
-    <p>James wants you to know that Elijah was not a superhero. He was a man "subject to like passions as we are." Same nerves. Same body. Same limits. The fire on Carmel did not make him less human; it simply used up the human for a while. And this is where so many believers get ambushed. You finish the conference, the revival, the big project, the hospital stay, the season of carrying a family through a crisis, and you expect to feel like a champion. Instead you feel hollow. You expected a crown, and you got a crash.</p>
-    <p>That crash is not proof that God left you. It is proof that you are made of dust, and "he knoweth our frame; he remembereth that we are dust" (Psalm 103:14). Mountaintops cost something. Every Carmel spends strength, and strength spent has to be restored. The danger is not that you get tired after a great victory. The danger is that you mistake the tiredness for the truth, and start believing the message Jezebel sent you.</p>
-    <p>Notice too that Elijah "left his servant there" at Beersheba (1 Kings 19:3). He did not just run from his enemy. He ran from his people. That is what weariness does. It isolates. It tells you nobody would understand, nobody can help, and you had better go into the wilderness alone. Keep that detail in your pocket; God is going to deal with it before this story ends.</p>
-    <p>So if you are reading this on the morning after your Carmel, take a breath. You are not the first anointed person to win in public and fall apart in private. You are not disqualified because you are drained. The same God who sent fire on the mountain is about to send something softer into the wilderness. The question is not whether you are tired. The question is whether you will let Him meet you there.</p>
+    <p>James wants you to know Elijah was not a superhero. Same nerves as you. Same body. Same limits. The fire on Carmel did not make him less human. It just used up the human for a while.</p>
+    <p>This is where so many believers are caught off guard. You finish the conference, the outreach, the big project, the hospital stay, the season of carrying your family through a crisis, and you expect to feel like a champion. Instead you feel hollow. You expected a crown, and you got a crash.</p>
+    <p>That crash is not proof that God has left you. It is proof that you are made of dust. "For he knoweth our frame; he remembereth that we are dust" (Psalm 103:14). Every mountaintop costs something. Strength that is spent has to be restored. The danger is not getting tired after a great victory. The danger is mistaking the tiredness for the truth, and starting to believe the message the enemy sent you.</p>
+    <p>Notice one more detail. When Elijah ran, "he arose, and went for his life, and came to Beersheba, which belongeth to Judah, and left his servant there" (1 Kings 19:3). He did not only run from his enemy. He ran from his people. That is what exhaustion does. It isolates. It tells you nobody would understand, nobody can help, and you had better go into the wilderness alone. Keep that detail in your pocket. God is going to deal with it before this story ends.</p>
+    <p>So if you are reading this the morning after your own Carmel, take a breath. You are not the first faithful servant to win in public and fall apart in private. You are not disqualified because you are drained. The God who sent fire on the mountain is about to send something much softer into the wilderness.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>On Monday, Rachel rang in sick to work for the first time in eleven years. On Tuesday, she did it again.</p>
+    <p>Her phone kept buzzing: thank-you messages from volunteers, photos from the outreach, a voice note from the pastor. She did not open any of them. She lay on the sofa with the curtains closed and the television on, not watching it.</p>
+    <p>On Wednesday morning, while the kids were at school and Mark was at work, she got into the car and drove. She did not decide where. She just drove, out of the city, past the motorway services, an hour and a half, until the road ran out at a small, grey seaside car park in the middle of winter.</p>
+    <p>She turned off the engine. The beach was empty. The sea was the colour of a dirty pan.</p>
+    <p>She had not told anyone where she was going.</p>
+    </div>
+    <p>If you have just come through a great effort and you feel flat, empty or tearful, do not panic and do not hide. Tell one person how you really feel today.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Have you ever crashed after a great victory? What did the enemy say to you in that low moment?</li>
+        <li>When you are exhausted, do you tend to run toward people, or away from them?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Think of someone who has just carried a big load: an event, an illness, a family crisis. Send them a message this week that asks for nothing back.</p>
+    </div>
+    <p class="chapter-prayer">Father, You know my frame. You remember that I am dust. Thank You for every Carmel You have given me, and thank You that You do not leave me when the fire fades. When I am tired, keep me from believing the enemy's message. Keep me from running away from the people You have given me. Meet me in the wilderness. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch2">
     <p class="chapter-eyebrow">Chapter Two</p>
     <h2 class="chapter-title">It Is Enough</h2>
     <div class="scripture">
-      <div class="scripture-text">"But he himself went a day's journey into the wilderness, and came and sat down under a juniper tree: and he requested for himself that he might die; and said, It is enough; now, O LORD, take away my life; for I am not better than my fathers."</div>
+      <div class="scripture-text">"It is enough; now, O LORD, take away my life; for I am not better than my fathers."</div>
       <div class="scripture-ref">1 Kings 19:4 &mdash; KJV</div>
     </div>
-    <p>Of all the prayers in the Bible, this is one most preachers skip. It is uncomfortable. It does not fit on a poster. A prophet of God, under a desert bush, asking to die. But God put it in the book on purpose, and I believe He put it there for you.</p>
-    <p>Listen to the three things Elijah says. "It is enough." I have nothing more to give. "Take away my life." I want this to stop. "I am not better than my fathers." I thought I would be the one to turn this nation around, and I am just another failure in a long line of failures. That last sentence is the real wound. Elijah is not only exhausted. He is disappointed in himself. He measured his life against what he hoped it would be, and the gap swallowed him.</p>
-    <p>Here is what stuns me. God does not answer that prayer the way Elijah asked. And God does not rebuke him for praying it either. There is no lecture about faith. No "how dare you, after Carmel." Heaven hears the most despairing prayer a prophet ever prayed, and heaven responds with tenderness. That tells you something about the God you serve. He is not offended by your honesty. He would rather hear "It is enough" from you than a polished prayer you do not mean.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>Rachel sat in the car for over an hour, watching the waves.</p>
+    <p>At first she did not pray. She just went over the email again in her head, word by word. Proud. All about herself. Hurt people. Then she went over every conversation from the planning months, looking for the moment she had been sharp with someone. She found three. Then she found ten. Then she started going back over her whole life, every failure, every time she had snapped at the kids, every prayer meeting she had missed, every promise to God she had broken.</p>
+    <p>By the time she finally spoke, her voice came out cracked.</p>
+    <p>"I'm done, Lord," she said to the windscreen. "I can't do it any more. Any of it. The food bank, the women's group, the kids, Dad, work, all of it. I thought if I just worked hard enough, I'd be the kind of woman You could be proud of. But I'm not. I'm just tired, and I'm not even good at it."</p>
+    <p>She put her head down on the steering wheel and cried in a way she had not cried since her mother's funeral.</p>
+    <p>"It's enough," she whispered. "I've got nothing left."</p>
+    </div>
+    <p>Of all the prayers in the Bible, this is one most of us skip. A prophet of God, under a desert bush, asking to die. It does not fit on a poster. But God put it in the book on purpose, and I believe He put it there for people who have prayed something like it.</p>
+    <p>Listen to the three things Elijah says. "It is enough." I have nothing more to give. "Take away my life." I want this to stop. "I am not better than my fathers." I thought I would be the one to turn this nation around, and I am just another failure in a long line of failures.</p>
+    <p>That last sentence is the real wound. Elijah is not only exhausted. He is disappointed in himself. He measured his life against what he hoped it would be, and the gap swallowed him.</p>
+    <p>Here is what stuns me. God does not answer that prayer the way Elijah asked. And God does not scold him for praying it either. There is no lecture about faith. No "how dare you, after Carmel." Heaven hears the most despairing prayer a prophet ever prayed, and heaven responds with tenderness. That tells you something about the God you serve. He is not offended by your honesty. He would rather hear "It is enough" from you than a polished prayer you do not mean.</p>
     <div class="pull-verse">"A bruised reed shall he not break, and the smoking flax shall he not quench."<cite>Isaiah 42:3, KJV</cite></div>
-    <p>A bruised reed is a stem that is bent but not snapped. Smoking flax is a wick that has almost gone out, more smoke than flame. God looks at both and does not finish them off. He protects what is left. That is what He did for Elijah under the juniper tree, and that is what He is doing for you as you read these lines. You might feel bent. You might feel like more smoke than fire. He is not going to break you. He is going to breathe on what remains.</p>
-    <p>And let me say something with the plainness this verse deserves. Some who read this book have prayed Elijah's prayer, not as a figure of speech, but for real. If that is you, hear me: you are not wicked for feeling it, and you are not alone in it. But do not stay under that tree by yourself. Tell someone today &mdash; a pastor, a trusted friend, a doctor, a counselor. Elijah needed an angel to touch him. You may need a human being to sit with you, and reaching for one is not weakness. It is how God often sends the bread.</p>
-    <p>Notice something else: Elijah prayed to die, and God had other plans so complete that Elijah never died at all. Years later "Elijah went up by a whirlwind into heaven" (2 Kings 2:11). The man who begged for death under a bush was carried home in a chariot of fire. God did not just refuse the prayer. He overruled it with glory. Your "it is enough" is not the last word over your life. It is just the honest word you prayed on your worst day. God still holds the pen.</p>
-    <p>So if you are sitting under your own juniper tree, say it. Say "It is enough" if that is where you are. But say it to Him. That is the difference between despair and prayer. Despair says it to the wilderness. Prayer says it to God &mdash; and God answers.</p>
+    <p>A bruised reed is a stem that is bent but not snapped. Smoking flax is a wick that has almost gone out, more smoke than flame. God looks at both and does not finish them off. He protects what is left. That is what He did for Elijah, and it is what He is doing for you as you read these lines. You may feel bent. You may feel like more smoke than fire. He is not going to break you. He is going to breathe on what remains.</p>
+    <p>Now let me speak plainly, because this verse deserves it. Some who read this book have prayed Elijah's prayer, not as a figure of speech, but for real. If that is you, hear me. You are not wicked for feeling it, and you are not alone in it. But please do not stay under that tree by yourself. Tell someone today: a pastor, a friend you trust, your doctor. If you are in danger right now, call your local emergency number or a crisis line. Elijah needed an angel to touch him. You may need a human being to sit with you, and reaching for one is not weakness. It is often how God sends the bread.</p>
+    <p>Notice something else. Elijah prayed to die, and God had other plans, so complete that Elijah never died at all. Years later, "Elijah went up by a whirlwind into heaven" (2 Kings 2:11). The man who begged for death under a bush was carried home in a chariot of fire. God did not just refuse the prayer. He overruled it with glory. Your "it is enough" is not the last word over your life. It is the honest word you prayed on your worst day. God still holds the pen.</p>
+    <p>So if you are sitting under your own juniper tree, say it. Say "It is enough," if that is where you are. But say it to Him. That is the difference between despair and prayer. Despair says it to the wilderness. Prayer says it to God. And God answers.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>At home, Mark had found the house empty and her phone going straight to voicemail. He rang the school. He rang the pastor. Then, because he did not know who else to ring, he rang Bev.</p>
+    <p>Bev Collins was sixty-six, a retired school cook who had volunteered at the food bank since the day it opened. She was short and round, laughed like a car alarm, and was the only person Rachel had ever met who could make three hundred sandwiches in an hour without sitting down.</p>
+    <p>"She'll have gone to the sea," Bev said at once. "She always talks about the sea when she's tired. Leave it with me."</p>
+    <p>Bev knew the car park because Rachel had once told her about it, years ago, as the place her family went on holiday when she was small. She made a flask of soup, buttered some bread, wrapped it all in a tea towel, and got her neighbour to drive her.</p>
+    <p>When Rachel lifted her head from the steering wheel, there was a knock on the passenger window, and there stood Bev in a purple anorak, holding a flask.</p>
+    </div>
+    <p>If you are under your own juniper tree today, say "It is enough" out loud, but say it to God, not to the wilderness. Then tell one human being where you are.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Have you ever prayed "It is enough"? What were you really saying underneath the words?</li>
+        <li>Where are you measuring your life against what you hoped it would be? How does God see that gap?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Be someone's "Bev" this week. If you know someone who has gone quiet, go and find them. Take something warm.</p>
+    </div>
+    <p class="chapter-prayer">Father, I am tired, and some days I have felt like I could not go on. Thank You that You do not break the bruised reed or quench the smoking flax. Thank You that You hear even my most honest prayers without anger. Breathe on what is left in me. Send me the help I need, and give me the courage to tell someone. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch3">
     <p class="chapter-eyebrow">Chapter Three</p>
     <h2 class="chapter-title">Arise and Eat</h2>
     <div class="scripture">
-      <div class="scripture-text">"And as he lay and slept under a juniper tree, behold, then an angel touched him, and said unto him, Arise and eat. And he looked, and, behold, there was a cake baken on the coals, and a cruse of water at his head. And he did eat and drink, and laid him down again."</div>
-      <div class="scripture-ref">1 Kings 19:5-6 &mdash; KJV</div>
+      <div class="scripture-text">"And as he lay and slept under a juniper tree, behold, then an angel touched him, and said unto him, Arise and eat."</div>
+      <div class="scripture-ref">1 Kings 19:5 &mdash; KJV</div>
     </div>
-    <p>Here is heaven's first response to a burned-out prophet, and it is the most practical thing in the whole chapter. Not a vision. Not a rebuke. Not even a sermon. Bread and water, and permission to go back to sleep.</p>
-    <p>Read it again slowly. "An angel touched him." Before a word was spoken, there was a touch. God's first move toward the exhausted is not instruction; it is presence. Then: "Arise and eat." The angel did not say, "Arise and preach." He did not say, "Arise and go back to Jezreel and finish the job." He said, "Arise and eat." Get up just far enough to receive what I have already prepared for you.</p>
-    <p>And look at what was waiting: "a cake baken on the coals, and a cruse of water at his head." The fire was already lit. The bread was already baked. The water was already poured. Elijah did not have to cook it, earn it, or pray for it. God had served the meal before the prophet woke up. That is grace in its plainest form &mdash; provision that is already there before you have the strength to ask for it.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>Bev did not say much. She climbed into the passenger seat, put the flask in Rachel's hands, and unwrapped the bread on her lap.</p>
+    <p>"Mark's worried sick, so I've told him you're with me and you're alive," she said. "That's all he needs for now. And I haven't come to talk. I've come to feed you."</p>
+    <p>Rachel started to say something about the email. Bev held up a hand.</p>
+    <p>"Eat first," she said. "We'll talk later. Or we won't. Either way, eat."</p>
+    <p>So Rachel ate. Leek and potato soup from a plastic cup, and thick bread with too much butter, the way Bev always made it. She had not eaten properly since Saturday. The warmth went all the way down.</p>
+    <p>When she finished, Bev took the cup, wrapped the tea towel round the flask, and said, "Right. My neighbour's going to follow us. I'm driving your car home, and you're going to sleep in the passenger seat. And when you get home, you're going straight to bed."</p>
+    <p>Rachel slept the whole way back. She did not wake up when they reached the house. Mark carried her up the stairs.</p>
+    </div>
+    <p>Here is heaven's first response to a burned-out prophet, and it is the most practical thing in the whole chapter. Not a vision. Not a rebuke. Not even a sermon. Bread, water, and permission to go back to sleep.</p>
+    <div class="pull-verse">"And he looked, and, behold, there was a cake baken on the coals, and a cruse of water at his head. And he did eat and drink, and laid him down again."<cite>1 Kings 19:6, KJV</cite></div>
+    <p>Read it slowly. "An angel touched him." Before a word was spoken, there was a touch. God's first move toward the exhausted is not instruction. It is presence.</p>
+    <p>Then: "Arise and eat." The angel did not say, "Arise and preach." He did not say, "Arise and go back to Jezreel and finish the job." He said, "Arise and eat." Get up just far enough to receive what I have already prepared for you.</p>
+    <p>And look at what was waiting. "A cake baken on the coals, and a cruse of water at his head." The fire was already lit. The bread was already baked. The water was already poured. Elijah did not have to cook it, earn it, or even pray for it. God had served the meal before the prophet woke up. That is grace in its plainest form: provision that is already there before you have the strength to ask for it.</p>
     <div class="pull-verse">"It is vain for you to rise up early, to sit up late, to eat the bread of sorrows: for so he giveth his beloved sleep."<cite>Psalm 127:2, KJV</cite></div>
-    <p>Then, after he ate, he "laid him down again." And God let him. There is no verse that says the angel shook him and told him to stop being lazy. Some of you need to hear this: rest is not rebellion. Sleep is not a lack of faith. The same God who sent fire on Carmel sent a nap under the juniper tree. Jesus said the same thing to His disciples when they were too busy to eat: "Come ye yourselves apart into a desert place, and rest a while" (Mark 6:31). The desert place was not a punishment. It was a prescription.</p>
-    <p>We spiritualize everything except our bodies. We pray for revival while running on four hours of sleep and skipped meals, and then wonder why we cannot feel God. Sometimes the most spiritual thing you can do this week is eat a real meal, drink water, go to bed early, and let God restore what Carmel spent. Elijah's comeback did not start with a breakthrough. It started with breakfast.</p>
-    <p>And do you notice that Jesus did the same thing after His resurrection? Peter had failed Him, gone back to fishing, and worked all night for nothing. When the disciples reached the shore, "they saw a fire of coals there, and fish laid thereon, and bread" (John 21:9). Jesus said, "Come and dine" (John 21:12). Coals and bread, again. Before the conversation about Peter's calling, there was a meal. Before "Feed my sheep," there was "Come and dine." That is how God restores His servants. He feeds them before He sends them.</p>
-    <p>So here is your first assignment from this book, and it is not complicated. Arise and eat. Receive what God has already put at your head &mdash; His Word, His presence, His people, and yes, food and rest for the body He gave you. You do not have to fix everything today. You only have to sit up and take the bread.</p>
+    <p>Then, after he ate, he "laid him down again." And God let him. There is no verse that says the angel shook him and told him to stop being lazy. Some of you need to hear this. Rest is not rebellion. Sleep is not a lack of faith. The same God who sent fire on Carmel sent a long sleep under the juniper tree.</p>
+    <p>Jesus said the same to His disciples when they were so busy they had no time to eat. "Come ye yourselves apart into a desert place, and rest a while" (Mark 6:31). The desert place was not a punishment. It was a prescription.</p>
+    <p>We spiritualise everything except our bodies. We pray for revival while running on four hours of sleep and skipped meals, and then wonder why we cannot feel God. Sometimes the most spiritual thing you can do this week is eat a real meal, drink water, go to bed early, and let God restore what Carmel spent. Elijah's comeback did not start with a breakthrough. It started with breakfast.</p>
+    <p>And Jesus did the same thing after His resurrection. Peter had denied Him, gone back to fishing, and worked all night for nothing. When the disciples came to shore, "they saw a fire of coals there, and fish laid thereon, and bread" (John 21:9). And Jesus said, "Come and dine" (John 21:12). Coals and bread, again. Before the conversation about Peter's calling, there was a meal. Before "Feed my sheep," there was "Come and dine." That is how God restores His servants. He feeds them before He sends them.</p>
+    <p>Notice, too, that God often sends the bread through people. An angel served Elijah. A friend in a purple anorak served Rachel. Many of us find it far easier to give help than to receive it. But sometimes the most humble, holy thing you can do is sit in the passenger seat, take the soup, and let someone else drive.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>Rachel slept for fourteen hours. When she woke, it was Thursday afternoon, and there was a cup of tea on the bedside table, gone cold, and a note in Mark's handwriting.</p>
+    <p>Rang your GP. Appointment at 4. I'm taking you. Kids are fine. Bev has sent a lasagne. Love you. M x</p>
+    <p>The doctor was kind and unhurried. She asked about Rachel's sleep, her appetite, her work, her father, her church, her mood. When Rachel had finished, the doctor put down her pen.</p>
+    <p>"Mrs Bennett, you're not lazy and you're not weak," she said. "You're burnt out. Badly. Your body has been running on emergency fuel for months, and on Sunday it simply ran out." She wrote a note signing Rachel off work for four weeks, and the name of a counsellor. "You need rest, food, and help. Not more effort."</p>
+    <p>In the car afterwards, Rachel said quietly, "That's almost exactly what Bev said."</p>
+    <p>"Bev's a wise woman," said Mark.</p>
+    </div>
+    <p>This week, take God's first prescription seriously. Eat proper meals. Drink water. Go to bed early. If you are running on empty, see your doctor. And let someone help you.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Do you treat rest as a gift from God, or as a sign of weakness?</li>
+        <li>Is it easier for you to give help or to receive it? Why do you think that is?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Cook a meal for someone who is worn out this week, and leave it on their doorstep with no strings attached.</p>
+    </div>
+    <p class="chapter-prayer">Father, thank You that Your first answer to my exhaustion is not a lecture but a meal. Thank You that You give Your beloved sleep. Help me to arise and eat: to receive Your Word, Your presence, Your people, and the rest my body needs. Teach me to receive help as humbly as I give it. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch4">
     <p class="chapter-eyebrow">Chapter Four</p>
     <h2 class="chapter-title">The Journey Is Too Great for Thee</h2>
     <div class="scripture">
-      <div class="scripture-text">"And the angel of the LORD came again the second time, and touched him, and said, Arise and eat; because the journey is too great for thee. And he arose, and did eat and drink, and went in the strength of that meat forty days and forty nights unto Horeb the mount of God."</div>
-      <div class="scripture-ref">1 Kings 19:7-8 &mdash; KJV</div>
+      <div class="scripture-text">"Arise and eat; because the journey is too great for thee."</div>
+      <div class="scripture-ref">1 Kings 19:7 &mdash; KJV</div>
     </div>
-    <p>The angel came back. Underline that. One meal was not enough, and heaven did not pretend it was. "The angel of the LORD came again the second time." God does not get impatient with how long your recovery takes. He came once. He came twice. He will come as many times as it takes.</p>
-    <p>And this time He added a sentence that should be framed on the wall of every weary believer: "because the journey is too great for thee." Read it as many times as you need to. God did not say, "The journey is easy; stop complaining." He did not say, "You should be strong enough by now." He said, in effect, "You are right. This is too much for you." God agreed with Elijah's assessment of the load &mdash; and then supplied the strength for it.</p>
-    <p>That is the difference between how the world motivates you and how God does. The world says, "You've got this." God says, "You don't have this &mdash; but I have you." The world tells you to dig deeper into yourself. God tells you that there is nothing deeper in yourself to dig, so eat what He gives.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>The first week was mostly sleep. The second week, Rachel began to feel a little better, and immediately started to feel guilty.</p>
+    <p>The food bank needed her. The women's group needed her. Her father needed her. He was seventy-nine, with dementia, living in his own flat across town, and she had visited him every other day for three years. Mark and her brother were covering now, but she lay awake listing everything that was falling apart without her.</p>
+    <p>By the end of the second week she had decided she was well enough to go back to everything. She got up early on Monday, put on her coat, and stood in the hall with the car keys in her hand.</p>
+    <p>And she could not open the door.</p>
+    <p>She did not understand it. Her legs just would not move. She sat down on the bottom stair, still in her coat, and stared at the front door, and felt the tears coming again.</p>
+    <p>That was where Bev found her twenty minutes later, letting herself in with the spare key, a carrier bag of shopping in each hand.</p>
+    <p>"Thought you might try something daft today," Bev said, putting down the bags. She sat on the stair beside her. "Love, you've had one good week. One. You can't walk the whole road on one meal."</p>
+    </div>
+    <p>The angel came back. Underline that. One meal was not enough, and heaven did not pretend it was. "The angel of the LORD came again the second time" (1 Kings 19:7). God does not get impatient with how long your recovery takes. He came once. He came twice. He will come as many times as it takes.</p>
+    <p>And this time the angel added a sentence that should be framed on the wall of every weary believer. "Arise and eat; because the journey is too great for thee."</p>
+    <p>Read it again. God did not say, "The journey is easy; stop complaining." He did not say, "You should be strong enough by now." He said, in effect, "You are right. This is too much for you." God agreed with Elijah about the size of the load, and then gave him the strength for it.</p>
+    <p>That is the difference between how the world encourages you and how God does. The world says, "You've got this." God says, "You don't have this. But I have you." The world tells you to dig deeper into yourself. God tells you there is nothing deeper in yourself to dig, so eat what He gives.</p>
     <div class="pull-verse">"He giveth power to the faint; and to them that have no might he increaseth strength."<cite>Isaiah 40:29, KJV</cite></div>
-    <p>Look at who Isaiah says receives the power: "the faint." Look at who receives the increase: "them that have no might." Not the strong. Not the people who have it together. The faint. The mightless. Your weakness is not a barrier to His strength; it is the address His strength is sent to. Paul learned this the hard way and wrote it down for us: "My grace is sufficient for thee: for my strength is made perfect in weakness" (2 Corinthians 12:9).</p>
-    <p>Then watch what that second meal did. "He went in the strength of that meat forty days and forty nights." Forty days on two meals. That is not nutrition; that is supernatural supply. When God feeds you, it goes further than it should. Strength that comes from Him outlasts strength you manufacture. The man who could not walk past a juniper tree walked two hundred miles to the mountain of God.</p>
-    <p>And notice where the journey led: "unto Horeb the mount of God." This is the same mountain where God met Moses at the burning bush and gave the law. God was not just feeding Elijah to survive. He was feeding him to bring him somewhere &mdash; back to the place where God speaks. Rest was never the destination. Rest was fuel for an appointment.</p>
-    <p>Maybe the journey ahead of you looks too great. The diagnosis. The debt. The child who has walked away. The ministry that keeps asking for more than you have. God is not going to lie to you and say it is small. He is going to tell you the truth &mdash; "the journey is too great for thee" &mdash; and then He is going to put bread in front of you again. Take it. Take it twice if you need to. You were never meant to walk to Horeb on your own strength. You were meant to walk on His.</p>
+    <p>Look at who Isaiah says receives the power: "the faint." Look at who receives the strength: "them that have no might." Not the strong. Not the people who have it all together. Your weakness is not a barrier to His strength. It is the address His strength is sent to. Paul learned this the hard way. "My grace is sufficient for thee: for my strength is made perfect in weakness" (2 Corinthians 12:9).</p>
+    <p>Then watch what that second meal did. "And he arose, and did eat and drink, and went in the strength of that meat forty days and forty nights unto Horeb the mount of God" (1 Kings 19:8). Forty days on two meals. That is not ordinary nutrition. That is supernatural supply. When God feeds you, it goes further than it should. The man who could not walk past a juniper tree walked all the way to the mountain of God.</p>
+    <p>And notice where the journey led: Horeb, the mountain where God met Moses at the burning bush. God was not just feeding Elijah to survive. He was feeding him to bring him somewhere: back to the place where God speaks. Rest was never the destination. Rest was fuel for an appointment.</p>
+    <div class="pull-verse">"Thou wilt surely wear away, both thou, and this people that is with thee: for this thing is too heavy for thee; thou art not able to perform it thyself alone."<cite>Exodus 18:18, KJV</cite></div>
+    <p>Moses heard the same truth from his father-in-law, Jethro, when he was trying to judge the whole nation by himself from morning to night. "This thing is too heavy for thee." Not because Moses was weak, but because no one was ever meant to carry it alone. Recovery is often slower than we want, and it usually involves letting others carry what we thought only we could hold.</p>
+    <p>Maybe the journey ahead of you looks too great. The diagnosis. The debt. The ageing parent. The child who has walked away. The ministry that always asks for more than you have. God will not lie to you and say it is small. He will tell you the truth, "the journey is too great for thee," and then He will put bread in front of you again. Take it. Take it twice. Take it every morning. You were never meant to walk to Horeb on your own strength.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>Bev took off Rachel's coat for her and hung it back on the hook. Then she put the kettle on, unpacked the shopping, and sat down at the kitchen table across from her.</p>
+    <p>"Here's what's going to happen," Bev said. "You're going to take the full four weeks the doctor gave you. Maybe more. Mark and your brother have your dad sorted. And as for the food bank..." She smiled. "We've got it. Honestly, love. We've got it."</p>
+    <p>Then she reached into her handbag and pulled out a small card, worn soft at the corners, with a verse written on it in neat, old-fashioned handwriting.</p>
+    <p>"My mum gave me this when I had my breakdown," Bev said. "Nineteen eighty-seven. I was thirty-one, with two little ones, and I thought I'd never be any use to anyone again." She slid it across the table. "Read it every morning. That's your second meal."</p>
+    <p>Rachel turned it over. Isaiah 40:31. But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.</p>
+    <p>"You had a breakdown?" Rachel said. She had known Bev for twelve years.</p>
+    <p>"Course I did," said Bev. "Where do you think I learned to make soup?"</p>
+    </div>
+    <p>If the road ahead feels too great, it probably is. Stop pretending otherwise. Ask God for strength for today only, and let others help carry the load.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What journey in your life right now is genuinely too great for you? Have you admitted that to God?</li>
+        <li>What would it look like for you to let someone else carry part of your load?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Write a verse on a card this week and give it to someone who is on a long, hard road.</p>
+    </div>
+    <p class="chapter-prayer">Father, You are right: the journey is too great for me. I cannot carry it alone, and I was never meant to. Thank You that You give power to the faint and strength to those who have no might. Feed me again today, and tomorrow, and every morning, until I reach the place where You want to meet me. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch5">
     <p class="chapter-eyebrow">Chapter Five</p>
     <h2 class="chapter-title">What Doest Thou Here?</h2>
     <div class="scripture">
-      <div class="scripture-text">"And he came thither unto a cave, and lodged there; and, behold, the word of the LORD came to him, and he said unto him, What doest thou here, Elijah? And he said, I have been very jealous for the LORD God of hosts... and I, even I only, am left; and they seek my life, to take it away."</div>
-      <div class="scripture-ref">1 Kings 19:9-10 &mdash; KJV</div>
+      <div class="scripture-text">"What doest thou here, Elijah?"</div>
+      <div class="scripture-ref">1 Kings 19:9 &mdash; KJV</div>
     </div>
-    <p>God fed him first. Then God asked him a question. That order matters. Heaven did not interrogate a starving man. It waited until he had eaten, slept, and walked forty days in borrowed strength. Only then, in a cave on Horeb, did the word of the Lord come: "What doest thou here, Elijah?"</p>
-    <p>God was not asking for information. God knew exactly where Elijah was. He had been feeding him the whole way. When God asks you a question, it is never because He is confused. It is because you are. The question is a door. It is God inviting you to say out loud what has been eating you on the inside.</p>
-    <p>And Elijah walks through that door with a speech he has clearly rehearsed for forty days. "I have been very jealous for the LORD God of hosts." I did everything right. "The children of Israel have forsaken thy covenant, thrown down thine altars, and slain thy prophets." Everything is falling apart. "And I, even I only, am left." Nobody else cares like I do. "And they seek my life." And now I am a target.</p>
-    <p>Some of that was true. Israel had forsaken the covenant. Jezebel did want him dead. But one line was a lie, and it was the lie that put him in the cave: "I, even I only, am left." That was not a fact. That was a feeling, and it had grown so loud that it sounded like a fact. This is the voice of burnout. It always exaggerates your loneliness and your importance at the same time. Everything depends on me, and nobody is with me. Both are false, and both are heavy.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>By the fourth week, Rachel was sleeping well and eating properly. Her energy was coming back. She had started seeing the counsellor on Tuesday mornings, and she had walked by the river with Bev twice.</p>
+    <p>But something else had grown in the quiet, and she did not notice it until it was already there.</p>
+    <p>She stopped going to church. At first she told herself it was rest. Then it became something else. She did not want to see the woman who had sent the email. She did not want to smile at the elders. She muted the food bank group chat. When the pastor rang, she let it go to voicemail.</p>
+    <p>And in her head, a story was playing over and over. I gave everything to that church, and this is how they treat me. Nobody else does anything. Nobody else cares the way I do. If I wasn't there, the whole thing would fall apart.</p>
+    <p>One evening, Pastor James knocked on the front door. He was in his sixties, a gentle man with a grey beard, who had once been a bus driver. Mark let him in and made himself scarce.</p>
+    <p>James sat on the sofa opposite Rachel and said nothing for a while. Then he asked, very kindly, "Rachel, what are you doing here?"</p>
+    <p>"Here?" She was confused. "I'm resting. The doctor said..."</p>
+    <p>"I know," he said. "And I'm so glad you're resting. I don't mean your house. I mean here." He tapped his chest. "Where are you now?"</p>
+    </div>
+    <p>God fed him first. Then God asked him a question. That order matters. Heaven did not interrogate a starving man. It waited until he had eaten, slept, and walked forty days in borrowed strength. Only then, in a cave on Horeb, did the word of the Lord come.</p>
+    <div class="pull-verse">"And he came thither unto a cave, and lodged there; and, behold, the word of the LORD came to him, and he said unto him, What doest thou here, Elijah?"<cite>1 Kings 19:9, KJV</cite></div>
+    <p>God was not asking for information. He knew exactly where Elijah was. He had been feeding him the whole way. When God asks a question, it is never because He is confused. It is because we are. The question is a door. God is inviting you to say out loud what has been eating you on the inside.</p>
+    <p>And Elijah walks through that door with a speech he has clearly rehearsed for forty days. "I have been very jealous for the LORD God of hosts: for the children of Israel have forsaken thy covenant, thrown down thine altars, and slain thy prophets with the sword; and I, even I only, am left; and they seek my life, to take it away" (1 Kings 19:10).</p>
+    <p>Some of that was true. Israel had forsaken the covenant. Jezebel did want him dead. But one line was a lie, and it was the lie that put him in the cave: "I, even I only, am left." That was not a fact. It was a feeling, and it had grown so loud that it sounded like a fact.</p>
+    <p>This is the voice of burnout. It always exaggerates your loneliness and your importance at the same time. Everything depends on me, and nobody is with me. Both are false, and both are very heavy.</p>
     <div class="pull-verse">"Why art thou cast down, O my soul? and why art thou disquieted in me? hope thou in God."<cite>Psalm 42:5, KJV</cite></div>
-    <p>Notice where Elijah was: "a cave, and lodged there." Lodged. He moved in. The cave was supposed to be a stop on the journey, and he turned it into an address. That is the danger after you have been fed and rested. The juniper tree was collapse; the cave is hiding. It is safer, it is quieter, it is easier to keep telling yourself the same story where nobody else can contradict it. Many believers do not stay down because they are too weak to get up. They stay down because the cave feels safe.</p>
-    <p>So God asks the question that cuts through the hiding. Not "Why are you so weak?" but "What are you doing here?" Here &mdash; in this cave, this bitterness, this silence, this withdrawal from people who love you. You were not made for here. A prophet in a cave is like a lamp under a bed. It is still a lamp, but it is in the wrong place.</p>
-    <p>Let God ask you the same question today, and answer Him honestly. What are you doing here? Not where you are in life &mdash; God already knows that. Why have you stayed? What story have you been rehearsing? What line in your speech is a feeling pretending to be a fact? Say it to Him. He has fed you for this moment. He is strong enough to hear the answer, and kind enough to correct it.</p>
+    <p>Notice where Elijah was: "a cave, and lodged there." Lodged. He moved in. The cave was meant to be a stop on the journey, and he turned it into an address.</p>
+    <p>That is the danger after you have been fed and rested. The juniper tree was collapse. The cave is hiding. It feels safer. It is quieter. It is easier to keep telling yourself the same story where nobody can contradict it. Many believers do not stay down because they are too weak to get up. They stay down because the cave feels safe.</p>
+    <p>Hurt is real. Sometimes people in the church really do wound us, and God takes that seriously. There may be conversations that need to happen and wrongs that need to be put right. But a wound that is nursed in a cave grows bitter. A wound that is brought into the light can begin to heal.</p>
+    <p>So God asks the question that cuts through the hiding. Not "Why are you so weak?" but "What are you doing here?" Here, in this cave, this bitterness, this silence, this withdrawal from people who love you. You were not made for here. A believer in a cave is like a lamp under a bed. Still a lamp, but in the wrong place.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>Rachel did not answer James straight away. She looked at her hands. Then, slowly, the whole speech came out, the one she had been rehearsing for four weeks. The email. The elders. How hard she had worked. How nobody else ever stepped up. How if she did not do it, nobody would.</p>
+    <p>James listened to every word. When she had finished, he nodded.</p>
+    <p>"Some of that is true," he said. "That email was unkind and unfair, and I've spoken to the person who sent it. You'll get an apology, and I'm sorry it took me so long." He leaned forward. "And you did work harder than anyone. That's true too."</p>
+    <p>"But?"</p>
+    <p>"But there's one line in there that isn't true, and I think it's the one that's hurting you most." He smiled. "'Nobody else would do it.' Rachel, have you looked at the food bank group chat in the last four weeks?"</p>
+    <p>She shook her head.</p>
+    <p>"Have a look," James said, getting up to leave. "Not tonight. Tomorrow, in the daylight. With a cup of tea."</p>
+    </div>
+    <p>Let God ask you the same question today, and answer Him honestly. What are you doing here? What story have you been rehearsing? Which line in it is a feeling pretending to be a fact?</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Where have you "lodged" in a cave that was only meant to be a stop on the journey?</li>
+        <li>What line in your own speech to God might be a feeling dressed up as a fact?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> If someone in your church has withdrawn after being hurt, visit them this week. Listen first. Then gently ask how they are really doing.</p>
+    </div>
+    <p class="chapter-prayer">Father, You have fed me, and now You ask me where I am. I want to answer honestly. Show me where I have moved into a cave You only meant me to pass through. Show me the lies I have believed about being alone, or about everything depending on me. Heal the wounds I have nursed in the dark, and lead me back into the light. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch6">
     <p class="chapter-eyebrow">Chapter Six</p>
     <h2 class="chapter-title">Not in the Wind</h2>
     <div class="scripture">
-      <div class="scripture-text">"And he said, Go forth, and stand upon the mount before the LORD. And, behold, the LORD passed by, and a great and strong wind rent the mountains, and brake in pieces the rocks before the LORD; but the LORD was not in the wind: and after the wind an earthquake; but the LORD was not in the earthquake: And after the earthquake a fire; but the LORD was not in the fire."</div>
-      <div class="scripture-ref">1 Kings 19:11-12 &mdash; KJV</div>
+      <div class="scripture-text">"But the LORD was not in the wind."</div>
+      <div class="scripture-ref">1 Kings 19:11 &mdash; KJV</div>
     </div>
-    <p>If anyone in the Bible expected God to show up in fire, it was Elijah. Fire was his signature. He had called it down on Carmel. So God takes him to the mouth of the cave and puts on a display. A wind strong enough to split mountains. An earthquake. A fire. All the special effects a prophet could want.</p>
-    <p>And three times the text says the same thing: "but the LORD was not in the wind... the LORD was not in the earthquake... the LORD was not in the fire." The power was real. The God who sent it was real. But God was making a point. He was not going to meet Elijah in the spectacular this time.</p>
-    <p>Why? Because Elijah had been living on the spectacular. Carmel was the high point of his life, and when the high faded, he crashed. Some believers are just like him. They can only feel God at the conference, under the lights, in the loud worship, in the dramatic answer to prayer. When life gets quiet, they assume God has left. They are chasing wind, earthquake, and fire, and they keep missing the God who is standing right beside them in the stillness.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>Before she opened the group chat, Rachel had one more plan.</p>
+    <p>There was a big Christian conference on that weekend at an arena in another city. Thousands of people. Famous worship leaders. A speaker everybody said carried "a fresh fire." Rachel had been once before, years ago, and had come home floating.</p>
+    <p>That's what I need, she told herself. A real touch from God. Something powerful enough to fix this.</p>
+    <p>So she went. Mark drove her. The lights were dazzling. The sound was so loud she could feel the bass in her chest. People wept, shouted, danced and fell down. The speaker preached for an hour and a half and called people forward for "a new anointing for the burnt out." Rachel went forward. She stood at the front with her hands raised and her eyes shut, waiting.</p>
+    <p>Nothing happened.</p>
+    <p>She was not upset with anyone. The people were sincere and the worship was beautiful. But she walked back to her seat feeling exactly the same as when she had arrived: tired, a bit numb, and further away from God than ever.</p>
+    <p>On the long drive home that night, she stared out at the dark motorway and said quietly to Mark, "I don't think God's going to fix me with fireworks."</p>
+    </div>
+    <p>If anyone in the Bible expected God to turn up in fire, it was Elijah. Fire was his signature. He had called it down on Carmel. So God took him to the mouth of the cave and put on a display.</p>
+    <div class="pull-verse">"And he said, Go forth, and stand upon the mount before the LORD. And, behold, the LORD passed by, and a great and strong wind rent the mountains, and brake in pieces the rocks before the LORD; but the LORD was not in the wind: and after the wind an earthquake; but the LORD was not in the earthquake: And after the earthquake a fire; but the LORD was not in the fire."<cite>1 Kings 19:11-12, KJV</cite></div>
+    <p>Three times the text says the same thing. The LORD was not in the wind. Not in the earthquake. Not in the fire. The power was real. The God who sent it was real. But God was making a point. He was not going to meet Elijah in the spectacular this time.</p>
+    <p>Why? Because Elijah had been living on the spectacular. Carmel was the high point of his life, and when the high faded, he crashed. Many of us are just like him. We can only feel God at the conference, under the lights, in the loud worship, in the dramatic answer to prayer. When life goes quiet, we assume God has left. We go chasing wind, earthquake and fire, and keep missing the God who is standing right beside us in the stillness.</p>
     <div class="pull-verse">"For thus saith the Lord GOD, the Holy One of Israel; In returning and rest shall ye be saved; in quietness and in confidence shall be your strength."<cite>Isaiah 30:15, KJV</cite></div>
-    <p>Hear me: God still does the spectacular. He still sends fire. He still splits mountains. But He will not let you become addicted to it, because a faith that lives only on the mountaintop will die in the valley. The wind, the earthquake, and the fire were God clearing the stage. He was showing Elijah that the thing he had been looking for was not the thing he needed.</p>
-    <p>Think about what Elijah actually needed in that moment. He did not need another miracle; he had seen plenty. He did not need more proof of God's power; he had watched fire fall. He needed God's nearness. He needed to be spoken to, personally, by name. And you cannot have an intimate conversation in the middle of an earthquake.</p>
-    <p>Maybe your season has gone quiet. The breakthroughs have slowed. The prayers feel like they hit the ceiling. The loud seasons of your faith are behind you, and you are wondering if God is still there. He is. He may simply be teaching you that He was never only in the noise. He is clearing away the wind and the fire so you will stop looking for Him in the drama and start listening for Him in the quiet.</p>
-    <p>So do not despise the quiet season. Do not run from the stillness or rush to fill it with noise. God is about to speak. He is just not going to shout.</p>
+    <p>Hear me. God still does the spectacular. He still sends fire. He still moves powerfully in great meetings, and thank God for every one of them. But He will not let you live on them, because a faith that only survives on the mountaintop will die in the valley. The wind, the earthquake and the fire were God clearing the stage. He was showing Elijah that the thing he had been looking for was not the thing he needed.</p>
+    <p>Think about what Elijah needed in that moment. Not another miracle. He had seen plenty. Not more proof of God's power. He had watched fire fall from heaven. What he needed was God's nearness. He needed to be spoken to, personally, by name. And you cannot have a quiet heart-to-heart in the middle of an earthquake.</p>
+    <p>Burnout often tempts us to look for one big fix. One powerful meeting, one breakthrough, one dramatic moment that will make everything right at once. But God usually restores weary people the way He restored Elijah: slowly, quietly, through bread, sleep, a long walk, a hard question, and a gentle voice. Not with fireworks, but with faithfulness.</p>
+    <p>Maybe your season has gone quiet. The breakthroughs have slowed. Your prayers feel as if they hit the ceiling. The loud seasons of your faith are behind you, and you wonder whether God is still there. He is. He may simply be teaching you that He was never only in the noise.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>The next morning, a Monday, Rachel woke at six before anyone else. The house was completely silent. Grey light was just coming through the kitchen window.</p>
+    <p>She made a cup of tea, sat at the kitchen table, and finally opened the food bank group chat.</p>
+    <p>There were three hundred and twelve unread messages.</p>
+    <p>She scrolled back to the beginning, to the week after the outreach. Photos of volunteers sorting donations. A rota, fully filled. A message from a young volunteer called Jess: Don't worry about Rachel's Thursday shifts, I've got them till she's back. Another from someone she barely knew: I've never led a shift before but I'm happy to learn. A long voice note from Bev, laughing, about a delivery of four hundred tins of mushy peas.</p>
+    <p>And a message from the pastor, two weeks ago, to the whole group. Let's keep loving and praying for Rachel. She has carried this for years. Now it's our turn to carry it for a while.</p>
+    <p>Underneath it, forty-three hearts.</p>
+    <p>Rachel sat very still at the kitchen table with her phone in her hand. Outside, a blackbird started singing.</p>
+    </div>
+    <p>Do not despise the quiet season. Do not rush to fill the stillness with noise or chase the next big moment. Sit with God in the quiet this week. He is about to speak. He is just not going to shout.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Do you find it hard to sense God when life is quiet? Why do you think that is?</li>
+        <li>Are you looking for one big fix when God may be offering slow, faithful restoration?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Invite a friend who is struggling to sit with you in a quiet place this week: a park, a church, a kitchen table. No agenda. Just company.</p>
+    </div>
+    <p class="chapter-prayer">Lord, I confess that I often look for You only in the wind, the earthquake and the fire. Thank You for every powerful moment You have given me. But teach me to find You in the quiet too. In returning and rest, save me. In quietness and confidence, be my strength. Clear away the noise, and come near. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch7">
     <p class="chapter-eyebrow">Chapter Seven</p>
     <h2 class="chapter-title">The Still Small Voice</h2>
     <div class="scripture">
-      <div class="scripture-text">"And after the fire a still small voice. And it was so, when Elijah heard it, that he wrapped his face in his mantle, and went out, and stood in the entering in of the cave. And, behold, there came a voice unto him, and said, What doest thou here, Elijah?"</div>
-      <div class="scripture-ref">1 Kings 19:12-13 &mdash; KJV</div>
+      <div class="scripture-text">"And after the fire a still small voice."</div>
+      <div class="scripture-ref">1 Kings 19:12 &mdash; KJV</div>
     </div>
-    <p>"After the fire a still small voice." Some translations try to explain it: a gentle whisper, a sound of thin silence, a soft blowing. However you translate it, the point is the same. After all the noise, God came in a voice so quiet that Elijah had to be still to hear it.</p>
-    <p>And look at what Elijah did. The wind did not move him. The earthquake did not move him. The fire did not move him. But when he heard the whisper, "he wrapped his face in his mantle, and went out, and stood in the entering in of the cave." The whisper did what the spectacle could not. It brought him out. That is the power of the still small voice. It does not knock you over. It draws you out.</p>
-    <p>Why does God whisper? Because you only whisper to someone who is close. You shout across a field. You whisper to someone sitting next to you. When God lowered His voice on Horeb, He was telling Elijah how near He was. He had been near under the juniper tree. He had been near on the forty-day walk. He was near now, close enough to whisper.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>After she put the phone down, Rachel did something she had not done in months. She opened her Bible at the kitchen table with nothing to prepare. No Bible study notes for Thursday. No devotional to share at the food bank. Just her, the book, the cup of tea, and the blackbird outside.</p>
+    <p>She turned to 1 Kings 19, because Bev had mentioned it once, and read it slowly, out loud, in a whisper so she would not wake the house.</p>
+    <p>When she got to the juniper tree, she had to stop for a while. When she got to the angel saying arise and eat, she laughed, because she could see Bev's purple anorak at the car window.</p>
+    <p>And when she got to the still small voice, she put the Bible down and sat completely still.</p>
+    <p>It was not a voice in the room. It was not a feeling of electricity. It was quieter than that. It was more like a sentence rising up out of the page into her heart, so simple and so gentle that she could not have made it up herself.</p>
+    <p>You are My daughter. Not My workhorse.</p>
+    <p>She sat there in the grey light with tears running down her face, and for the first time since the outreach, she did not feel tired. She felt held.</p>
+    </div>
+    <p>"After the fire a still small voice." People have tried to translate it in different ways: a gentle whisper, a soft blowing, a sound of thin silence. However you put it, the point is the same. After all the noise, God came in a voice so quiet that Elijah had to be still to hear it.</p>
+    <div class="pull-verse">"And it was so, when Elijah heard it, that he wrapped his face in his mantle, and went out, and stood in the entering in of the cave."<cite>1 Kings 19:13, KJV</cite></div>
+    <p>Look at what Elijah did. The wind did not move him. The earthquake did not move him. The fire did not move him. But when he heard the whisper, he wrapped his face in his cloak and went out to the mouth of the cave. The whisper did what the spectacle could not. It brought him out.</p>
+    <p>That is the power of the still small voice. It does not knock you over. It draws you out.</p>
+    <p>Why does God whisper? Because you only whisper to someone who is close. You shout across a field. You whisper to the person beside you. When God lowered His voice on Horeb, He was showing Elijah how near He was. He had been near under the juniper tree. Near on the forty-day walk. Near now, close enough to whisper.</p>
     <div class="pull-verse">"My sheep hear my voice, and I know them, and they follow me."<cite>John 10:27, KJV</cite></div>
-    <p>Jesus said His sheep hear His voice. Not that they see His fire, or feel His earthquake. They hear His voice. And the voice of the Shepherd is rarely the loudest voice in the room. Fear is loud. Jezebel's threat was loud. Your own exhaustion is loud. The accusations in your head are loud. The voice of God is quieter than all of them, which is why you have to turn some things down to hear it.</p>
-    <p>So how do you hear a still small voice in a loud life? You make room for stillness. "Be still, and know that I am God" (Psalm 46:10). Put the phone down. Open the Word and read it slowly, out loud if you have to. Sit in silence for five minutes before you start talking to God, and let Him speak first. The still small voice almost always sounds like Scripture coming alive in your heart. It will never contradict the Book; it will usually come through it.</p>
-    <p>And notice what the voice said. The same question as before: "What doest thou here, Elijah?" God asked him twice. Elijah gave the same speech twice, word for word (1 Kings 19:14). He had not changed his story yet. But God did not give up on him, and God did not change His question. Sometimes God keeps asking the same thing until we are ready to give a new answer. If He keeps whispering the same question to you, it is not because He is stuck. It is because He is patient.</p>
-    <p>Wrap your face in your mantle if you need to. Stand at the mouth of your cave. You do not have to walk all the way out today. But step to the edge, and listen. The God who whispered to Elijah is near enough to whisper to you.</p>
+    <p>Jesus said His sheep hear His voice. Not that they see His fire or feel His earthquake. They hear His voice. And the Shepherd's voice is rarely the loudest voice in the room. Fear is loud. Jezebel's threat was loud. Your exhaustion is loud. The accusations in your head are loud. The voice of God is quieter than all of them, which is why you have to turn some things down to hear it.</p>
+    <p>So how do you hear a still small voice in a loud life? You make room for stillness. "Be still, and know that I am God" (Psalm 46:10). Put the phone down. Open the Bible and read it slowly, out loud if it helps. Sit in silence for a few minutes before you start talking to God, and let Him speak first. The still small voice almost always sounds like Scripture coming alive in your heart. It will never contradict the Book. It will usually come through it.</p>
+    <p>And notice what the voice said. The same question as before. "What doest thou here, Elijah?" (1 Kings 19:13). God asked twice. Elijah gave the same speech twice, word for word (1 Kings 19:14). He had not changed his story yet. But God did not give up on him, and God did not change His question. Sometimes God keeps asking the same thing until we are ready to give a new answer. If He keeps whispering the same question to you, it is not because He is stuck. It is because He is patient.</p>
+    <div class="pull-verse">"And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it."<cite>Isaiah 30:21, KJV</cite></div>
+    <p>Wrap your face in your cloak if you need to. Stand at the mouth of your cave. You do not have to walk all the way out today. But step to the edge, and listen. The God who whispered to Elijah is near enough to whisper to you.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>At half past seven, Mark came downstairs in his dressing gown and found Rachel at the kitchen table with her Bible open and her face blotchy from crying.</p>
+    <p>"Are you all right?" he asked, alarmed.</p>
+    <p>"I think I am," she said. "For the first time in a long time, I think I actually am."</p>
+    <p>She told him about the group chat, and the blackbird, and 1 Kings 19, and the sentence that had come up off the page. You are My daughter. Not My workhorse.</p>
+    <p>Mark sat down beside her and was quiet for a while. Then he said, "Rach, I've been trying to tell you that for about fifteen years."</p>
+    <p>She laughed and cried at the same time. "I know. I'm sorry. I couldn't hear it."</p>
+    <p>"That's OK," he said, putting his arm round her. "I'm just glad Someone got through."</p>
+    <p>That morning, for the first time in five weeks, Rachel picked up her phone and rang Pastor James back.</p>
+    </div>
+    <p>Tomorrow morning, before you look at your phone, sit with an open Bible for ten minutes. Read slowly, out loud if you can. Then be still, and let God speak first.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>What are the loudest voices in your life right now? What would it take to turn them down?</li>
+        <li>Has God been asking you the same question for a while? What answer is He waiting for?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Teach someone else how you spend quiet time with God. Sit with them this week and show them.</p>
+    </div>
+    <p class="chapter-prayer">Lord, I want to hear Your voice. Quiet the noise of fear, tiredness and accusation in me. Teach me to be still and know that You are God. Speak to me through Your Word, and draw me out of every cave. Thank You that You whisper because You are near. Here I am, Lord. I am listening. In Jesus' name, Amen.</p>
   </article>
 
   <article class="chapter" id="ch8">
     <p class="chapter-eyebrow">Chapter Eight</p>
     <h2 class="chapter-title">Seven Thousand and an Elisha</h2>
     <div class="scripture">
-      <div class="scripture-text">"And the LORD said unto him, Go, return on thy way... and Elisha the son of Shaphat... shalt thou anoint to be prophet in thy room... Yet I have left me seven thousand in Israel, all the knees which have not bowed unto Baal... So he departed thence, and found Elisha... and Elijah passed by him, and cast his mantle upon him."</div>
-      <div class="scripture-ref">1 Kings 19:15-16, 18-19 &mdash; KJV</div>
+      <div class="scripture-text">"Yet I have left me seven thousand in Israel, all the knees which have not bowed unto Baal."</div>
+      <div class="scripture-ref">1 Kings 19:18 &mdash; KJV</div>
     </div>
-    <p>God never argued with Elijah's speech. He just answered it with a new assignment. "Go, return on thy way." Five words, and the cave is over. The calling Elijah thought had ended was not ended at all. God was not finished with him. God had simply stopped to feed him.</p>
-    <p>And then God took apart the lie, gently, with two gifts. The first was a fact: "Yet I have left me seven thousand in Israel, all the knees which have not bowed unto Baal." Elijah had said, "I, even I only, am left." God said, in effect, "You are off by six thousand nine hundred and ninety-nine." There were seven thousand faithful people Elijah did not know about. He was never as alone as he felt. Paul quoted this very verse centuries later to remind the church that God always keeps a remnant (Romans 11:4). You are not the last faithful person on earth. You only feel like it from inside the cave.</p>
-    <p>The second gift was a person: Elisha. "Shalt thou anoint to be prophet in thy room." God was not replacing Elijah because he had failed. God was giving him a partner, a son in the faith, someone to walk beside him and carry the work forward. Remember the servant Elijah left behind at Beersheba? He went into the wilderness alone. God brought him out with a companion. "Two are better than one... For if they fall, the one will lift up his fellow" (Ecclesiastes 4:9-10).</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>It is a Saturday in December again, a year after the outreach, and the sports hall is full.</p>
+    <p>This year there are thirteen hundred families, two hundred and forty volunteers, a choir, a nativity, a hot dinner and a gift for every child. And this year, Rachel is not running it.</p>
+    <p>Jess is.</p>
+    <p>Jess Morgan is twenty-three, a trainee accountant who started volunteering at the food bank two years ago. She covered Rachel's Thursday shifts last winter and never stopped. In the spring, Rachel asked her to co-lead. In the summer, Rachel handed her the planning folder, three years of notes, and her mobile number, and said, "Ring me any time. But it's yours now."</p>
+    <p>Rachel is in the hall today with a hairnet on, serving gravy. She works a three-hour shift, just like everybody else. Then she takes her father, who no longer knows exactly where he is but loves the carols, for a cup of tea and a mince pie at the side of the hall.</p>
+    <p>Bev is on the dessert table, laughing like a car alarm.</p>
+    </div>
+    <p>God never argued with Elijah's speech. He simply answered it with a new assignment.</p>
+    <div class="pull-verse">"And the LORD said unto him, Go, return on thy way to the wilderness of Damascus... And Elisha the son of Shaphat of Abelmeholah shalt thou anoint to be prophet in thy room."<cite>1 Kings 19:15-16, KJV</cite></div>
+    <p>"Go, return on thy way." In a few words, the cave is over. The calling Elijah thought had ended was not over at all. God was not finished with him. God had only stopped to feed him.</p>
+    <p>Then God gently took apart the lie, with two gifts.</p>
+    <p>The first was a fact. "Yet I have left me seven thousand in Israel, all the knees which have not bowed unto Baal" (1 Kings 19:18). Elijah had said, "I, even I only, am left." God said, in effect, "You are off by six thousand, nine hundred and ninety-nine." There were seven thousand faithful people Elijah knew nothing about. He was never as alone as he felt. Paul quoted this very verse centuries later: "I have reserved to myself seven thousand men, who have not bowed the knee to the image of Baal" (Romans 11:4). You are not the last faithful person on earth. You only feel like it from inside the cave.</p>
+    <p>The second gift was a person: Elisha. "Shalt thou anoint to be prophet in thy room." God was not putting Elijah on the shelf because he had failed. He was giving him a partner, a son in the faith, someone to walk beside him and carry the work forward.</p>
+    <p>Remember the servant Elijah left behind at Beersheba? He went into the wilderness alone. God brought him out with a companion. "Two are better than one; because they have a good reward for their labour. For if they fall, the one will lift up his fellow" (Ecclesiastes 4:9-10).</p>
+    <div class="pull-verse">"So he departed thence, and found Elisha the son of Shaphat, who was plowing with twelve yoke of oxen before him, and he with the twelfth: and Elijah passed by him, and cast his mantle upon him."<cite>1 Kings 19:19, KJV</cite></div>
+    <p>Look at that last scene. Elijah finds Elisha plowing a field and throws his cloak over him. The same cloak Elijah had wrapped around his face at the mouth of the cave is now thrown over the shoulders of the next generation.</p>
+    <p>That is how God redeems a season of exhaustion. The thing you hid in becomes the thing you pass on. Your juniper tree becomes your testimony. Your cave becomes the place you learned to hear God, and one day you will teach someone else to hear Him there too. Some of the best people to help the weary are those who have been carried themselves.</p>
+    <div class="pull-verse">"Bear ye one another's burdens, and so fulfil the law of Christ."<cite>Galatians 6:2, KJV</cite></div>
+    <p>And remember how Elijah's story ends. The man who asked to die under a bush was taken up to heaven in a whirlwind, with chariots of fire. Centuries later, he stood on the mountain where Jesus was transfigured, talking with the Lord about the cross. "Behold, there talked with him two men, which were Moses and Elias: Who appeared in glory, and spake of his decease which he should accomplish at Jerusalem" (Luke 9:30-31). The tired prophet was not a footnote. He was in the room for one of the most glorious conversations in Scripture. God was never done with him.</p>
+    <p>So this is where the book leaves you. Not under the tree, and not in the cave, but on the road. Arise and eat. Rest without guilt. Listen for the whisper. Let God correct the lie that you are alone. Find your seven thousand. Find your Elisha, or let someone find you. And then go, return on thy way, in the strength of the bread He has given you.</p>
     <div class="pull-verse">"And let us not be weary in well doing: for in due season we shall reap, if we faint not."<cite>Galatians 6:9, KJV</cite></div>
-    <p>Look at the last scene. Elijah finds Elisha plowing a field, and "cast his mantle upon him." The same mantle Elijah had wrapped around his face at the cave is now thrown over the shoulders of the next generation. That is how God redeems a season of exhaustion. The thing you hid in becomes the thing you pass on. Your juniper tree becomes your testimony. Your cave becomes the place you learned to hear God, and one day you will teach someone else to hear Him there too.</p>
-    <p>And remember how the story ends. The man who asked to die under a bush was taken up to heaven in a whirlwind with chariots of fire. Centuries later he stood on the Mount of Transfiguration talking with Jesus about the cross (Luke 9:30-31). The tired prophet was not a footnote. He was in the room for the most glorious conversation in Scripture. God was never done with him.</p>
-    <p>So this is where the book leaves you. Not under the tree, and not in the cave, but on the road. Arise and eat. Rest without guilt. Listen for the whisper. Let God correct the lie that you are alone. Find your seven thousand. Find your Elisha, or let someone find you. And then go, return on thy way, in the strength of the meat He has given you. The journey is still too great for you. It always was. But "he which hath begun a good work in you will perform it until the day of Jesus Christ" (Philippians 1:6). You are tired. You are not finished. Arise, and eat.</p>
+    <p>The journey is still too great for you. It always was. But "he which hath begun a good work in you will perform it until the day of Jesus Christ" (Philippians 1:6). You are tired. You are not finished. Arise, and eat.</p>
+    <div class="story-block">
+      <p class="story-label">Rachel's Story</p>
+    <p>At the end of the day, when the last family has gone and the volunteers are stacking chairs, Jess comes and finds Rachel by the side door. She looks exhausted and very happy. And a little shaky.</p>
+    <p>"Can I tell you something?" Jess says. "This morning I nearly didn't come. I woke up at four and thought, I can't do this. It's too big. I'm going to let everyone down."</p>
+    <p>Rachel nods slowly. "I know that feeling."</p>
+    <p>"I know you do." Jess smiles. "That's why I'm telling you."</p>
+    <p>Rachel takes off her hairnet and reaches into her coat pocket. She pulls out a small card, worn soft at the corners, with a verse written on it in neat, old-fashioned handwriting. Isaiah 40:31.</p>
+    <p>"Bev's mum gave this to Bev in 1987," Rachel says. "And Bev gave it to me last winter, when I was sitting on my stairs in my coat, unable to open the front door." She presses it into Jess's hand. "It's yours now. Read it every morning. And when it gets too big, and it will, ring me. Promise?"</p>
+    <p>Jess looks down at the card. Then she throws her arms round Rachel's neck.</p>
+    <p>Across the hall, by the dessert table, Bev watches them, and quietly wipes her eyes on the sleeve of her purple anorak.</p>
+    </div>
+    <p>This week, look around for your seven thousand. You are not alone. Then look for your Elisha: someone you can walk beside, encourage and pass something on to.</p>
+    <div class="selah-block">
+      <p class="selah-label">Selah &middot; Pause and Consider</p>
+      <ul>
+        <li>Where have you believed "I, even I only, am left"? Who are the faithful people God has placed around you?</li>
+        <li>Who is your Elisha? Who could you walk beside and pass something on to?</li>
+      </ul>
+      <p class="pass-it-on"><strong>Pass It On:</strong> Pass something on this week: a verse, a skill, a responsibility, a word of encouragement. Put your cloak around someone else's shoulders.</p>
+    </div>
+    <p><strong>Pray this with me:</strong></p>
+    <p class="chapter-prayer">Father, thank You that You met me under the juniper tree, fed me when I was empty, and let me rest. Thank You that the journey is too great for me, and that You give me the strength for it anyway. Forgive me for every time I hid in a cave and told myself I was alone. Thank You for the seven thousand. Give me an Elisha to walk beside, and make my weakest seasons into someone else's strength. I am tired, but I am not finished. I arise, and I eat. In Jesus' name, Amen.</p>
   </article>
+
+  <section class="leaders-card gutter" id="leaders">
+    <h3>For Those Who Lead</h3>
+    <p class="leaders-sub">Using this book with a small group, house fellowship, or prayer circle</p>
+    <p>This book speaks to people who are exhausted, so go gently. Meet once a week for eight weeks, in a home, a church room, or on a video or WhatsApp call. Ask everyone to read the chapter before you meet, but never make anyone feel guilty for not finishing. Open in prayer, read the opening scripture aloud, talk through the Selah questions, and agree on the Pass It On step together. Bring food. It fits the book.</p>
+    <ol>
+      <li><strong>Week 1 &mdash; After Carmel:</strong> Ask each person to share a time they crashed after a big effort. Pray for anyone who is in that place now.</li>
+      <li><strong>Week 2 &mdash; It Is Enough:</strong> Read Isaiah 42:1-4 together. Give space to be honest without anyone rushing to fix it.</li>
+      <li><strong>Week 3 &mdash; Arise and Eat:</strong> Share a meal together. Talk about how each person rests, and what gets in the way.</li>
+      <li><strong>Week 4 &mdash; The Journey Is Too Great for Thee:</strong> Read Exodus 18:13-24. Ask: what load are you carrying alone that you could share?</li>
+      <li><strong>Week 5 &mdash; What Doest Thou Here?:</strong> Invite each person to name, privately or aloud, one "fact" they believe that might really be a feeling.</li>
+      <li><strong>Week 6 &mdash; Not in the Wind:</strong> Spend ten minutes in silence together. Then share what that was like.</li>
+      <li><strong>Week 7 &mdash; The Still Small Voice:</strong> Read Psalm 23 slowly, twice. Share one phrase that felt like God whispering.</li>
+      <li><strong>Week 8 &mdash; Seven Thousand and an Elisha:</strong> Pray for one another by name. Ask each person who their Elisha might be, and commit to one act of passing something on.</li>
+    </ol>
+    <p>A word of care: burnout can sit alongside depression and anxiety. Encourage anyone who has been struggling for a long time to see their doctor as well as to pray; both are gifts from God. If anyone tells you they have thought about ending their life, take it seriously, stay with them, and help them get help that same day from their doctor, emergency services or a crisis line. And for anyone carrying a heavy sorrow they did not choose, point them gently to But If Not, Book Seven in this Library.</p>
+  </section>
 
   <div class="closing-card">
     <h3>Carry This With You</h3>
-    <p>Follow Word and Faith Network for the next book in the Library, plus daily scripture and sermons as they're published.</p>
+    <p>If your weariness has come from waiting on a promise that seems stuck, read <a href="/library/detained-in-the-village.html">Detained in the Village</a> next, Book Six. And follow Word and Faith Network for daily scripture, sermons and every new book in the Library.</p>
     <div class="closing-actions">
       <a class="btn" href="https://chat.whatsapp.com/J0JkLpylQiVKTHKcJkaKEs" target="_blank" rel="noopener">Pray with us on WhatsApp &rarr;</a>
       <a class="btn btn-outline" href="/library/">Back to the Library</a>
     </div>
+  </div>
+  <div class="legal-block gutter">
+    <p><strong style="color:var(--ink-2);">Arise and Eat: For the Tired Believer Who Is Still Called</strong></p>
+    <p>Copyright &copy; 2026 Word and Faith Network.</p>
+    <p>All rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means &mdash; including photocopying, recording, or other electronic or mechanical methods &mdash; without prior written permission from the publisher, except for brief quotations in reviews and other noncommercial uses permitted by copyright law.</p>
+    <p>Unless otherwise noted, scripture quotations are taken from the King James Version (KJV), public domain.</p>
   </div>
 </main>
 
@@ -458,7 +754,7 @@ body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-in
       document.getElementById('chapterTranslate'),
       document.getElementById('chapterTranslateNote'),
       document.querySelector('main'),
-      '.chapter-eyebrow, .chapter-title, .scripture-text, .book-section p, article.chapter > p'
+      '.chapter-eyebrow, .chapter-title, .scripture-text, .book-section p, article.chapter > p, .story-block p, .selah-block li, .selah-block p'
     );
   }
 </script>

@@ -7,7 +7,7 @@
 // OneSignal.init() points serviceWorkerPath at this file for the same reason.
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 
-const CACHE_VERSION = "wfn-app-v148";
+const CACHE_VERSION = "wfn-app-v149";
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 // The Bible and the daily files keep one cache across versions, so an app
 // update never downloads the whole Bible again.

@@ -81,3 +81,5 @@ h1,h2,.page-head h1{font-family:var(--sans);font-weight:800;font-stretch:78%;let
 .pk2-grid button.cur{background:var(--spruce);color:#fff}
 .pk2-grid button:active{background:var(--spruce);color:#fff}
 .pk2-read{height:44px;margin-bottom:10px;display:flex;align-items:center;justify-content:center}
+.pk2>*{flex-shrink:0}
+.pk2>.pk2-list{flex:1 1 auto;min-height:0;overflow-y:auto}

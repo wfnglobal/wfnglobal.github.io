@@ -149,8 +149,19 @@
   }
   // Today's content: today.json (written by the nightly tasks) with the
   // bundled content as a fallback when offline or not yet fetched.
+  // Never keep the Today screen empty waiting on a slow connection: after
+  // 3 seconds draw from the copy already on the phone, then redraw once the
+  // fresh file arrives.
   function today() {
-    return getJSON("today.json").catch(() => ({})).then((t) => {
+    const live = getJSON("today.json").catch(() => ({}));
+    const quick = new Promise((res) => setTimeout(() => res(null), 4000));
+    return Promise.race([live, quick]).then((t) => {
+      if (t === null) {
+        t = {};
+        live.then((fresh) => {
+          if (fresh && fresh.updated && !location.hash.replace(/^#\/?/, "") && !document.querySelector(".sheet")) route();
+        });
+      }
       const study0 = (C.BIBLE_STUDY || [])[0] || {};
       const sermon0 = (C.SERMONS || [])[0] || {};
       const v0 = (C.VERSES || [])[0] || {};
@@ -435,6 +446,12 @@
         // Check for a new version whenever the app comes back to the front.
         document.addEventListener("visibilitychange", () => { if (!document.hidden) reg.update().catch(() => {}); });
       }).catch(() => {});
+      // Today's file arrived late: redraw Today with it.
+      navigator.serviceWorker.addEventListener("message", (e) => {
+        if (!e.data || e.data.type !== "wfn-fresh-today") return;
+        delete cache["today.json"];
+        if (!location.hash.replace(/^#\/?/, "") && !document.querySelector(".sheet")) route();
+      });
       // When a new version takes over, reload once so the phone shows it
       // straight away instead of on the next launch.
       let reloaded = false;

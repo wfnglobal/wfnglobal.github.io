@@ -7,7 +7,7 @@
 // OneSignal.init() points serviceWorkerPath at this file for the same reason.
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 
-const CACHE_VERSION = "wfn-app-v146-onair";
+const CACHE_VERSION = "wfn-app-v147";
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const BIBLE_CACHE = `${CACHE_VERSION}-bible`;
 
@@ -94,6 +94,27 @@ function freshFetch(req) {
   return fetch(new Request(req, { cache: "no-cache" }));
 }
 
+// Network first, but never wait more than `ms` when the phone already has a copy.
+function netOrCache(req, cacheName, ms) {
+  return (async () => {
+    const cache = await caches.open(cacheName);
+    const net = freshFetch(req).then((r) => { if (r.ok) cache.put(req, r.clone()); return r; });
+    net.catch(() => {});
+    const cached = (await cache.match(req)) || (req.mode === "navigate" ? (await cache.match("/app/")) || (await cache.match("/app/index.html")) : undefined);
+    if (!cached) {
+      try { return await net; } catch (e) { return Response.error(); }
+    }
+    let usedCopy = false;
+    const late = new Promise((res) => setTimeout(() => { usedCopy = true; res(cached); }, ms));
+    // If the phone's copy was shown and today's file then arrives, tell the
+    // open app so it can redraw with the fresh content.
+    if (req.url.indexOf("/app/data/today.json") !== -1) {
+      net.then((r) => { if (usedCopy && r.ok) self.clients.matchAll().then((cs) => cs.forEach((c) => c.postMessage({ type: "wfn-fresh-today" }))); }, () => {});
+    }
+    try { return await Promise.race([net, late]); } catch (e) { return cached; }
+  })();
+}
+
 self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
@@ -104,19 +125,7 @@ self.addEventListener("fetch", (event) => {
   // so the website never shows yesterday's cached content — falls back to
   // cache only when offline.
   if (url.pathname === "/app/data/today.json" || url.pathname === "/app/data/dream-archive.json" || url.pathname === "/app/data/morning-archive.json") {
-    event.respondWith(
-      (async () => {
-        const cache = await caches.open(BIBLE_CACHE);
-        try {
-          const fresh = await freshFetch(req);
-          if (fresh.ok) cache.put(req, fresh.clone());
-          return fresh;
-        } catch (e) {
-          const cached = await cache.match(req);
-          return cached || Response.error();
-        }
-      })()
-    );
+    event.respondWith(netOrCache(req, BIBLE_CACHE, 3000));
     return;
   }
 
@@ -140,20 +149,11 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // App shell + everything else under /app/: network-first, falling back to cache offline.
+  // App shell + everything else under /app/: the network if it answers within
+  // 3 seconds, otherwise the copy on the phone (the network copy still lands
+  // in the cache for next time). Only a page load ever falls back to the
+  // app's start page, never a script or a stylesheet.
   if (url.pathname.startsWith("/app/")) {
-    event.respondWith(
-      (async () => {
-        const cache = await caches.open(SHELL_CACHE);
-        try {
-          const fresh = await freshFetch(req);
-          if (fresh.ok) cache.put(req, fresh.clone());
-          return fresh;
-        } catch (e) {
-          const cached = await cache.match(req);
-          return cached || cache.match("/app/index.html");
-        }
-      })()
-    );
+    event.respondWith(netOrCache(req, SHELL_CACHE, 3000));
   }
 });

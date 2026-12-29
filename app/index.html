@@ -79,6 +79,25 @@
 <script src="js2/climb.js"></script>
 <script src="js2/voice.js"></script>
 <script src="js2/onair.js"></script>
-<script>WFN2.start(); WFN2.mountVoice();</script>
+<script>
+(function () {
+  try { WFN2.start(); } catch (e) {
+    var main = document.getElementById("main");
+    if (main) main.innerHTML = '<div style="padding:72px 24px;text-align:center;font:16px/1.5 system-ui,sans-serif">Updating WFN\u2026</div>';
+    try {
+      if (!sessionStorage.getItem("wfn-heal")) {
+        sessionStorage.setItem("wfn-heal", "1");
+        var clear = window.caches ? caches.keys().then(function (k) { return Promise.all(k.filter(function (n) { return n.indexOf("wfn-app-") === 0 && n.indexOf("-bible") < 0; }).map(function (n) { return caches.delete(n); })); }) : Promise.resolve();
+        clear.then(function () { location.reload(); }, function () { location.reload(); });
+      } else if (main) {
+        main.innerHTML = '<div style="padding:72px 24px;text-align:center;font:16px/1.5 system-ui,sans-serif">WFN couldn\u2019t open just now.<br><a href="/app/" style="color:inherit">Tap to try again</a></div>';
+      }
+    } catch (e2) {}
+    return;
+  }
+  try { sessionStorage.removeItem("wfn-heal"); } catch (e) {}
+  try { WFN2.mountVoice(); } catch (e) {}
+})();
+</script>
 </body>
 </html>

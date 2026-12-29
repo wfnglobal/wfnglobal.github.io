@@ -89,6 +89,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .hero .fill{position:absolute;inset:-10%;background:center/cover;filter:blur(40px) saturate(1.2);opacity:.55;transition:background-image .6s}
 .hero .art{position:absolute;left:0;right:0;top:0;height:72%;background:top center/cover;animation:kb 24s ease-in-out infinite alternate;transition:opacity .6s;-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}
 @media(min-width:960px){.hero .art{left:auto;width:58%;height:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 30%);mask:linear-gradient(90deg,transparent,#000 30%)}}
+.hero .art.poster{background-size:auto 217%;background-position:center 16.7%}
+.hero .art.film{background-size:auto 312%;background-position:center 58.8%}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.1) translate(-1.5%,-1%)}}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,12,15,.5),transparent 18%,transparent 45%,rgba(11,12,15,.9) 80%,var(--night))}
 .hcap{position:relative;z-index:2;padding:0 20px 26px;width:100%;max-width:1240px;margin:0 auto}
@@ -102,8 +104,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 /* ticker */
 .ticker{display:flex;align-items:center;background:var(--ivory);color:var(--night);font-size:14.5px;overflow:hidden;height:42px}
 .ticker b{flex:none;background:var(--red);color:#fff;height:100%;display:flex;align-items:center;padding:0 14px;font-weight:700;font-size:13px;font-stretch:85%;z-index:1}
-.ticker div{white-space:nowrap;display:flex;animation:tick 45s linear infinite}
-.ticker span{padding-right:56px}
+.ticker div{flex:none;white-space:nowrap;display:flex;animation:tick 45s linear infinite;will-change:transform}
+.ticker span{flex:none;white-space:nowrap;padding-right:56px}
+@media (prefers-reduced-motion:reduce){.ticker{overflow-x:auto}}
 @keyframes tick{to{transform:translateX(-50%)}}
 /* blocks */
 .sec{margin-top:42px}
@@ -287,7 +290,7 @@ var sel = -1;
 function setHero(i) {
   var s = SL[i], c = curIdx(); if (!s) return; sel = i;
   var u = s.img ? "url('" + rel(s.img) + "')" : "none";
-  $("hart").style.opacity = 0; setTimeout(function () { $("hart").style.backgroundImage = u; $("hfill").style.backgroundImage = u; $("hart").style.opacity = 1; }, 250);
+  $("hart").style.opacity = 0; setTimeout(function () { $("hart").style.backgroundImage = u; $("hart").className = "art " + (s.film ? "film" : "poster"); $("hfill").style.backgroundImage = u; $("hart").style.opacity = 1; }, 250);
   $("hlab").innerHTML = i === c ? '<i class="dot"></i>On now · ' + esc(s.name) : (s.m > torMin() ? "Coming up at " + fmt(s.m) + " · " + esc(s.name) : "Replay · " + esc(s.name));
   $("htit").textContent = s.title || s.name; $("hmeta").textContent = s.what || "";
   var p = $("hplay"); p.href = s.href; p.textContent = s.film ? "▶ Watch" : s.href === "#prayer" ? "Pray now" : "▶ Open";

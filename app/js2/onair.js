@@ -27,7 +27,7 @@
   function strip() {
     var c = cur(), s = SL[sel < 0 ? c : sel], n = torMin();
     var lab = (sel < 0 || sel === c) ? '<i class="air-dot"></i>On now · ' + esc(s.name) : (s.m > n ? "Coming up at " + fmt(s.m) : "Replay") + " · " + esc(s.name);
-    return '<div class="air-hero" style="background-image:url(\'' + esc(s.img) + '\')"><div class="air-cap"><span class="air-lab">' + lab + '</span><div class="air-t">' + esc(s.title || s.name) + '</div><div class="air-m">' + esc(s.what || "") + "</div>" +
+    return '<div class="air-hero ' + (s.film ? "film" : "poster") + '" style="background-image:url(\'' + esc(s.img) + '\')"><div class="air-cap"><span class="air-lab">' + lab + '</span><div class="air-t">' + esc(s.title || s.name) + '</div><div class="air-m">' + esc(s.what || "") + "</div>" +
       (s.film ? '<button class="air-go" data-air-film="' + esc(s.film) + '">▶ Watch</button>' : '<a class="air-go" href="' + esc(s.go) + '">▶ Open</a>') + "</div></div>" +
       '<div class="air-next"><span id="airNextL"></span><b id="airNextC"></b></div><div class="air-row">' +
       SL.map(function (x, i) { return '<button class="air-slot' + (i === c ? " now" : "") + (i === sel ? " sel" : "") + '" data-air-slot="' + i + '">' + fmt(x.m) + "<b>" + esc(x.name) + "</b>" + (i === c ? '<span style="color:#ffb4a8">On now</span>' : x.m > n ? "Later" : "Replay") + "</button>"; }).join("") + "</div>";

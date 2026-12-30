@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left.", ref: "Isaiah 30:21" },
     { text: "And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed.", ref: "Deuteronomy 31:8" },
     { text: "Bless the LORD, O my soul, and forget not all his benefits:", ref: "Psalm 103:2" },
     { text: "I have set the LORD always before me: because he is at my right hand, I shall not be moved.", ref: "Psalm 16:8" },
@@ -132,21 +133,24 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I will not fear; I stand still and I see the salvation of the LORD!",
-      "The LORD fights for me, and I hold my peace; I will not argue with the panic!",
-      "The LORD goes before me; He will not fail me, neither forsake me!",
+      "Father, I declare today that I have not arrived, but I am not going back!",
+      "Christ laid hold of me for a reason, and I am laying hold of that reason!",
+      "I was not saved by accident; I was apprehended on purpose, for a purpose!",
       "",
-      "The enemies I have seen today, I shall see again no more for ever!",
-      "Every power that chased me into the end of this year goes under; what God drowns does not swim back!",
-      "No old master holds papers on my life; I am not going back to Egypt!",
+      "This one thing I do: I forget those things which are behind!",
+      "My past does not get a vote; my mistakes do not name me, and my old victories do not make me lazy!",
+      "I put my hand to the plough and I refuse to look back!",
       "",
-      "I stop crying and I start walking; I go forward at the word of the LORD!",
-      "My God makes a road through my sea, and I walk through it on dry ground!",
-      "I step into the new year with my head lifted and my enemies behind me!",
+      "I reach forth unto those things which are before; my hands let go so they can take hold!",
+      "My ears hear the word behind me: this is the way, walk ye in it!",
+      "He which hath begun a good work in me will perform it; God is not finished with me!",
       "",
-      "Save this. Speak it over your house today. The LORD fights for me, and I am going forward! In Jesus' mighty name, amen!"
+      "I press toward the mark for the prize of the high calling of God in Christ Jesus!",
+      "I will not drag this year across midnight; I run into the new year leaning forward!",
+      "",
+      "Save this. Speak it over your house today. This one thing I do: I forget what is behind and I press toward the mark! In Jesus' mighty name, amen!"
     ],
-    ref: "Exodus 14:13-15; Deuteronomy 31:8"
+    ref: "Philippians 3:12-14; Isaiah 30:21"
   };
 
 
@@ -221,6 +225,7 @@
 
 
   const SERMONS = [
+    { slug: "this-one-thing-i-do", title: "This One Thing I Do", ref: "Philippians 3:12-14", date: "December 30, 2026", excerpt: "Paul was in chains when he wrote it, an old apostle with a past full of bloodshed and a long list of credentials, and he said he had not arrived. Then he gave away the secret of his whole life in four words: this one thing I do. Forget what is behind. Reach for what is before. Press toward the mark. With this year almost spent, it is time to stop dragging yesterday into tomorrow and lay hold of the very thing Christ laid hold of you for." },
     { slug: "ye-shall-see-them-again-no-more", title: "Ye Shall See Them Again No More", ref: "Exodus 14:13-15", date: "December 29, 2026", excerpt: "Israel had just walked out of Egypt, and Egypt came after them: six hundred chosen chariots behind, the Red Sea in front, and nowhere left to run. Moses told the people to stand still and see the salvation of the LORD. Then God told Moses to stop crying and tell the people to go forward. That night the sea opened, and the army that had ruled them for generations was never seen again. Whatever has chased you into the end of this year, hear the promise: ye shall see them again no more for ever." },
     { slug: "hitherto-hath-the-lord-helped-us", title: "Hitherto Hath the LORD Helped Us", ref: "1 Samuel 7:10-12", date: "December 28, 2026", excerpt: "Twenty years after Israel lost the ark in a crushing defeat near a place called Ebenezer, the Philistines came against them again. This time Israel repented, cried out, and the LORD thundered from heaven. When the battle was over, Samuel set up a stone and named it Ebenezer, the stone of help: hitherto hath the LORD helped us. With this year almost gone, it is time to raise your stone. Count the help, not just the hurt, because the God who helped you this far is not finished helping you." },
     { slug: "i-see-the-heavens-opened", title: "I See the Heavens Opened", ref: "Acts 7:55-56", date: "December 26, 2026", excerpt: "It is the day after Christmas, and the church has long remembered it as the feast of Stephen, the first man to die for the Child born in Bethlehem. With stones in the air and hatred all around him, Stephen looked up and saw what no one else in that crowd could see: the heavens opened, and Jesus standing at the right hand of God. If your life feels like a hailstorm right now, this word is for you. Look up. Heaven is not closed, and Jesus is not sitting this one out." },

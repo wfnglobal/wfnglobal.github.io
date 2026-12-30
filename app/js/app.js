@@ -154,7 +154,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for thundering over every battle that came for me today the way You thundered over the Philistines at Mizpeh, turning ground where I expected to lose into ground I am still standing on tonight. Tonight I hand You the habit of totaling up this year by its losses when I rarely pause to count what You carried me through, the worry that whatever is still unfinished will not be finished in time, and the doubt that gratitude for help already given is enough to carry me into whatever is still ahead — You are able enough to settle all three before I sleep. Let me wake tomorrow able to set up my own stone and say hitherto hath the LORD helped me, certain the hand that brought me this far has not grown tired of carrying me.",
+    text: "Father, thank You for closing the sea over every power that chased me today the way You closed it over Pharaoh's chariots, so that what pursued me this evening holds no claim on my tomorrow. Tonight I hand You the fear that stood still today without ever turning into faith, the three days left in this year that I keep treating like a countdown instead of an invitation, and the doubt that an old enemy I thought was finished could still find its way back to this shore — You are able enough to settle all three before I sleep. Let me wake tomorrow having stopped crying long enough to go forward, certain that whatever chased me into tonight, I will see it again no more.",
     amen: "In Jesus' name, amen."
   };
 

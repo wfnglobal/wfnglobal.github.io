@@ -1,0 +1,171 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN Bible study poster - The Old Is Better (Luke 5:36-39), Dec 31, 2026 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#0C0605;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#0C0605;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(242,166,90,0), rgba(242,166,90,0.8), rgba(242,166,90,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#F2A65A;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(240,222,196,0.78);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#FBE2C2; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(242,166,90,0.45); background:rgba(40,16,10,0.45); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFC978; box-shadow:0 0 12px 3px #FFC978;}
+  .copy{position:absolute; left:0; right:0; top:790px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:rgba(248,210,170,0.88);}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:118px; line-height:0.94; letter-spacing:-0.035em; color:#FBF0E0; text-shadow:0 6px 40px rgba(0,0,0,0.5);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(180deg,#FFE7A8 0%,#F2A65A 40%,#D9752E 75%,#9A4316 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(242,166,90,0.35)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:830px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(242,228,214,0.88);}
+  .sub b{color:#FFC978; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:22px; line-height:1.3; color:rgba(248,234,216,0.92); max-width:560px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#F2A65A;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#241207; background:linear-gradient(180deg,#FFE0A0,#E98F3E); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(233,143,62,0.6);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#FBF0E0;}
+</style></head>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E0706"/><stop offset="0.45" stop-color="#241210"/><stop offset="0.75" stop-color="#2E1712"/><stop offset="1" stop-color="#1A0D0A"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1D0F0C"/><stop offset="1" stop-color="#0A0504"/>
+    </linearGradient>
+    <linearGradient id="pillar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A0504"/><stop offset="0.5" stop-color="#2A1511"/><stop offset="1" stop-color="#0A0504"/>
+    </linearGradient>
+    <radialGradient id="nightSky" cx="0.5" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#1B2A4A"/><stop offset="0.55" stop-color="#0E1830"/><stop offset="1" stop-color="#070B18"/>
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#F3ECD8"/><stop offset="0.3" stop-color="#E9DDBE" stop-opacity="0.5"/><stop offset="1" stop-color="#E9DDBE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lampGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFEFC4"/><stop offset="0.3" stop-color="#FFC56A" stop-opacity="0.75"/><stop offset="1" stop-color="#FF9A3A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="goldPool" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFD9A0" stop-opacity="0.9"/><stop offset="0.55" stop-color="#E9933F" stop-opacity="0.4"/><stop offset="1" stop-color="#E9933F" stop-opacity="0"/></radialGradient>
+    <linearGradient id="newSkin" x1="0.15" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFEFC2"/><stop offset="0.35" stop-color="#FFC978"/><stop offset="0.7" stop-color="#E9933F"/><stop offset="1" stop-color="#A5581E"/>
+    </linearGradient>
+    <linearGradient id="oldSkin" x1="0.1" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#6E5A49"/><stop offset="0.55" stop-color="#4A3A2C"/><stop offset="1" stop-color="#271C14"/>
+    </linearGradient>
+    <linearGradient id="wineSpill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8C1324"/><stop offset="0.6" stop-color="#55081A"/><stop offset="1" stop-color="#28030E"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C0605" stop-opacity="0"/><stop offset="1" stop-color="#0C0605"/></linearGradient>
+    <filter id="b10"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="b5"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+
+  <rect width="1080" height="800" fill="url(#wall)"/>
+
+  <!-- stone arch pillars, left and right -->
+  <path d="M30 800 L30 300 C30 210 100 160 170 160 L170 800Z" fill="url(#pillar)" opacity="0.9"/>
+  <path d="M910 800 L910 160 C980 160 1050 210 1050 300 L1050 800Z" fill="url(#pillar)" opacity="0.9"/>
+
+  <!-- narrow arched window, midnight sky slice, top centre -->
+  <path d="M470 236 L470 120 C470 76 505 42 549 42 C593 42 628 76 628 120 L628 236Z" fill="url(#nightSky)" stroke="#3A2A1C" stroke-width="6"/>
+  <g id="windowStars"></g>
+  <circle cx="518" cy="100" r="34" fill="url(#moonGlow)"/>
+  <path d="M520 84 A17 17 0 1 0 520 118 A13 13 0 1 1 520 84Z" fill="#F3ECD8"/>
+  <path d="M470 236 L470 120 C470 76 505 42 549 42 C593 42 628 76 628 120 L628 236Z" fill="none" stroke="#1A0D0A" stroke-width="14" opacity="0.5"/>
+
+  <!-- hanging lamp -->
+  <line x1="549" y1="236" x2="549" y2="318" stroke="#2A1912" stroke-width="4"/>
+  <circle cx="549" cy="330" r="170" fill="url(#lampGlow)" opacity="0.85"/>
+  <path d="M525 320 C525 306 536 296 549 296 C562 296 573 306 573 320 C573 338 562 352 549 352 C536 352 525 338 525 320Z" fill="#3A2213" stroke="#5C3A1E" stroke-width="2"/>
+  <path d="M543 300 C540 290 544 282 549 276 C554 282 558 290 555 300Z" fill="#FFD98F"/>
+
+  <!-- floor -->
+  <path d="M0 620 L1080 620 L1080 800 L0 800Z" fill="url(#floor)"/>
+  <g stroke="#2A1611" stroke-width="2" opacity="0.5">
+    <path d="M0 660 L1080 660"/><path d="M0 705 L1080 705"/><path d="M0 755 L1080 755"/>
+    <path d="M160 620 L40 800"/><path d="M360 620 L300 800"/><path d="M560 620 L560 800"/><path d="M760 620 L800 800"/><path d="M940 620 L1040 800"/>
+  </g>
+
+  <!-- background vineyard hint: a small hanging grape cluster, upper right -->
+  <g transform="translate(856,150)" opacity="0.85">
+    <path d="M0 -36 L-4 -4" stroke="#4A3016" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M-4 -4 C-20 -2 -30 8 -26 16" stroke="#3B6B3E" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M-26 16 C-34 22 -36 32 -28 36 C-20 40 -10 34 -12 24" fill="#355E34"/>
+    <g fill="#5B1030">
+      <circle cx="-4" cy="10" r="12"/><circle cx="12" cy="16" r="12"/><circle cx="-10" cy="30" r="12"/>
+      <circle cx="8" cy="36" r="12"/><circle cx="-14" cy="50" r="11"/><circle cx="6" cy="56" r="11"/>
+      <circle cx="22" cy="34" r="11"/><circle cx="-2" cy="70" r="10"/>
+    </g>
+    <g fill="#8A2B52" opacity="0.6">
+      <circle cx="-7" cy="7" r="4"/><circle cx="9" cy="13" r="4"/><circle cx="19" cy="31" r="4"/>
+    </g>
+  </g>
+
+  <!-- the old wineskin: collapsed, split, wine spilled across the floor -->
+  <g transform="translate(300,590)">
+    <path d="M-150 132 C-116 108 -60 100 0 104 C66 108 124 116 162 134 C186 146 178 168 136 180 C78 196 -56 196 -122 176 C-160 164 -172 150 -150 132Z" fill="url(#wineSpill)" opacity="0.95"/>
+    <path d="M-20 70 C-10 86 2 98 20 108" stroke="#7A0F1F" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.9"/>
+    <path d="M18 104 C40 112 70 116 108 118" stroke="#7A0F1F" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <ellipse cx="60" cy="150" rx="150" ry="30" fill="url(#wineSpill)" opacity="0.85"/>
+    <ellipse cx="90" cy="156" rx="70" ry="14" fill="#A5182C" opacity="0.35" filter="url(#b5)"/>
+    <path d="M-120 -30 C-150 4 -150 48 -122 76 C-92 104 -20 112 48 98 C110 86 138 54 126 14 C150 -8 134 -44 92 -56 C92 -78 62 -94 28 -84 C4 -100 -36 -94 -54 -70 C-90 -70 -132 -54 -120 -30Z" fill="url(#oldSkin)" stroke="#1C140E" stroke-width="3"/>
+    <path d="M-110 -34 C-100 -14 -94 10 -100 36" stroke="#2E2015" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+    <path d="M30 -82 C50 -76 66 -64 72 -48" stroke="#2E2015" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+    <path d="M56 -94 L44 -64 L62 -52 L78 -80Z" fill="#120C08"/>
+    <path d="M60 -56 C44 -36 52 -10 30 6 C18 16 14 34 24 52" stroke="#55081A" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.9"/>
+    <path d="M24 52 C14 66 28 80 16 98" stroke="#7A0F1F" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.75"/>
+    <path d="M-62 -58 C-78 -52 -86 -38 -78 -26 C-70 -16 -56 -18 -52 -30" fill="#2E2015" opacity="0.4"/>
+  </g>
+
+  <!-- the new wineskin: full, tied, upright, glowing -->
+  <g transform="translate(772,480)">
+    <ellipse cx="0" cy="222" rx="150" ry="36" fill="url(#goldPool)"/>
+    <path d="M-80 -4 C-108 36 -108 92 -86 134 C-64 180 -18 206 24 200 C68 194 100 158 98 108 C96 64 80 24 50 -8 C52 -34 38 -54 14 -56 C0 -70 -24 -72 -40 -58 C-66 -56 -90 -32 -80 -4Z" fill="url(#newSkin)" stroke="#5C3012" stroke-width="3"/>
+    <path d="M-30 -56 C-34 -72 -24 -86 -6 -88 C12 -90 26 -78 26 -62" fill="none" stroke="#7A3F18" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-28 -60 L24 -64" stroke="#5C3012" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-20 -72 L16 -76" stroke="#5C3012" stroke-width="5" stroke-linecap="round"/>
+    <path d="M26 -62 C38 -58 46 -48 42 -36 C40 -28 30 -26 26 -34" fill="none" stroke="#7A3F18" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-52 10 C-28 18 6 18 36 4" stroke="#FFEFC2" stroke-width="4" fill="none" opacity="0.5" stroke-linecap="round"/>
+    <path d="M-44 76 C-14 86 24 84 54 66" stroke="#FFEFC2" stroke-width="3" fill="none" opacity="0.35" stroke-linecap="round"/>
+    <ellipse cx="-22" cy="40" rx="50" ry="74" fill="#FFEFC2" opacity="0.2" filter="url(#b10)"/>
+  </g>
+
+  <rect y="690" width="1080" height="112" fill="url(#fade)"/>
+  <rect y="800" width="1080" height="550" fill="#0C0605"/>
+
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE7B8"/><stop offset="0.5" stop-color="#E9933F"/><stop offset="1" stop-color="#A5581E"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.35)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Daily Bible Study</div>
+</div>
+<div class="copy">
+  <div class="kicker">Luke 5:36&ndash;39 &middot; new wine, old wineskins</div>
+  <h1>The old is<em>better.</em></h1>
+  <p class="sub">A torn coat, a burst wineskin, and the real reason <b>resolutions never survive February.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;No man having drunk old wine straightway desireth new: for he saith, The old is better.&rdquo;<span>Luke 5:39</span></div>
+  <div class="btn"><span class="l1">Study it today &rarr;</span><span class="l2">wfnglobal.org/study</span></div>
+</div>
+</div>
+<script>
+  let s = 11; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || document.querySelector("svg.art")).appendChild(e); return e; }
+  const ws = document.getElementById("windowStars");
+  for (let i = 0; i < 22; i++) { el("circle", { cx: 480 + r() * 140, cy: 56 + r() * 150, r: (r() * 1.1 + 0.3).toFixed(2), fill: "#F3ECD8", opacity: (0.3 + r() * 0.6).toFixed(2) }, ws); }
+</script>
+</body></html>

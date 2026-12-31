@@ -1,0 +1,62 @@
+{
+  "slug": "ask-boldly",
+  "title": "Ask Boldly",
+  "voice": "Andrew",
+  "generated": "2026-12-31T20:15:24.423Z",
+  "tracks": [
+    {
+      "n": 0,
+      "title": "Introduction",
+      "file": "00.mp3",
+      "duration": 141.6
+    },
+    {
+      "n": 1,
+      "title": "Chapter One: The Door Is Already Open",
+      "file": "01.mp3",
+      "duration": 414.3
+    },
+    {
+      "n": 2,
+      "title": "Chapter Two: Ye Have Not, Because Ye Ask Not",
+      "file": "02.mp3",
+      "duration": 417.8
+    },
+    {
+      "n": 3,
+      "title": "Chapter Three: Ask Amiss",
+      "file": "03.mp3",
+      "duration": 433.9
+    },
+    {
+      "n": 4,
+      "title": "Chapter Four: The Wisdom Prayer",
+      "file": "04.mp3",
+      "duration": 386.6
+    },
+    {
+      "n": 5,
+      "title": "Chapter Five: According to His Will",
+      "file": "05.mp3",
+      "duration": 410.9
+    },
+    {
+      "n": 6,
+      "title": "Chapter Six: The Prayer That Believes",
+      "file": "06.mp3",
+      "duration": 416.9
+    },
+    {
+      "n": 7,
+      "title": "Chapter Seven: When the Answer Delays",
+      "file": "07.mp3",
+      "duration": 439.4
+    },
+    {
+      "n": 8,
+      "title": "Chapter Eight: Boldness That Stays Humble",
+      "file": "08.mp3",
+      "duration": 451.5
+    }
+  ]
+}

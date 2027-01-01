@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.", ref: "Numbers 6:24-26" },
     { text: "So teach us to number our days, that we may apply our hearts unto wisdom.", ref: "Psalm 90:12" },
     { text: "And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left.", ref: "Isaiah 30:21" },
     { text: "And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed.", ref: "Deuteronomy 31:8" },
@@ -134,21 +135,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I have not passed this way before, but I am not passing it alone!",
-      "My eyes are on the ark; where Your presence moves, I move, and where it stops, I stand!",
-      "I do not need to see the whole road; I only need to see You!",
+      "Father, I declare today that I have dwelt long enough in this mount!",
+      "I will not circle the same mountain for another year!",
+      "What was eleven days away will not take me forty years!",
       "",
-      "I sanctify myself tonight; every grudge, every compromise, every hidden sin is washed in the blood of Jesus!",
-      "I will not carry into the new year what God told me to leave in the old one!",
-      "Teach me to number my days, Lord; I will not waste the year You are giving me!",
+      "I turn today; my face is set toward everything You promised!",
+      "I take my journey; I will not wait for the promise to come to me, I go to it!",
+      "The LORD has already set the land before me, and I go in to possess it!",
       "",
-      "Tomorrow the LORD will do wonders among me, and I am ready for them!",
-      "My feet touch the water, and the flood stands up like a wall!",
-      "I cross over on dry ground into everything God has promised my house!",
+      "Every giant in my land is smaller than the God who sent me!",
+      "I am well able, because the LORD my God is with me!",
+      "The LORD blesses me and keeps me; His face shines on me, and His peace goes with me all year!",
       "",
-      "Save this. Speak it over your house today. I sanctify myself, because tomorrow the LORD will do wonders among me! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. I have dwelt long enough; I turn, I take my journey, and I possess the land! In Jesus' mighty name, amen!"
     ],
-    ref: "Joshua 3:4-5; Psalm 90:12"
+    ref: "Deuteronomy 1:6-8; Numbers 6:24-26"
   };
 
 
@@ -223,6 +224,7 @@
 
 
   const SERMONS = [
+    { slug: "ye-have-dwelt-long-enough", title: "Ye Have Dwelt Long Enough", ref: "Deuteronomy 1:6-8", date: "January 1, 2027", excerpt: "Israel camped at the foot of Mount Horeb for almost a year. It was holy ground, the mountain of fire, law and covenant, and still God said: ye have dwelt long enough in this mount. Turn you, and take your journey. Behold, I have set the land before you: go in and possess it. On the first day of a new year, God is not asking you to camp where you were once blessed. He is telling you to move toward what He promised." },
     { slug: "tomorrow-the-lord-will-do-wonders", title: "Tomorrow the LORD Will Do Wonders", ref: "Joshua 3:4-5", date: "December 31, 2026", excerpt: "Israel camped three days on the bank of a Jordan in flood, staring at a river they had never crossed and a land they had never seen. Then came two instructions: keep your eyes on the ark, because you have not passed this way before, and sanctify yourselves, because tomorrow the LORD will do wonders among you. On the last day of the year, God is not asking whether you know the road. He is asking whether you are ready for the wonder." },
     { slug: "this-one-thing-i-do", title: "This One Thing I Do", ref: "Philippians 3:12-14", date: "December 30, 2026", excerpt: "Paul was in chains when he wrote it, an old apostle with a past full of bloodshed and a long list of credentials, and he said he had not arrived. Then he gave away the secret of his whole life in four words: this one thing I do. Forget what is behind. Reach for what is before. Press toward the mark. With this year almost spent, it is time to stop dragging yesterday into tomorrow and lay hold of the very thing Christ laid hold of you for." },
     { slug: "ye-shall-see-them-again-no-more", title: "Ye Shall See Them Again No More", ref: "Exodus 14:13-15", date: "December 29, 2026", excerpt: "Israel had just walked out of Egypt, and Egypt came after them: six hundred chosen chariots behind, the Red Sea in front, and nowhere left to run. Moses told the people to stand still and see the salvation of the LORD. Then God told Moses to stop crying and tell the people to go forward. That night the sea opened, and the army that had ruled them for generations was never seen again. Whatever has chased you into the end of this year, hear the promise: ye shall see them again no more for ever." },

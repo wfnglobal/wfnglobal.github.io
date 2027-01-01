@@ -1,0 +1,65 @@
+<svg viewBox="0 0 600 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="covTitle covDesc">
+        <title id="covTitle">The One Talent — Word and Faith Network, by Oladapo Olaleye</title>
+        <desc id="covDesc">Book cover: a deep forest-green to midnight background with a single gold coin rising out of freshly turned dark earth inside a circle, a small green shoot growing beside it; the bold title The One Talent, the subtitle For the Believer Who Feels Small, Overlooked or Behind, a tagline, and the author's name.</desc>
+        <defs>
+          <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#12301F"/>
+            <stop offset="55%" stop-color="#0A1C13"/>
+            <stop offset="100%" stop-color="#040A07"/>
+          </linearGradient>
+          <radialGradient id="glow" cx="50%" cy="20%" r="62%">
+            <stop offset="0%" stop-color="#5FA36E" stop-opacity="0.4"/>
+            <stop offset="55%" stop-color="#5FA36E" stop-opacity="0.1"/>
+            <stop offset="100%" stop-color="#5FA36E" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="goldText" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#FFE9B8"/>
+            <stop offset="100%" stop-color="#E2AE4E"/>
+          </linearGradient>
+          <clipPath id="disc"><circle cx="0" cy="0" r="54"/></clipPath>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0B2215"/><stop offset="60%" stop-color="#1F4A2E"/><stop offset="100%" stop-color="#3E7048"/></linearGradient>
+          <radialGradient id="coin" cx="38%" cy="32%" r="70%"><stop offset="0%" stop-color="#FFF4CC"/><stop offset="45%" stop-color="#F4C562"/><stop offset="100%" stop-color="#B6802C"/></radialGradient>
+          <radialGradient id="sunHalo" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFDB8A" stop-opacity="0.6"/><stop offset="100%" stop-color="#FFDB8A" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="600" height="900" fill="url(#bgGrad)"/>
+        <rect width="600" height="900" fill="url(#glow)"/>
+        <g fill="#E6C072">
+          <circle cx="70" cy="104" r="2.6" opacity="0.45"/>
+          <circle cx="526" cy="90" r="3.2" opacity="0.38"/>
+          <circle cx="52" cy="232" r="2" opacity="0.3"/>
+          <circle cx="548" cy="214" r="2.4" opacity="0.3"/>
+          <circle cx="120" cy="60" r="1.6" opacity="0.3"/>
+          <circle cx="470" cy="270" r="1.8" opacity="0.25"/>
+        </g>
+        <rect x="28" y="28" width="544" height="844" fill="none" stroke="#D9A84E" stroke-width="1" opacity="0.5"/>
+        <rect x="38" y="38" width="524" height="824" fill="none" stroke="#D9A84E" stroke-width="0.5" opacity="0.25"/>
+        <g transform="translate(300,170)">
+          <circle cx="0" cy="0" r="62" fill="none" stroke="#D9A84E" stroke-width="1.4" opacity="0.75"/>
+          <circle cx="0" cy="0" r="54" fill="url(#sky)"/>
+          <g clip-path="url(#disc)">
+            <circle cx="4" cy="8" r="38" fill="url(#sunHalo)"/>
+            <circle cx="4" cy="7" r="16" fill="url(#coin)" stroke="#8A5E1E" stroke-width="1"/>
+            <circle cx="4" cy="7" r="11.5" fill="none" stroke="#A06E26" stroke-width="1" opacity="0.75"/>
+            <path d="M4 0.5 L5.7 4.8 L10.2 5 L6.6 7.8 L7.9 12.2 L4 9.6 L0.1 12.2 L1.4 7.8 L-2.2 5 L2.3 4.8 Z" fill="#B07A2A" opacity="0.55"/>
+            <circle cx="-3" cy="-2" r="1.7" fill="#FFF8E2"/>
+            <path d="M-60 60 L-60 19 C-42 13 -26 14 -14 13 C-6 12.4 -1 14.6 6 14 C17 13 32 10.5 60 16 L60 60 Z" fill="#1A120B"/>
+            <path d="M-60 19 C-42 13 -26 14 -14 13 C-6 12.4 -1 14.6 6 14 C17 13 32 10.5 60 16" fill="none" stroke="#D9A84E" stroke-width="1.1" opacity="0.65"/>
+            <g fill="#2E2014"><ellipse cx="-7" cy="15.5" rx="3.4" ry="1.8"/><ellipse cx="15" cy="14.6" rx="2.8" ry="1.5"/><ellipse cx="24" cy="15" rx="1.8" ry="1"/></g>
+            <g fill="none" stroke="#2C1E12" stroke-width="1.8" stroke-linecap="round"><path d="M-50 30 C-25 25 25 25 50 30"/><path d="M-54 42 C-26 37 26 37 54 42"/></g>
+            <path d="M-24 14.5 C-25 6 -23 -2 -24 -9" fill="none" stroke="#5DAA5C" stroke-width="2" stroke-linecap="round"/>
+            <path d="M-24 -1 C-32 -3 -36 -9 -35 -13 C-29 -12 -25 -7 -24 -1 Z" fill="#6FBF6A"/>
+            <path d="M-24 -6 C-17 -9 -14 -15 -15 -19 C-21 -17 -24 -12 -24 -6 Z" fill="#8AD682"/>
+          </g>
+          <circle cx="0" cy="0" r="54" fill="none" stroke="#D9A84E" stroke-width="2"/>
+        </g>
+        <text x="300" y="330" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="5" fill="#D9A84E">WORD &amp; FAITH NETWORK</text>
+        <line x1="255" y1="352" x2="345" y2="352" stroke="#D9A84E" stroke-width="1" opacity="0.6"/>
+        <text class="ttl" x="300" y="456" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="93" font-weight="600" fill="url(#goldText)" letter-spacing="2">THE ONE</text>
+        <text class="ttl" x="300" y="551" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="93" font-weight="600" fill="url(#goldText)" letter-spacing="2">TALENT</text>
+        <line x1="200" y1="583" x2="400" y2="583" stroke="#D9A84E" stroke-width="1" opacity="0.7"/>
+        <text x="300" y="615" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="22" fill="#D6E6D4">For the Believer Who Feels</text>
+        <text x="300" y="645" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="22" fill="#F2E2B8">Small, Overlooked or Behind</text>
+        <text x="300" y="691" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2" fill="#8FAF92" font-style="italic">Well done, thou good and faithful servant.</text>
+        <text x="300" y="800" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#F7E4C8">OLADAPO OLALEYE</text>
+        <text x="300" y="822" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="10.5" letter-spacing="2" fill="#7D977F">BOOK ELEVEN &#183; THE LIBRARY</text>
+      </svg>

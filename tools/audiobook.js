@@ -171,6 +171,8 @@ function speakable(text) {
   s = s.replace(/\(\s*vv?\.\s*(\d+(?:\s*[-–]\s*\d+)?(?:\s*,\s*\d+(?:\s*[-–]\s*\d+)?)*)\s*\)/gi, (m, v) => `, ${speakVerses(v)}`);
   s = s.replace(/\(([^()]*\b(?:chapter \d+|Psalm \d+|Philemon|Jude|Obadiah|John), verses? [^()]*)\)/g, ", $1");
   // Em dashes become a spoken pause.
+  // Crisis-line numbers read digit by digit, not as large numbers.
+  s = s.replace(/\b116 123\b/g, "1 1 6, 1 2 3").replace(/\b988\b/g, "9 8 8");
   s = s.replace(/\s*[—–]\s*/g, ", ");
   s = s.replace(/\.\.\./g, "…");
   s = s.replace(/&/g, " and ");
@@ -194,8 +196,8 @@ function piecesFromEvents(events) {
     else pieces.push({ pause: ms });
   };
   for (const ev of events) {
-    if (ev.type === "open" && ev.cls.includes("story-block")) { pause(BREAK_STORY); continue; }
-    if (ev.type === "close" && ev.cls.includes("story-block")) { pause(BREAK_STORY); continue; }
+    if (ev.type === "open" && (ev.cls.includes("story-block") || ev.cls.includes("testimony-block"))) { pause(BREAK_STORY); continue; }
+    if (ev.type === "close" && (ev.cls.includes("story-block") || ev.cls.includes("testimony-block"))) { pause(BREAK_STORY); continue; }
     if (ev.type === "open" && ev.cls.includes("selah-block")) { pause(BREAK_STORY); continue; }
     if (ev.type !== "text") continue;
     const c = ev.classes;
@@ -210,7 +212,7 @@ function piecesFromEvents(events) {
     }
     if (!/[.!?…"”'’:]$/.test(text)) text += ".";
     pieces.push({ text });
-    const isTitle = c.includes("chapter-eyebrow") || c.includes("chapter-title") || c.includes("story-label") || /^h[1-4]$/.test(ev.tags[ev.tags.length - 1] || "");
+    const isTitle = c.includes("chapter-eyebrow") || c.includes("chapter-title") || c.includes("story-label") || c.includes("testimony-label") || /^h[1-4]$/.test(ev.tags[ev.tags.length - 1] || "");
     pause(isTitle ? BREAK_TITLE : BREAK_PARA);
   }
   while (pieces.length && pieces[pieces.length - 1].pause !== undefined) pieces.pop();

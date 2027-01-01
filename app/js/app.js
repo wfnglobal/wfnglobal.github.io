@@ -4818,6 +4818,33 @@
 
   var LIBRARY_BOOKS = [
     {
+      badge: "Book Thirteen", slug: "the-valley-of-baca",
+      top: "THE VALLEY", bottom: "OF BACA",
+      bg0: "#2E1F3E", bg1: "#1A1226", bg2: "#07050C",
+      gold0: "#FFE8C4", gold1: "#E4AE62",
+      cover: "assets/library/the-valley-of-baca-cover.jpg",
+      title: "The Valley of Baca",
+      desc: "For the one walking through grief — eight chapters from Rachel's weeping to the empty tomb, with a true story and Ellen's, on sorrowing with hope and making the valley a well."
+    },
+    {
+      badge: "Book Twelve", slug: "not-passed-this-way-before",
+      top: "NOT PASSED", bottom: "THIS WAY BEFORE",
+      bg0: "#0E2B30", bg1: "#0A1A20", bg2: "#04080C",
+      gold0: "#FFEBC0", gold1: "#E5B05A",
+      cover: "assets/library/not-passed-this-way-before-cover.jpg",
+      title: "Not Passed This Way Before",
+      desc: "For the season you never planned — eight chapters from the Jordan's edge to a way in the wilderness, with a true story and Megan's, on stepping into the unknown with God."
+    },
+    {
+      badge: "Book Eleven", slug: "the-one-talent",
+      top: "THE ONE", bottom: "TALENT",
+      bg0: "#12301F", bg1: "#0A1C13", bg2: "#040A07",
+      gold0: "#FFE9B8", gold1: "#E2AE4E",
+      cover: "assets/library/the-one-talent-cover.jpg",
+      title: "The One Talent",
+      desc: "For the believer who feels small, overlooked or behind — eight chapters from the buried talent to the day of small things, with a true story and Ryan's, on refusing to bury what God gave you."
+    },
+    {
       badge: "Book Ten", slug: "made-again",
       top: "MADE", bottom: "AGAIN",
       bg0: "#43190F", bg1: "#1F0D0A", bg2: "#080507",

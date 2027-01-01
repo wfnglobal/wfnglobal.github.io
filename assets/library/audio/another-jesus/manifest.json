@@ -1,0 +1,62 @@
+{
+  "slug": "another-jesus",
+  "title": "Another Jesus",
+  "voice": "Andrew",
+  "generated": "2027-01-01T08:46:58.007Z",
+  "tracks": [
+    {
+      "n": 0,
+      "title": "Introduction",
+      "file": "00.mp3",
+      "duration": 145.4
+    },
+    {
+      "n": 1,
+      "title": "Chapter One: Another Jesus",
+      "file": "01.mp3",
+      "duration": 432.4
+    },
+    {
+      "n": 2,
+      "title": "Chapter Two: Not Every Spirit",
+      "file": "02.mp3",
+      "duration": 436.6
+    },
+    {
+      "n": 3,
+      "title": "Chapter Three: Though an Angel From Heaven",
+      "file": "03.mp3",
+      "duration": 429
+    },
+    {
+      "n": 4,
+      "title": "Chapter Four: More Than a Poster",
+      "file": "04.mp3",
+      "duration": 426.1
+    },
+    {
+      "n": 5,
+      "title": "Chapter Five: Lord, Lord",
+      "file": "05.mp3",
+      "duration": 450.3
+    },
+    {
+      "n": 6,
+      "title": "Chapter Six: Whom Do You Say That I Am?",
+      "file": "06.mp3",
+      "duration": 452.8
+    },
+    {
+      "n": 7,
+      "title": "Chapter Seven: The Spirit of Truth",
+      "file": "07.mp3",
+      "duration": 458.6
+    },
+    {
+      "n": 8,
+      "title": "Chapter Eight: The Jesus Who Knows You Back",
+      "file": "08.mp3",
+      "duration": 490.7
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "the-one-talent",
+  "title": "The One Talent",
+  "voice": "Andrew",
+  "generated": "2027-01-01T08:01:41.128Z",
+  "tracks": [
+    {
+      "n": 0,
+      "title": "Introduction",
+      "file": "00.mp3",
+      "duration": 349.1
+    },
+    {
+      "n": 1,
+      "title": "Chapter One: I Was Afraid, and Went and Hid",
+      "file": "01.mp3",
+      "duration": 508.6
+    },
+    {
+      "n": 2,
+      "title": "Chapter Two: The Least in My Father's House",
+      "file": "02.mp3",
+      "duration": 495.6
+    },
+    {
+      "n": 3,
+      "title": "Chapter Three: There Remaineth Yet the Youngest",
+      "file": "03.mp3",
+      "duration": 473.6
+    },
+    {
+      "n": 4,
+      "title": "Chapter Four: Now Will I Praise the LORD",
+      "file": "04.mp3",
+      "duration": 491
+    },
+    {
+      "n": 5,
+      "title": "Chapter Five: Who Am I?",
+      "file": "05.mp3",
+      "duration": 444.2
+    },
+    {
+      "n": 6,
+      "title": "Chapter Six: She Hath Cast In More Than They All",
+      "file": "06.mp3",
+      "duration": 416.8
+    },
+    {
+      "n": 7,
+      "title": "Chapter Seven: What Is That to Thee?",
+      "file": "07.mp3",
+      "duration": 488.9
+    },
+    {
+      "n": 8,
+      "title": "Chapter Eight: Who Hath Despised the Day of Small Things?",
+      "file": "08.mp3",
+      "duration": 615.9
+    }
+  ]
+}

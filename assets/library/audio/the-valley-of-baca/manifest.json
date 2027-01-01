@@ -1,0 +1,62 @@
+{
+  "slug": "the-valley-of-baca",
+  "title": "The Valley of Baca",
+  "voice": "Andrew",
+  "generated": "2027-01-01T08:33:39.813Z",
+  "tracks": [
+    {
+      "n": 0,
+      "title": "Introduction",
+      "file": "00.mp3",
+      "duration": 238.4
+    },
+    {
+      "n": 1,
+      "title": "Chapter One: Rachel Weeping for Her Children",
+      "file": "01.mp3",
+      "duration": 451
+    },
+    {
+      "n": 2,
+      "title": "Chapter Two: They Sat Down With Him Seven Days",
+      "file": "02.mp3",
+      "duration": 503.3
+    },
+    {
+      "n": 3,
+      "title": "Chapter Three: I Shall Go to Him",
+      "file": "03.mp3",
+      "duration": 482.6
+    },
+    {
+      "n": 4,
+      "title": "Chapter Four: O Absalom, My Son",
+      "file": "04.mp3",
+      "duration": 515.2
+    },
+    {
+      "n": 5,
+      "title": "Chapter Five: Jesus Wept",
+      "file": "05.mp3",
+      "duration": 417.1
+    },
+    {
+      "n": 6,
+      "title": "Chapter Six: We Trusted",
+      "file": "06.mp3",
+      "duration": 455.3
+    },
+    {
+      "n": 7,
+      "title": "Chapter Seven: They Have Taken Away My Lord",
+      "file": "07.mp3",
+      "duration": 458.7
+    },
+    {
+      "n": 8,
+      "title": "Chapter Eight: Passing Through, Make It a Well",
+      "file": "08.mp3",
+      "duration": 520.4
+    }
+  ]
+}

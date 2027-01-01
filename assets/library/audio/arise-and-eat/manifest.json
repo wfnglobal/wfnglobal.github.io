@@ -1,0 +1,62 @@
+{
+  "slug": "arise-and-eat",
+  "title": "Arise and Eat",
+  "voice": "Andrew",
+  "generated": "2027-01-01T08:59:10.865Z",
+  "tracks": [
+    {
+      "n": 0,
+      "title": "Introduction",
+      "file": "00.mp3",
+      "duration": 109.4
+    },
+    {
+      "n": 1,
+      "title": "Chapter One: After Carmel",
+      "file": "01.mp3",
+      "duration": 427.9
+    },
+    {
+      "n": 2,
+      "title": "Chapter Two: It Is Enough",
+      "file": "02.mp3",
+      "duration": 408.3
+    },
+    {
+      "n": 3,
+      "title": "Chapter Three: Arise and Eat",
+      "file": "03.mp3",
+      "duration": 422.6
+    },
+    {
+      "n": 4,
+      "title": "Chapter Four: The Journey Is Too Great for Thee",
+      "file": "04.mp3",
+      "duration": 443.9
+    },
+    {
+      "n": 5,
+      "title": "Chapter Five: What Doest Thou Here?",
+      "file": "05.mp3",
+      "duration": 416.1
+    },
+    {
+      "n": 6,
+      "title": "Chapter Six: Not in the Wind",
+      "file": "06.mp3",
+      "duration": 414.7
+    },
+    {
+      "n": 7,
+      "title": "Chapter Seven: The Still Small Voice",
+      "file": "07.mp3",
+      "duration": 405.5
+    },
+    {
+      "n": 8,
+      "title": "Chapter Eight: Seven Thousand and an Elisha",
+      "file": "08.mp3",
+      "duration": 502.3
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "detained-in-the-village",
+  "title": "Detained in the Village",
+  "voice": "Andrew",
+  "generated": "2027-01-01T09:12:01.203Z",
+  "tracks": [
+    {
+      "n": 0,
+      "title": "Introduction",
+      "file": "00.mp3",
+      "duration": 274.1
+    },
+    {
+      "n": 1,
+      "title": "Chapter One: The Lurking Places of the Villages",
+      "file": "01.mp3",
+      "duration": 276.7
+    },
+    {
+      "n": 2,
+      "title": "Chapter Two: Your Body Left, Your Life Stayed",
+      "file": "02.mp3",
+      "duration": 264.8
+    },
+    {
+      "n": 3,
+      "title": "Chapter Three: Tied Where Two Ways Met",
+      "file": "03.mp3",
+      "duration": 232.2
+    },
+    {
+      "n": 4,
+      "title": "Chapter Four: Sour Grapes No More",
+      "file": "04.mp3",
+      "duration": 309
+    },
+    {
+      "n": 5,
+      "title": "Chapter Five: Throw Down Your Father's Altar",
+      "file": "05.mp3",
+      "duration": 283.9
+    },
+    {
+      "n": 6,
+      "title": "Chapter Six: He Led Him Out of the Village",
+      "file": "06.mp3",
+      "duration": 237
+    },
+    {
+      "n": 7,
+      "title": "Chapter Seven: Stopped at the Gate",
+      "file": "07.mp3",
+      "duration": 263.4
+    },
+    {
+      "n": 8,
+      "title": "Chapter Eight: Fruitful in the Land of My Affliction",
+      "file": "08.mp3",
+      "duration": 255.6
+    },
+    {
+      "n": 9,
+      "title": "The Freedom Section: Seven Steps, One Prayer, Your Answer",
+      "file": "09.mp3",
+      "duration": 371.4
+    }
+  ]
+}

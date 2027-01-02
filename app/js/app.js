@@ -157,7 +157,7 @@
   // kept current every day (by 8pm) the same way as VERSES[0], SERMONS[0],
   // and DECLARATION above.
   const NIGHT_PRAYER = {
-    text: "Father, thank You for telling me to sanctify myself before the crossing, the way You told Israel camped at the Jordan, so I do not carry tonight's dust into tomorrow's wonders. Tonight I hand You every grudge, compromise and hidden thing I have let linger after You already told me to leave it in this old year, the fear that the water ahead is too high and too cold for me to cross it, and the doubt that a road I have never walked before is still a road You have already walked ahead of me. Let me wake tomorrow with my eyes on the ark and not on the flood, certain that the same LORD who dried up Jordan before Israel's feet is not finished doing wonders among me.",
+    text: "Father, thank You for telling me tonight that I have dwelt long enough in whatever mountain held me through this first day of the year, the same word You spoke over Israel camped at Horeb. Tonight I hand You the fear that the land ahead is bigger than the faith I carried through today, the old excuses I keep using to stay camped where You already finished speaking to me, and the doubt that a year that began like every other one could still end in ground I have never possessed before — You are able enough to settle all three before I sleep. Let me wake tomorrow with my face already turned and my feet already moving, certain that the same LORD who set the land before Israel has set this whole year before me to go in and possess it.",
     amen: "In Jesus' name, amen."
   };
 

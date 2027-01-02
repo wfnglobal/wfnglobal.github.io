@@ -52,6 +52,7 @@
   // { slug, title, ref } — ref is BIBLE_STUDY[0].verses[0].ref — since the
   // website only shows a teaser card linking into the app's full study.
   const VERSES = [
+    { text: "Restore unto me the joy of thy salvation; and uphold me with thy free spirit.", ref: "Psalm 51:12" },
     { text: "The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.", ref: "Numbers 6:24-26" },
     { text: "So teach us to number our days, that we may apply our hearts unto wisdom.", ref: "Psalm 90:12" },
     { text: "And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left.", ref: "Isaiah 30:21" },
@@ -135,21 +136,21 @@
   // stanza break (a blank line in the layout), not a line of its own.
   const DECLARATION = {
     lines: [
-      "Father, I declare today that I have dwelt long enough in this mount!",
-      "I will not circle the same mountain for another year!",
-      "What was eleven days away will not take me forty years!",
+      "Father, I declare today that my failure is not my final word!",
+      "The same Jesus who met Peter by the fire of coals has come down to my shore!",
+      "He did not cancel me; He called me to come and dine!",
       "",
-      "I turn today; my face is set toward everything You promised!",
-      "I take my journey; I will not wait for the promise to come to me, I go to it!",
-      "The LORD has already set the land before me, and I go in to possess it!",
+      "Every denial of last year is answered by His love today!",
+      "I will not go back to the boat, and I will not go back to my old name!",
+      "Lord, You know all things; You know that I love You!",
       "",
-      "Every giant in my land is smaller than the God who sent me!",
-      "I am well able, because the LORD my God is with me!",
-      "The LORD blesses me and keeps me; His face shines on me, and His peace goes with me all year!",
+      "You prayed for me that my faith would not fail, and it shall not fail!",
+      "Restore unto me the joy of Your salvation, and uphold me with Your free spirit!",
+      "I receive my assignment again; I will feed Your sheep and strengthen my brethren!",
       "",
-      "Save this. Speak it over your house today. I have dwelt long enough; I turn, I take my journey, and I possess the land! In Jesus' mighty name, amen!"
+      "Save this. Speak it over your house today. I am restored, I am recommissioned, and I am sent! In Jesus' mighty name, amen!"
     ],
-    ref: "Deuteronomy 1:6-8; Numbers 6:24-26"
+    ref: "John 21:15-17; Psalm 51:12"
   };
 
 
@@ -224,6 +225,7 @@
 
 
   const SERMONS = [
+    { slug: "lovest-thou-me", title: "Lovest Thou Me?", ref: "John 21:15-17", date: "January 2, 2027", excerpt: "Peter denied Jesus three times beside a fire of coals. Weeks later, on a cold shore at dawn, Jesus lit another fire of coals, cooked him breakfast, and asked him three times: lovest thou me? Not to shame him, but to undo every denial and hand him back his assignment: feed my sheep. If last year ended with you ashamed of what you did, the risen Christ has not cancelled you. He is calling you back by the fire." },
     { slug: "ye-have-dwelt-long-enough", title: "Ye Have Dwelt Long Enough", ref: "Deuteronomy 1:6-8", date: "January 1, 2027", excerpt: "Israel camped at the foot of Mount Horeb for almost a year. It was holy ground, the mountain of fire, law and covenant, and still God said: ye have dwelt long enough in this mount. Turn you, and take your journey. Behold, I have set the land before you: go in and possess it. On the first day of a new year, God is not asking you to camp where you were once blessed. He is telling you to move toward what He promised." },
     { slug: "tomorrow-the-lord-will-do-wonders", title: "Tomorrow the LORD Will Do Wonders", ref: "Joshua 3:4-5", date: "December 31, 2026", excerpt: "Israel camped three days on the bank of a Jordan in flood, staring at a river they had never crossed and a land they had never seen. Then came two instructions: keep your eyes on the ark, because you have not passed this way before, and sanctify yourselves, because tomorrow the LORD will do wonders among you. On the last day of the year, God is not asking whether you know the road. He is asking whether you are ready for the wonder." },
     { slug: "this-one-thing-i-do", title: "This One Thing I Do", ref: "Philippians 3:12-14", date: "December 30, 2026", excerpt: "Paul was in chains when he wrote it, an old apostle with a past full of bloodshed and a long list of credentials, and he said he had not arrived. Then he gave away the secret of his whole life in four words: this one thing I do. Forget what is behind. Reach for what is before. Press toward the mark. With this year almost spent, it is time to stop dragging yesterday into tomorrow and lay hold of the very thing Christ laid hold of you for." },

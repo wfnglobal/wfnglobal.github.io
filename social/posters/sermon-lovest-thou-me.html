@@ -1,0 +1,172 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- WFN sermon poster - Lovest Thou Me? (John 21:15-17), Jan 2, 2027 -->
+<style>
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'FR'; src:url(../fonts/fraunces-latin-400-italic.woff2); font-weight:400; font-style:italic;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'CG'; src:url(../fonts/cormorant-garamond-latin-500-italic.woff2); font-weight:500; font-style:italic;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-400-normal.woff2); font-weight:400;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-500-normal.woff2); font-weight:500;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-600-normal.woff2); font-weight:600;}
+  @font-face{font-family:'IN'; src:url(../fonts/inter-latin-700-normal.woff2); font-weight:700;}
+  *{margin:0; padding:0; box-sizing:border-box;}
+  html,body{width:1080px; height:1350px; overflow:hidden; background:#060D16;}
+  .poster{position:relative; width:1080px; height:1350px; overflow:hidden; background:#060D16;}
+  svg.art{position:absolute; left:0; top:0; width:1080px; height:1350px;}
+  .top{position:absolute; top:62px; left:64px; right:64px; display:flex; align-items:center; justify-content:space-between;}
+  .lock{display:flex; align-items:center; gap:14px;}
+  .lock svg{width:50px; height:50px;}
+  .lock .rule{width:1px; height:38px; background:linear-gradient(to bottom, rgba(140,210,220,0), rgba(140,210,220,0.85), rgba(140,210,220,0));}
+  .abbr{display:block; font-family:'CG'; font-weight:600; font-size:29px; line-height:1; letter-spacing:0.34em; color:#F2FAFB;}
+  .full{display:block; margin-top:7px; font-family:'IN'; font-weight:500; font-size:10.5px; letter-spacing:0.38em; text-transform:uppercase; color:rgba(214,234,238,0.82);}
+  .chip{font-family:'IN'; font-weight:600; font-size:14px; letter-spacing:0.22em; text-transform:uppercase; color:#F2FAFB; padding:12px 20px 12px 18px; border-radius:100px; border:1px solid rgba(140,210,220,0.5); background:rgba(6,16,26,0.62); display:flex; align-items:center; gap:10px; backdrop-filter:blur(6px);}
+  .chip i{width:9px; height:9px; border-radius:50%; background:#FFE8C8; box-shadow:0 0 12px 3px #FF9A4A;}
+  .copy{position:absolute; left:0; right:0; top:850px; text-align:center; padding:0 70px;}
+  .kicker{font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.32em; text-transform:uppercase; color:#8FD6DA;}
+  h1{margin-top:18px; font-family:'FR'; font-weight:600; font-size:84px; line-height:0.98; letter-spacing:-0.035em; color:#F6FBFC; text-shadow:0 6px 40px rgba(0,0,0,0.55);}
+  h1 em{display:block; font-style:italic; font-weight:400; letter-spacing:-0.025em; background:linear-gradient(95deg,#A8F0EC 0%,#FFE2A6 40%,#FFAE5E 70%,#FF7A4A 100%); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 24px rgba(255,160,90,0.3)); padding:0 14px 10px;}
+  .sub{margin:16px auto 0; max-width:860px; font-family:'IN'; font-size:22px; line-height:1.45; color:rgba(214,232,236,0.92); text-wrap:balance;}
+  .sub b{white-space:nowrap; color:#FFC27A; font-weight:600;}
+  .cta{position:absolute; left:64px; right:64px; bottom:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 26px 22px 30px; border-radius:26px; background:rgba(140,210,220,0.07); border:1px solid rgba(140,210,220,0.28); backdrop-filter:blur(10px);}
+  .verse{font-family:'CG'; font-style:italic; font-weight:500; font-size:23px; line-height:1.3; color:rgba(240,250,252,0.95); max-width:640px;}
+  .verse span{display:block; margin-top:6px; font-family:'IN'; font-style:normal; font-weight:600; font-size:12.5px; letter-spacing:0.24em; text-transform:uppercase; color:#8FD6DA;}
+  .btn{flex:none; text-align:right;}
+  .btn .l1{display:inline-block; font-family:'IN'; font-weight:700; font-size:19px; color:#2A1406; background:linear-gradient(180deg,#FFF0D6,#FFA95C); padding:15px 24px; border-radius:100px; box-shadow:0 10px 30px -8px rgba(255,150,80,0.45);}
+  .btn .l2{display:block; margin-top:10px; font-family:'IN'; font-weight:600; font-size:17px; letter-spacing:0.02em; color:#F2FAFB;}
+</style>
+<body><div class="poster">
+<svg class="art" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050B18"/><stop offset="0.4" stop-color="#123250"/><stop offset="0.7" stop-color="#2F7284"/><stop offset="0.9" stop-color="#9CC9C2"/><stop offset="1" stop-color="#F4D9A8"/></linearGradient>
+    <radialGradient id="dawn" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF4DA"/><stop offset="0.2" stop-color="#FFD9A0" stop-opacity="0.85"/><stop offset="0.55" stop-color="#8FC8C0" stop-opacity="0.3"/><stop offset="1" stop-color="#2F7284" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CC6C0"/><stop offset="0.25" stop-color="#3E7E8C"/><stop offset="1" stop-color="#0C2436"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFE9C0" stop-opacity="0"/><stop offset="0.5" stop-color="#FFF1D2" stop-opacity="0.9"/><stop offset="1" stop-color="#FFE9C0" stop-opacity="0"/></linearGradient>
+    <linearGradient id="shore" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3C4A52"/><stop offset="0.45" stop-color="#1E2A34"/><stop offset="1" stop-color="#060D16"/></linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C3A44"/><stop offset="1" stop-color="#0A1A24"/></linearGradient>
+    <radialGradient id="fireglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFD27A" stop-opacity="0.95"/><stop offset="0.25" stop-color="#FF8A3A" stop-opacity="0.55"/><stop offset="0.6" stop-color="#C8461E" stop-opacity="0.18"/><stop offset="1" stop-color="#C8461E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="robe" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9D8DA"/><stop offset="0.55" stop-color="#EEF4F2"/><stop offset="1" stop-color="#FFD7A8"/></linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF6DE" stop-opacity="0.6"/><stop offset="1" stop-color="#FFF6DE" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060D16" stop-opacity="0"/><stop offset="1" stop-color="#060D16"/></linearGradient>
+    <filter id="b4" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="b10" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="#060D16"/>
+  <rect width="1080" height="470" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <circle cx="300" cy="455" r="330" fill="url(#dawn)"/>
+  <circle cx="300" cy="428" r="34" fill="#FFF3D6"/>
+  <g id="mist"></g>
+  <!-- far hills across the sea of Galilee -->
+  <path d="M0 440 C90 420 170 408 250 418 C330 400 420 396 520 412 C620 392 720 396 820 410 C900 402 990 404 1080 416 L1080 476 L0 476Z" fill="#2C5662" opacity="0.85"/>
+  <path d="M0 456 C120 444 240 446 360 452 C480 440 620 442 760 452 C880 446 980 448 1080 452 L1080 480 L0 480Z" fill="#1E4452"/>
+  <rect x="0" y="470" width="1080" height="12" fill="#1E4452"/>
+  <!-- the sea -->
+  <rect x="0" y="478" width="1080" height="200" fill="url(#sea)"/>
+  <g id="waves"></g>
+  <path d="M180 486 L420 486 L380 640 L220 640Z" fill="url(#shine)" opacity="0.35" filter="url(#b10)"/>
+  <!-- hillside with sheep, right -->
+  <path d="M640 520 C740 470 860 440 960 436 C1010 434 1050 440 1080 446 L1080 700 L720 700 C700 640 670 580 640 520Z" fill="url(#hill)"/>
+  <path d="M640 520 C740 470 860 440 960 436 C1010 434 1050 440 1080 446" stroke="#8FC8C0" stroke-width="2" fill="none" opacity="0.45"/>
+  <g id="sheep"></g>
+  <!-- the shore -->
+  <path d="M0 640 C160 626 340 620 520 628 C640 632 720 640 780 650 C880 662 980 668 1080 672 L1080 870 L0 870Z" fill="url(#shore)"/>
+  <path d="M0 640 C160 626 340 620 520 628 C640 632 720 640 780 650" stroke="#CFE6E2" stroke-width="2.4" fill="none" opacity="0.5"/>
+  <g id="stones"></g>
+  <!-- beached boat and spread net, left -->
+  <g id="boat"></g>
+  <g id="net"></g>
+  <!-- fire of coals -->
+  <ellipse cx="560" cy="770" rx="260" ry="150" fill="url(#fireglow)"/>
+  <g id="fire"></g>
+  <!-- Jesus and Peter -->
+  <g id="figures"></g>
+  <rect x="0" y="800" width="1080" height="70" fill="url(#fade)"/><rect x="0" y="868" width="1080" height="482" fill="#060D16"/>
+</svg>
+<div class="top">
+  <div class="lock"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset="0.5" stop-color="#D4AE5E"/><stop offset="1" stop-color="#A9823F"/></linearGradient></defs>
+      <circle cx="24" cy="24" r="22.8" fill="none" stroke="url(#lg)" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="24" cy="24" r="20.4" fill="rgba(0,0,0,0.4)" stroke="url(#lg)" stroke-width="1.2"/>
+      <path d="M15 31.5 L18.5 16 L21.75 27 L24 18 L26.25 27 L29.5 16 L33 31.5" fill="none" stroke="url(#lg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 16 C21.75 12 22.25 8.5 24 5.5 C25.75 8.5 26.25 12 24 16 Z" fill="url(#lg)"/>
+      <path d="M16.5 35.2 L31.5 35.2" stroke="url(#lg)" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/></svg><div class="rule"></div><div><span class="abbr">WFN</span><span class="full">Word &amp; Faith Network</span></div></div>
+  <div class="chip"><i></i>Today's Sermon</div>
+</div>
+<div class="copy">
+  <div class="kicker">John 21:15-17 &middot; Restoration</div>
+  <h1>He did not cancel you.<em>He called you again.</em></h1>
+  <p class="sub">By a fire of coals, Jesus restored the man who denied Him. <b>Your failure is not your final word.</b></p>
+</div>
+<div class="cta">
+  <div class="verse">&ldquo;Simon, son of Jonas, lovest thou me? &hellip; Feed my sheep.&rdquo;<span>John 21:16</span></div>
+  <div class="btn"><span class="l1">Read the sermon &rarr;</span><span class="l2">wfnglobal.org</span></div>
+</div>
+</div>
+<script>
+  let s = 20270102; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = "http://www.w3.org/2000/svg";
+  function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+  const $ = id => document.getElementById(id);
+  for (let i=0;i<70;i++){ el("circle",{cx:(r()*1080).toFixed(0),cy:(r()*240).toFixed(0),r:(0.6+r()*1.2).toFixed(1),fill:"#E6F4F8",opacity:(0.2+r()*0.5).toFixed(2)},$("stars")); }
+  for (let i=0;i<10;i++){ el("ellipse",{cx:(r()*1080).toFixed(0),cy:(380+r()*70).toFixed(0),rx:(80+r()*140).toFixed(0),ry:(6+r()*8).toFixed(0),fill:"#CDE6E0",opacity:(0.08+r()*0.12).toFixed(2),filter:"url(#b4)"},$("mist")); }
+  for (let i=0;i<46;i++){ const y=488+Math.pow(r(),1.3)*150, x=r()*1080, w=10+(y-480)*0.35; el("path",{d:`M${(x-w).toFixed(0)} ${y.toFixed(0)} Q${x.toFixed(0)} ${(y-2).toFixed(0)} ${(x+w).toFixed(0)} ${y.toFixed(0)}`,stroke:(x>150&&x<450)?"#FFEBC4":"#A8D4D0","stroke-width":1.4,fill:"none",opacity:(0.2+r()*0.35).toFixed(2)},$("waves")); }
+  // sheep on the hillside
+  [[760,528,0.8],[820,506,0.7],[868,494,0.65],[930,480,0.6],[990,486,0.62],[1040,472,0.55],[900,540,0.85],[980,530,0.75]].forEach(([x,y,k])=>{ const g=el("g",{transform:`translate(${x} ${y}) scale(${k})`},$("sheep"));
+    el("ellipse",{cx:0,cy:0,rx:18,ry:11,fill:"#D8E6E2"},g); el("ellipse",{cx:-4,cy:-4,rx:12,ry:6,fill:"#F4FAF6",opacity:0.8},g);
+    el("ellipse",{cx:20,cy:-5,rx:6.5,ry:5.5,fill:"#2E4A50",stroke:"#D8E6E2","stroke-width":1},g);
+    [-10,-4,6,12].forEach(dx=>el("path",{d:`M${dx} 8 L${dx} 16`,stroke:"#22343A","stroke-width":2.4},g)); });
+  // stones
+  for (let i=0;i<60;i++){ const y=650+Math.pow(r(),0.8)*210, x=r()*1080; el("ellipse",{cx:x.toFixed(0),cy:y.toFixed(0),rx:(2+(y-630)*0.045).toFixed(1),ry:(1.2+(y-630)*0.02).toFixed(1),fill:(Math.abs(x-560)<200&&y>700)?"#FFB070":"#9DBAC0",opacity:(0.1+r()*0.2).toFixed(2)},$("stones")); }
+  // boat
+  const B=$("boat");
+  el("path",{d:"M40 700 C80 730 240 740 340 716 L366 676 C260 690 120 690 24 672Z",fill:"#1A2530"},B);
+  el("path",{d:"M24 672 C120 690 260 690 366 676",stroke:"#9CC6C0","stroke-width":2.4,fill:"none",opacity:0.7},B);
+  el("path",{d:"M60 700 C140 716 250 716 330 704",stroke:"#0A121A","stroke-width":2,fill:"none",opacity:0.6},B);
+  el("path",{d:"M196 684 L208 470",stroke:"#1A2530","stroke-width":6,"stroke-linecap":"round"},B);
+  el("path",{d:"M200 684 L211 472",stroke:"#9CC6C0","stroke-width":1.4,opacity:0.5},B);
+  el("path",{d:"M208 480 L120 664 M208 480 L330 668",stroke:"#1A2530","stroke-width":1.6,opacity:0.8},B);
+  el("ellipse",{cx:190,cy:730,rx:190,ry:10,fill:"#04080E",opacity:0.5},B);
+  // net spread on the stones
+  const N=$("net");
+  el("path",{d:"M300 724 C340 740 400 748 440 744 C430 770 380 790 320 786 C290 770 284 744 300 724Z",fill:"#2A3A44",opacity:0.55},N);
+  for(let i=0;i<9;i++){ const t=i/8; el("path",{d:`M${(296+t*140).toFixed(0)} ${(726+t*18).toFixed(0)} C${(300+t*120).toFixed(0)} 760 ${(310+t*100).toFixed(0)} 776 ${(320+t*110).toFixed(0)} 786`,stroke:"#B8D4D0","stroke-width":0.9,fill:"none",opacity:0.45},N); }
+  for(let i=0;i<6;i++){ const t=i/5; el("path",{d:`M${(298+t*10).toFixed(0)} ${(728+t*56).toFixed(0)} C360 ${(740+t*44).toFixed(0)} 410 ${(748+t*36).toFixed(0)} ${(440-t*20).toFixed(0)} ${(744+t*40).toFixed(0)}`,stroke:"#B8D4D0","stroke-width":0.9,fill:"none",opacity:0.45},N); }
+  [[318,724],[360,734],[404,742]].forEach(([x,y])=>el("circle",{cx:x,cy:y,r:3.2,fill:"#E8D3A6",opacity:0.8},N));
+  // fire of coals with fish and bread
+  const F=$("fire");
+  el("ellipse",{cx:560,cy:790,rx:66,ry:16,fill:"#1A1210"},F);
+  for(let i=0;i<22;i++){ el("ellipse",{cx:(506+r()*108).toFixed(0),cy:(784+r()*12).toFixed(0),rx:(6+r()*7).toFixed(0),ry:(3+r()*3).toFixed(0),fill:r()<0.5?"#FF8A3A":"#FFC060",opacity:(0.55+r()*0.4).toFixed(2)},F); }
+  el("path",{d:"M540 784 C530 760 552 744 546 722 C566 740 572 760 564 784Z",fill:"#FFB04A",opacity:0.85},F);
+  el("path",{d:"M562 784 C560 766 576 756 574 738 C588 754 588 772 580 784Z",fill:"#FFD77A",opacity:0.8},F);
+  el("path",{d:"M520 780 L600 780",stroke:"#3A2A22","stroke-width":2.4},F);
+  el("path",{d:"M528 776 C536 768 552 768 560 774 L570 768 L570 782 L560 778 C552 784 536 784 528 776Z",fill:"#C8C0B0"},F);
+  el("ellipse",{cx:640,cy:796,rx:16,ry:8,fill:"#D9A868"},F); el("ellipse",{cx:660,cy:800,rx:13,ry:7,fill:"#C8924E"},F);
+  for(let i=0;i<14;i++){ el("circle",{cx:(530+r()*60).toFixed(0),cy:(700+r()*70).toFixed(0),r:(1+r()*1.6).toFixed(1),fill:"#FFD08A",opacity:(0.4+r()*0.5).toFixed(2)},F); }
+  // figures
+  const G=$("figures");
+  // Jesus, standing right of the fire, hand extended toward Peter
+  el("ellipse",{cx:744,cy:640,rx:90,ry:110,fill:"url(#halo)"},G);
+  el("ellipse",{cx:740,cy:822,rx:60,ry:8,fill:"#04080E",opacity:0.55},G);
+  el("path",{d:"M712 820 L720 700 C718 672 726 654 742 650 C760 654 768 672 766 700 L776 820Z",fill:"url(#robe)"},G);
+  el("path",{d:"M724 676 C736 700 740 760 732 820",stroke:"#A8BCC0","stroke-width":2,fill:"none",opacity:0.7},G);
+  el("path",{d:"M738 664 C752 700 760 740 770 800 L776 820 L760 820 C754 760 746 712 738 664Z",fill:"#B8463A",opacity:0.55},G);
+  el("path",{d:"M724 688 C700 700 678 712 650 722",stroke:"#E4EEEC","stroke-width":13,"stroke-linecap":"round",fill:"none"},G);
+  el("circle",{cx:646,cy:724,r:6,fill:"#C89A74"},G);
+  el("circle",{cx:742,cy:632,r:15,fill:"#B88862"},G);
+  el("path",{d:"M727 628 C728 612 756 610 757 628 L760 646 C752 640 734 640 724 646Z",fill:"#3A2A22"},G);
+  el("path",{d:"M734 640 C738 650 748 650 752 640",fill:"#3A2A22"},G);
+  el("path",{d:"M752 622 C758 628 760 636 758 644",stroke:"#FFD7A8","stroke-width":2,fill:"none",opacity:0.9},G);
+  // Peter, kneeling left of the fire, head bowed
+  el("ellipse",{cx:430,cy:822,rx:60,ry:8,fill:"#04080E",opacity:0.55},G);
+  el("path",{d:"M392 820 C388 790 398 770 416 762 L470 770 C482 788 486 806 484 820Z",fill:"#142028"},G);
+  el("path",{d:"M404 770 C400 740 412 716 430 708 C450 704 466 716 470 740 L474 776 L408 780Z",fill:"#1C2C36"},G);
+  el("path",{d:"M452 708 C466 720 474 746 474 776",stroke:"#FFAE6A","stroke-width":2.6,fill:"none",opacity:0.9},G);
+  el("path",{d:"M470 770 C480 800 482 812 484 820",stroke:"#FFAE6A","stroke-width":2,fill:"none",opacity:0.7},G);
+  el("path",{d:"M462 730 C480 744 490 756 496 770",stroke:"#1C2C36","stroke-width":11,"stroke-linecap":"round",fill:"none"},G);
+  el("circle",{cx:498,cy:772,r:5,fill:"#A8744E"},G);
+  el("circle",{cx:454,cy:700,r:14,fill:"#8A5E40"},G);
+  el("path",{d:"M440 696 C440 682 466 680 470 694 L466 706 C458 700 448 700 440 706Z",fill:"#20160F"},G);
+  el("path",{d:"M448 708 C452 718 462 718 468 706",fill:"#20160F"},G);
+  el("path",{d:"M466 694 C470 700 470 708 466 712",stroke:"#FFAE6A","stroke-width":2,fill:"none",opacity:0.9},G);
+</script>
+</body></html>
